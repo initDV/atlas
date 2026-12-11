@@ -2,7 +2,7 @@
 
 Date : 2026-12-11
 
-> **Mise à jour au 2026-12-11.** Les lots 01–04 ont été publiés; la PR #15 a ensuite redessiné 30 visuels trop schématiques des lots 02–04, avec CI Chromium et Pages réussis. Le lot 05 CPU-051–060 a été recherché avant dessin, généré et revu localement; le validateur accepte désormais 66 actifs, avant publication de ce nouveau lot. Détail : [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
+> **Mise à jour au 2026-12-11.** Les lots 01–05 sont publiés. La PR #15 a redessiné 30 visuels trop schématiques des lots 02–04; CI Chromium et Pages réussis. Le lot 05 CPU-051–060 a été recherché avant dessin, généré et revu; le validateur accepte 66 actifs. Détail : [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
 Ce rapport principal décrit le pilote de 16 actifs; ses chiffres de pack et de revue restent historiques. Les 10 dessins CPU-003 à CPU-012 sont documentés séparément dans [`DOMAIN-1-RESEARCH-BATCH-01.md`](DOMAIN-1-RESEARCH-BATCH-01.md).
 
 ## Résumé

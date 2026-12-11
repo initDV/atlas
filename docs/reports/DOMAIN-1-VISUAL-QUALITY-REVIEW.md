@@ -28,4 +28,4 @@ Pour chaque actif repris :
 
 La correction et sa publication sont terminées. La prochaine étape est CPU-051–060 selon la recherche déjà documentée dans `DOMAIN-1-RESEARCH-BATCH-05.md`, en appliquant d'emblée les critères visuels ci-dessus. Lectura reste inchangé; aucun sujet du domaine 2.
 
-Cette revue corrige les actifs signalés dans les lots 02–04; elle ne signifie pas que le pack domaine 1 de 100 actifs est achevé. La galerie publiée contient encore 56 actifs; le workspace en contient 66 après la génération locale du lot 05, dont les dix restent à publier.
+Cette revue corrige les actifs signalés dans les lots 02–04; elle ne signifie pas que le pack domaine 1 de 100 actifs est achevé. Le lot 05 a depuis ajouté et publié dix actifs conformes aux critères; la galerie en ligne contient 66 actifs, sur un objectif de 100.
