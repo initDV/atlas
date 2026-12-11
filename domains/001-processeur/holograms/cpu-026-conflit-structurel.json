@@ -1,0 +1,11 @@
+{
+  "id": "cpu-026-conflit-structurel",
+  "title_fr": "CPU-026 — Conflit structurel du pipeline",
+  "domain_id": "processor",
+  "description_fr": "Deux opérations simultanées réclament un port matériel unique; l'arbitrage retarde l'une d'elles. Un cœur avec caches séparées est présenté comme une autre organisation possible.",
+  "triggers": [
+    "hazard structurel pipeline ressource conflit stall mémoire"
+  ],
+  "svg": "holograms/cpu-026-conflit-structurel.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}

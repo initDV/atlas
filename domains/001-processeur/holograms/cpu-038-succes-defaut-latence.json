@@ -1,0 +1,11 @@
+{
+  "id": "cpu-038-succes-defaut-latence",
+  "title_fr": "CPU-038 — Succès, défaut et latence de cache",
+  "domain_id": "processor",
+  "description_fr": "Un hit suit un trajet proche; un miss descend vers un niveau inférieur puis ramène la donnée, avec un coût relatif plus long.",
+  "triggers": [
+    "cache hit miss succès défaut latence mémoire"
+  ],
+  "svg": "holograms/cpu-038-succes-defaut-latence.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}

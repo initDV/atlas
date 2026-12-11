@@ -1,0 +1,11 @@
+{
+  "id": "cpu-034-cache-l3-llc-partage",
+  "title_fr": "CPU-034 — Cache L3 ou LLC partagé",
+  "domain_id": "processor",
+  "description_fr": "Exemple de dernier niveau partagé : plusieurs caches proches des cœurs rejoignent un LLC avant l'accès à la mémoire externe.",
+  "triggers": [
+    "cache L3 LLC partagé cœurs mémoire hiérarchie"
+  ],
+  "svg": "holograms/cpu-034-cache-l3-llc-partage.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}

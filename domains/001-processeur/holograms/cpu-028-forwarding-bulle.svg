@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%"><title>CPU-028 — Transfert direct et attente du pipeline</title><desc>Le résultat ALU est contourné vers une opération dépendante; une charge trop tardive impose encore une bulle avant la reprise.</desc><defs>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#235b65"/><stop offset="1" stop-color="#071822"/></linearGradient>
+</defs>
+<style>
+@keyframes flow{from{stroke-dashoffset:0;opacity:.32}50%{opacity:1}to{stroke-dashoffset:-32;opacity:.42}}
+@keyframes bit{0%{transform:translateX(0);opacity:0}12%{opacity:1}82%{transform:translateX(82px);opacity:1}100%{transform:translateX(100px);opacity:0}}
+@keyframes result{0%,65%{opacity:.16}82%,100%{opacity:1}}
+@keyframes gentle-parallax{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.5px)}}
+.atlas-motion{animation:flow 2s linear infinite}
+.atlas-motion.parallax{animation:gentle-parallax 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.bit{animation:bit 2.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.result{animation:result 2.5s ease-in-out infinite}
+.atlas-motion-off .atlas-motion{animation:none!important}
+</style><ellipse cx="240" cy="236" rx="150" ry="5" fill="#01080d" opacity=".34"/><g class="atlas-motion parallax" data-safe-bounds="42 32 396 234"><polygon points="57,93 111,93 116.76,89.64 62.76,89.64" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="111,93 111,132 116.76,128.64 116.76,89.64" fill="#092631" stroke="#55e7ec" stroke-width="1.5" opacity="0.98"/>
+<polygon points="57,93 111,93 111,132 57,132" fill="#155366" stroke="#55e7ec" stroke-width="1.6" opacity="0.98"/>
+<line x1="57" y1="93" x2="62.76" y2="89.64" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="111" y1="93" x2="116.76" y2="89.64" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="169,93 223,93 228.76,89.64 174.76,89.64" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="223,93 223,132 228.76,128.64 228.76,89.64" fill="#092631" stroke="#ffc36b" stroke-width="1.5" opacity="0.98"/>
+<polygon points="169,93 223,93 223,132 169,132" fill="#155366" stroke="#ffc36b" stroke-width="1.6" opacity="0.98"/>
+<line x1="169" y1="93" x2="174.76" y2="89.64" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="223" y1="93" x2="228.76" y2="89.64" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="281,93 335,93 340.76,89.64 286.76,89.64" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="335,93 335,132 340.76,128.64 340.76,89.64" fill="#092631" stroke="#ff78bd" stroke-width="1.5" opacity="0.98"/>
+<polygon points="281,93 335,93 335,132 281,132" fill="#155366" stroke="#ff78bd" stroke-width="1.6" opacity="0.98"/>
+<line x1="281" y1="93" x2="286.76" y2="89.64" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="335" y1="93" x2="340.76" y2="89.64" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="372,93 426,93 431.76,89.64 377.76,89.64" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="426,93 426,132 431.76,128.64 431.76,89.64" fill="#092631" stroke="#69a7ff" stroke-width="1.5" opacity="0.98"/>
+<polygon points="372,93 426,93 426,132 372,132" fill="#155366" stroke="#69a7ff" stroke-width="1.6" opacity="0.98"/>
+<line x1="372" y1="93" x2="377.76" y2="89.64" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="426" y1="93" x2="431.76" y2="89.64" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<path d="M 111 152 L 169 152" fill="none" stroke="#55e7ec" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="111" cy="152" r="3" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="169" cy="152" r="3" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 223 152 L 281 152" fill="none" stroke="#ffc36b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="223" cy="152" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="281" cy="152" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 335 152 L 393 152" fill="none" stroke="#ff78bd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="335" cy="152" r="3" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="393" cy="152" r="3" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 194 132 L 194 108 L 306 108 L 306 132" fill="none" stroke="#88efbd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" stroke-dasharray="8 5" class="atlas-motion"/>
+<rect x="172" y="198" width="64" height="25" rx="3" fill="#0b2935" stroke="#69a7ff" stroke-width="1.5" opacity="0.98"/>
+<path d="M 140 171 L 140 211 L 172 211" fill="none" stroke="#69a7ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 206 171 L 206 185 L 204 185 L 204 198" fill="none" stroke="#ff78bd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="3 4"/>
+<rect x="185" y="191" width="38" height="13" rx="2" fill="#0b2935" stroke="#ff78bd" stroke-width="1.2" opacity="1"/>
+<line x1="253" y1="193" x2="253" y2="215" stroke="#55e7ec" stroke-width="1.4" stroke-linecap="round" opacity="0.9"/>
+<line x1="274" y1="193" x2="274" y2="215" stroke="#ffc36b" stroke-width="1.4" stroke-linecap="round" opacity="0.9"/>
+<line x1="295" y1="193" x2="295" y2="215" stroke="#ff78bd" stroke-width="1.4" stroke-linecap="round" opacity="0.9"/>
+<line x1="316" y1="193" x2="316" y2="215" stroke="#69a7ff" stroke-width="1.4" stroke-linecap="round" opacity="0.9"/>
+<line x1="337" y1="193" x2="337" y2="215" stroke="#88efbd" stroke-width="1.4" stroke-linecap="round" opacity="0.9"/>
+<path d="M 250 220 L 359 220 L 359 174" fill="none" stroke="#88efbd" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" stroke-dasharray="6 5"/></g><text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">Bypass et bulle</text>
+<text x="240" y="75" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2" paint-order="stroke">bypass rapide · load-use retardé</text>
+<text x="145" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2" paint-order="stroke">ALU → ALU</text>
+<text x="335" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2" paint-order="stroke">Load-use · attente</text></svg>

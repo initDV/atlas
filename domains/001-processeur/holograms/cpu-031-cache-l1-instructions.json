@@ -1,0 +1,11 @@
+{
+  "id": "cpu-031-cache-l1-instructions",
+  "title_fr": "CPU-031 — Cache L1 d'instructions",
+  "domain_id": "processor",
+  "description_fr": "Exemple d'I-cache optionnelle entre le sous-système mémoire et fetch : une demande trouvée répond depuis le cache, un défaut récupère les données.",
+  "triggers": [
+    "instruction cache L1 I-cache fetch hit miss instructions"
+  ],
+  "svg": "holograms/cpu-031-cache-l1-instructions.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}

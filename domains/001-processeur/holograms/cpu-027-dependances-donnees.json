@@ -1,0 +1,11 @@
+{
+  "id": "cpu-027-dependances-donnees",
+  "title_fr": "CPU-027 — Dépendances de données RAW, WAR et WAW",
+  "domain_id": "processor",
+  "description_fr": "RAW exprime un vrai flux producteur-consommateur; WAR et WAW sont des dépendances de nom qui peuvent compter dans des pipelines complexes.",
+  "triggers": [
+    "RAW WAR WAW dépendance données registre pipeline"
+  ],
+  "svg": "holograms/cpu-027-dependances-donnees.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}

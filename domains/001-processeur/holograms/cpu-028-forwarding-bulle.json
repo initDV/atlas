@@ -1,0 +1,11 @@
+{
+  "id": "cpu-028-forwarding-bulle",
+  "title_fr": "CPU-028 — Transfert direct et attente du pipeline",
+  "domain_id": "processor",
+  "description_fr": "Le résultat ALU est contourné vers une opération dépendante; une charge trop tardive impose encore une bulle avant la reprise.",
+  "triggers": [
+    "forwarding bypass pipeline bulle load-use hazard"
+  ],
+  "svg": "holograms/cpu-028-forwarding-bulle.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cpu-037-ensembles-voies-tags",
+  "title_fr": "CPU-037 — Ensembles, voies et étiquettes",
+  "domain_id": "processor",
+  "description_fr": "Modèle set-associative : l'index choisit un ensemble, plusieurs tags de voies sont comparés et un hit sélectionne la ligne.",
+  "triggers": [
+    "cache set associative ensembles voies tags index offset"
+  ],
+  "svg": "holograms/cpu-037-ensembles-voies-tags.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}
