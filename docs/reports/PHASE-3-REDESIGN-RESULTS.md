@@ -2,7 +2,7 @@
 
 Date : 2026-12-11
 
-> **Mise à jour au 2026-12-11.** Le pilote de 16 SVG est fusionné via [PR #8](https://github.com/initDV/atlas/pull/8), Chromium CI et Pages réussis. Le lot 01 (CPU-003 à CPU-012) est livré via [PR #9](https://github.com/initDV/atlas/pull/9); CI Chromium et Pages réussis. Le lot 02 (CPU-014 à CPU-018, CPU-020 à CPU-024) est recherché, généré et revu localement; la collection compte 36 SVG et les 10 tests passent. PR, CI Chromium et Pages du lot 02 restent à faire. Mesures et état détaillé : [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
+> **Mise à jour au 2026-12-11.** Le pilote de 16 SVG est fusionné via [PR #8](https://github.com/initDV/atlas/pull/8), Chromium CI et Pages réussis. Le lot 01 (CPU-003 à CPU-012) est livré via [PR #9](https://github.com/initDV/atlas/pull/9), puis le lot 02 (CPU-014 à CPU-018, CPU-020 à CPU-024) via [PR #10](https://github.com/initDV/atlas/pull/10); CI Chromium et Pages réussis pour les deux lots. La collection contient 36 SVG et les 10 tests passent. Détail : [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
 Ce rapport principal décrit le pilote de 16 actifs; ses chiffres de pack et de revue restent historiques. Les 10 dessins CPU-003 à CPU-012 sont documentés séparément dans [`DOMAIN-1-RESEARCH-BATCH-01.md`](DOMAIN-1-RESEARCH-BATCH-01.md).
 
 ## Résumé
