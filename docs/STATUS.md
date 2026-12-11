@@ -4,31 +4,32 @@ Dernière mise à jour : 2026-12-11
 
 ## Position sur la feuille de route
 
-- **Phase 0 — installation : terminée.** Le dépôt a été fusionné dans `main`. Actions et Pages sont actifs; la page d'attente a été publiée et vérifiée.
-- **Phase 1 — méthode : validée en partie.** Rak a validé le format SVG animé, un JSON par SVG, un manifeste par domaine et la double vérification automatique/visuelle. Le style sera jugé sur le pilote de 10 hologrammes; la projection isométrique à angle fixe est la proposition à évaluer.
-- **Phase 2 — outils : terminée.** Les scripts ont passé cinq tests unitaires et le workflow GitHub Actions. Le rapport complet est [`PHASE-2.md`](reports/PHASE-2.md).
-- **Phase 3 — processeur : en attente.** Aucun sujet n'est encore listé et aucun hologramme de production n'a été dessiné.
+- **Phase 0 — installation : terminée.** La page d'attente est publiée et vérifiée.
+- **Phase 1 — méthode : validée en partie.** Format d'animation, organisation et revue validés. Le style reste à juger sur le pilote; après la lecture autorisée de Lectura, un viewBox 16:10 (480 × 300) est recommandé, en attente d'approbation.
+- **Phase 2 — outils : terminée et fusionnée dans `main` via la PR 2.** Les tests et la publication Pages ont réussi.
+- **Phase 3 — processeur : liste de 100 sujets proposée, validation de Rak attendue.** Aucun dessin n'a été commencé.
 - **Phases 4 à 6 :** non commencées.
 
-## Galerie et Actions
+## Galerie, PR et Actions
 
-- Galerie publiée : [https://initdv.github.io/atlas/](https://initdv.github.io/atlas/). Elle affiche encore la page d'attente publiée en phase 0; aucun hologramme de production n'est disponible.
-- Publication initiale réussie : [exécution GitHub Actions](https://github.com/initDV/atlas/actions/runs/48784125635).
-- Outils vérifiés : [exécution GitHub Actions](https://github.com/initDV/atlas/actions/runs/48785450460).
-- Pull request de la phase 0 : [PR 1, fusionnée](https://github.com/initDV/atlas/pull/1).
+- Galerie publiée : [https://initdv.github.io/atlas/](https://initdv.github.io/atlas/). Aucun hologramme de production n'est encore publié.
+- [PR 1, phase 0 fusionnée](https://github.com/initDV/atlas/pull/1).
+- [PR 2, phase 2 fusionnée](https://github.com/initDV/atlas/pull/2).
+- [Publication Pages de la phase 2 réussie](https://github.com/initDV/atlas/actions/runs/48789830665).
+- [Vérifications de la phase 2 réussies](https://github.com/initDV/atlas/actions/runs/48789830800).
 
 ## Inventaire
 
 - Hologrammes de production créés : **0**.
-- Domaines avec pack de production : **0 / 100**.
+- Sujets processeur proposés : **100**, répartis en 10 familles de 10.
+- Comparaisons de projection proposées : **3 sujets × 2 projections = 6 dessins supplémentaires** au pilote; aucun n'est réalisé.
 - Packs de production publiés : **0**.
 - Dessins de production refaits : **0**.
-- Trois SVG temporaires ont servi aux tests; ils ne sont pas des œuvres de la collection.
 
-## Vérification de l'affichage dans Lectura
+## Étude de la zone Lectura
 
-Aucun code ni capture de l'application Lectura n'est présent dans ce dépôt indépendant. Le rendu réel dans sa zone terminal, en paysage téléphone et sur ordinateur, n'a donc pas pu être mesuré. Un carré dans un conteneur non carré ne peut pas simultanément remplir la zone, garder ses proportions et éviter toute marge. L'explication et la recommandation figurent dans le [rapport de phase 2](reports/PHASE-2.md). Aucun code Lectura n'a été touché.
+Le dépôt public Lectura a été lu en lecture seule au commit `04abfea49305c4681ddae8ca8f82fbfa5c595e88`. Les résultats, calculs et liens précis figurent dans [`PHASE-3-PROPOSAL.md`](reports/PHASE-3-PROPOSAL.md). Aucun fichier de Lectura n'a été modifié.
 
-## Modifications de périmètre
+## Validation attendue
 
-Aucun domaine de la liste initiale n'a été ajouté, retiré ou remplacé.
+Rak doit valider ou corriger la liste des sujets, le viewBox 480 × 300 proposé et les trois sujets de comparaison de projection. Aucun dessin ne sera réalisé avant validation.

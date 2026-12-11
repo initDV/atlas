@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel : phase 2 terminée.** Les outils ont passé les tests locaux et GitHub Actions. Aucun hologramme de production n'a été créé. Aucun code de l'application Lectura n'est présent ni modifié ici. Le style visuel sera jugé sur le pilote de 10 hologrammes.
+> **État actuel : phase 3, liste de sujets proposée.** La liste processeur attend la validation de Rak avant tout dessin. Les outils de phase 2 sont fusionnés dans `main`. Aucun hologramme de production n'a été créé et aucun code de l'application Lectura n'a été modifié.
 
 ## Objectifs
 
@@ -24,7 +24,7 @@ Le format et la méthode de contrôle ont été validés. La projection isométr
 
 ## Feuille de route et état
 
-Voir [la feuille de route](docs/ROADMAP.md), [l'état d'avancement](docs/STATUS.md), [la proposition de conception](docs/PHASE-1-PROPOSAL.md) et [le rapport de phase 2](docs/reports/PHASE-2.md).
+Voir [la feuille de route](docs/ROADMAP.md), [l'état d'avancement](docs/STATUS.md), [la proposition de conception](docs/PHASE-1-PROPOSAL.md), [le rapport de phase 2](docs/reports/PHASE-2.md), [la proposition de sujets processeur](domains/001-processeur/sujets.md) et [le rapport de phase 3](docs/reports/PHASE-3-PROPOSAL.md).
 
 ## Galerie
 
