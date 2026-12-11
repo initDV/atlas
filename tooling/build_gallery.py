@@ -107,7 +107,7 @@ main {{ padding: 1.2rem clamp(1rem, 4vw, 3rem) 3rem; }}
   }};
   cards.forEach(card => card.querySelector('.preview-toggle').addEventListener('click', () => {{
     setCardMotion(card, card.querySelector('.preview-toggle').getAttribute('aria-pressed') !== 'true');
-  }});
+  }}));
   toggle.addEventListener('click', () => {{
     reduced = !reduced;
     toggle.setAttribute('aria-pressed', String(reduced));

@@ -32,6 +32,8 @@ def main() -> None:
             with sync_playwright() as playwright:
                 browser = playwright.chromium.launch()
                 page = browser.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=1)
+                page_errors: list[str] = []
+                page.on("pageerror", lambda error: page_errors.append(str(error)))
                 page.goto(base, wait_until="networkidle")
                 check = lambda condition, message: (_ for _ in ()).throw(AssertionError(message)) if not condition else None
                 check(page.locator(".card").count() == count == 16, f"gallery cards expected 16, got {page.locator('.card').count()} / build {count}")
@@ -42,6 +44,7 @@ def main() -> None:
                 page.locator(".preview-toggle").first.click()
                 check(page.locator(".card").first.locator(".still").is_visible(), "per-card button did not show the still preview")
                 check(page.locator(".card").first.locator(".preview-toggle").get_attribute("aria-pressed") == "true", "per-card aria-pressed not true")
+                check(not page_errors, f"gallery JavaScript errors: {page_errors}")
                 page.locator("#motion-toggle").click()
                 check(page.locator(".card .still").count() == 16, "still asset count changed")
                 check(page.locator(".card .still").evaluate_all("nodes => nodes.every(node => !node.hidden)"), "global motion control did not pause every card")
