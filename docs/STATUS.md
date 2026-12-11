@@ -9,7 +9,7 @@ Dernière mise à jour : 2026-12-11
 - **Phase 0 — installation : terminée.** La page d'attente est publiée et vérifiée.
 - **Phase 1 — méthode : règles de cadrage conservées.** Le pilote utilise `viewBox="0 0 480 300"`, une marge sûre de 8 % et un plafond strict de 200 000 octets par SVG; l'ancienne limite de 15 360 octets est retirée.
 - **Phase 2 — outils : terminée et fusionnée dans `main` via la PR 2.** Les tests et la publication Pages ont réussi.
-- **Phase 3 — processeur : refonte du pilote de 16 visuels en cours sur la branche `arena/9982f639-atlas`.** La recherche préalable est terminée. Les 16 SVG et leurs aperçus animés individuels sont en révision; publication après validation automatisée et navigateur.
+- **Phase 3 — processeur : refonte du pilote de 16 visuels en cours sur la branche `arena/9982f639-atlas`.** La recherche préalable est terminée et les 16 SVG sont refaits. Le validateur, les 9 tests et le contrôle Chromium 390 × 844 réussissent; les captures individuelles sont conservées dans Actions. Le pack simulé à 100 est documenté comme estimation, pas comme 100 dessins réels. Publication de la galerie en attente de fusion de la PR 6.
 - **Phases 4 à 6 :** non commencées; aucun dessin au-delà du pilote n'est commencé sans approbation.
 
 ## Galerie, PR et Actions
