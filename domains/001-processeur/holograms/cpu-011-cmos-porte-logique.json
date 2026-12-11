@@ -1,0 +1,11 @@
+{
+  "id": "cpu-011-cmos-porte-logique",
+  "title_fr": "CPU-011 — Transistors CMOS et porte logique",
+  "domain_id": "processor",
+  "description_fr": "Un inverseur associe un pMOS de tirage vers VDD et un nMOS de tirage vers la masse.",
+  "triggers": [
+    "transistor CMOS inverseur pMOS nMOS logique"
+  ],
+  "svg": "holograms/cpu-011-cmos-porte-logique.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}

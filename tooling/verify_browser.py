@@ -36,9 +36,9 @@ def main() -> None:
                 page.on("pageerror", lambda error: page_errors.append(str(error)))
                 page.goto(base, wait_until="networkidle")
                 check = lambda condition, message: (_ for _ in ()).throw(AssertionError(message)) if not condition else None
-                check(page.locator(".card").count() == count == 16, f"gallery cards expected 16, got {page.locator('.card').count()} / build {count}")
-                check(page.locator(".preview-toggle").count() == 16, f"preview controls expected 16, got {page.locator('.preview-toggle').count()}")
-                print("Chromium: galerie responsive chargée avec 16 commandes individuelles", flush=True)
+                check(page.locator(".card").count() == count, f"gallery cards expected {count}, got {page.locator('.card').count()}")
+                check(page.locator(".preview-toggle").count() == count, f"preview controls expected {count}, got {page.locator('.preview-toggle').count()}")
+                print(f"Chromium: galerie responsive chargée avec {count} commandes individuelles", flush=True)
 
                 page.screenshot(path=str(artifact_dir / "gallery-mobile.png"), full_page=True)
                 page.locator(".preview-toggle").first.click()
@@ -46,14 +46,14 @@ def main() -> None:
                 check(page.locator(".card").first.locator(".preview-toggle").get_attribute("aria-pressed") == "true", "per-card aria-pressed not true")
                 check(not page_errors, f"gallery JavaScript errors: {page_errors}")
                 page.locator("#motion-toggle").click()
-                check(page.locator(".card .still").count() == 16, "still asset count changed")
+                check(page.locator(".card .still").count() == count, "still asset count changed")
                 check(page.locator(".card .still").evaluate_all("nodes => nodes.every(node => !node.hidden)"), "global motion control did not pause every card")
                 page.locator("#motion-toggle").click()
                 print("Chromium: commandes individuelle et globale vérifiées", flush=True)
 
                 results = []
                 svg_paths = sorted((ROOT / "domains/001-processeur/holograms").glob("*.svg"))
-                check(len(svg_paths) == 16, f"expected 16 SVGs, found {len(svg_paths)}")
+                check(len(svg_paths) == count, f"expected {count} SVGs, found {len(svg_paths)}")
                 for svg_path in svg_paths:
                     print(f"Chromium: contrôle {svg_path.name}", flush=True)
                     svg_page = browser.new_page()

@@ -1,0 +1,11 @@
+{
+  "id": "cpu-003-substrat-interposeur",
+  "title_fr": "CPU-003 — Substrat et interposeur",
+  "domain_id": "processor",
+  "description_fr": "Substrat, dies de calcul, pont silicium local et liaisons die-à-die; schéma d'un exemple de packaging.",
+  "triggers": [
+    "substrat interposeur EMIB pont silicium chiplets"
+  ],
+  "svg": "holograms/cpu-003-substrat-interposeur.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}

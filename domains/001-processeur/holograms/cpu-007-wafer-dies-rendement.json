@@ -1,0 +1,11 @@
+{
+  "id": "cpu-007-wafer-dies-rendement",
+  "title_fr": "CPU-007 — Du wafer aux dies testés",
+  "domain_id": "processor",
+  "description_fr": "Une galette de silicium est découpée en dies; certains sont testés puis classés ou écartés.",
+  "triggers": [
+    "wafer dies découpe rendement test défauts"
+  ],
+  "svg": "holograms/cpu-007-wafer-dies-rendement.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}

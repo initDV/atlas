@@ -1,0 +1,11 @@
+{
+  "id": "cpu-004-monolithique-chiplets",
+  "title_fr": "CPU-004 — Die monolithique ou chiplets",
+  "domain_id": "processor",
+  "description_fr": "Comparaison d'un die unique et de plusieurs dies reliés dans un package multi-die.",
+  "triggers": [
+    "monolithique chiplets die package interconnexion"
+  ],
+  "svg": "holograms/cpu-004-monolithique-chiplets.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}

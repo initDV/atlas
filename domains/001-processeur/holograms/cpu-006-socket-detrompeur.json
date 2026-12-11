@@ -1,0 +1,11 @@
+{
+  "id": "cpu-006-socket-detrompeur",
+  "title_fr": "CPU-006 — Socket, détrompeur et rétention",
+  "domain_id": "processor",
+  "description_fr": "Pose à plat d'un processeur orienté par un repère, puis retenu par la plaque de charge et le levier.",
+  "triggers": [
+    "socket detrompeur orientation plaque charge retention"
+  ],
+  "svg": "holograms/cpu-006-socket-detrompeur.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}
