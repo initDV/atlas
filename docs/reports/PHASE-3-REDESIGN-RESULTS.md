@@ -2,7 +2,7 @@
 
 Date : 2026-12-11
 
-> **Mise à jour au 2026-12-11.** Le pilote et les lots 01–03 sont publiés via les PR #8–#12; Chromium CI et Pages réussis. Le lot 04 (CPU-040, 041, 043–050; CPU-042 déjà pilote) est documenté, ses 10 SVG créés et revus individuellement; le validateur accepte 56 actifs et les 10 tests passent. PR/CI/Pages du lot 04 restent à faire. Détail : [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
+> **Mise à jour au 2026-12-11.** Le pilote et les lots 01–04 sont publiés via les PR #8–#10, #12 et #13; Chromium CI et Pages réussis. Le lot 04 (CPU-040, 041, 043–050; CPU-042 déjà pilote) est documenté, ses 10 SVG créés et revus individuellement; le validateur accepte 56 actifs et les 10 tests passent. Détail : [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
 Ce rapport principal décrit le pilote de 16 actifs; ses chiffres de pack et de revue restent historiques. Les 10 dessins CPU-003 à CPU-012 sont documentés séparément dans [`DOMAIN-1-RESEARCH-BATCH-01.md`](DOMAIN-1-RESEARCH-BATCH-01.md).
 
 ## Résumé
