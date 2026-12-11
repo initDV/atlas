@@ -1,6 +1,6 @@
 # Processeur — liste de 100 sujets
 
-**Statut : liste approuvée après revue finale des proximités.** La revue ne relève pas de doublon exact; les sujets proches sont séparés par leur échelle et leur question pédagogique. Les identifiants restent provisoires. Aucun sujet n'est encore dessiné. Chaque famille contient 10 sujets.
+**Statut : liste approuvée après revue finale des proximités.** Aucun doublon exact; les sujets proches sont séparés par leur échelle et leur question pédagogique. Les identifiants restent provisoires. Le pilote de 16 visuels est produit; chaque famille conserve ses 10 sujets.
 
 ## Famille 1 — Anatomie, boîtier et fabrication
 

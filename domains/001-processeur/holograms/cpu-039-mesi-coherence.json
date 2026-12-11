@@ -1,0 +1,10 @@
+{
+  "id": "cpu-039-mesi-coherence",
+  "title_fr": "CPU-039 — Cohérence MESI entre caches",
+  "domain_id": "processor",
+  "description_fr": "Quatre caches privés échangent des états et des signaux autour d'une interconnexion partagée.",
+  "triggers": [
+    "coherence MESI caches"
+  ],
+  "svg": "holograms/cpu-039-mesi-coherence.svg"
+}

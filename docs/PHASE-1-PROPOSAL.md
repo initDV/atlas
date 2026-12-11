@@ -70,7 +70,7 @@ Le manifeste contient le domaine, la version du pack et les références aux fic
 
 ### Automatiques
 
-1. XML valide, racine SVG, viewBox `0 0 480 300`, absence de taille fixe à la racine et préservation des proportions. Le validateur Atlas est adapté et passe les tests locaux; les vérifications Actions/PR précèdent les dessins.
+1. XML valide, racine SVG, viewBox `0 0 480 300`, absence de taille fixe à la racine et préservation des proportions. Le validateur Atlas est adapté, testé en local et fusionné dans `main` après succès d'Actions.
 2. Taille strictement inférieure à 15 360 octets, fond transparent, références uniquement internes, aucun script ni ressource externe.
 3. IDs SVG internes et IDs d'hologramme uniques.
 4. JSON complet, fichiers associés et références de domaine valides; déclencheurs sans collision.
@@ -96,7 +96,7 @@ Un échec à un de ces critères signifie que le dessin est refait avant présen
 ## 6. État des décisions
 
 - **Validés par Rak :** SVG animé intégré, un JSON par SVG, manifeste par domaine, validation automatique puis revue visuelle.
-- **À évaluer sur le pilote :** palette, lueur, détail, volume et choix entre isométrique et perspective à point de fuite léger. Trois mêmes sujets seront dessinés dans les deux projections, en plus des 10 sujets ordinaires (16 visuels de pilote au total).
-- **Validés par Rak :** le viewBox 16:10 de 480 × 300, la marge de sécurité de 8 %, les sujets de comparaison CPU-002/025/035 et leurs deux projections. Le validateur a été ajusté dans Atlas; Lectura reste intacte.
+- **À évaluer avec Rak :** palette, lueur, détail, volume et choix entre isométrique et perspective à point de fuite léger. Le pilote contient 10 sujets ordinaires et 3 comparaisons × 2 projections, soit 16 visuels.
+- **Validés par Rak :** le viewBox 16:10 de 480 × 300, la marge de sécurité de 8 %, les sujets de comparaison CPU-002/025/035 et leurs deux projections. Le validateur est fusionné dans Atlas; les 16 visuels ont été créés. Lectura reste intacte.
 - **Constaté dans Lectura :** la zone terminal change de rapport selon le viewport et les réglages; elle n'a pas un rapport universel. Les calculs sont détaillés dans le rapport de proposition phase 3.
 - La limite de 15 360 octets reste ferme. Les tailles réelles seront mesurées sur le pilote; si elle gêne la qualité, le rapport donnera les mesures avant toute demande de hausse.

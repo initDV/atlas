@@ -1,0 +1,10 @@
+{
+  "id": "cpu-035-cache-miss-isometrique",
+  "title_fr": "CPU-035 — Parcours d'un défaut de cache (isométrie)",
+  "domain_id": "processor",
+  "description_fr": "Une requête descend de L1 vers L2, L3 et la mémoire, puis la réponse repart vers le cœur; projection isométrique.",
+  "triggers": [
+    "defaut cache L1 L2 L3 RAM isometrique"
+  ],
+  "svg": "holograms/cpu-035-cache-miss-isometrique.svg"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cpu-032-l1-data-cache",
+  "title_fr": "CPU-032 — Cache L1 de données",
+  "domain_id": "processor",
+  "description_fr": "La petite mémoire proche du cœur conserve une ligne de données et la renvoie rapidement à l'unité de calcul.",
+  "triggers": [
+    "cache L1 donnees"
+  ],
+  "svg": "holograms/cpu-032-l1-data-cache.svg"
+}

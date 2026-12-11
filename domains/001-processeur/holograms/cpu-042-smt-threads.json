@@ -1,0 +1,10 @@
+{
+  "id": "cpu-042-smt-threads",
+  "title_fr": "CPU-042 — SMT et partage des ressources",
+  "domain_id": "processor",
+  "description_fr": "Deux contextes de threads traversent le même cœur et se relaient sur des unités d'exécution communes.",
+  "triggers": [
+    "SMT threads coeur"
+  ],
+  "svg": "holograms/cpu-042-smt-threads.svg"
+}

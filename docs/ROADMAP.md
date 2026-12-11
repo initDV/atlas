@@ -7,7 +7,7 @@ Les phases restent séquentielles. Les validations reçues autorisent la phase 3
 | 0 | Installer le dépôt, sa documentation, GitHub Actions et Pages | Terminée; page d'attente publiée et vérifiée |
 | 1 | Rechercher et proposer le format, les informations, le style et les contrôles | Format validé : viewBox 480 × 300 (16:10), marge sûre de 8 %; style à juger sur le pilote |
 | 2 | Écrire et tester les scripts sur 2 ou 3 SVG temporaires | Terminée; cinq tests locaux et GitHub Actions réussis; rapport remis |
-| 3 | Réaliser un pilote de 10 hologrammes et 6 variantes de projection après revue des 100 sujets | Revue terminée; tests locaux du validateur réussis; Actions/PR avant les dessins |
+| 3 | Réaliser un pilote de 10 hologrammes et 6 variantes de projection après revue des 100 sujets | 16 visuels créés et revus; validateur fusionné; PR pilote et publication Pages en cours |
 | 4 | Terminer le domaine processeur en lots validés, puis produire pack et index | À faire |
 | 5 | Traiter les autres domaines un par un, avec recherches, listes, pilotes et lots validés | À faire |
 | 6 | Intégrer à Lectura sur ordre explicite, Android d'abord puis Linux et Windows | Hors périmètre actuel |

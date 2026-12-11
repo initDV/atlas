@@ -1,0 +1,10 @@
+{
+  "id": "cpu-025-pipeline-perspective",
+  "title_fr": "CPU-025 — Pipeline en cinq étapes (perspective)",
+  "domain_id": "processor",
+  "description_fr": "Même pipeline en cinq étapes et même contenu, en perspective légère à un point de fuite.",
+  "triggers": [
+    "pipeline cinq etapes perspective"
+  ],
+  "svg": "holograms/cpu-025-pipeline-perspective.svg"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cpu-013-alu-addition",
+  "title_fr": "CPU-013 — ALU et addition entière",
+  "domain_id": "processor",
+  "description_fr": "Deux opérandes entrent dans l'ALU; les cellules figurent les bits, la retenue circule vers le résultat.",
+  "triggers": [
+    "ALU addition entiere"
+  ],
+  "svg": "holograms/cpu-013-alu-addition.svg"
+}

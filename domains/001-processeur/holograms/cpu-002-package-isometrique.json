@@ -1,0 +1,10 @@
+{
+  "id": "cpu-002-package-isometrique",
+  "title_fr": "CPU-002 — Boîtier et couches internes (isométrie)",
+  "domain_id": "processor",
+  "description_fr": "Vue éclatée du couvercle, du die, du substrat et des contacts, en projection isométrique.",
+  "triggers": [
+    "boitier couches processeur isometrique"
+  ],
+  "svg": "holograms/cpu-002-package-isometrique.svg"
+}
