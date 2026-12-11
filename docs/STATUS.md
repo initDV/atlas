@@ -7,24 +7,25 @@ Dernière mise à jour : 2026-12-11
 - **Phase 0 — installation : terminée.** La page d'attente est publiée et vérifiée.
 - **Phase 1 — méthode : format et règles validés.** Le pilote utilise un viewBox 16:10 (480 × 300), une marge sûre de 8 % et une limite stricte de 15 360 octets; le style sera évalué sur les dessins.
 - **Phase 2 — outils : terminée et fusionnée dans `main` via la PR 2.** Les tests et la publication Pages ont réussi.
-- **Phase 3 — processeur : revue finale terminée, validateur en vérification Actions/PR.** Les 100 sujets sont distincts et représentables; le pilote comprend 10 sujets ordinaires et 6 comparaisons de projection. Aucun dessin de pilote n'est encore produit.
+- **Phase 3 — processeur : pilote réalisé.** Les 100 sujets ont été relus; 10 dessins ordinaires et 6 variantes de projection sont créés et revus. La PR des visuels et leur déploiement Pages sont en cours.
 - **Phases 4 à 6 :** non commencées.
 
 ## Galerie, PR et Actions
 
-- Galerie publiée : [https://initdv.github.io/atlas/](https://initdv.github.io/atlas/). Aucun hologramme de production n'est encore publié.
+- Galerie publiée : [https://initdv.github.io/atlas/](https://initdv.github.io/atlas/). Le déploiement des 16 visuels est déclenché par la PR pilote.
 - [PR 1, phase 0 fusionnée](https://github.com/initDV/atlas/pull/1).
 - [PR 2, phase 2 fusionnée](https://github.com/initDV/atlas/pull/2).
-- [Publication Pages de la phase 2 réussie](https://github.com/initDV/atlas/actions/runs/48789830665).
-- [Vérifications de la phase 2 réussies](https://github.com/initDV/atlas/actions/runs/48789830800).
+- [PR 3, validateur 16:10 fusionnée](https://github.com/initDV/atlas/pull/3).
+- [Vérifications de la PR 3 réussies](https://github.com/initDV/atlas/actions/runs/48798561773); [contrôle après fusion réussi](https://github.com/initDV/atlas/actions/runs/48798624824).
+- [Publication Pages après PR 3 réussie](https://github.com/initDV/atlas/actions/runs/48798624812).
 
 ## Inventaire
 
-- Hologrammes de production créés : **0**.
+- Dessins de pilote créés : **16** (10 ordinaires et 6 comparaisons).
 - Sujets processeur approuvés après revue finale : **100**, répartis en 10 familles de 10.
-- Comparaisons de projection approuvées : **3 sujets × 2 projections = 6 dessins supplémentaires** au pilote; en attente de création.
+- Comparaisons de projection : **3 sujets × 2 projections = 6 dessins**.
 - Packs de production publiés : **0**.
-- Dessins de production refaits : **0**.
+- Dessins refaits après première prévisualisation : **3 SVG** (CPU-042 et les deux projections de CPU-035).
 
 ## Étude de la zone Lectura
 
@@ -36,4 +37,4 @@ Rak a validé `viewBox="0 0 480 300"`, le ratio 16:10, la marge de sécurité de
 
 La revue a repéré des thèmes voisins mais aucun doublon exact : chaque sujet garde une question pédagogique et un dessin dédiés. Les distinctions relevées sont documentées dans le rapport de phase 3. Les 10 sujets ordinaires retenus pour le pilote sont CPU-001, CPU-013, CPU-019, CPU-029, CPU-032, CPU-039, CPU-042, CPU-064, CPU-073 et CPU-087. Les six comparaisons sont CPU-002, CPU-025 et CPU-035, chacune dans les deux projections. Le détail des distinctions entre sujets voisins est dans [`PHASE-3-REVIEW.md`](reports/PHASE-3-REVIEW.md).
 
-Le prochain livrable est le validateur adapté et fusionné dans `main` par PR après Actions. Les dessins démarrent ensuite; Lectura reste intact et son cadrage n'est pas modifié.
+Les sources, métadonnées, manifeste et versions animées/fixes sont prêts; les tailles mesurées et la revue individuelle figurent dans [`PHASE-3-PILOT.md`](reports/PHASE-3-PILOT.md). La PR dédiée au pilote et le déploiement Pages restent à terminer. Lectura reste intact et son cadrage n'est pas modifié.

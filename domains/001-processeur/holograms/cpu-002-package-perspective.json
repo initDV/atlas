@@ -1,0 +1,10 @@
+{
+  "id": "cpu-002-package-perspective",
+  "title_fr": "CPU-002 — Boîtier et couches internes (perspective)",
+  "domain_id": "processor",
+  "description_fr": "Même vue éclatée du couvercle, du die, du substrat et des contacts, en perspective légère à un point de fuite.",
+  "triggers": [
+    "boitier couches processeur perspective"
+  ],
+  "svg": "holograms/cpu-002-package-perspective.svg"
+}

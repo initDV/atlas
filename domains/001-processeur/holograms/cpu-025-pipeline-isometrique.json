@@ -1,0 +1,10 @@
+{
+  "id": "cpu-025-pipeline-isometrique",
+  "title_fr": "CPU-025 — Pipeline en cinq étapes (isométrie)",
+  "domain_id": "processor",
+  "description_fr": "Cinq étages en volume montrent plusieurs instructions en cours d'avancement dans le pipeline, en projection isométrique.",
+  "triggers": [
+    "pipeline cinq etapes isometrique"
+  ],
+  "svg": "holograms/cpu-025-pipeline-isometrique.svg"
+}

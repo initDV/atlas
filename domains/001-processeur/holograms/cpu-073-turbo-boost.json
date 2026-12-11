@@ -1,0 +1,10 @@
+{
+  "id": "cpu-073-turbo-boost",
+  "title_fr": "CPU-073 — Turbo et boost par cœur",
+  "domain_id": "processor",
+  "description_fr": "Un cœur accélère davantage que ses voisins lorsque les limites de température et de puissance le permettent.",
+  "triggers": [
+    "turbo boost par coeur"
+  ],
+  "svg": "holograms/cpu-073-turbo-boost.svg"
+}

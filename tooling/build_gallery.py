@@ -68,7 +68,7 @@ main {{ padding: 1.2rem clamp(1rem, 4vw, 3rem) 3rem; }}
 .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }}
 .card {{ overflow: hidden; border: 1px solid #2b6470; border-radius: .9rem; background: #0c202a; }}
 .visual {{ display: grid; place-items: center; min-height: 15rem; padding: .4rem; background: radial-gradient(ellipse at center, #102a35 0, #091a22 72%); }}
-.visual img {{ grid-area: 1 / 1; display: block; width: min(100%, 22rem); height: auto; aspect-ratio: 1; object-fit: contain; }}
+.visual img {{ grid-area: 1 / 1; display: block; width: min(100%, 22rem); height: auto; aspect-ratio: 16 / 10; object-fit: contain; }}
 .visual img[hidden] {{ display: none; }}
 .details {{ padding: .9rem 1rem 1rem; }}
 .details h2 {{ margin: .25rem 0 .5rem; font-size: 1.15rem; }}

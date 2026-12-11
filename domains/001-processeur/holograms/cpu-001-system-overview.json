@@ -1,0 +1,10 @@
+{
+  "id": "cpu-001-system-overview",
+  "title_fr": "CPU-001 — Le processeur dans un ordinateur complet",
+  "domain_id": "processor",
+  "description_fr": "Vue en volume du processeur relié à la mémoire, au GPU, au stockage et aux entrées-sorties; les lignes lumineuses suivent les échanges.",
+  "triggers": [
+    "processeur dans un ordinateur"
+  ],
+  "svg": "holograms/cpu-001-system-overview.svg"
+}

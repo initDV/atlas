@@ -1,0 +1,10 @@
+{
+  "id": "cpu-087-thermal-throttling",
+  "title_fr": "CPU-087 — Throttling thermique",
+  "domain_id": "processor",
+  "description_fr": "La chaleur monte depuis le die; une limite réduit le débit des signaux pour protéger le processeur.",
+  "triggers": [
+    "throttling thermique"
+  ],
+  "svg": "holograms/cpu-087-thermal-throttling.svg"
+}

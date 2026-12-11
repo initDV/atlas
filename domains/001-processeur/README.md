@@ -1,3 +1,3 @@
 # Domaine 001 — Processeur
 
-La liste approuvée sous réserve de revue finale se trouve dans [`sujets.md`](sujets.md). La revue n'a trouvé aucun doublon exact; les thèmes proches gardent des objectifs et des compositions distincts (voir [`PHASE-3-REVIEW.md`](../../docs/reports/PHASE-3-REVIEW.md)). Aucun hologramme du pilote n'est encore créé.
+La liste des 100 sujets, approuvée après revue finale, se trouve dans [`sujets.md`](sujets.md). Les 16 visuels du pilote sont dans `holograms/`; leur rapport de revue, de poids et d'animation est [`PHASE-3-PILOT.md`](../../docs/reports/PHASE-3-PILOT.md).

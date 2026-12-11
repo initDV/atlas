@@ -1,0 +1,70 @@
+{
+  "domain_id": "processor",
+  "version": "0.1.0",
+  "holograms": [
+    {
+      "metadata": "holograms/cpu-001-system-overview.json",
+      "svg": "holograms/cpu-001-system-overview.svg"
+    },
+    {
+      "metadata": "holograms/cpu-013-alu-addition.json",
+      "svg": "holograms/cpu-013-alu-addition.svg"
+    },
+    {
+      "metadata": "holograms/cpu-019-simd-lanes.json",
+      "svg": "holograms/cpu-019-simd-lanes.svg"
+    },
+    {
+      "metadata": "holograms/cpu-029-branch-prediction.json",
+      "svg": "holograms/cpu-029-branch-prediction.svg"
+    },
+    {
+      "metadata": "holograms/cpu-032-l1-data-cache.json",
+      "svg": "holograms/cpu-032-l1-data-cache.svg"
+    },
+    {
+      "metadata": "holograms/cpu-039-mesi-coherence.json",
+      "svg": "holograms/cpu-039-mesi-coherence.svg"
+    },
+    {
+      "metadata": "holograms/cpu-042-smt-threads.json",
+      "svg": "holograms/cpu-042-smt-threads.svg"
+    },
+    {
+      "metadata": "holograms/cpu-064-memory-channels.json",
+      "svg": "holograms/cpu-064-memory-channels.svg"
+    },
+    {
+      "metadata": "holograms/cpu-073-turbo-boost.json",
+      "svg": "holograms/cpu-073-turbo-boost.svg"
+    },
+    {
+      "metadata": "holograms/cpu-087-thermal-throttling.json",
+      "svg": "holograms/cpu-087-thermal-throttling.svg"
+    },
+    {
+      "metadata": "holograms/cpu-002-package-isometrique.json",
+      "svg": "holograms/cpu-002-package-isometrique.svg"
+    },
+    {
+      "metadata": "holograms/cpu-002-package-perspective.json",
+      "svg": "holograms/cpu-002-package-perspective.svg"
+    },
+    {
+      "metadata": "holograms/cpu-025-pipeline-isometrique.json",
+      "svg": "holograms/cpu-025-pipeline-isometrique.svg"
+    },
+    {
+      "metadata": "holograms/cpu-025-pipeline-perspective.json",
+      "svg": "holograms/cpu-025-pipeline-perspective.svg"
+    },
+    {
+      "metadata": "holograms/cpu-035-cache-miss-isometrique.json",
+      "svg": "holograms/cpu-035-cache-miss-isometrique.svg"
+    },
+    {
+      "metadata": "holograms/cpu-035-cache-miss-perspective.json",
+      "svg": "holograms/cpu-035-cache-miss-perspective.svg"
+    }
+  ]
+}
