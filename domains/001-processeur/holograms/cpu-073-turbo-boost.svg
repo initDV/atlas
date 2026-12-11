@@ -67,6 +67,14 @@
 <rect x="280" y="153" width="18" height="19" rx="2" fill="url(#die)" stroke="#69a7ff" stroke-width="0.9" opacity="1"/>
 <rect x="61" y="75" width="115" height="38" rx="5" fill="#0c2530" stroke="#ffc36b" stroke-width="1.4" opacity="1"/>
 <rect x="304" y="75" width="117" height="38" rx="5" fill="#0c2530" stroke="#69a7ff" stroke-width="1.4" opacity="1"/>
+<rect x="72" y="90" width="11" height="12" rx="2" fill="#ffc36b" stroke="#153844" stroke-width="0.7" opacity="1"/>
+<rect x="91" y="84" width="11" height="18" rx="2" fill="#55e7ec" stroke="#153844" stroke-width="0.7" opacity="1"/>
+<rect x="110" y="78" width="11" height="24" rx="2" fill="#88efbd" stroke="#153844" stroke-width="0.7" opacity="1"/>
+<rect x="129" y="87" width="11" height="15" rx="2" fill="#ff78bd" stroke="#153844" stroke-width="0.7" opacity="1"/>
+<rect x="365" y="83" width="34" height="4" rx="1" fill="#69a7ff" stroke="#173b45" stroke-width="0.6" opacity="1"/>
+<rect x="365" y="92" width="45" height="4" rx="1" fill="#55e7ec" stroke="#173b45" stroke-width="0.6" opacity="1"/>
+<rect x="365" y="101" width="27" height="4" rx="1" fill="#ffc36b" stroke="#173b45" stroke-width="0.6" opacity="1"/>
+<circle cx="167" cy="86" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.5" opacity="1" class="atlas-motion bit"/>
 <path d="M 176 94 L 198 94 L 218 124" fill="none" stroke="#ffc36b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
 <circle cx="176" cy="94" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
 <circle cx="218" cy="124" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>

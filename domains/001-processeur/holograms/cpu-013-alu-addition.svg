@@ -80,9 +80,17 @@
 <circle cx="270" cy="168" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
 <circle cx="333" cy="168" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
 <rect x="344" y="148" width="14" height="29" rx="3" fill="#173c45" stroke="#ffc36b" stroke-width="1.1" opacity="1" class="atlas-motion result"/>
+<rect x="348" y="157" width="6" height="11" rx="1" fill="#ffc36b" stroke="none" stroke-width="0" opacity="1"/>
+<line x1="347" y1="173" x2="355" y2="173" stroke="#55e7ec" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
 <rect x="363" y="148" width="14" height="29" rx="3" fill="#173c45" stroke="#ffc36b" stroke-width="1.1" opacity="0.45" class="atlas-motion result"/>
+<rect x="367" y="157" width="6" height="11" rx="1" fill="#47656b" stroke="none" stroke-width="0" opacity="0.75"/>
+<line x1="366" y1="173" x2="374" y2="173" stroke="#55e7ec" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
 <rect x="382" y="148" width="14" height="29" rx="3" fill="#173c45" stroke="#ffc36b" stroke-width="1.1" opacity="0.45" class="atlas-motion result"/>
+<rect x="386" y="157" width="6" height="11" rx="1" fill="#47656b" stroke="none" stroke-width="0" opacity="0.75"/>
+<line x1="385" y1="173" x2="393" y2="173" stroke="#55e7ec" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
 <rect x="401" y="148" width="14" height="29" rx="3" fill="#173c45" stroke="#ffc36b" stroke-width="1.1" opacity="1" class="atlas-motion result"/>
+<rect x="405" y="157" width="6" height="11" rx="1" fill="#ffc36b" stroke="none" stroke-width="0" opacity="1"/>
+<line x1="404" y1="173" x2="412" y2="173" stroke="#55e7ec" stroke-width="0.7" stroke-linecap="round" opacity="0.8"/>
 <circle cx="145" cy="104" r="4" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.6" opacity="1" class="atlas-motion bit"/>
 <circle cx="145" cy="203" r="4" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="1" class="atlas-motion bit"/></g>
 <text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">ALU</text>
