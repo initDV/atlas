@@ -1,0 +1,11 @@
+{
+  "id": "cpu-016-registre-etat-drapeaux",
+  "title_fr": "CPU-016 — Registre d'état et drapeaux x86",
+  "domain_id": "processor",
+  "description_fr": "Exemple x86 : CF, ZF, SF et OF résument certains résultats; leur mise à jour dépend de l'instruction.",
+  "triggers": [
+    "x86 registre état EFLAGS flags CF ZF SF OF"
+  ],
+  "svg": "holograms/cpu-016-registre-etat-drapeaux.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}

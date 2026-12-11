@@ -2,7 +2,7 @@
 
 Date : 2026-12-11
 
-> **Mise à jour au 2026-12-11.** La reprise locale des 16 SVG a été fusionnée via [PR #8](https://github.com/initDV/atlas/pull/8). Chromium CI a réussi pour les 16 SVG et la galerie à 390 × 844 ([run 48841910465](https://github.com/initDV/atlas/actions/runs/48841910465)); GitHub Pages a publié la correction avec succès après un nouvel essai ([run 48842310390](https://github.com/initDV/atlas/actions/runs/48842310390)). Poids des 16 SVG corrigés : 6 381–20 916 octets, total brut 193 507 octets. Le lot 01 a depuis ajouté localement CPU-003 à CPU-012 : la collection contient 26 SVG, 10 tests passent, et la suite navigateur/PR/Pages de ce lot reste à faire. Détail : [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
+> **Mise à jour au 2026-12-11.** Le pilote de 16 SVG est fusionné via [PR #8](https://github.com/initDV/atlas/pull/8), Chromium CI et Pages réussis. Le lot 01 (CPU-003 à CPU-012) est livré via [PR #9](https://github.com/initDV/atlas/pull/9); CI Chromium et Pages réussis. Le lot 02 (CPU-014 à CPU-018, CPU-020 à CPU-024) est recherché, généré et revu localement; la collection compte 36 SVG et les 10 tests passent. PR, CI Chromium et Pages du lot 02 restent à faire. Mesures et état détaillé : [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
 Ce rapport principal décrit le pilote de 16 actifs; ses chiffres de pack et de revue restent historiques. Les 10 dessins CPU-003 à CPU-012 sont documentés séparément dans [`DOMAIN-1-RESEARCH-BATCH-01.md`](DOMAIN-1-RESEARCH-BATCH-01.md).
 
 ## Résumé
@@ -30,4 +30,4 @@ Un ZIP expérimental à 100 entrées a été mesuré à **265 444 octets** (**0,
 
 ## Publication
 
-La PR [#6](https://github.com/initDV/atlas/pull/6) est fusionnée. Les contrôles post-fusion ont réussi — [validation et Chromium](https://github.com/initDV/atlas/actions/runs/48836497764), puis [déploiement GitHub Pages](https://github.com/initDV/atlas/actions/runs/48836497733). La galerie est en ligne à [initdv.github.io/atlas](https://initdv.github.io/atlas/). Aucun lot au-delà du pilote n'a été commencé; les anciens poids et comptes des rapports de pilote précédents restent des données historiques, pas des résultats de la présente refonte.
+La PR [#6](https://github.com/initDV/atlas/pull/6) est fusionnée. Les contrôles post-fusion ont réussi — [validation et Chromium](https://github.com/initDV/atlas/actions/runs/48836497764), puis [déploiement GitHub Pages](https://github.com/initDV/atlas/actions/runs/48836497733). La galerie est en ligne à [initdv.github.io/atlas](https://initdv.github.io/atlas/). Les lots 01 et 02 au-delà du pilote sont suivis dans [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md); les anciens poids et comptes ci-dessus restent les mesures historiques propres au pilote, pas les totaux courants.

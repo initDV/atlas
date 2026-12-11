@@ -1,0 +1,11 @@
+{
+  "id": "cpu-014-unite-controle",
+  "title_fr": "CPU-014 — Unité de contrôle",
+  "domain_id": "processor",
+  "description_fr": "Le décodeur interprète une instruction et pilote les sélections, opérations et autorisations d'écriture d'un cœur pédagogique.",
+  "triggers": [
+    "unité contrôle decoder signaux chemin données RISC-V"
+  ],
+  "svg": "holograms/cpu-014-unite-controle.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}

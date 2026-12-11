@@ -2,7 +2,7 @@
 
 Dernière mise à jour : 2026-12-11
 
-> Mise à jour de reprise : le pilote de 16 SVG a été redessiné en isométrie seulement et validé localement; cette correction n'est pas encore fusionnée ni publiée. Les poids historiques ci-dessous décrivent l'ancienne version publiée, pas ces fichiers locaux. L'ancienne limite de 15 360 octets a été remplacée par 200 000 octets stricts.
+> Note de mesure : les sections d'inventaire historique ci-dessous sont conservées pour contexte; l'inventaire courant est actualisé dans « Inventaire courant ». Le plafond actif est de 200 000 octets stricts par SVG.
 
 ## Position sur la feuille de route
 
@@ -10,8 +10,9 @@ Dernière mise à jour : 2026-12-11
 - **Phase 1 — méthode : règles de cadrage conservées.** Le pilote utilise `viewBox="0 0 480 300"`, une marge sûre de 8 % et un plafond strict de 200 000 octets par SVG; l'ancienne limite de 15 360 octets est retirée.
 - **Phase 2 — outils : terminée et fusionnée dans `main` via la PR 2.** Les tests et la publication Pages ont réussi.
 - **Pilote : correction fusionnée et publiée.** La PR [#8](https://github.com/initDV/atlas/pull/8) est fusionnée; Chromium CI et les tests ont réussi. Le premier déploiement Pages a échoué, puis le nouvel essai a réussi; la galerie en ligne affiche les 16 visuels isométriques corrigés ([run Pages 48842310390](https://github.com/initDV/atlas/actions/runs/48842310390)).
-- **Lot 01 CPU-003 à CPU-012 :** recherche préalable documentée, 10 nouveaux SVG originaux générés et examinés un par un. Quatre visuels ont reçu des corrections de lisibilité/mappage après l'aperçu. Au total, 26 actifs sont dans le manifeste local. `validate_atlas.py` accepte les 26, les 10 tests passent et la galerie locale est générée. Le lot attend encore Chromium CI, PR, fusion et Pages.
-- **Progression du pack domaine 1 :** 26/100 actifs réalisés; 74 actifs restent à produire. Aucun sujet des domaines 2+ ne sera commencé. Chaque lot de 10–15 exige recherche préalable, revue individuelle, tests, PR fusionnée et Pages vérifié avant le lot suivant.
+- **Lot 01 CPU-003 à CPU-012 :** recherche préalable documentée, 10 SVG originaux générés et examinés un par un. Quatre visuels ont été repris après aperçu. PR #9 fusionnée; validateur, 10 tests et Chromium CI réussis; Pages déployé et galerie vérifiée. Les 26 actifs sont dans le manifeste.
+- **Lot 02 CPU-014 à CPU-018, CPU-020 à CPU-024 :** recherche dédiée documentée avant dessin; 10 SVG générés et examinés individuellement en aperçu Resvg. Validateur (36 actifs), galerie locale et 10 tests réussis. Chromium CI, PR et Pages restent à faire.
+- **Progression du pack domaine 1 :** 36/100 actifs; 64 restent à produire. CPU-019 est déjà dans le pilote; aucun sujet du domaine 2 ne sera commencé. Chaque lot de 10–15 exige recherche préalable, revue individuelle, tests, PR fusionnée et Pages vérifié avant le lot suivant.
 
 ## Galerie, PR et Actions
 
@@ -31,7 +32,7 @@ Dernière mise à jour : 2026-12-11
 - Validation locale : **16 SVG**; suite `python3 -m unittest discover -s tests -v` : **10 tests réussis**.
 - Tailles mesurées : **6 381 à 20 916 octets**, total **193 507 octets** pour les 16 SVG; plafond inchangé à 200 000 octets stricts.
 - Revue des 16 aperçus PNG à 960 × 600 : faite un par un. Le rendu statique a été utilisé faute de bibliothèques système requises pour Chromium (`libnspr4.so`, `libnss3.so`). La revue navigateur animée à 390 × 844 reste à faire via CI.
-- PR de correction : [#8](https://github.com/initDV/atlas/pull/8), fusionnée. La CI Chromium a réussi pour les 16 SVG et la galerie au viewport 390 × 844 ([run 48841910465](https://github.com/initDV/atlas/actions/runs/48841910465)). Pages a été publié après un nouvel essai; déploiement vérifié sur https://initdv.github.io/atlas/. Lot 01 local en cours de revue/intégration.
+- PR de correction du pilote : [#8](https://github.com/initDV/atlas/pull/8), fusionnée; Chromium CI et Pages réussis. Lot 01 : [PR #9](https://github.com/initDV/atlas/pull/9), fusionnée le 2026-12-11; Chromium CI [run 48843464599](https://github.com/initDV/atlas/actions/runs/48843464599) et déploiement Pages [run 48843691259](https://github.com/initDV/atlas/actions/runs/48843691259) réussis. Galerie vérifiée sur https://initdv.github.io/atlas/.
 - Recherche préalable de CPU-003 à CPU-012 : [`DOMAIN-1-RESEARCH-BATCH-01.md`](reports/DOMAIN-1-RESEARCH-BATCH-01.md). État complet : [`DOMAIN-1-COMPLETION-STATUS.md`](reports/DOMAIN-1-COMPLETION-STATUS.md).
 
 ## Inventaire de la publication historique (non courant)
@@ -43,8 +44,9 @@ Dernière mise à jour : 2026-12-11
 ## Inventaire courant
 
 - Pilote publié : **16 SVG isométriques**, validateur, tests et contrôles Chromium réussis.
-- Lot 01 CPU-003 à CPU-012 : **10/10 SVG générés**, revus statiquement; recherches préalables consignées.
-- Domaine 1 : **26/100 actifs**, donc 74 actifs restent à produire pour l'objectif de pack; les vues détaillées de CPU-002, CPU-025 et CPU-035 comptent parmi les 16 actifs du pilote.
+- Lot 01 CPU-003 à CPU-012 : **10/10 SVG générés, revus, fusionnés et publiés** via PR #9; CI Chromium et Pages réussis.
+- Lot 02 CPU-014 à CPU-018, CPU-020 à CPU-024 : **10/10 SVG générés et revus localement**; tests et validation passent. PR, Chromium CI et Pages en attente.
+- Domaine 1 : **36/100 actifs**, donc 64 restent à produire; les vues détaillées de CPU-002, CPU-025 et CPU-035 comptent parmi les 16 actifs du pilote.
 - Pack final de 100 et release de test : non créés.
 
 ## Étude de la zone Lectura

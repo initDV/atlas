@@ -1,0 +1,11 @@
+{
+  "id": "cpu-023-format-instruction-binaire",
+  "title_fr": "CPU-023 — Champs d'une instruction machine",
+  "domain_id": "processor",
+  "description_fr": "Exemple RISC-V R-type 32 bits : opcode, rd, funct3, rs1, rs2 et funct7 occupent des champs définis pour ce format.",
+  "triggers": [
+    "instruction binaire RISC-V format R opcode funct3 rs1 rs2 rd"
+  ],
+  "svg": "holograms/cpu-023-format-instruction-binaire.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}

@@ -106,9 +106,50 @@
     {
       "metadata": "holograms/cpu-012-topologie-package-coeurs.json",
       "svg": "holograms/cpu-012-topologie-package-coeurs.svg"
+    },
+    {
+      "metadata": "holograms/cpu-014-unite-controle.json",
+      "svg": "holograms/cpu-014-unite-controle.svg"
+    },
+    {
+      "metadata": "holograms/cpu-015-registres-generaux.json",
+      "svg": "holograms/cpu-015-registres-generaux.svg"
+    },
+    {
+      "metadata": "holograms/cpu-016-registre-etat-drapeaux.json",
+      "svg": "holograms/cpu-016-registre-etat-drapeaux.svg"
+    },
+    {
+      "metadata": "holograms/cpu-017-compteur-programme.json",
+      "svg": "holograms/cpu-017-compteur-programme.svg"
+    },
+    {
+      "metadata": "holograms/cpu-018-unite-flottante.json",
+      "svg": "holograms/cpu-018-unite-flottante.svg"
+    },
+    {
+      "metadata": "holograms/cpu-020-unite-load-store.json",
+      "svg": "holograms/cpu-020-unite-load-store.svg"
+    },
+    {
+      "metadata": "holograms/cpu-021-recuperation-instruction.json",
+      "svg": "holograms/cpu-021-recuperation-instruction.svg"
+    },
+    {
+      "metadata": "holograms/cpu-022-decodage-microcode.json",
+      "svg": "holograms/cpu-022-decodage-microcode.svg"
+    },
+    {
+      "metadata": "holograms/cpu-023-format-instruction-binaire.json",
+      "svg": "holograms/cpu-023-format-instruction-binaire.svg"
+    },
+    {
+      "metadata": "holograms/cpu-024-cycle-instruction.json",
+      "svg": "holograms/cpu-024-cycle-instruction.svg"
     }
   ],
   "research_batches": [
-    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
   ]
 }

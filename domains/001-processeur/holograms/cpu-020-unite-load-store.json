@@ -1,0 +1,11 @@
+{
+  "id": "cpu-020-unite-load-store",
+  "title_fr": "CPU-020 — Unité load/store et interface mémoire",
+  "domain_id": "processor",
+  "description_fr": "La LSU calcule les adresses des charges et stockages et échange des requêtes/réponses avec la mémoire; files et ports varient selon le cœur.",
+  "triggers": [
+    "LSU load store unité mémoire ports exécution"
+  ],
+  "svg": "holograms/cpu-020-unite-load-store.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}

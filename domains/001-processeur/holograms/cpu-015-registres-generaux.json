@@ -1,0 +1,11 @@
+{
+  "id": "cpu-015-registres-generaux",
+  "title_fr": "CPU-015 — Registres généraux",
+  "domain_id": "processor",
+  "description_fr": "Exemple RV32I : trente-deux registres x0–x31; x0 lit toujours zéro, tandis que le nombre de ports dépend du cœur.",
+  "triggers": [
+    "RISC-V registres généraux x0 x31 fichier registres"
+  ],
+  "svg": "holograms/cpu-015-registres-generaux.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}

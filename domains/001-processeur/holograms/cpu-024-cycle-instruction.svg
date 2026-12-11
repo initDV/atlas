@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%"><title>CPU-024 — Cycle d'une instruction</title><desc>Modèle pédagogique : fetch, décodage, exécution, mémoire éventuelle et écriture éventuelle; un pipeline chevauche plusieurs instructions.</desc><defs>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#235b65"/><stop offset="1" stop-color="#071822"/></linearGradient>
+</defs>
+<style>
+@keyframes flow{from{stroke-dashoffset:0;opacity:.32}50%{opacity:1}to{stroke-dashoffset:-32;opacity:.42}}
+@keyframes bit{0%{transform:translateX(0);opacity:0}12%{opacity:1}82%{transform:translateX(82px);opacity:1}100%{transform:translateX(100px);opacity:0}}
+@keyframes result{0%,65%{opacity:.16}82%,100%{opacity:1}}
+@keyframes gentle-parallax{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.5px)}}
+.atlas-motion{animation:flow 2s linear infinite}
+.atlas-motion.parallax{animation:gentle-parallax 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.bit{animation:bit 2.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.result{animation:result 2.5s ease-in-out infinite}
+.atlas-motion-off .atlas-motion{animation:none!important}
+</style><ellipse cx="240" cy="236" rx="150" ry="5" fill="#01080d" opacity=".34"/><g class="atlas-motion parallax" data-safe-bounds="42 32 396 234"><polygon points="58,122 114,122 121.2,117.8 65.2,117.8" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="114,122 114,162 121.2,157.8 121.2,117.8" fill="#092631" stroke="#55e7ec" stroke-width="1.5" opacity="0.98"/>
+<polygon points="58,122 114,122 114,162 58,162" fill="#155366" stroke="#55e7ec" stroke-width="1.6" opacity="0.98"/>
+<line x1="58" y1="122" x2="65.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="114" y1="122" x2="121.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="132,122 188,122 195.2,117.8 139.2,117.8" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="188,122 188,162 195.2,157.8 195.2,117.8" fill="#092631" stroke="#ffc36b" stroke-width="1.5" opacity="0.98"/>
+<polygon points="132,122 188,122 188,162 132,162" fill="#155366" stroke="#ffc36b" stroke-width="1.6" opacity="0.98"/>
+<line x1="132" y1="122" x2="139.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="188" y1="122" x2="195.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="206,122 262,122 269.2,117.8 213.2,117.8" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="262,122 262,162 269.2,157.8 269.2,117.8" fill="#092631" stroke="#ff78bd" stroke-width="1.5" opacity="0.98"/>
+<polygon points="206,122 262,122 262,162 206,162" fill="#155366" stroke="#ff78bd" stroke-width="1.6" opacity="0.98"/>
+<line x1="206" y1="122" x2="213.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="262" y1="122" x2="269.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="280,122 336,122 343.2,117.8 287.2,117.8" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="336,122 336,162 343.2,157.8 343.2,117.8" fill="#092631" stroke="#69a7ff" stroke-width="1.5" opacity="0.98"/>
+<polygon points="280,122 336,122 336,162 280,162" fill="#155366" stroke="#69a7ff" stroke-width="1.6" opacity="0.98"/>
+<line x1="280" y1="122" x2="287.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="336" y1="122" x2="343.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="354,122 410,122 417.2,117.8 361.2,117.8" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="410,122 410,162 417.2,157.8 417.2,117.8" fill="#092631" stroke="#88efbd" stroke-width="1.5" opacity="0.98"/>
+<polygon points="354,122 410,122 410,162 354,162" fill="#155366" stroke="#88efbd" stroke-width="1.6" opacity="0.98"/>
+<line x1="354" y1="122" x2="361.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="410" y1="122" x2="417.2" y2="117.8" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<path d="M 114 143 L 132 143" fill="none" stroke="#55e7ec" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="114" cy="143" r="3" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="132" cy="143" r="3" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 188 143 L 206 143" fill="none" stroke="#ffc36b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="188" cy="143" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="206" cy="143" r="3" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 262 143 L 280 143" fill="none" stroke="#ff78bd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="262" cy="143" r="3" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="280" cy="143" r="3" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 336 143 L 354 143" fill="none" stroke="#69a7ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="336" cy="143" r="3" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="354" cy="143" r="3" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 382 183 L 382 211 L 86 211 L 86 203" fill="none" stroke="#e8fcff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" stroke-dasharray="4 4"/>
+<rect x="126" y="97" width="44" height="20" rx="3" fill="#0b2935" stroke="#55e7ec" stroke-width="1" opacity="1"/>
+<rect x="200" y="97" width="44" height="20" rx="3" fill="#0b2935" stroke="#ffc36b" stroke-width="1" opacity="1"/>
+<rect x="274" y="97" width="44" height="20" rx="3" fill="#0b2935" stroke="#ff78bd" stroke-width="1" opacity="1"/>
+<path d="M 148 117 L 148 130 L 86 130 L 86 144" fill="none" stroke="#55e7ec" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" stroke-dasharray="3 4"/>
+<path d="M 222 117 L 222 132 L 160 132 L 160 144" fill="none" stroke="#ffc36b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" stroke-dasharray="3 4"/>
+<path d="M 296 117 L 296 137 L 234 137 L 234 144" fill="none" stroke="#ff78bd" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" stroke-dasharray="3 4"/></g><text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">Cycle pédagogique</text>
+<text x="240" y="75" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2" paint-order="stroke">plusieurs instructions chevauchées</text>
+<text x="145" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2" paint-order="stroke">Fetch → execute</text>
+<text x="335" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2" paint-order="stroke">Étapes variables</text></svg>

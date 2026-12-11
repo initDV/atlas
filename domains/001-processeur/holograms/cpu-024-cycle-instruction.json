@@ -1,0 +1,11 @@
+{
+  "id": "cpu-024-cycle-instruction",
+  "title_fr": "CPU-024 — Cycle d'une instruction",
+  "domain_id": "processor",
+  "description_fr": "Modèle pédagogique : fetch, décodage, exécution, mémoire éventuelle et écriture éventuelle; un pipeline chevauche plusieurs instructions.",
+  "triggers": [
+    "cycle instruction fetch decode execute memory writeback pipeline"
+  ],
+  "svg": "holograms/cpu-024-cycle-instruction.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}

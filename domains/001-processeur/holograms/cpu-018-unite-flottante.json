@@ -1,0 +1,11 @@
+{
+  "id": "cpu-018-unite-flottante",
+  "title_fr": "CPU-018 — Unité flottante et registres",
+  "domain_id": "processor",
+  "description_fr": "L'extension RISC-V F ajoute des opérations binary32, les registres f0–f31 et fcsr; elle n'est pas présente dans tout CPU.",
+  "triggers": [
+    "FPU RISC-V extension F flottant IEEE 754 fcsr"
+  ],
+  "svg": "holograms/cpu-018-unite-flottante.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}
