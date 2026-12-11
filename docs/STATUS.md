@@ -14,8 +14,9 @@ Dernière mise à jour : 2026-12-11
 - **Lot 02 CPU-014 à CPU-018, CPU-020 à CPU-024 :** recherche dédiée, 10 SVG générés et examinés individuellement en aperçu Resvg. Validateur (36 actifs), 10 tests et Chromium CI réussis; PR #10 fusionnée, Pages déployé et vérifié.
 - **Lot 03 CPU-026–028, CPU-030–031, CPU-033–034 et CPU-036–038 :** recherche, dessins et revue terminés; publié via PR #12, CI Chromium et Pages réussis.
 - **Lot 04 CPU-040, CPU-041 et CPU-043–050 :** recherche préalable et 10 SVG originaux; CPU-042 déjà dans le pilote. Validateur (56 actifs), 10 tests et revue Resvg réussis. PR #13 fusionnée; Chromium CI et Pages réussis.
-- **Lot 05 CPU-051–060 :** recherche technique documentée dans [`DOMAIN-1-RESEARCH-BATCH-05.md`](reports/DOMAIN-1-RESEARCH-BATCH-05.md) avant dessin; 0/10 dessins commencés.
-- **Progression du pack domaine 1 :** 56/100 actifs publiés; 44 restent à produire. Aucun sujet du domaine 2 ne sera commencé. Chaque lot de 10–15 exige recherche préalable, revue individuelle, tests, PR fusionnée et Pages vérifié avant le lot suivant.
+- **Reprise qualité visuelle :** 30 SVG des lots 02–04 ont été redessinés en scènes isométriques spécifiques, examinés à 960×600, validés; dix tests passent. CI, fusion, Pages et revue en ligne restent à faire. Détails : [`DOMAIN-1-VISUAL-QUALITY-REVIEW.md`](reports/DOMAIN-1-VISUAL-QUALITY-REVIEW.md).
+- **Lot 05 CPU-051–060 :** recherche technique documentée dans [`DOMAIN-1-RESEARCH-BATCH-05.md`](reports/DOMAIN-1-RESEARCH-BATCH-05.md); 0/10 dessins commencés, en attente de la publication et vérification des corrections.
+- **Progression du pack domaine 1 :** 56/100 actifs publiés; 30 sont corrigés dans la branche mais pas encore redéployés, 44 restent à produire. Aucun sujet du domaine 2 ne sera commencé. Chaque lot de 10–15 exige recherche préalable, revue individuelle, tests, PR fusionnée et Pages vérifié avant le lot suivant.
 
 ## Galerie, PR et Actions
 
