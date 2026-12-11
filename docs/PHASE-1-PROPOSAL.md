@@ -1,98 +1,99 @@
-# Phase 1 — proposition de méthode et de style
+# Phase 1 — méthode et style proposés
 
-**Statut : proposition à valider par Rak.** Aucun hologramme n'a été dessiné. Rien dans cette proposition ne vaut validation définitive.
+**Décisions déjà validées par Rak :** format SVG autonome à animation intégrée, organisation avec un JSON par SVG et un manifeste par domaine, vérifications automatiques puis revue visuelle individuelle.
+
+**Style : pas encore validé.** Rak évaluera le style sur le pilote de 10 hologrammes. Aucun dessin de production ne sera fait avant ce pilote.
 
 ## 1. Résultats des recherches
 
-- Les SVG peuvent porter leur nom et leur description accessibles avec `<title>` et `<desc>`. Une description courte et une description plus longue améliorent la compréhension par les lecteurs d'écran. [1](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/SVG_in_HTML) [2](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/title) [3](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/desc)
-- SVG dispose de formes d'animation natives comme le déplacement le long d'un tracé et les transformations. Elles permettent d'animer une pièce ou un trajet de données sans image ni script externe. [4](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/animateMotion) [5](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/animateTransform)
-- Les préférences de réduction des mouvements doivent être prises en compte. MDN recommande de réduire ou retirer les mouvements non essentiels lorsque le système de l'utilisateur le demande. [6](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility)
-- GitHub Pages accepte une publication par GitHub Actions avec un artefact statique et des permissions limitées à la publication. Le workflow adapté est préparé dans le dépôt. [7](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) [8](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+- SVG peut fournir un titre et une description accessibles avec `<title>` et `<desc>`. [1](https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/SVG_in_HTML) [2](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/title) [3](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/desc)
+- Les formes d'animation SVG et CSS permettent d'animer un trajet ou une transformation sans ressource externe. [4](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/animateMotion) [5](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/animateTransform)
+- Une galerie web peut afficher l'animation ou une copie fixe tout en conservant un SVG autonome.
+- GitHub Pages accepte la publication par GitHub Actions, utilisée pour la page d'attente du dépôt. [6](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 
-## 2. Style visuel commun proposé
+## 2. Style et projection proposés — à juger sur le pilote
 
-### Aspect
+### Volume et angle commun
 
-- Une illustration technique originale, sur fond transparent, lisible sur fond sombre dans Lectura.
-- Un tracé lumineux net, inspiré d'un schéma d'oscilloscope ou d'une projection technique, mais sans décor de grille qui détourne l'attention.
-- Palette commune : cyan clair pour les contours et chemins principaux, bleu pour les pièces secondaires, ambre pour les flux ou états actifs, rouge réservé à la chaleur, à l'erreur ou au danger. Les couleurs restent identiques dans leur sens d'un hologramme à l'autre.
-- Traits arrondis, détails simplifiés pour la petite taille, contours principaux sensiblement plus épais que les traits secondaires. Pas de texte décoratif, de carte-titre rectangulaire ou de mot utilisé à la place du dessin.
-- Une lueur discrète seulement si elle ne brouille pas la forme. Pas de flou obligatoire : la pièce doit rester claire en image fixe.
+Je propose une **projection isométrique à angle fixe** pour toute la collection : axe vertical droit, deux axes horizontaux inclinés à +30° et −30°, mêmes échelles apparentes pour les trois axes. Les lignes parallèles restent parallèles : c'est une projection axonométrique, pas une perspective photographique à points de fuite. Elle convient aux schémas SVG, se construit avec des chemins légers et maintient le même angle de caméra entre les sujets.
 
-### Format et animation proposés
+Chaque volume aurait des faces distinctes (face avant, dessus, côté), un contour et une ombre légère, ainsi que des couches séparées en profondeur. Des dégradés SVG internes peuvent suggérer lumière et ombre; les arêtes et silhouettes doivent porter l'essentiel du relief, afin que le dessin reste lisible en image fixe. Aucun cadre holographique ne sera inclus : Lectura le dessine.
 
-- `viewBox` carré `0 0 480 480`, sans largeur/hauteur imposée, pour que l'intégrateur choisisse la taille.
-- Un SVG autonome par hologramme, inférieur à **15 360 octets** (15 Kio), sans polices, images, scripts ni autres ressources externes.
-- Animation en CSS intégrée au SVG, avec `prefers-reduced-motion` pour figer les mouvements non essentiels. Durées calmes, sans clignotement rapide.
-- Chaque animation doit montrer le phénomène qui définit son sujet : par exemple le trajet d'une instruction, une ligne de données, un cycle mécanique ou une montée de chaleur. Une simple pulsation générique ne compte pas.
-- Une image fixe doit rester compréhensible lorsque l'animation est arrêtée ou lorsque l'utilisateur préfère moins de mouvement.
+Les animations proposées restent modestes : circulation sur des chemins situés dans plusieurs plans, parallaxe faible entre couches, ou pivot léger d'un élément. Le mouvement ne doit ni cacher la forme ni la couper.
 
-Les effets visuels et l'animation ne sont pas encore gravés dans le marbre. La phase 2 devra vérifier le rendu d'un même SVG animé et figé dans la galerie web. La future intégration native à Lectura n'est pas incluse dans cette validation.
+### Base de dessin et adaptation
 
-## 3. Organisation des fichiers proposée
+- `viewBox="0 0 480 480"` est une **base de coordonnées**, pas une taille d'affichage.
+- Les attributs `width` et `height` fixes sont absents de l'élément racine. Le SVG a un fond transparent et `preserveAspectRatio="xMidYMid meet"` pour préserver les proportions sans découpe.
+- Le contenu important reste dans une marge centrale de sécurité proposée de 8 % de chaque côté. Les lignes d'animation et les rotations doivent également rester à l'intérieur.
+- L'application fournit les dimensions d'affichage et le cadre; le SVG ne dessine pas ce cadre.
+
+**Limite géométrique à ne pas masquer :** un carré affiché dans un rectangle non carré ne peut pas, à lui seul, remplir toute la surface sans soit laisser de l'espace, soit être coupé, soit être déformé. `meet` évite la découpe et la déformation, mais peut laisser une zone transparente dans un conteneur plus large ou plus haut. Pour garantir « aucune bande vide et aucune découpe », le conteneur de Lectura doit adapter la taille et le placement du SVG à la zone disponible, ou son rapport largeur/hauteur doit correspondre au contenu. Le code et les dimensions de la zone terminal de Lectura ne sont pas dans ce dépôt; le rendu réel sur téléphone et ordinateur n'a donc pas pu être vérifié ici. La galerie testera plusieurs rapports d'affichage, mais ne remplacera pas une vérification dans Lectura.
+
+### Animation et réglage de Lectura
+
+Les SVG sont animés par défaut, sans désactivation automatique selon le réglage système « réduire les animations ». L'application aura son propre réglage et pourra demander l'arrêt des animations en appliquant la classe `atlas-motion-off` à la racine du SVG rendu en ligne. Les formes animées porteront la classe `atlas-motion`; la feuille de style autonome du SVG définira son état par défaut animé et l'état fixe sous `.atlas-motion-off .atlas-motion`.
+
+Cette convention permet à Lectura de contrôler le mouvement sans modifier les fichiers du pack. Le rendu doit être intégré comme SVG manipulable par l'application, pas seulement comme une image `img` opaque. Le comportement exact dans le futur moteur Android, puis Linux et Windows, sera testé durant la phase d'intégration, qui reste hors périmètre sans ordre explicite.
+
+## 3. Organisation de fichiers proposée
 
 ```text
 catalog/
-  domains.json                 # les 100 domaines et leur ordre stable
+  domains.json
+  packs-index.json             # généré lors de l'assemblage
 domains/
   001-processeur/
-    topics.json                # liste validée des sujets du domaine
-    manifest.json              # index versionné du pack et de ses hologrammes
+    topics.json                # liste validée des sujets
+    manifest.json              # version et liste des SVG/JSON
     holograms/
       cpu-001-vue-ensemble.svg
       cpu-001-vue-ensemble.json
-tooling/                        # scripts autonomes, sans dépendances ajoutées
-gallery/                        # site statique et fiches de prévisualisation
-.github/workflows/              # validation et publication Pages/Releases
+tooling/                        # scripts sans dépendance ajoutée
+tests/                          # tests et fixtures temporaires
+gallery/                        # site statique et prévisualisations
+.github/workflows/              # tests et publication Pages/Releases
 docs/                           # décisions, rapports et feuille de route
 ```
 
-Les exemples de noms indiquent seulement la proposition de rangement ; aucun identifiant de contenu n'est encore attribué. Chaque hologramme garde son fichier SVG et un petit fichier JSON compagnon. Le manifeste de domaine les rassemble pour construire la galerie et le pack hors ligne. Les packs générés ne sont pas conservés dans le dépôt : ils sont joints aux Releases.
+Les exemples de noms ne sont pas encore des sujets approuvés. Chaque hologramme garde son SVG et un JSON compagnon; le manifeste du domaine les rassemble. Les packs générés sont destinés aux Releases, pas au dépôt source.
 
-## 4. Informations de chaque hologramme proposées
+## 4. Métadonnées
 
-Le JSON compagnon contiendrait exactement les données utiles à l'application et à la galerie :
+Le JSON compagnon contient les champs `id`, `title_fr`, `domain_id`, `description_fr`, `triggers` et `svg`. Les déclencheurs sont des mots ou expressions précis, incluant les variantes réellement prononcées. La correspondance se fait sur des expressions complètes, pas au milieu d'un autre mot. Les collisions entre hologrammes sont signalées, pas réglées silencieusement.
 
-- `id` : identifiant stable et unique, jamais réutilisé ;
-- `title_fr` : titre court en français ;
-- `domain_id` : identifiant du domaine ;
-- `description_fr` : phrase concise qui explique ce que le dessin représente ;
-- `triggers` : liste de mots ou expressions précis, avec variantes réellement prononcées, par exemple « processeur » et « CPU » ;
-- `svg` : nom du fichier associé.
+Le manifeste contient le domaine, la version du pack et les références aux fichiers. L'index général du pack contiendra version, taille et SHA-256.
 
-Le manifeste ajouterait la version du pack, l'identifiant du domaine, la liste des hologrammes et leurs empreintes. Pour éviter des déclenchements trop larges, les expressions seraient comparées comme des mots ou expressions complètes, sans correspondance à l'intérieur d'un mot. Les collisions de déclencheurs entre hologrammes seraient signalées pour arbitrage, plutôt que résolues automatiquement.
+## 5. Vérifications proposées
 
-## 5. Méthode de vérification proposée
+### Automatiques
 
-### Contrôles automatiques
+1. XML valide, racine SVG, `viewBox` carré, absence de taille fixe à la racine et préservation des proportions.
+2. Taille strictement inférieure à 15 360 octets, fond transparent, références uniquement internes, aucun script ni ressource externe.
+3. IDs SVG internes et IDs d'hologramme uniques.
+4. JSON complet, fichiers associés et références de domaine valides; déclencheurs sans collision.
+5. Convention de mouvement animée par défaut et arrêt pilotable par l'application.
+6. Pack reproductible, taille et empreinte SHA-256 consignées.
 
-1. Lire chaque SVG comme XML et confirmer sa structure SVG.
-2. Refuser un fichier qui atteint ou dépasse 15 360 octets.
-3. Refuser script, événement HTML, `foreignObject`, police intégrée et toute ressource ou référence externe ; seules les références internes au même SVG sont admises.
-4. Vérifier l'unicité des identifiants SVG internes, des identifiants d'hologramme et des noms de fichiers.
-5. Vérifier les champs requis, les liens JSON/SVG, les références de domaine et les collisions de déclencheurs.
-6. Construire le pack de manière reproductible, puis calculer sa taille et son SHA-256 pour l'index général.
+Le contrôle automatique vérifiera la présence de `viewBox`, des dimensions adaptables et de l'espace de sécurité déclaré; il ne peut pas certifier à lui seul la perspective correcte, les limites réelles d'une géométrie complexe ni un bon rendu dans Lectura. Ces points restent des contrôles visuels explicites.
 
-### Revue humaine obligatoire
+### Revue visuelle individuelle
 
-Pour chaque hologramme, regarder successivement l'animation et l'image fixe sur la galerie, puis cocher une fiche :
+Pour chaque SVG, regarder l'animation puis l'image fixe sur la galerie et contrôler :
 
-- dessin reconnaissable sans le son et directement lié au sujet ;
-- forme et fonctionnement représentés correctement ;
-- composition propre à ce sujet, et non un gabarit dont seul le titre change ;
-- mouvement qui explique le phénomène, sans simple pulsation décorative ;
-- traits et détails encore lisibles sur téléphone ;
-- aucune ressource externe, aucun texte nécessaire pour comprendre l'image.
+- le sujet est reconnaissable sans son et sa silhouette est spécifique;
+- le volume est crédible : faces visibles, profondeur, lumière et ombre;
+- le dessin respecte l'angle isométrique commun et n'est pas plat;
+- le mouvement montre le fonctionnement et utilise la profondeur sans gêner;
+- aucun élément important ne sort de la zone de sécurité et rien n'est coupé;
+- l'apparence s'adapte aux aperçus téléphone et ordinateur sans déformation;
+- le cadre est absent du SVG et reste réservé à Lectura.
 
-Un échec à l'un de ces points signifie que le dessin est refait avant présentation. Les contrôles automatiques seuls ne peuvent pas certifier l'originalité, la justesse pédagogique ou la qualité du mouvement.
+Un échec à un de ces critères signifie que le dessin est refait avant présentation. Les 2–3 SVG employés pour les essais techniques de phase 2 seront des fixtures temporaires, non des hologrammes de la collection et non soumis à validation artistique.
 
-## 6. Décisions demandées
+## 6. État des décisions
 
-Merci de valider ou corriger ces quatre éléments avant la phase 2 :
-
-1. l'aspect technique cyan/bleu avec ambre et rouge réservés à des rôles précis ;
-2. le format carré 480 × 480, fond transparent et animation intégrée au SVG ;
-3. l'organisation proposée, avec un JSON compagnon par SVG et un manifeste par domaine ;
-4. les contrôles automatiques et la fiche de revue visuelle individuelle.
-
-Après validation, la phase 2 mettra ces conventions à l'épreuve sur seulement 2 ou 3 hologrammes d'essai, avant tout lot de production.
+- **Validés par Rak :** SVG animé intégré, un JSON par SVG, manifeste par domaine, validation automatique puis revue visuelle.
+- **À évaluer sur le pilote de 10 :** palette, lueur, quantité de détail et style de volume. La projection isométrique à angle fixe ci-dessus est la proposition à juger.
+- **À vérifier plus tard dans Lectura :** dimensions et rapport de la zone terminal, rendu sans bande ni découpe, commandes du réglage d'animation dans les moteurs de l'application.
+- La limite de 15 360 octets reste proposée comme contrainte ferme pour les essais. Aucune donnée ne montre encore qu'elle empêche un dessin volumique compact; si les essais atteignent la limite, le rapport donnera les tailles mesurées avant toute proposition de hausse.

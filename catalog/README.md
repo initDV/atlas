@@ -1,3 +1,5 @@
 # Catalogue partagé
 
-Réserver ici l'index des domaines et les conventions communes. Le format sera défini après validation de la phase 1.
+`domains.json` décrira l'ordre et les identifiants des domaines après validation de la liste. L'index général des packs sera généré à partir des manifestes avec leur version, taille et SHA-256.
+
+Aucun index de pack de production n'existe encore : aucun domaine ne contient d'hologramme de production.

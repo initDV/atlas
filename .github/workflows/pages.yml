@@ -4,7 +4,10 @@ on:
   push:
     branches: [main]
     paths:
-      - 'gallery/**'
+      - 'domains/**'
+      - 'catalog/**'
+      - 'tooling/build_gallery.py'
+      - 'tooling/validate_atlas.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -26,12 +29,18 @@ jobs:
     steps:
       - name: Récupérer les fichiers
         uses: actions/checkout@v6
+      - name: Installer Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Générer la galerie statique et les images fixes
+        run: python3 tooling/build_gallery.py --output _site
       - name: Configurer GitHub Pages
         uses: actions/configure-pages@v5
       - name: Préparer la galerie
         uses: actions/upload-pages-artifact@v4
         with:
-          path: gallery
+          path: _site
       - name: Publier la galerie
         id: deployment
         uses: actions/deploy-pages@v4

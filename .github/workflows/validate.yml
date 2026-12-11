@@ -1,0 +1,24 @@
+name: Vérifier les outils Atlas
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer les fichiers
+        uses: actions/checkout@v6
+      - name: Installer Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Tester validation, packs et galerie
+        run: python3 -m unittest discover -s tests -v
+      - name: Vérifier les domaines de production
+        run: python3 tooling/validate_atlas.py

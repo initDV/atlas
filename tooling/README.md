@@ -1,3 +1,11 @@
 # Outils
 
-Les scripts de vérification, d'assemblage et de génération seront ajoutés en phase 2, après validation des conventions de phase 1.
+Outils de phase 2, écrits avec la bibliothèque standard de Python (aucune dépendance installée) :
+
+- `validate_atlas.py` : métadonnées, dimensions adaptables, viewBox, zone de sécurité déclarée, animations contrôlables, XML, taille, références, IDs et déclencheurs.
+- `build_packs.py` : archives ZIP déterministes par domaine et index SHA-256.
+- `build_gallery.py` : galerie statique hors ligne avec affichage animé et copies SVG fixes.
+
+Exécution : `python3 tooling/validate_atlas.py`, `python3 tooling/build_packs.py` et `python3 tooling/build_gallery.py`. Les deux générateurs écrivent dans `dist/`, ignoré par Git. Aucun pack généré n'est ajouté au dépôt.
+
+Les tests automatisés se trouvent dans `tests/`; leurs SVG sont créés temporairement et ne font pas partie de la collection de production.

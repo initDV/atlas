@@ -1,0 +1,126 @@
+from __future__ import annotations
+
+import hashlib
+import json
+import sys
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tooling"))
+
+from build_gallery import build_gallery  # noqa: E402
+from build_packs import build_packs  # noqa: E402
+from validate_atlas import MAX_SVG_BYTES, validate_svg, validate_tree  # noqa: E402
+
+
+SVG_TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" preserveAspectRatio="xMidYMid meet" data-safe-margin="40">
+<title>Fixture de test</title><desc>Fichier temporaire pour tester les outils, pas un dessin de production.</desc>
+<style>
+@keyframes flow { from { opacity: .5; } to { opacity: 1; } }
+.atlas-motion { animation: flow 3s linear infinite; }
+.atlas-motion-off .atlas-motion { animation: none !important; }
+</style>
+<path d="M 90 120 L 390 120 L 390 360 L 90 360 Z" fill="none" stroke="#55e6e8" stroke-width="3"/>
+<path class="atlas-motion" d="M 110 240 L 240 180 L 370 240" fill="none" stroke="#ffbf69" stroke-width="4"/>
+</svg>'''
+
+
+class AtlasToolingTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.domains = self.root / "domains"
+        self.domain = self.domains / "001-processeur"
+        (self.domain / "holograms").mkdir(parents=True)
+        self.ids = ["fixture-cpu", "fixture-cache", "fixture-bus"]
+        self.triggers = [["fixture cpu"], ["fixture cache"], ["fixture bus"]]
+        entries = []
+        for index, ident in enumerate(self.ids, start=1):
+            svg_rel = f"holograms/{ident}.svg"
+            meta_rel = f"holograms/{ident}.json"
+            (self.domain / svg_rel).write_text(SVG_TEMPLATE, encoding="utf-8")
+            metadata = {
+                "id": ident,
+                "title_fr": f"Fixture {index}",
+                "domain_id": "processor",
+                "description_fr": "Élément de test temporaire; ce n'est pas un hologramme de production.",
+                "triggers": self.triggers[index - 1],
+                "svg": svg_rel,
+            }
+            (self.domain / meta_rel).write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            entries.append({"metadata": meta_rel, "svg": svg_rel})
+        manifest = {"domain_id": "processor", "version": "0.1.0", "holograms": entries}
+        (self.domain / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def test_three_temporary_svg_records_pass_validation(self) -> None:
+        errors, records = validate_tree(self.domains)
+        self.assertEqual(errors, [])
+        self.assertEqual(len(records), 3)
+        self.assertTrue(all(item["svg_path"].stat().st_size < MAX_SVG_BYTES for item in records))
+
+    def test_rejects_fixed_root_size_external_resource_and_unsafe_geometry(self) -> None:
+        svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
+        original = svg_path.read_text(encoding="utf-8")
+        svg_path.write_text(original.replace('viewBox="0 0 480 480"', 'width="480" viewBox="0 0 480 480"', 1), encoding="utf-8")
+        self.assertTrue(any("width/height" in error for error in validate_svg(svg_path)))
+        svg_path.write_text(original.replace('data-safe-margin="40"', 'data-safe-margin="40" href="https://example.invalid/x.svg"', 1), encoding="utf-8")
+        self.assertTrue(any("référence externe" in error for error in validate_svg(svg_path)))
+        svg_path.write_text(original.replace("M 90 120", "M 20 120", 1), encoding="utf-8")
+        self.assertTrue(any("zone centrale de sécurité" in error for error in validate_svg(svg_path)))
+        svg_path.write_text(original.replace(".atlas-motion { animation: flow 3s linear infinite; }", ".atlas-motion { animation: none; }"), encoding="utf-8")
+        self.assertTrue(any("active par défaut" in error for error in validate_svg(svg_path)))
+        svg_path.write_text(original.replace("@keyframes flow", "@media (prefers-reduced-motion: reduce) { .atlas-motion { animation: none; } } @keyframes flow"), encoding="utf-8")
+        self.assertTrue(any("préférence système" in error for error in validate_svg(svg_path)))
+
+    def test_rejects_duplicate_ids_and_triggers(self) -> None:
+        metadata_path = self.domain / "holograms" / f"{self.ids[1]}.json"
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+        metadata["id"] = self.ids[0]
+        metadata["triggers"] = self.triggers[0]
+        metadata_path.write_text(json.dumps(metadata), encoding="utf-8")
+        errors, _ = validate_tree(self.domains)
+        self.assertTrue(any("ID d'hologramme dupliqué" in error for error in errors))
+        self.assertTrue(any("Déclencheur en collision" in error for error in errors))
+
+    def test_builds_repeatable_offline_pack_and_hash_index(self) -> None:
+        output = self.root / "packs"
+        first = build_packs(self.domains, output)
+        pack = output / first["packs"][0]["file"]
+        first_hash = hashlib.sha256(pack.read_bytes()).hexdigest()
+        second = build_packs(self.domains, output)
+        second_hash = hashlib.sha256(pack.read_bytes()).hexdigest()
+        self.assertEqual(first_hash, second_hash)
+        self.assertEqual(first["packs"][0]["sha256"], second["packs"][0]["sha256"])
+        self.assertEqual(first["packs"][0]["size_bytes"], pack.stat().st_size)
+        with zipfile.ZipFile(pack) as archive:
+            names = archive.namelist()
+            self.assertIn("manifest.json", names)
+            self.assertEqual(sum(name.endswith(".svg") for name in names), 3)
+            self.assertEqual(sum(name.endswith(".json") for name in names), 4)
+        stored_index = json.loads((output / "packs-index.json").read_text(encoding="utf-8"))
+        self.assertEqual(stored_index, second)
+
+    def test_generates_animated_and_static_gallery_views(self) -> None:
+        output = self.root / "gallery"
+        count = build_gallery(self.domains, output)
+        self.assertEqual(count, 3)
+        self.assertTrue((output / "index.html").is_file())
+        self.assertTrue((output / ".nojekyll").is_file())
+        self.assertEqual(len(list((output / "animated").glob("*.svg"))), 3)
+        static_files = list((output / "static").glob("*.svg"))
+        self.assertEqual(len(static_files), 3)
+        self.assertTrue(all('class="atlas-motion-off"' in path.read_text(encoding="utf-8") for path in static_files))
+        page = (output / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Réduire le mouvement", page)
+        self.assertIn("static/fixture-cpu.svg", page)
+        self.assertNotIn("https://", page)
+
+
+if __name__ == "__main__":
+    unittest.main()
