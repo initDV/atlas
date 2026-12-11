@@ -1,8 +1,8 @@
 # Outils
 
-Outils de phase 2, écrits avec la bibliothèque standard de Python (aucune dépendance installée) :
+Outils Atlas, écrits avec la bibliothèque standard de Python (aucune dépendance installée) :
 
-- `validate_atlas.py` : métadonnées, dimensions adaptables, viewBox, zone de sécurité déclarée, animations contrôlables, XML, taille, références, IDs et déclencheurs.
+- `validate_atlas.py` : métadonnées, dimensions adaptables, viewBox `0 0 480 300` (16:10), marge sûre d'au moins 8 % sur chacun des bords, animations contrôlables, XML, taille, références, IDs et déclencheurs.
 - `build_packs.py` : archives ZIP déterministes par domaine et index SHA-256.
 - `build_gallery.py` : galerie statique hors ligne avec affichage animé et copies SVG fixes.
 

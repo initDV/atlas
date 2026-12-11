@@ -2,7 +2,7 @@
 
 **Décisions déjà validées par Rak :** format SVG autonome à animation intégrée, organisation avec un JSON par SVG et un manifeste par domaine, vérifications automatiques puis revue visuelle individuelle.
 
-**Style : pas encore validé.** Rak évaluera le style sur le pilote de 10 hologrammes. Aucun dessin de production ne sera fait avant ce pilote.
+**Style : à évaluer.** Rak évaluera palette, volume, lisibilité et mouvement sur les 16 visuels du pilote; les 6 variantes comparent les projections.
 
 ## 1. Résultats des recherches
 
@@ -15,20 +15,22 @@
 
 ### Volume et angle commun
 
-Je propose une **projection isométrique à angle fixe** pour toute la collection : axe vertical droit, deux axes horizontaux inclinés à +30° et −30°, mêmes échelles apparentes pour les trois axes. Les lignes parallèles restent parallèles : c'est une projection axonométrique, pas une perspective photographique à points de fuite. Elle convient aux schémas SVG, se construit avec des chemins légers et maintient le même angle de caméra entre les sujets.
+Le style n'est pas encore choisi. Pour comparer objectivement les deux méthodes, le pilote contiendra trois mêmes sujets chacun en deux versions : une **projection isométrique** et une **perspective à point de fuite léger**. Les formes, couleurs, cadrage et mouvement resteront identiques entre les deux versions; seule la projection changera. Rak choisira ensuite l'angle commun de la collection.
 
-Chaque volume aurait des faces distinctes (face avant, dessus, côté), un contour et une ombre légère, ainsi que des couches séparées en profondeur. Des dégradés SVG internes peuvent suggérer lumière et ombre; les arêtes et silhouettes doivent porter l'essentiel du relief, afin que le dessin reste lisible en image fixe. Aucun cadre holographique ne sera inclus : Lectura le dessine.
+En isométrique, l'axe vertical reste droit et les deux axes horizontaux sont inclinés à +30° et −30°; les lignes parallèles restent parallèles et les objets lointains gardent leur échelle. En perspective, les lignes de profondeur convergent vers un point de fuite commun et les éléments éloignés sont un peu plus petits. Chaque volume doit montrer face, dessus et côté, avec lumière, ombre et plans superposés. Aucun cadre holographique ne sera inclus : Lectura le dessine.
 
-Les animations proposées restent modestes : circulation sur des chemins situés dans plusieurs plans, parallaxe faible entre couches, ou pivot léger d'un élément. Le mouvement ne doit ni cacher la forme ni la couper.
+Les animations peuvent faire circuler un signal entre les plans, créer une parallaxe faible ou pivoter légèrement une pièce. Le mouvement doit renforcer la profondeur, sans masquer la forme ni la couper.
 
 ### Base de dessin et adaptation
 
-- `viewBox="0 0 480 480"` est une **base de coordonnées**, pas une taille d'affichage.
-- Les attributs `width` et `height` fixes sont absents de l'élément racine. Le SVG a un fond transparent et `preserveAspectRatio="xMidYMid meet"` pour préserver les proportions sans découpe.
-- Le contenu important reste dans une marge centrale de sécurité proposée de 8 % de chaque côté. Les lignes d'animation et les rotations doivent également rester à l'intérieur.
+- Après lecture autorisée du code de Lectura, Rak a validé pour le pilote `viewBox="0 0 480 300"` (16:10), comme base de coordonnées, pas comme taille d'affichage.
+- Les attributs `width` et `height` fixes sont absents de l'élément racine. Le SVG garde un fond transparent et `preserveAspectRatio="xMidYMid meet"` pour préserver les proportions sans découpe.
+- Marge de sécurité validée : au moins 8 % de chaque bord, soit x=38,4–441,6 et y=24–276 pour le viewBox 480 × 300. Les formes importantes et leur mouvement restent dans cette zone.
 - L'application fournit les dimensions d'affichage et le cadre; le SVG ne dessine pas ce cadre.
 
-**Limite géométrique à ne pas masquer :** un carré affiché dans un rectangle non carré ne peut pas, à lui seul, remplir toute la surface sans soit laisser de l'espace, soit être coupé, soit être déformé. `meet` évite la découpe et la déformation, mais peut laisser une zone transparente dans un conteneur plus large ou plus haut. Pour garantir « aucune bande vide et aucune découpe », le conteneur de Lectura doit adapter la taille et le placement du SVG à la zone disponible, ou son rapport largeur/hauteur doit correspondre au contenu. Le code et les dimensions de la zone terminal de Lectura ne sont pas dans ce dépôt; le rendu réel sur téléphone et ordinateur n'a donc pas pu être vérifié ici. La galerie testera plusieurs rapports d'affichage, mais ne remplacera pas une vérification dans Lectura.
+**Résultat de l'inspection de Lectura :** sa PWA redimensionne l'Atlas en fonction de la scène et des réglages; la zone peut aller d'environ 1,6:1 à plus de 2:1 dans des exemples paysage, tandis que l'export Android paysage a une zone d'environ 1,17:1. Le rendu actuel utilise un repère interne 420 × 332 et `min(largeur, hauteur)`, donc il évite la découpe et la déformation mais peut laisser de la transparence autour du dessin.
+
+**Limite géométrique :** aucun viewBox fixe ne peut remplir sans marge des conteneurs de rapports 1,17 à plus de 2:1, tout en gardant les proportions et sans découpe. La proposition 16:10 est un compromis paysage; les marges transparentes restent possibles si le conteneur est plus étroit ou plus large. Pour garantir zéro espace dans toutes les dimensions, Lectura devrait adapter le rapport de son emplacement au viewBox. Aucun code de Lectura n'a été modifié. Les sources et calculs sont dans le [rapport de proposition phase 3](reports/PHASE-3-PROPOSAL.md).
 
 ### Animation et réglage de Lectura
 
@@ -44,7 +46,7 @@ catalog/
   packs-index.json             # généré lors de l'assemblage
 domains/
   001-processeur/
-    topics.json                # liste validée des sujets
+    sujets.md                  # liste proposée puis validée des sujets
     manifest.json              # version et liste des SVG/JSON
     holograms/
       cpu-001-vue-ensemble.svg
@@ -68,7 +70,7 @@ Le manifeste contient le domaine, la version du pack et les références aux fic
 
 ### Automatiques
 
-1. XML valide, racine SVG, `viewBox` carré, absence de taille fixe à la racine et préservation des proportions.
+1. XML valide, racine SVG, viewBox `0 0 480 300`, absence de taille fixe à la racine et préservation des proportions. Le validateur Atlas est adapté et passe les tests locaux; les vérifications Actions/PR précèdent les dessins.
 2. Taille strictement inférieure à 15 360 octets, fond transparent, références uniquement internes, aucun script ni ressource externe.
 3. IDs SVG internes et IDs d'hologramme uniques.
 4. JSON complet, fichiers associés et références de domaine valides; déclencheurs sans collision.
@@ -83,7 +85,7 @@ Pour chaque SVG, regarder l'animation puis l'image fixe sur la galerie et contr�
 
 - le sujet est reconnaissable sans son et sa silhouette est spécifique;
 - le volume est crédible : faces visibles, profondeur, lumière et ombre;
-- le dessin respecte l'angle isométrique commun et n'est pas plat;
+- le dessin respecte la projection retenue (isométrique ou perspective à un point de fuite léger) et n'est pas plat;
 - le mouvement montre le fonctionnement et utilise la profondeur sans gêner;
 - aucun élément important ne sort de la zone de sécurité et rien n'est coupé;
 - l'apparence s'adapte aux aperçus téléphone et ordinateur sans déformation;
@@ -94,6 +96,7 @@ Un échec à un de ces critères signifie que le dessin est refait avant présen
 ## 6. État des décisions
 
 - **Validés par Rak :** SVG animé intégré, un JSON par SVG, manifeste par domaine, validation automatique puis revue visuelle.
-- **À évaluer sur le pilote de 10 :** palette, lueur, quantité de détail et style de volume. La projection isométrique à angle fixe ci-dessus est la proposition à juger.
-- **À vérifier plus tard dans Lectura :** dimensions et rapport de la zone terminal, rendu sans bande ni découpe, commandes du réglage d'animation dans les moteurs de l'application.
-- La limite de 15 360 octets reste proposée comme contrainte ferme pour les essais. Aucune donnée ne montre encore qu'elle empêche un dessin volumique compact; si les essais atteignent la limite, le rapport donnera les tailles mesurées avant toute proposition de hausse.
+- **À évaluer sur le pilote :** palette, lueur, détail, volume et choix entre isométrique et perspective à point de fuite léger. Trois mêmes sujets seront dessinés dans les deux projections, en plus des 10 sujets ordinaires (16 visuels de pilote au total).
+- **Validés par Rak :** le viewBox 16:10 de 480 × 300, la marge de sécurité de 8 %, les sujets de comparaison CPU-002/025/035 et leurs deux projections. Le validateur a été ajusté dans Atlas; Lectura reste intacte.
+- **Constaté dans Lectura :** la zone terminal change de rapport selon le viewport et les réglages; elle n'a pas un rapport universel. Les calculs sont détaillés dans le rapport de proposition phase 3.
+- La limite de 15 360 octets reste ferme. Les tailles réelles seront mesurées sur le pilote; si elle gêne la qualité, le rapport donnera les mesures avant toute demande de hausse.
