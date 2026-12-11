@@ -2,9 +2,10 @@
   "id": "cpu-019-simd-lanes",
   "title_fr": "CPU-019 — Unité vectorielle SIMD",
   "domain_id": "processor",
-  "description_fr": "Une instruction est distribuée simultanément vers quatre voies de calcul qui traitent plusieurs valeurs.",
+  "description_fr": "Une instruction unique distribue plusieurs paires de valeurs vers quatre voies SIMD parallèles.",
   "triggers": [
-    "unite vectorielle SIMD"
+    "SIMD instruction voies vectorielles"
   ],
-  "svg": "holograms/cpu-019-simd-lanes.svg"
+  "svg": "holograms/cpu-019-simd-lanes.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }

@@ -1,10 +1,11 @@
 {
   "id": "cpu-001-system-overview",
-  "title_fr": "CPU-001 — Le processeur dans un ordinateur complet",
+  "title_fr": "CPU-001 — Processeur dans un ordinateur",
   "domain_id": "processor",
-  "description_fr": "Vue en volume du processeur relié à la mémoire, au GPU, au stockage et aux entrées-sorties; les lignes lumineuses suivent les échanges.",
+  "description_fr": "Le package carré du processeur, ses contacts, une barrette de RAM, une carte graphique à ventilateurs et un SSD M.2 sont reliés sur une carte mère.",
   "triggers": [
-    "processeur dans un ordinateur"
+    "processeur ordinateur RAM GPU SSD"
   ],
-  "svg": "holograms/cpu-001-system-overview.svg"
+  "svg": "holograms/cpu-001-system-overview.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }

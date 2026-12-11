@@ -1,5 +1,7 @@
 # Phase 1 — méthode et style proposés
 
+> Document historique : le plafond proposé de 15 360 octets a été remplacé le 2026-12-11 par un plafond strict de 200 000 octets par SVG. Voir l'état courant et le rapport de refonte.
+
 **Décisions déjà validées par Rak :** format SVG autonome à animation intégrée, organisation avec un JSON par SVG et un manifeste par domaine, vérifications automatiques puis revue visuelle individuelle.
 
 **Style : à évaluer.** Rak évaluera palette, volume, lisibilité et mouvement sur les 16 visuels du pilote; les 6 variantes comparent les projections.
@@ -71,7 +73,7 @@ Le manifeste contient le domaine, la version du pack et les références aux fic
 ### Automatiques
 
 1. XML valide, racine SVG, viewBox `0 0 480 300`, absence de taille fixe à la racine et préservation des proportions. Le validateur Atlas est adapté, testé en local et fusionné dans `main` après succès d'Actions.
-2. Taille strictement inférieure à 15 360 octets, fond transparent, références uniquement internes, aucun script ni ressource externe.
+2. **Règle historique remplacée :** taille strictement inférieure à 200 000 octets, fond transparent, références uniquement internes, aucun script ni ressource externe.
 3. IDs SVG internes et IDs d'hologramme uniques.
 4. JSON complet, fichiers associés et références de domaine valides; déclencheurs sans collision.
 5. Convention de mouvement animée par défaut et arrêt pilotable par l'application.
@@ -99,4 +101,4 @@ Un échec à un de ces critères signifie que le dessin est refait avant présen
 - **À évaluer avec Rak :** palette, lueur, détail, volume et choix entre isométrique et perspective à point de fuite léger. Le pilote contient 10 sujets ordinaires et 3 comparaisons × 2 projections, soit 16 visuels.
 - **Validés par Rak :** le viewBox 16:10 de 480 × 300, la marge de sécurité de 8 %, les sujets de comparaison CPU-002/025/035 et leurs deux projections. Le validateur est fusionné dans Atlas; les 16 visuels ont été créés. Lectura reste intacte.
 - **Constaté dans Lectura :** la zone terminal change de rapport selon le viewport et les réglages; elle n'a pas un rapport universel. Les calculs sont détaillés dans le rapport de proposition phase 3.
-- La limite de 15 360 octets reste ferme. Les tailles réelles seront mesurées sur le pilote; si elle gêne la qualité, le rapport donnera les mesures avant toute demande de hausse.
+- Cette décision est archivée et supersédée : la demande de refonte du 2026-12-11 fixe le plafond strict à 200 000 octets par SVG; les anciennes mesures restent seulement des résultats historiques.

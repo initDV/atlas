@@ -2,13 +2,15 @@
 
 Dernière mise à jour : 2026-12-11
 
+> Les chiffres d'inventaire et les liens de publication historiques plus bas décrivent le pilote précédent; ils ne sont pas les résultats de la refonte en cours. L'ancienne limite de 15 360 octets a été remplacée par 200 000 octets stricts.
+
 ## Position sur la feuille de route
 
 - **Phase 0 — installation : terminée.** La page d'attente est publiée et vérifiée.
-- **Phase 1 — méthode : format et règles validés.** Le pilote utilise un viewBox 16:10 (480 × 300), une marge sûre de 8 % et une limite stricte de 15 360 octets; le style sera évalué sur les dessins.
+- **Phase 1 — méthode : règles de cadrage conservées.** Le pilote utilise `viewBox="0 0 480 300"`, une marge sûre de 8 % et un plafond strict de 200 000 octets par SVG; l'ancienne limite de 15 360 octets est retirée.
 - **Phase 2 — outils : terminée et fusionnée dans `main` via la PR 2.** Les tests et la publication Pages ont réussi.
-- **Phase 3 — processeur : pilote terminé et publié.** Les 100 sujets ont été relus; 10 dessins ordinaires et 6 variantes de projection sont en ligne dans la galerie.
-- **Phases 4 à 6 :** non commencées.
+- **Phase 3 — processeur : refonte du pilote de 16 visuels en cours sur la branche `arena/9982f639-atlas`.** La recherche préalable est terminée. Les 16 SVG et leurs aperçus animés individuels sont en révision; publication après validation automatisée et navigateur.
+- **Phases 4 à 6 :** non commencées; aucun dessin au-delà du pilote n'est commencé sans approbation.
 
 ## Galerie, PR et Actions
 

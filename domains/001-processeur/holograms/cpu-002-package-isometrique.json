@@ -2,9 +2,10 @@
   "id": "cpu-002-package-isometrique",
   "title_fr": "CPU-002 — Boîtier et couches internes (isométrie)",
   "domain_id": "processor",
-  "description_fr": "Vue éclatée du couvercle, du die, du substrat et des contacts, en projection isométrique.",
+  "description_fr": "Vue éclatée schématique d'un package : dissipateur, die silicium, substrat et contacts, en isométrie.",
   "triggers": [
-    "boitier couches processeur isometrique"
+    "package die substrat dissipateur isometrique"
   ],
-  "svg": "holograms/cpu-002-package-isometrique.svg"
+  "svg": "holograms/cpu-002-package-isometrique.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }

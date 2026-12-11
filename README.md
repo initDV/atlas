@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel : le pilote de 16 visuels est publié.** Le validateur 16:10 et le pilote sont fusionnés dans `main`; la galerie animée et ses vues fixes sont déployées. Lectura reste inchangé.
+> **État actuel : refonte du pilote de 16 visuels en cours sur la branche `arena/9982f639-atlas`.** La recherche par dessin est documentée; les SVG, le validateur et les commandes individuelles de prévisualisation sont en cours de vérification avant publication. Cette refonte ne crée pas les 84 autres dessins. Lectura reste inchangé.
 
 ## Objectifs
 

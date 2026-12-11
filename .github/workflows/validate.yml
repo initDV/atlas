@@ -22,3 +22,19 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
         run: python3 tooling/validate_atlas.py
+      - name: Installer Playwright et Chromium
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Vérifier animations et commandes dans Chromium (mobile)
+        run: python3 tooling/verify_browser.py
+        env:
+          ATLAS_BROWSER_ARTIFACTS: ${{ runner.temp }}/atlas-browser-previews
+      - name: Conserver les captures de la revue visuelle
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-browser-previews
+          path: ${{ runner.temp }}/atlas-browser-previews/
+          if-no-files-found: ignore
+          retention-days: 7

@@ -1,50 +1,94 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
-<title>CPU-087 — Throttling thermique</title><desc>La chaleur monte depuis le die; une limite réduit le débit des signaux pour protéger le processeur.</desc>
+<title>CPU-087 — Throttling thermique</title><desc>Une sonde surveille la chaleur; après le seuil, la gestion thermique réduit la fréquence pour protéger le processeur.</desc>
 <defs>
 <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163d4b"/><stop offset="1" stop-color="#071822"/></linearGradient>
-<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a8ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#31dbe4" stop-opacity=".36"/><stop offset="1" stop-color="#31dbe4" stop-opacity="0"/></radialGradient>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e0ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dcffff"/><stop offset="1" stop-color="#347b87"/></linearGradient>
 </defs>
 <style>
-@keyframes signal-flow { from { stroke-dashoffset: 0; opacity: .58; } to { stroke-dashoffset: -32; opacity: 1; } }
-.atlas-motion { animation: signal-flow 2.2s linear infinite; }
+@keyframes flow { from { stroke-dashoffset: 0; opacity: .30; } 50% { opacity: 1; } to { stroke-dashoffset: -34; opacity: .40; } }
+@keyframes bit-travel { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 1; } 82% { transform: translateX(105px); opacity: 1; } 100% { transform: translateX(126px); opacity: 0; } }
+@keyframes result-on { 0%,65% { opacity: .18; } 82%,100% { opacity: 1; } }
+.atlas-motion { animation: flow 1.8s linear infinite; }
+.atlas-motion.bit { animation: bit-travel 2.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.atlas-motion.result { animation: result-on 2.5s ease-in-out infinite; }
 .atlas-motion-off .atlas-motion { animation: none !important; }
 </style>
-<ellipse cx="240" cy="154" rx="190" ry="120" fill="url(#halo)" opacity=".42"/>
-<ellipse cx="241" cy="244" rx="160" ry="18" fill="#123f50" opacity="0.42"/>
-<ellipse cx="241" cy="245" rx="115.2" ry="9.9" fill="#040e16" opacity="0.46"/>
-<polygon points="151,143 300,143 317.76,133.01 168.76,133.01" fill="#2cb6c2" stroke="#54e6e8" stroke-width="1.2" opacity="1" />
-<polygon points="300,143 300,196 317.76,186.01 317.76,133.01" fill="#082d3b" stroke="#54e6e8" stroke-width="1.25" opacity="1" />
-<polygon points="151,143 300,143 300,196 151,196" fill="#0c4051" stroke="#54e6e8" stroke-width="1.35" opacity="1" />
-<line x1="151" y1="143" x2="168.76" y2="133.01" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
-<line x1="300" y1="143" x2="317.76" y2="133.01" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
-<rect x="174.84" y="159.43" width="80.46" height="6.36" rx="2" fill="#54e6e8" stroke="#54e6e8" stroke-width="0.5" opacity="0.66"/>
-<circle cx="273.18" cy="176.92" r="4" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.86"/>
-<path d="M 180 134 L 174 121 L 183 108 L 178 94" fill="none" stroke="#ffbf69" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
-<path d="M 211 134 L 205 121 L 214 108 L 209 94" fill="none" stroke="#ffbf69" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" class="atlas-motion"/>
-<path d="M 242 134 L 236 121 L 245 108 L 240 94" fill="none" stroke="#ffbf69" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
-<path d="M 273 134 L 267 121 L 276 108 L 271 94" fill="none" stroke="#ffbf69" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
-<circle cx="224" cy="91" r="23" fill="url(#halo)" stroke="#ffbf69" stroke-width="1" opacity="0.7"/>
-<circle cx="224" cy="91" r="8" fill="#ffbf69" stroke="#c8faff" stroke-width="0.8" opacity="0.95" class="atlas-motion"/>
-<polygon points="66,112 113,112 121.16,107.41 74.16,107.41" fill="#2cb6c2" stroke="#ff70b5" stroke-width="1.2" opacity="1" />
-<polygon points="113,112 113,153 121.16,148.41 121.16,107.41" fill="#082d3b" stroke="#ff70b5" stroke-width="1.25" opacity="1" />
-<polygon points="66,112 113,112 113,153 66,153" fill="#0c4051" stroke="#ff70b5" stroke-width="1.35" opacity="1" />
-<line x1="66" y1="112" x2="74.16" y2="107.41" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
-<line x1="113" y1="112" x2="121.16" y2="107.41" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
-<rect x="73.52" y="124.71" width="25.38" height="4.92" rx="2" fill="#ff70b5" stroke="#ff70b5" stroke-width="0.5" opacity="0.66"/>
-<circle cx="104.54" cy="138.24" r="2.115" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.86"/>
-<polygon points="357,127 399,127 406.68,122.68 364.68,122.68" fill="#2cb6c2" stroke="#4f91ff" stroke-width="1.2" opacity="1" />
-<polygon points="399,127 399,161 406.68,156.68 406.68,122.68" fill="#082d3b" stroke="#4f91ff" stroke-width="1.25" opacity="1" />
-<polygon points="357,127 399,127 399,161 357,161" fill="#0c4051" stroke="#4f91ff" stroke-width="1.35" opacity="1" />
-<line x1="357" y1="127" x2="364.68" y2="122.68" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
-<line x1="399" y1="127" x2="406.68" y2="122.68" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
-<rect x="363.72" y="137.54" width="22.68" height="4.08" rx="2" fill="#4f91ff" stroke="#4f91ff" stroke-width="0.5" opacity="0.66"/>
-<circle cx="391.44" cy="148.76" r="2" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.86"/>
-<path d="M 113 174 L 145 174 L 160 174" fill="none" stroke="#ff70b5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="6 5" class="atlas-motion"/>
-<path d="M 300 179 L 329 179 L 357 179" fill="none" stroke="#4f91ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" stroke-dasharray="2 8" class="atlas-motion"/>
-<rect x="157" y="169" width="13" height="28" rx="3" fill="#ffbf69" stroke="#ffbf69" stroke-width="0.8" opacity="1"/>
-<line x1="163" y1="174" x2="163" y2="192" stroke="#09212c" stroke-width="2" stroke-linecap="round" opacity="1"/>
-<path d="M 190 226 L 214 226 L 231 231 L 263 231" fill="none" stroke="#54e6e8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" stroke-dasharray="8 8" class="atlas-motion"/>
-<circle cx="190" cy="226" r="2.2" fill="#54e6e8" stroke="#54e6e8" stroke-width="0.4" opacity="0.9"/>
-<circle cx="263" cy="231" r="2.2" fill="#54e6e8" stroke="#54e6e8" stroke-width="0.4" opacity="0.9"/>
+<polygon points="48,239 355,239 432,194 125,194" fill="url(#board)" stroke="#39828d" stroke-width="1.8" opacity="1"/>
+<polygon points="48,239 355,239 355,253 48,253" fill="#071720" stroke="#2d6570" stroke-width="1.3" opacity="1"/>
+<polygon points="355,239 432,194 432,208 355,253" fill="#081b24" stroke="#2d6570" stroke-width="1.3" opacity="1"/>
+<path d="M 70 236 L 118 210 L 152 210" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 241 L 118 215 L 152 215" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 246 L 118 220 L 152 220" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 251 L 118 225 L 152 225" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 256 L 118 230 L 152 230" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 261 L 118 235 L 152 235" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 266 L 118 240 L 152 240" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<polygon points="132,192.88 288,192.88 316.08,175.72 160.08,175.72" fill="#0a2731" stroke="#55e7ec" stroke-width="1.8" opacity="1"/>
+<polygon points="288,157 316.08,139.84 316.08,175.72 288,192.88" fill="#08202b" stroke="#55e7ec" stroke-width="1.7" opacity="1"/>
+<polygon points="132,157 288,157 288,192.88 132,192.88" fill="#134956" stroke="#55e7ec" stroke-width="1.8" opacity="1"/>
+<polygon points="132,157 288,157 316.08,139.84 160.08,139.84" fill="#2b7783" stroke="#e8fcff" stroke-width="1.5" opacity="1"/>
+<polygon points="166.32,149.2 253.68,149.2 269.28,139.84 181.92,139.84" fill="url(#die)" stroke="#e8fcff" stroke-width="1.4" opacity="1"/>
+<polygon points="166.32,149.2 253.68,149.2 253.68,167.92 166.32,167.92" fill="#0c5260" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="180.36" y1="146.86" x2="188.16" y2="137.5" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="202.2" y1="146.86" x2="210" y2="137.5" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="224.04" y1="146.86" x2="231.84" y2="137.5" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="245.88" y1="146.86" x2="253.68" y2="137.5" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<rect x="139.02" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="185.86" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="156.492" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="174.94" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="173.964" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="164.02" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="191.436" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="153.1" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="208.908" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="142.18" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="226.38" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="131.26" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="243.852" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="120.34" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="261.324" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="109.42" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="278.796" y="184.3" width="8.58" height="6.24" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="298.14" cy="98.5" r="2.652" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<text x="210" y="147" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#55e7ec" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Die du processeur</text>
+<rect x="120" y="105" width="183" height="22" rx="3" fill="url(#metal)" stroke="#e8fcff" stroke-width="1.5" opacity="1"/>
+<rect x="128" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="130" y1="65" x2="130" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<rect x="148" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="150" y1="65" x2="150" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<rect x="168" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="170" y1="65" x2="170" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<rect x="188" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="190" y1="65" x2="190" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<rect x="208" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="210" y1="65" x2="210" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<rect x="228" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="230" y1="65" x2="230" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<rect x="248" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="250" y1="65" x2="250" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<rect x="268" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="270" y1="65" x2="270" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<rect x="288" y="59" width="9" height="47" rx="2" fill="#1c6571" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="290" y1="65" x2="290" y2="99" stroke="#e8fcff" stroke-width="0.8" stroke-linecap="round" opacity="0.75"/>
+<text x="211" y="49" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Dissipateur</text>
+<path d="M 153 138 L 146 127 L 157 116 L 151 106" fill="none" stroke="#ffc36b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" stroke-dasharray="4 4" class="atlas-motion"/>
+<path d="M 190 138 L 183 127 L 194 116 L 188 106" fill="none" stroke="#ffc36b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" stroke-dasharray="4 4" class="atlas-motion"/>
+<path d="M 227 138 L 220 127 L 231 116 L 225 106" fill="none" stroke="#ffc36b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" stroke-dasharray="4 4" class="atlas-motion"/>
+<path d="M 264 138 L 257 127 L 268 116 L 262 106" fill="none" stroke="#ffc36b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" stroke-dasharray="4 4" class="atlas-motion"/>
+<circle cx="77" cy="145" r="12" fill="#173c49" stroke="#ffc36b" stroke-width="1.6" opacity="1"/>
+<text x="77" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">°C</text>
+<text x="79" y="117" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Sonde</text>
+<rect x="326" y="119" width="91" height="55" rx="5" fill="#0c2632" stroke="#ff78bd" stroke-width="1.6" opacity="1"/>
+<rect x="341" y="130" width="13" height="31" rx="2" fill="#ffc36b" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="365" y="133" width="13" height="24" rx="2" fill="#ff78bd" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="389" y="137" width="13" height="16" rx="2" fill="#69a7ff" stroke="#69a7ff" stroke-width="0.7" opacity="1"/>
+<text x="365" y="108" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#ff78bd" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Fréquence réduite</text>
+<path d="M 303 148 L 317 148 L 327 145" fill="none" stroke="#ffc36b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="303" cy="148" r="3.2" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="327" cy="145" r="3.2" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 417 148 L 431 148" fill="none" stroke="#69a7ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" stroke-dasharray="3 8" class="atlas-motion"/>
+<text x="372" y="197" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Protection</text>
+<text x="210" y="267" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">La chaleur peut réduire la fréquence du CPU</text>
 </svg>

@@ -1,55 +1,88 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
-<title>CPU-042 — SMT et partage des ressources</title><desc>Deux contextes de threads traversent le même cœur et se relaient sur des unités d'exécution communes.</desc>
+<title>CPU-042 — SMT et partage des ressources</title><desc>Deux contextes de threads alimentent un seul cœur physique et partagent certaines unités d'exécution.</desc>
 <defs>
 <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163d4b"/><stop offset="1" stop-color="#071822"/></linearGradient>
-<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a8ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#31dbe4" stop-opacity=".36"/><stop offset="1" stop-color="#31dbe4" stop-opacity="0"/></radialGradient>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e0ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dcffff"/><stop offset="1" stop-color="#347b87"/></linearGradient>
 </defs>
 <style>
-@keyframes signal-flow { from { stroke-dashoffset: 0; opacity: .58; } to { stroke-dashoffset: -32; opacity: 1; } }
-.atlas-motion { animation: signal-flow 2.2s linear infinite; }
+@keyframes flow { from { stroke-dashoffset: 0; opacity: .30; } 50% { opacity: 1; } to { stroke-dashoffset: -34; opacity: .40; } }
+@keyframes bit-travel { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 1; } 82% { transform: translateX(105px); opacity: 1; } 100% { transform: translateX(126px); opacity: 0; } }
+@keyframes result-on { 0%,65% { opacity: .18; } 82%,100% { opacity: 1; } }
+.atlas-motion { animation: flow 1.8s linear infinite; }
+.atlas-motion.bit { animation: bit-travel 2.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.atlas-motion.result { animation: result-on 2.5s ease-in-out infinite; }
 .atlas-motion-off .atlas-motion { animation: none !important; }
 </style>
-<ellipse cx="240" cy="154" rx="190" ry="120" fill="url(#halo)" opacity=".42"/>
-<ellipse cx="241" cy="244" rx="155" ry="17" fill="#123f50" opacity="0.42"/>
-<ellipse cx="241" cy="245" rx="111.6" ry="9.35" fill="#040e16" opacity="0.46"/>
-<polygon points="91,202 322,202 377,171 146,171" fill="#0a2532" stroke="#55b9c4" stroke-width="1.5" opacity="0.92" />
-<polygon points="91,202 322,202 322,216 91,216" fill="#071720" stroke="#245864" stroke-width="1.1" opacity="0.92" />
-<polygon points="174,140 281,140 293,133.25 186,133.25" fill="#2cb6c2" stroke="#54e6e8" stroke-width="1.05" opacity="1" />
-<polygon points="281,140 281,187 293,180.25 293,133.25" fill="#082d3b" stroke="#54e6e8" stroke-width="1.05" opacity="1" />
-<polygon points="174,140 281,140 281,187 174,187" fill="#0c4051" stroke="#54e6e8" stroke-width="1.1" opacity="1" />
-<polygon points="72,93 116,93 121.76,89.76 77.76,89.76" fill="#2cb6c2" stroke="#4f91ff" stroke-width="1.2" opacity="0.9" />
-<polygon points="116,93 116,118 121.76,114.76 121.76,89.76" fill="#082d3b" stroke="#4f91ff" stroke-width="1.25" opacity="0.9" />
-<polygon points="72,93 116,93 116,118 72,118" fill="#0c4051" stroke="#4f91ff" stroke-width="1.35" opacity="0.9" />
-<line x1="72" y1="93" x2="77.76" y2="89.76" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<line x1="116" y1="93" x2="121.76" y2="89.76" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<rect x="79.04" y="100.75" width="23.76" height="4" rx="2" fill="#4f91ff" stroke="#4f91ff" stroke-width="0.5" opacity="0.594"/>
-<circle cx="108.08" cy="109" r="2" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.774"/>
-<path d="M 116 108 L 139 108 L 154 118 L 174 118" fill="none" stroke="#4f91ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" stroke-dasharray="5 5" class="atlas-motion"/>
-<polygon points="72,147 116,147 121.76,143.76 77.76,143.76" fill="#2cb6c2" stroke="#ff70b5" stroke-width="1.2" opacity="0.9" />
-<polygon points="116,147 116,172 121.76,168.76 121.76,143.76" fill="#082d3b" stroke="#ff70b5" stroke-width="1.25" opacity="0.9" />
-<polygon points="72,147 116,147 116,172 72,172" fill="#0c4051" stroke="#ff70b5" stroke-width="1.35" opacity="0.9" />
-<line x1="72" y1="147" x2="77.76" y2="143.76" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<line x1="116" y1="147" x2="121.76" y2="143.76" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<rect x="79.04" y="154.75" width="23.76" height="4" rx="2" fill="#ff70b5" stroke="#ff70b5" stroke-width="0.5" opacity="0.594"/>
-<circle cx="108.08" cy="163" r="2" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.774"/>
-<path d="M 116 162 L 139 162 L 154 172 L 174 172" fill="none" stroke="#ff70b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" stroke-dasharray="5 5" class="atlas-motion"/>
-<rect x="190" y="147" width="15" height="8" rx="2" fill="#4f91ff" stroke="#c8faff" stroke-width="0.6" opacity="0.82"/>
-<rect x="213" y="147" width="15" height="8" rx="2" fill="#4f91ff" stroke="#c8faff" stroke-width="0.6" opacity="0.82"/>
-<rect x="236" y="147" width="15" height="8" rx="2" fill="#4f91ff" stroke="#c8faff" stroke-width="0.6" opacity="0.82"/>
-<rect x="190" y="163" width="15" height="8" rx="2" fill="#ff70b5" stroke="#c8faff" stroke-width="0.6" opacity="0.82"/>
-<rect x="213" y="163" width="15" height="8" rx="2" fill="#ff70b5" stroke="#c8faff" stroke-width="0.6" opacity="0.82"/>
-<rect x="236" y="163" width="15" height="8" rx="2" fill="#ff70b5" stroke="#c8faff" stroke-width="0.6" opacity="0.82"/>
-<polygon points="315,102 363,102 371.64,97.14 323.64,97.14" fill="#2cb6c2" stroke="#ffbf69" stroke-width="1.2" opacity="1" />
-<polygon points="363,102 363,140 371.64,135.14 371.64,97.14" fill="#082d3b" stroke="#ffbf69" stroke-width="1.25" opacity="1" />
-<polygon points="315,102 363,102 363,140 315,140" fill="#0c4051" stroke="#ffbf69" stroke-width="1.35" opacity="1" />
-<line x1="315" y1="102" x2="323.64" y2="97.14" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
-<line x1="363" y1="102" x2="371.64" y2="97.14" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
-<rect x="322.68" y="113.78" width="25.92" height="4.56" rx="2" fill="#ffbf69" stroke="#ffbf69" stroke-width="0.5" opacity="0.66"/>
-<circle cx="354.36" cy="126.32" r="2.16" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.86"/>
-<path d="M 281 164 L 299 164 L 315 157" fill="none" stroke="#ffbf69" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="8 8" class="atlas-motion"/>
-<circle cx="281" cy="164" r="2.2" fill="#ffbf69" stroke="#ffbf69" stroke-width="0.4" opacity="0.9"/>
-<circle cx="315" cy="157" r="2.2" fill="#ffbf69" stroke="#ffbf69" stroke-width="0.4" opacity="0.9"/>
-<path d="M 207 146 L 207 173" fill="none" stroke="#4f91ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
-<path d="M 237 146 L 237 173" fill="none" stroke="#ff70b5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<polygon points="48,238 355,238 432,193 125,193" fill="url(#board)" stroke="#39828d" stroke-width="1.8" opacity="1"/>
+<polygon points="48,238 355,238 355,252 48,252" fill="#071720" stroke="#2d6570" stroke-width="1.3" opacity="1"/>
+<polygon points="355,238 432,193 432,207 355,252" fill="#081b24" stroke="#2d6570" stroke-width="1.3" opacity="1"/>
+<path d="M 70 235 L 118 209 L 152 209" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 240 L 118 214 L 152 214" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 245 L 118 219 L 152 219" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 250 L 118 224 L 152 224" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 255 L 118 229 L 152 229" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 260 L 118 234 L 152 234" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<path d="M 70 265 L 118 239 L 152 239" fill="none" stroke="#2f7480" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+<polygon points="142,175.08 338,175.08 373.28,153.52 177.28,153.52" fill="#0a2731" stroke="#55e7ec" stroke-width="1.8" opacity="1"/>
+<polygon points="338,130 373.28,108.44 373.28,153.52 338,175.08" fill="#08202b" stroke="#55e7ec" stroke-width="1.7" opacity="1"/>
+<polygon points="142,130 338,130 338,175.08 142,175.08" fill="#134956" stroke="#55e7ec" stroke-width="1.8" opacity="1"/>
+<polygon points="142,130 338,130 373.28,108.44 177.28,108.44" fill="#2b7783" stroke="#e8fcff" stroke-width="1.5" opacity="1"/>
+<polygon points="185.12,120.2 294.88,120.2 314.48,108.44 204.72,108.44" fill="url(#die)" stroke="#e8fcff" stroke-width="1.4" opacity="1"/>
+<polygon points="185.12,120.2 294.88,120.2 294.88,143.72 185.12,143.72" fill="#0c5260" stroke="#55e7ec" stroke-width="1.1" opacity="1"/>
+<line x1="202.76" y1="117.26" x2="212.56" y2="105.5" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="230.2" y1="117.26" x2="240" y2="105.5" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="257.64" y1="117.26" x2="267.44" y2="105.5" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="285.08" y1="117.26" x2="294.88" y2="105.5" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<rect x="150.82" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="166.26" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="172.772" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="152.54" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="194.724" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="138.82" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="216.676" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="125.1" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="238.628" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="111.38" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="260.58" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="97.66" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="282.532" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="83.94" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="304.484" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="70.22" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="326.436" y="164.3" width="10.78" height="7.84" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="350.74" cy="56.5" r="3.332" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<polygon points="161.6,104.52 172.38,104.52 180.847,99.3456 170.067,99.3456" fill="#8beef2" stroke="#e8fcff" stroke-width="0.8" opacity="0.95"/>
+<polygon points="182.18,104.52 192.96,104.52 201.427,99.3456 190.647,99.3456" fill="#8beef2" stroke="#e8fcff" stroke-width="0.8" opacity="0.95"/>
+<polygon points="202.76,104.52 213.54,104.52 222.007,99.3456 211.227,99.3456" fill="#8beef2" stroke="#e8fcff" stroke-width="0.8" opacity="0.95"/>
+<polygon points="223.34,104.52 234.12,104.52 242.587,99.3456 231.807,99.3456" fill="#8beef2" stroke="#e8fcff" stroke-width="0.8" opacity="0.95"/>
+<polygon points="243.92,104.52 254.7,104.52 263.167,99.3456 252.387,99.3456" fill="#8beef2" stroke="#e8fcff" stroke-width="0.8" opacity="0.95"/>
+<polygon points="264.5,104.52 275.28,104.52 283.747,99.3456 272.967,99.3456" fill="#8beef2" stroke="#e8fcff" stroke-width="0.8" opacity="0.95"/>
+<polygon points="285.08,104.52 295.86,104.52 304.327,99.3456 293.547,99.3456" fill="#8beef2" stroke="#e8fcff" stroke-width="0.8" opacity="0.95"/>
+<text x="240" y="119" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#55e7ec" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Un cœur physique</text>
+<rect x="50" y="62" width="118" height="27" rx="5" fill="#0b202b" stroke="#69a7ff" stroke-width="1.5" opacity="1"/>
+<text x="109" y="81" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Thread 0</text>
+<rect x="61" y="97" width="14" height="12" rx="2" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.7" opacity="1"/>
+<rect x="81" y="97" width="14" height="12" rx="2" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.7" opacity="1"/>
+<rect x="101" y="97" width="14" height="12" rx="2" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.7" opacity="1"/>
+<rect x="121" y="97" width="14" height="12" rx="2" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.7" opacity="1"/>
+<path d="M 169 76 L 192 76 L 205 139" fill="none" stroke="#69a7ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="169" cy="76" r="3.2" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="205" cy="139" r="3.2" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<rect x="50" y="96" width="118" height="27" rx="5" fill="#0b202b" stroke="#ff78bd" stroke-width="1.5" opacity="1"/>
+<text x="109" y="115" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#ff78bd" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Thread 1</text>
+<rect x="61" y="131" width="14" height="12" rx="2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.7" opacity="1"/>
+<rect x="81" y="131" width="14" height="12" rx="2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.7" opacity="1"/>
+<rect x="101" y="131" width="14" height="12" rx="2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.7" opacity="1"/>
+<rect x="121" y="131" width="14" height="12" rx="2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.7" opacity="1"/>
+<path d="M 169 110 L 192 110 L 205 161" fill="none" stroke="#ff78bd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="169" cy="110" r="3.2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="205" cy="161" r="3.2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<rect x="201" y="151" width="78" height="20" rx="4" fill="#0c303c" stroke="#ffc36b" stroke-width="1.2" opacity="1"/>
+<rect x="201" y="178" width="78" height="20" rx="4" fill="#0c303c" stroke="#55e7ec" stroke-width="1.2" opacity="1"/>
+<text x="240" y="166" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">ALU partagée</text>
+<text x="240" y="193" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#55e7ec" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Ports communs</text>
+<circle cx="213" cy="165" r="4" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="1" class="atlas-motion bit"/>
+<text x="360" y="76" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Deux contextes</text>
+<text x="360" y="101" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">même cœur</text>
 </svg>

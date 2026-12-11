@@ -1,69 +1,143 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
-<title>CPU-035 — Parcours d'un défaut de cache — perspective</title><desc>Même parcours de défaut de L1 à L2, L3 et RAM, en perspective légère à un point de fuite.</desc>
+<title>CPU-035 — Parcours d'un défaut de cache — perspective</title><desc>Même parcours de L1 vers la RAM et retour, en perspective légère à un point de fuite.</desc>
 <defs>
 <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163d4b"/><stop offset="1" stop-color="#071822"/></linearGradient>
-<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a8ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#31dbe4" stop-opacity=".36"/><stop offset="1" stop-color="#31dbe4" stop-opacity="0"/></radialGradient>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e0ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dcffff"/><stop offset="1" stop-color="#347b87"/></linearGradient>
 </defs>
 <style>
-@keyframes signal-flow { from { stroke-dashoffset: 0; opacity: .58; } to { stroke-dashoffset: -32; opacity: 1; } }
-.atlas-motion { animation: signal-flow 2.2s linear infinite; }
+@keyframes flow { from { stroke-dashoffset: 0; opacity: .30; } 50% { opacity: 1; } to { stroke-dashoffset: -34; opacity: .40; } }
+@keyframes bit-travel { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 1; } 82% { transform: translateX(105px); opacity: 1; } 100% { transform: translateX(126px); opacity: 0; } }
+@keyframes result-on { 0%,65% { opacity: .18; } 82%,100% { opacity: 1; } }
+.atlas-motion { animation: flow 1.8s linear infinite; }
+.atlas-motion.bit { animation: bit-travel 2.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.atlas-motion.result { animation: result-on 2.5s ease-in-out infinite; }
 .atlas-motion-off .atlas-motion { animation: none !important; }
 </style>
-<ellipse cx="240" cy="154" rx="190" ry="120" fill="url(#halo)" opacity=".42"/>
-<ellipse cx="240" cy="241" rx="165" ry="17" fill="#123f50" opacity="0.42"/>
-<ellipse cx="240" cy="242" rx="118.8" ry="9.35" fill="#040e16" opacity="0.46"/>
-<polygon points="48,101 106,101 113.312,98.8625 58.575,98.8625" fill="#2cb6c2" stroke="#4f91ff" stroke-width="1.2" opacity="0.9" />
-<polygon points="106,101 106,143 113.312,138.5 113.312,98.8625" fill="#082d3b" stroke="#4f91ff" stroke-width="1.25" opacity="0.9" />
-<polygon points="48,101 106,101 106,143 48,143" fill="#0c4051" stroke="#4f91ff" stroke-width="1.35" opacity="0.9" />
-<line x1="48" y1="101" x2="58.575" y2="98.8625" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<line x1="106" y1="101" x2="113.312" y2="98.8625" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<rect x="57.28" y="114.02" width="31.32" height="5.04" rx="2" fill="#4f91ff" stroke="#4f91ff" stroke-width="0.5" opacity="0.594"/>
-<circle cx="95.56" cy="127.88" r="2.61" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.774"/>
-<circle cx="57" cy="93" r="2" fill="#4f91ff" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<path d="M 109 122 L 132.9 136" fill="none" stroke="#4f91ff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" stroke-dasharray="8 8" class="atlas-motion"/>
-<circle cx="109" cy="122" r="2.2" fill="#4f91ff" stroke="#4f91ff" stroke-width="0.4" opacity="0.9"/>
-<circle cx="132.9" cy="136" r="2.2" fill="#4f91ff" stroke="#4f91ff" stroke-width="0.4" opacity="0.9"/>
-<polygon points="132.9,117.34 188.29,117.34 191.422,113.772 139.669,113.772" fill="#2cb6c2" stroke="#54e6e8" stroke-width="1.2" opacity="0.9" />
-<polygon points="188.29,117.34 188.29,157.45 191.422,151.249 191.422,113.772" fill="#082d3b" stroke="#54e6e8" stroke-width="1.25" opacity="0.9" />
-<polygon points="132.9,117.34 188.29,117.34 188.29,157.45 132.9,157.45" fill="#0c4051" stroke="#54e6e8" stroke-width="1.35" opacity="0.9" />
-<line x1="132.9" y1="117.34" x2="139.669" y2="113.772" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<line x1="188.29" y1="117.34" x2="191.422" y2="113.772" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<rect x="141.762" y="129.774" width="29.9106" height="4.8132" rx="2" fill="#54e6e8" stroke="#54e6e8" stroke-width="0.5" opacity="0.594"/>
-<circle cx="178.32" cy="143.01" r="2.49255" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.774"/>
-<circle cx="141.9" cy="109.34" r="2" fill="#54e6e8" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<circle cx="149.9" cy="109.34" r="2" fill="#54e6e8" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<path d="M 191.29 137.395 L 219.8 151.945" fill="none" stroke="#54e6e8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" stroke-dasharray="8 8" class="atlas-motion"/>
-<circle cx="191.29" cy="137.395" r="2.2" fill="#54e6e8" stroke="#54e6e8" stroke-width="0.4" opacity="0.9"/>
-<circle cx="219.8" cy="151.945" r="2.2" fill="#54e6e8" stroke="#54e6e8" stroke-width="0.4" opacity="0.9"/>
-<polygon points="219.8,134.68 272.58,134.68 269.771,129.176 221.044,129.176" fill="#2cb6c2" stroke="#ffbf69" stroke-width="1.2" opacity="0.9" />
-<polygon points="272.58,134.68 272.58,172.9 269.771,164.462 269.771,129.176" fill="#082d3b" stroke="#ffbf69" stroke-width="1.25" opacity="0.9" />
-<polygon points="219.8,134.68 272.58,134.68 272.58,172.9 219.8,172.9" fill="#0c4051" stroke="#ffbf69" stroke-width="1.35" opacity="0.9" />
-<line x1="219.8" y1="134.68" x2="221.044" y2="129.176" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<line x1="272.58" y1="134.68" x2="269.771" y2="129.176" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<rect x="228.245" y="146.528" width="28.5012" height="4.5864" rx="2" fill="#ffbf69" stroke="#ffbf69" stroke-width="0.5" opacity="0.594"/>
-<circle cx="263.08" cy="159.141" r="2.3751" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.774"/>
-<circle cx="228.8" cy="126.68" r="2" fill="#ffbf69" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<circle cx="236.8" cy="126.68" r="2" fill="#ffbf69" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<circle cx="244.8" cy="126.68" r="2" fill="#ffbf69" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<path d="M 275.58 153.79 L 306.7 168.89" fill="none" stroke="#ffbf69" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" stroke-dasharray="8 8" class="atlas-motion"/>
-<circle cx="275.58" cy="153.79" r="2.2" fill="#ffbf69" stroke="#ffbf69" stroke-width="0.4" opacity="0.9"/>
-<circle cx="306.7" cy="168.89" r="2.2" fill="#ffbf69" stroke="#ffbf69" stroke-width="0.4" opacity="0.9"/>
-<polygon points="306.7,153.02 356.87,153.02 346.415,145.233 300.584,145.233" fill="#2cb6c2" stroke="#ff70b5" stroke-width="1.2" opacity="0.9" />
-<polygon points="356.87,153.02 356.87,189.35 346.415,178.421 346.415,145.233" fill="#082d3b" stroke="#ff70b5" stroke-width="1.25" opacity="0.9" />
-<polygon points="306.7,153.02 356.87,153.02 356.87,189.35 306.7,189.35" fill="#0c4051" stroke="#ff70b5" stroke-width="1.35" opacity="0.9" />
-<line x1="306.7" y1="153.02" x2="300.584" y2="145.233" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<line x1="356.87" y1="153.02" x2="346.415" y2="145.233" stroke="#c8faff" stroke-width="1" stroke-linecap="round" opacity="0.585"/>
-<rect x="314.727" y="164.282" width="27.0918" height="4.3596" rx="2" fill="#ff70b5" stroke="#ff70b5" stroke-width="0.5" opacity="0.594"/>
-<circle cx="347.839" cy="176.271" r="2.25765" fill="#ffbf69" stroke="#c8faff" stroke-width="0.6" opacity="0.774"/>
-<circle cx="315.7" cy="145.02" r="2" fill="#ff70b5" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<circle cx="323.7" cy="145.02" r="2" fill="#ff70b5" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<circle cx="331.7" cy="145.02" r="2" fill="#ff70b5" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<circle cx="339.7" cy="145.02" r="2" fill="#ff70b5" stroke="#c8faff" stroke-width="0.3" opacity="0.82"/>
-<path d="M 82 203 L 101 203 L 113 180 L 127 180" fill="none" stroke="#54e6e8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-dasharray="8 8" class="atlas-motion"/>
-<circle cx="82" cy="203" r="2.2" fill="#54e6e8" stroke="#54e6e8" stroke-width="0.4" opacity="0.9"/>
-<circle cx="127" cy="180" r="2.2" fill="#54e6e8" stroke="#54e6e8" stroke-width="0.4" opacity="0.9"/>
-<path d="M 183 185 L 199 185 L 207 188 L 219 188" fill="none" stroke="#ffbf69" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" stroke-dasharray="3 5" class="atlas-motion"/>
-<path d="M 390 211 L 391 244 L 111 244 L 91 215" fill="none" stroke="#ff70b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" stroke-dasharray="6 7" class="atlas-motion"/>
-<circle cx="257" cy="244" r="3" fill="#ffbf69" stroke="#ffbf69" stroke-width="0.4" opacity="0.9" class="atlas-motion"/>
+<polygon points="42.5,210.61 99.5,210.61 116.36,189.417 66.2,189.417" fill="#0a2731" stroke="#69a7ff" stroke-width="1.8" opacity="1"/>
+<polygon points="99.5,197.5 116.36,177.88 116.36,189.417 99.5,210.61" fill="#08202b" stroke="#69a7ff" stroke-width="1.7" opacity="1"/>
+<polygon points="42.5,197.5 99.5,197.5 99.5,210.61 42.5,210.61" fill="#134956" stroke="#69a7ff" stroke-width="1.8" opacity="1"/>
+<polygon points="42.5,197.5 99.5,197.5 116.36,177.88 66.2,177.88" fill="#2b7783" stroke="#e8fcff" stroke-width="1.5" opacity="1"/>
+<polygon points="55.04,194.65 86.96,194.65 92.66,191.23 60.74,191.23" fill="url(#die)" stroke="#e8fcff" stroke-width="1.4" opacity="1"/>
+<polygon points="55.04,194.65 86.96,194.65 86.96,201.49 55.04,201.49" fill="#0c5260" stroke="#69a7ff" stroke-width="1.1" opacity="1"/>
+<line x1="60.17" y1="193.795" x2="63.02" y2="190.375" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="68.15" y1="193.795" x2="71" y2="190.375" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="76.13" y1="193.795" x2="78.98" y2="190.375" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<line x1="84.11" y1="193.795" x2="86.96" y2="190.375" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.75"/>
+<rect x="45.065" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="208.045" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="51.449" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="204.055" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="57.833" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="200.065" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="64.217" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="196.075" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="70.601" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="192.085" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="76.985" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="188.095" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="83.369" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="184.105" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="89.753" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="180.115" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<rect x="96.137" y="207.475" width="3.135" height="2.28" rx="1" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.55" opacity="1"/>
+<circle cx="103.205" cy="176.125" r="0.969" fill="#ffc36b" stroke="#ffe3aa" stroke-width="0.45" opacity="0.95"/>
+<text x="71" y="126" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Cœur</text>
+<path d="M 104 190 L 121 190" fill="none" stroke="#69a7ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="104" cy="190" r="3.2" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="121" cy="190" r="3.2" fill="#69a7ff" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<polygon points="123,150.24 175.525,150.24 182.769,137.18 136.145,137.18" fill="#258c99" stroke="#55e7ec" stroke-width="1.5" opacity="1"/>
+<polygon points="175.525,150.24 175.525,219 182.769,198.215 182.769,137.18" fill="#092d3a" stroke="#55e7ec" stroke-width="1.5" opacity="1"/>
+<polygon points="123,150.24 175.525,150.24 175.525,219 123,219" fill="#104657" stroke="#55e7ec" stroke-width="1.8" opacity="1"/>
+<rect x="131.404" y="176.369" width="25.212" height="6.876" rx="2" fill="#55e7ec" stroke="#55e7ec" stroke-width="0.4" opacity="0.8"/>
+<circle cx="166.596" cy="194.934" r="2.62625" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<rect x="130" y="163" width="9.4545" height="9" rx="1" fill="#17424e" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<rect x="143.131" y="163" width="9.4545" height="9" rx="1" fill="#17424e" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<rect x="156.262" y="163" width="9.4545" height="9" rx="1" fill="#17424e" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<rect x="130" y="177" width="9.4545" height="9" rx="1" fill="#17424e" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<rect x="143.131" y="177" width="9.4545" height="9" rx="1" fill="#ffc36b" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<rect x="156.262" y="177" width="9.4545" height="9" rx="1" fill="#17424e" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<rect x="130" y="191" width="9.4545" height="9" rx="1" fill="#17424e" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<rect x="143.131" y="191" width="9.4545" height="9" rx="1" fill="#17424e" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<rect x="156.262" y="191" width="9.4545" height="9" rx="1" fill="#17424e" stroke="#55e7ec" stroke-width="0.7" opacity="1"/>
+<circle cx="133" cy="139" r="2.2" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<circle cx="141" cy="139" r="2.2" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<text x="150" y="126" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#55e7ec" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">L1</text>
+<path d="M 178.525 190 L 200 190" fill="none" stroke="#55e7ec" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="178.525" cy="190" r="3.2" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="200" cy="190" r="3.2" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<polygon points="202,153.48 252.05,153.48 250.76,140.689 206.068,140.689" fill="#258c99" stroke="#ffc36b" stroke-width="1.5" opacity="1"/>
+<polygon points="252.05,153.48 252.05,219 250.76,199.194 250.76,140.689" fill="#092d3a" stroke="#ffc36b" stroke-width="1.5" opacity="1"/>
+<polygon points="202,153.48 252.05,153.48 252.05,219 202,219" fill="#104657" stroke="#ffc36b" stroke-width="1.8" opacity="1"/>
+<rect x="210.008" y="178.378" width="24.024" height="6.552" rx="2" fill="#ffc36b" stroke="#ffc36b" stroke-width="0.4" opacity="0.8"/>
+<circle cx="243.541" cy="196.068" r="2.5025" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<rect x="209" y="163" width="9.009" height="9" rx="1" fill="#17424e" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="221.512" y="163" width="9.009" height="9" rx="1" fill="#17424e" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="234.025" y="163" width="9.009" height="9" rx="1" fill="#17424e" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="209" y="177" width="9.009" height="9" rx="1" fill="#17424e" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="221.512" y="177" width="9.009" height="9" rx="1" fill="#ffc36b" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="234.025" y="177" width="9.009" height="9" rx="1" fill="#17424e" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="209" y="191" width="9.009" height="9" rx="1" fill="#17424e" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="221.512" y="191" width="9.009" height="9" rx="1" fill="#17424e" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<rect x="234.025" y="191" width="9.009" height="9" rx="1" fill="#17424e" stroke="#ffc36b" stroke-width="0.7" opacity="1"/>
+<circle cx="212" cy="139" r="2.2" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<circle cx="220" cy="139" r="2.2" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<circle cx="228" cy="139" r="2.2" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<text x="229" y="126" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">L2</text>
+<path d="M 255.05 190 L 279 190" fill="none" stroke="#ffc36b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="255.05" cy="190" r="3.2" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="279" cy="190" r="3.2" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<polygon points="281,156.72 328.575,156.72 319.561,144.231 276.828,144.231" fill="#258c99" stroke="#ff78bd" stroke-width="1.5" opacity="1"/>
+<polygon points="328.575,156.72 328.575,219 319.561,200.174 319.561,144.231" fill="#092d3a" stroke="#ff78bd" stroke-width="1.5" opacity="1"/>
+<polygon points="281,156.72 328.575,156.72 328.575,219 281,219" fill="#104657" stroke="#ff78bd" stroke-width="1.8" opacity="1"/>
+<rect x="288.612" y="180.386" width="22.836" height="6.228" rx="2" fill="#ff78bd" stroke="#ff78bd" stroke-width="0.4" opacity="0.8"/>
+<circle cx="320.487" cy="197.202" r="2.37875" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<rect x="288" y="163" width="8.5635" height="9" rx="1" fill="#17424e" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="299.894" y="163" width="8.5635" height="9" rx="1" fill="#17424e" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="311.788" y="163" width="8.5635" height="9" rx="1" fill="#17424e" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="288" y="177" width="8.5635" height="9" rx="1" fill="#17424e" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="299.894" y="177" width="8.5635" height="9" rx="1" fill="#ffc36b" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="311.788" y="177" width="8.5635" height="9" rx="1" fill="#17424e" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="288" y="191" width="8.5635" height="9" rx="1" fill="#17424e" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="299.894" y="191" width="8.5635" height="9" rx="1" fill="#17424e" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<rect x="311.788" y="191" width="8.5635" height="9" rx="1" fill="#17424e" stroke="#ff78bd" stroke-width="0.7" opacity="1"/>
+<circle cx="291" cy="139" r="2.2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<circle cx="299" cy="139" r="2.2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<circle cx="307" cy="139" r="2.2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<circle cx="315" cy="139" r="2.2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.4" opacity="0.9"/>
+<text x="308" y="126" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ff78bd" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">L3 / LLC</text>
+<path d="M 331.575 190 L 358 190" fill="none" stroke="#ff78bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="331.575" cy="190" r="3.2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="358" cy="190" r="3.2" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<polygon points="361,119 390.52,119 398.52,114 369,114" fill="#1b626b" stroke="#e8fcff" stroke-width="1.2" opacity="1"/>
+<polygon points="390.52,119 390.52,209.2 398.52,204.2 398.52,114" fill="#0a303b" stroke="#88efbd" stroke-width="1.1" opacity="1"/>
+<rect x="361" y="119" width="29.52" height="90.2" rx="2" fill="#0c3943" stroke="#88efbd" stroke-width="1.5" opacity="1"/>
+<rect x="366" y="126" width="19.52" height="9.24" rx="2" fill="#142e3b" stroke="#8ce7ed" stroke-width="0.9" opacity="1"/>
+<rect x="370" y="129" width="11.52" height="3" rx="1" fill="#88efbd" stroke="#88efbd" stroke-width="0.4" opacity="0.85"/>
+<circle cx="381.52" cy="131.875" r="1.8" fill="#ffc36b" stroke="#ffc36b" stroke-width="0.3" opacity="0.9"/>
+<rect x="366" y="138.24" width="19.52" height="9.24" rx="2" fill="#142e3b" stroke="#8ce7ed" stroke-width="0.9" opacity="1"/>
+<rect x="370" y="141.24" width="11.52" height="3" rx="1" fill="#88efbd" stroke="#88efbd" stroke-width="0.4" opacity="0.85"/>
+<circle cx="381.52" cy="144.115" r="1.8" fill="#ffc36b" stroke="#ffc36b" stroke-width="0.3" opacity="0.9"/>
+<rect x="366" y="150.48" width="19.52" height="9.24" rx="2" fill="#142e3b" stroke="#8ce7ed" stroke-width="0.9" opacity="1"/>
+<rect x="370" y="153.48" width="11.52" height="3" rx="1" fill="#88efbd" stroke="#88efbd" stroke-width="0.4" opacity="0.85"/>
+<circle cx="381.52" cy="156.355" r="1.8" fill="#ffc36b" stroke="#ffc36b" stroke-width="0.3" opacity="0.9"/>
+<rect x="366" y="162.72" width="19.52" height="9.24" rx="2" fill="#142e3b" stroke="#8ce7ed" stroke-width="0.9" opacity="1"/>
+<rect x="370" y="165.72" width="11.52" height="3" rx="1" fill="#88efbd" stroke="#88efbd" stroke-width="0.4" opacity="0.85"/>
+<circle cx="381.52" cy="168.595" r="1.8" fill="#ffc36b" stroke="#ffc36b" stroke-width="0.3" opacity="0.9"/>
+<rect x="366" y="174.96" width="19.52" height="9.24" rx="2" fill="#142e3b" stroke="#8ce7ed" stroke-width="0.9" opacity="1"/>
+<rect x="370" y="177.96" width="11.52" height="3" rx="1" fill="#88efbd" stroke="#88efbd" stroke-width="0.4" opacity="0.85"/>
+<circle cx="381.52" cy="180.835" r="1.8" fill="#ffc36b" stroke="#ffc36b" stroke-width="0.3" opacity="0.9"/>
+<rect x="364" y="201.2" width="1.79333" height="7" rx="0.5" fill="#ffc36b" stroke="#ffe3a3" stroke-width="0.45" opacity="1"/>
+<rect x="366.352" y="201.2" width="1.79333" height="7" rx="0.5" fill="#ffc36b" stroke="#ffe3a3" stroke-width="0.45" opacity="1"/>
+<rect x="368.704" y="201.2" width="1.79333" height="7" rx="0.5" fill="#ffc36b" stroke="#ffe3a3" stroke-width="0.45" opacity="1"/>
+<rect x="371.056" y="201.2" width="1.79333" height="7" rx="0.5" fill="#ffc36b" stroke="#ffe3a3" stroke-width="0.45" opacity="1"/>
+<rect x="380.464" y="201.2" width="1.79333" height="7" rx="0.5" fill="#ffc36b" stroke="#ffe3a3" stroke-width="0.45" opacity="1"/>
+<rect x="382.816" y="201.2" width="1.79333" height="7" rx="0.5" fill="#ffc36b" stroke="#ffe3a3" stroke-width="0.45" opacity="1"/>
+<rect x="385.168" y="201.2" width="1.79333" height="7" rx="0.5" fill="#ffc36b" stroke="#ffe3a3" stroke-width="0.45" opacity="1"/>
+<rect x="373.694" y="204.2" width="4.7232" height="5" rx="0" fill="#06141d" stroke="#06141d" stroke-width="0" opacity="1"/>
+<text x="387" y="126" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">RAM</text>
+<path d="M 393 229 L 393 251 L 76 251 L 67 230" fill="none" stroke="#ff78bd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" stroke-dasharray="7 8" class="atlas-motion"/>
+<circle cx="241" cy="251" r="4" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.5" opacity="1" class="atlas-motion bit"/>
+<text x="239" y="67" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Défaut L1 : chercher plus loin</text>
+<text x="239" y="267" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke">Demande RAM · retour vers le cœur</text>
 </svg>
