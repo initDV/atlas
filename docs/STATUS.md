@@ -31,7 +31,7 @@ Dernière mise à jour : 2026-12-11
 - Validation locale : **16 SVG**; suite `python3 -m unittest discover -s tests -v` : **10 tests réussis**.
 - Tailles mesurées : **6 381 à 20 916 octets**, total **193 507 octets** pour les 16 SVG; plafond inchangé à 200 000 octets stricts.
 - Revue des 16 aperçus PNG à 960 × 600 : faite un par un. Le rendu statique a été utilisé faute de bibliothèques système requises pour Chromium (`libnspr4.so`, `libnss3.so`). La revue navigateur animée à 390 × 844 reste à faire via CI.
-- La PR de correction, sa fusion et la vérification Pages sont encore à faire; aucun lot CPU-003+ n'est dessiné.
+- PR de correction : [#8](https://github.com/initDV/atlas/pull/8), ouverte. La CI Chromium a réussi pour les 16 SVG et la galerie au viewport 390 × 844; les captures sont dans l'artefact du [run 48841910465](https://github.com/initDV/atlas/actions/runs/48841910465). Fusion et vérification Pages restent à faire; aucun lot CPU-003+ n'est dessiné.
 - Recherche préalable de CPU-003 à CPU-012 : [`DOMAIN-1-RESEARCH-BATCH-01.md`](reports/DOMAIN-1-RESEARCH-BATCH-01.md). État complet : [`DOMAIN-1-COMPLETION-STATUS.md`](reports/DOMAIN-1-COMPLETION-STATUS.md).
 
 ## Inventaire de la publication historique (non courant)
