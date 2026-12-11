@@ -1,0 +1,11 @@
+{
+  "id": "cpu-017-compteur-programme",
+  "title_fr": "CPU-017 — Compteur ordinal et PC",
+  "domain_id": "processor",
+  "description_fr": "Dans un modèle RV32I, le PC fournit l'adresse de l'instruction; il avance séquentiellement ou est redirigé par un saut.",
+  "triggers": [
+    "program counter PC RISC-V fetch branchement saut"
+  ],
+  "svg": "holograms/cpu-017-compteur-programme.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}

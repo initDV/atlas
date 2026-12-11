@@ -1,0 +1,11 @@
+{
+  "id": "cpu-021-recuperation-instruction",
+  "title_fr": "CPU-021 — Récupération d'instruction",
+  "domain_id": "processor",
+  "description_fr": "Le fetch présente le PC à l'interface d'instructions, reçoit un mot valide ou attend, puis continue ou redirige le flot.",
+  "triggers": [
+    "instruction fetch PC mémoire cache réponse"
+  ],
+  "svg": "holograms/cpu-021-recuperation-instruction.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}

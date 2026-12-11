@@ -1,0 +1,11 @@
+{
+  "id": "cpu-022-decodage-microcode",
+  "title_fr": "CPU-022 — Décodage et micro-opérations",
+  "domain_id": "processor",
+  "description_fr": "Certaines microarchitectures traduisent des instructions en µops et emploient du microcode pour certaines séquences complexes.",
+  "triggers": [
+    "microcode décodeur instruction micro opérations uops x86"
+  ],
+  "svg": "holograms/cpu-022-decodage-microcode.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+}
