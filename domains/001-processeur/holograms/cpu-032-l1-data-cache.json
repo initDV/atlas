@@ -2,7 +2,7 @@
   "id": "cpu-032-l1-data-cache",
   "title_fr": "CPU-032 — Cache L1 de données",
   "domain_id": "processor",
-  "description_fr": "Le cœur compare l'étiquette d'adresse puis lit la ligne correspondante dans le tableau de données L1.",
+  "description_fr": "Le cœur compare une étiquette d'adresse puis lit une ligne dans le tableau de données L1.",
   "triggers": [
     "cache L1 donnees hit ligne"
   ],

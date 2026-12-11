@@ -2,7 +2,7 @@
   "id": "cpu-042-smt-threads",
   "title_fr": "CPU-042 — SMT et partage des ressources",
   "domain_id": "processor",
-  "description_fr": "Deux contextes de threads alimentent un seul cœur physique et partagent certaines unités d'exécution.",
+  "description_fr": "Deux contextes de threads alimentent un cœur physique et partagent des unités d'exécution.",
   "triggers": [
     "SMT threads coeur ressources partagees"
   ],

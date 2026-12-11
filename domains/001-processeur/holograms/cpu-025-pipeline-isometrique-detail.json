@@ -1,0 +1,11 @@
+{
+  "id": "cpu-025-pipeline-isometrique-detail",
+  "title_fr": "CPU-025 — Aléas et transfert direct",
+  "domain_id": "processor",
+  "description_fr": "Une voie de bypass transmet un résultat à l'étape dépendante; le pipeline reste un modèle pédagogique.",
+  "triggers": [
+    "pipeline alea transfert direct isometrique"
+  ],
+  "svg": "holograms/cpu-025-pipeline-isometrique-detail.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+}

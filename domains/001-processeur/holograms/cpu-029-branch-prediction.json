@@ -2,7 +2,7 @@
   "id": "cpu-029-branch-prediction",
   "title_fr": "CPU-029 — Prédiction de branchement",
   "domain_id": "processor",
-  "description_fr": "Le prédicteur consulte ses compteurs et sa table de cibles, puis anticipe une voie; la décision réelle peut confirmer ou corriger ce choix.",
+  "description_fr": "Compteurs et table de cibles guident une anticipation; la résolution confirme ou corrige la voie.",
   "triggers": [
     "prediction branchement BTB"
   ],
