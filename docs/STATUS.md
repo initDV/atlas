@@ -9,12 +9,15 @@ Dernière mise à jour : 2026-12-11
 - **Phase 0 — installation : terminée.** La page d'attente est publiée et vérifiée.
 - **Phase 1 — méthode : règles de cadrage conservées.** Le pilote utilise `viewBox="0 0 480 300"`, une marge sûre de 8 % et un plafond strict de 200 000 octets par SVG; l'ancienne limite de 15 360 octets est retirée.
 - **Phase 2 — outils : terminée et fusionnée dans `main` via la PR 2.** Les tests et la publication Pages ont réussi.
-- **Phase 3 — processeur : refonte du pilote de 16 visuels en cours sur la branche `arena/9982f639-atlas`.** La recherche préalable est terminée et les 16 SVG sont refaits. Le validateur, les 9 tests et le contrôle Chromium 390 × 844 réussissent; les captures individuelles sont conservées dans Actions. Le pack simulé à 100 est documenté comme estimation, pas comme 100 dessins réels. Publication de la galerie en attente de fusion de la PR 6.
+- **Phase 3 — processeur : refonte du pilote de 16 visuels terminée et publiée via la PR 6.** Les 16 SVG sont refaits après recherche préalable. Validateur, 9 tests, contrôle des animations dans Chromium à 390 × 844 et déploiement Pages réussis. Le pack simulé à 100 est documenté comme estimation, pas comme 100 dessins réels. Aucun autre dessin ne commence avant approbation.
 - **Phases 4 à 6 :** non commencées; aucun dessin au-delà du pilote n'est commencé sans approbation.
 
 ## Galerie, PR et Actions
 
-- Galerie publiée : [https://initdv.github.io/atlas/](https://initdv.github.io/atlas/). Les 16 animations et leurs images fixes sont en ligne.
+- Galerie republiée : [https://initdv.github.io/atlas/](https://initdv.github.io/atlas/). Les 16 aperçus animés individuels et leurs vues fixes sont en ligne.
+- [PR 6 — refonte détaillée du pilote, fusionnée](https://github.com/initDV/atlas/pull/6).
+- [Validation Chromium et tests après fusion](https://github.com/initDV/atlas/actions/runs/48836497764); [publication Pages réussie](https://github.com/initDV/atlas/actions/runs/48836497733).
+- [Résultats et mesures de la refonte](reports/PHASE-3-REDESIGN-RESULTS.md); [recherche préalable](reports/PHASE-3-REDESIGN-RESEARCH.md).
 - [PR 1, phase 0 fusionnée](https://github.com/initDV/atlas/pull/1).
 - [PR 2, phase 2 fusionnée](https://github.com/initDV/atlas/pull/2).
 - [PR 3, validateur 16:10 fusionnée](https://github.com/initDV/atlas/pull/3).
