@@ -6,6 +6,7 @@ Dernière mise à jour : 2026-12-11
 
 - **Phase 0 — installation du dépôt :** structure initiale et documentation créées. Le workflow de publication GitHub Pages est préparé. L'activation effective du service Pages reste à confirmer dans les paramètres GitHub, car l'accès API disponible dans cette session ne permet pas de modifier ce réglage.
 - **Phase 1 — méthode et style :** recherches effectuées et proposition écrite dans [`PHASE-1-PROPOSAL.md`](PHASE-1-PROPOSAL.md). En attente de validation de Rak.
+- Les phases 2 à 6 ne commencent pas avant validation explicite de la phase 1.
 - **Phases 2 à 6 :** non commencées.
 
 ## Inventaire
