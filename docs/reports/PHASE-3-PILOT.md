@@ -45,13 +45,16 @@ Les 16 visuels finaux ont ensuite été revus individuellement à partir d'aper�
 
 - Sources SVG, JSON et manifeste : [`domains/001-processeur/holograms/`](../../domains/001-processeur/holograms/) et [`manifest.json`](../../domains/001-processeur/manifest.json).
 - Générateur déterministe : [`tooling/generate_pilot.py`](../../tooling/generate_pilot.py).
-- Galerie : [`tooling/build_gallery.py`](../../tooling/build_gallery.py) génère les deux répertoires `animated/` et `static/` et la page d'index; GitHub Pages les publie après fusion.
+- Galerie en ligne : [initdv.github.io/atlas](https://initdv.github.io/atlas/). [`tooling/build_gallery.py`](../../tooling/build_gallery.py) génère `animated/`, `static/` et l'index.
+- PR pilote fusionnée : [PR 4](https://github.com/initDV/atlas/pull/4); [contrôles Actions de PR réussis](https://github.com/initDV/atlas/actions/runs/48800030591).
+- [Validation après fusion réussie](https://github.com/initDV/atlas/actions/runs/48800135181); [déploiement Pages réussi](https://github.com/initDV/atlas/actions/runs/48800134987).
 - Revue des sujets : [`PHASE-3-REVIEW.md`](PHASE-3-REVIEW.md); aucun sujet retiré ou renommé.
 - Lectura n'a pas été modifié; aucune mise en page n'a été adaptée. Il faudra évaluer son rapport d'affichage au moment d'une intégration autorisée.
 
 ## Contrôles et état final
 
-- Validateur phase 3 : PR 3 fusionnée dans `main`; tests Actions et publication Pages réussis.
-- Pilote : 16/16 métadonnées et SVG validés localement; tests d'outils réussis.
-- Publication Pages des 16 visuels : en attente de la PR dédiée au pilote et de son déploiement Actions.
+- Validateur phase 3 : [PR 3 fusionnée](https://github.com/initDV/atlas/pull/3); [Actions après fusion réussie](https://github.com/initDV/atlas/actions/runs/48798624824).
+- Pilote : 16/16 métadonnées et SVG validés; [8 tests Actions réussis](https://github.com/initDV/atlas/actions/runs/48800030591).
+- Publication Pages des 16 animations et images fixes : [réussie](https://github.com/initDV/atlas/actions/runs/48800134987); galerie accessible à [initdv.github.io/atlas](https://initdv.github.io/atlas/).
+- Erreurs de validation : **0**. GitHub Actions a émis un avertissement de dépréciation Node.js 20 pour des actions Pages; le déploiement a réussi.
 - Dessins refaits après première prévisualisation : **3**; aucun nouvel échec de contrôle après reprise.
