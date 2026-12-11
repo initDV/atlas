@@ -1,0 +1,11 @@
+{
+  "id": "cpu-056-extensions-vectorielles",
+  "title_fr": "CPU-056 — Extensions vectorielles AVX, NEON et SVE",
+  "domain_id": "processor",
+  "description_fr": "AVX, NEON et SVE offrent des capacités SIMD différentes selon l'ISA et le processeur; leur largeur ne suffit pas à comparer leurs performances.",
+  "triggers": [
+    "AVX · NEON · SVE · SIMD · voies"
+  ],
+  "svg": "holograms/cpu-056-extensions-vectorielles.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}

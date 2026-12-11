@@ -1,0 +1,11 @@
+{
+  "id": "cpu-057-intel-core-amd-ryzen",
+  "title_fr": "CPU-057 — Familles Intel Core et AMD Ryzen",
+  "domain_id": "processor",
+  "description_fr": "Intel Core et AMD Ryzen regroupent des générations et modèles distincts; des processeurs x86 compatibles peuvent avoir des microarchitectures différentes.",
+  "triggers": [
+    "Intel Core · AMD Ryzen · x86 · générations"
+  ],
+  "svg": "holograms/cpu-057-intel-core-amd-ryzen.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}

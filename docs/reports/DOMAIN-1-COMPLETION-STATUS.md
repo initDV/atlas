@@ -17,7 +17,7 @@ L'utilisateur autorise l'achèvement autonome de **100 hologrammes au total** po
 - **Lot 04 CPU-040, CPU-041 et CPU-043 à CPU-050 (CPU-042 déjà pilote) : 10/10 générés, examinés, fusionnés et publiés.** Recherche dédiée consignée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-04.md`](DOMAIN-1-RESEARCH-BATCH-04.md). [PR #13](https://github.com/initDV/atlas/pull/13) fusionnée le 2026-12-11; Chromium CI, CI `main` et Pages réussis ([run 48847364565](https://github.com/initDV/atlas/actions/runs/48847364565), [run 48847364594](https://github.com/initDV/atlas/actions/runs/48847364594)). Dix rendus Resvg revus individuellement à 960×600.
 - **Validations locales lot 04 :** validateur accepte **56 SVG**; galerie locale générée pour 56 actifs; 10 tests réussis; `git diff --check` propre. Galerie publiée vérifiée à https://initdv.github.io/atlas/?v=56.
 - **Tailles lot 02 :** 3 938 à 8 166 octets, total 55 394 octets. **Tailles lot 03 :** 5 476 à 8 081 octets, total 65 887 octets. Le lot 04 et le cumul des 56 SVG sont suivis par le manifeste et les fichiers générés; plafond strict de 200 000 octets par fichier respecté.
-- **Total de l'objectif : 56/100 actifs publiés; 44 actifs restent à produire.** Le pack final, son index complet et la release de test ne sont pas créés.
+- **Total de l'objectif : 56/100 actifs publiés; 66/100 validés localement après la correction qualité et le lot 05, non encore publiés; 34 restent à produire.** Le pack final, son index complet et la release de test ne sont pas créés.
 - **Périmètre du lot 02 :** CPU-019 est sauté car déjà présent dans le pilote; les 10 sujets du lot recherché sont CPU-014 à CPU-018 et CPU-020 à CPU-024.
 
 ## Journal des lots
@@ -29,17 +29,17 @@ L'utilisateur autorise l'achèvement autonome de **100 hologrammes au total** po
 | 02 | CPU-014 à CPU-018, CPU-020 à CPU-024 | Terminée et documentée avant dessin | 10/10 générés; 0 reprise après revue | Validateur accepte 36 au total; 10 tests passent | 10 aperçus Resvg examinés; Chromium CI réussi | PR #10 fusionnée; Pages vérifié |
 | 03 | CPU-026–028, 030–031, 033–034, 036–038 | Terminée et documentée avant dessin | 10/10 générés; 0 reprise après revue | Validateur accepte 46 au total; 10 tests passent | 10 aperçus Resvg examinés; Chromium mobile CI réussi | PR #12 fusionnée; CI `main` et Pages réussis |
 | 04 | CPU-040, 041, 043–050 (CPU-042 déjà pilote) | Terminée et documentée avant dessin | 10/10 générés; aucune reprise après revue | Validateur accepte 56 au total; 10 tests passent | 10 aperçus Resvg examinés à 960×600; Chromium mobile CI réussi | PR #13 fusionnée; CI `main`, Pages et galerie vérifiés |
-| 05 | CPU-051–060 | Recherche documentée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-05.md`](DOMAIN-1-RESEARCH-BATCH-05.md) | 0/10; dessins pas commencés | Pas exécuté | Pas exécuté | Pas commencé |
+| 05 | CPU-051–060 | Recherche documentée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-05.md`](DOMAIN-1-RESEARCH-BATCH-05.md) | 10/10 générés | Validateur 66 actifs; tests à exécuter | 10 rendus 960×600 examinés | PR/Pages à faire |
 | 06+ | À définir parmi les sujets restants | Pas commencé | 0 | Pas exécuté | Pas exécuté | Pas commencé |
 
 ## Revue corrective déclenchée par le retour utilisateur
 
 Le 2026-12-11, l'utilisateur a signalé que beaucoup de visuels publiés paraissaient vides et ne répondaient pas à la demande. Le retour a identifié un vrai écart : plusieurs SVG des lots 02–04 étaient des schémas de boîtes et flèches, sans profondeur isométrique suffisante. La reprise corrective a redessiné 30 actifs; voir [`DOMAIN-1-VISUAL-QUALITY-REVIEW.md`](DOMAIN-1-VISUAL-QUALITY-REVIEW.md). Les autres 26 actifs restent inchangés.
 
-Le total **56/100 reste le nombre publié**. Les 30 nouveaux rendus ont passé le validateur et les dix tests locaux et ont été examinés sur rendus 960×600; la correction reste à publier et vérifier sur Pages. CPU-051–060 n'a pas été dessiné.
+Le total **56/100 reste publié**; après la reprise visuelle de 30 SVG, le lot 05 a généré dix sujets supplémentaires. L'état local est 66 actifs et le lot 05 n'est pas encore fusionné ni publié. Les scènes ont été produites à 960×600 et revues; tests et PR restent à exécuter.
 
 ## Reprise
 
-1. Exécuter les contrôles CI et Chromium mobile de la correction, la fusionner, puis attendre Pages.
-2. Vérifier les 30 dessins repris dans la galerie publiée; corriger tout défaut avant de poursuivre.
-3. Reprendre CPU-051–060 selon la recherche déjà documentée, puis progresser jusqu'à 100 actifs. Lectura et le domaine 2 restent hors périmètre.
+1. Exécuter les dix tests, générer la galerie locale, vérifier le lot 05 à taille de carte, puis ouvrir la PR.
+2. Après fusion, attendre CI `main` et Pages, consulter la galerie publiée pour les 66 entrées et vérifier CPU-051–060.
+3. Continuer jusqu'à 100 actifs. Lectura et le domaine 2 restent hors périmètre.
