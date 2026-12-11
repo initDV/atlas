@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel : les 16 visuels du pilote sont créés et vérifiés.** Le validateur 16:10 est fusionné dans `main`; la PR de publication du pilote et le déploiement Pages sont en cours. Lectura reste inchangé.
+> **État actuel : le pilote de 16 visuels est publié.** Le validateur 16:10 et le pilote sont fusionnés dans `main`; la galerie animée et ses vues fixes sont déployées. Lectura reste inchangé.
 
 ## Objectifs
 
@@ -28,4 +28,4 @@ Voir [la feuille de route](docs/ROADMAP.md), [l'état d'avancement](docs/STATUS.
 
 ## Galerie
 
-[Ouvrir la galerie publiée](https://initdv.github.io/atlas/). Les 16 visuels apparaîtront après le déploiement Pages de la PR du pilote.
+[Ouvrir la galerie publiée](https://initdv.github.io/atlas/). Elle contient les 16 animations et leurs images fixes.
