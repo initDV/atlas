@@ -28,4 +28,4 @@ Un ZIP expérimental à 100 entrées a été mesuré à **265 444 octets** (**0,
 
 ## Publication
 
-Le contrôle automatique et le test Chromium ont réussi. La version publiée de la galerie sera vérifiée après fusion; cette phase ne lance aucun lot au-delà du pilote. Les anciens poids et comptes des rapports de pilote précédents restent des données historiques, pas des résultats de la présente refonte.
+La PR [#6](https://github.com/initDV/atlas/pull/6) est fusionnée. Les contrôles post-fusion ont réussi — [validation et Chromium](https://github.com/initDV/atlas/actions/runs/48836497764), puis [déploiement GitHub Pages](https://github.com/initDV/atlas/actions/runs/48836497733). La galerie est en ligne à [initdv.github.io/atlas](https://initdv.github.io/atlas/). Aucun lot au-delà du pilote n'a été commencé; les anciens poids et comptes des rapports de pilote précédents restent des données historiques, pas des résultats de la présente refonte.
