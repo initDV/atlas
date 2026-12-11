@@ -33,23 +33,24 @@ def main() -> None:
                 browser = playwright.chromium.launch()
                 page = browser.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=1)
                 page.goto(base, wait_until="networkidle")
-                assert page.locator(".card").count() == count == 16
-                assert page.locator(".preview-toggle").count() == 16
+                check = lambda condition, message: (_ for _ in ()).throw(AssertionError(message)) if not condition else None
+                check(page.locator(".card").count() == count == 16, f"gallery cards expected 16, got {page.locator('.card').count()} / build {count}")
+                check(page.locator(".preview-toggle").count() == 16, f"preview controls expected 16, got {page.locator('.preview-toggle').count()}")
                 print("Chromium: galerie responsive chargée avec 16 commandes individuelles", flush=True)
 
                 page.screenshot(path=str(artifact_dir / "gallery-mobile.png"), full_page=True)
                 page.locator(".preview-toggle").first.click()
-                assert page.locator(".card").first.locator(".still").is_visible()
-                assert page.locator(".card").first.locator(".preview-toggle").get_attribute("aria-pressed") == "true"
+                check(page.locator(".card").first.locator(".still").is_visible(), "per-card button did not show the still preview")
+                check(page.locator(".card").first.locator(".preview-toggle").get_attribute("aria-pressed") == "true", "per-card aria-pressed not true")
                 page.locator("#motion-toggle").click()
-                assert page.locator(".card .still").count() == 16
-                assert page.locator(".card .still").evaluate_all("nodes => nodes.every(node => !node.hidden)")
+                check(page.locator(".card .still").count() == 16, "still asset count changed")
+                check(page.locator(".card .still").evaluate_all("nodes => nodes.every(node => !node.hidden)"), "global motion control did not pause every card")
                 page.locator("#motion-toggle").click()
                 print("Chromium: commandes individuelle et globale vérifiées", flush=True)
 
                 results = []
                 svg_paths = sorted((ROOT / "domains/001-processeur/holograms").glob("*.svg"))
-                assert len(svg_paths) == 16
+                check(len(svg_paths) == 16, f"expected 16 SVGs, found {len(svg_paths)}")
                 for svg_path in svg_paths:
                     print(f"Chromium: contrôle {svg_path.name}", flush=True)
                     svg_page = browser.new_page()
