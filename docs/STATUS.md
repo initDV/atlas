@@ -12,7 +12,8 @@ Dernière mise à jour : 2026-12-11
 - **Pilote : correction fusionnée et publiée.** La PR [#8](https://github.com/initDV/atlas/pull/8) est fusionnée; Chromium CI et les tests ont réussi. Le premier déploiement Pages a échoué, puis le nouvel essai a réussi; la galerie en ligne affiche les 16 visuels isométriques corrigés ([run Pages 48842310390](https://github.com/initDV/atlas/actions/runs/48842310390)).
 - **Lot 01 CPU-003 à CPU-012 :** recherche préalable documentée, 10 SVG originaux générés et examinés un par un. Quatre visuels ont été repris après aperçu. PR #9 fusionnée; validateur, 10 tests et Chromium CI réussis; Pages déployé et galerie vérifiée. Les 26 actifs sont dans le manifeste.
 - **Lot 02 CPU-014 à CPU-018, CPU-020 à CPU-024 :** recherche dédiée, 10 SVG générés et examinés individuellement en aperçu Resvg. Validateur (36 actifs), 10 tests et Chromium CI réussis; PR #10 fusionnée, Pages déployé et vérifié.
-- **Progression du pack domaine 1 :** 36/100 actifs; 64 restent à produire. CPU-019 est déjà dans le pilote; aucun sujet du domaine 2 ne sera commencé. Chaque lot de 10–15 exige recherche préalable, revue individuelle, tests, PR fusionnée et Pages vérifié avant le lot suivant.
+- **Lot 03 CPU-026–028, CPU-030–031, CPU-033–034 et CPU-036–038 :** recherche dédiée consignée avant dessin; 10 SVG générés et examinés individuellement avec Resvg. Validateur (46 actifs), galerie locale et 10 tests réussis; PR, Chromium CI et Pages restent à faire.
+- **Progression du pack domaine 1 :** 46/100 actifs; 54 restent à produire. Les IDs pilotes CPU-029, CPU-032 et CPU-035 sont exclus du lot 03; aucun sujet du domaine 2 ne sera commencé. Chaque lot de 10–15 exige recherche préalable, revue individuelle, tests, PR fusionnée et Pages vérifié avant le lot suivant.
 
 ## Galerie, PR et Actions
 
@@ -46,7 +47,8 @@ Dernière mise à jour : 2026-12-11
 - Pilote publié : **16 SVG isométriques**, validateur, tests et contrôles Chromium réussis.
 - Lot 01 CPU-003 à CPU-012 : **10/10 SVG générés, revus, fusionnés et publiés** via PR #9; CI Chromium et Pages réussis.
 - Lot 02 CPU-014 à CPU-018, CPU-020 à CPU-024 : **10/10 SVG générés, revus, fusionnés et publiés** via PR #10; CI Chromium et Pages réussis.
-- Domaine 1 : **36/100 actifs**, donc 64 restent à produire; les vues détaillées de CPU-002, CPU-025 et CPU-035 comptent parmi les 16 actifs du pilote.
+- Lot 03 CPU-026–028, CPU-030–031, CPU-033–034 et CPU-036–038 : **10/10 SVG générés et revus localement**; validateur et 10 tests réussis. PR, Chromium CI et Pages en attente.
+- Domaine 1 : **46/100 actifs**, donc 54 restent à produire; les vues détaillées de CPU-002, CPU-025 et CPU-035 comptent parmi les 16 actifs du pilote.
 - Pack final de 100 et release de test : non créés.
 
 ## Étude de la zone Lectura

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%"><title>CPU-038 — Succès, défaut et latence de cache</title><desc>Un hit suit un trajet proche; un miss descend vers un niveau inférieur puis ramène la donnée, avec un coût relatif plus long.</desc><defs>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#235b65"/><stop offset="1" stop-color="#071822"/></linearGradient>
+</defs>
+<style>
+@keyframes flow{from{stroke-dashoffset:0;opacity:.32}50%{opacity:1}to{stroke-dashoffset:-32;opacity:.42}}
+@keyframes bit{0%{transform:translateX(0);opacity:0}12%{opacity:1}82%{transform:translateX(82px);opacity:1}100%{transform:translateX(100px);opacity:0}}
+@keyframes result{0%,65%{opacity:.16}82%,100%{opacity:1}}
+@keyframes gentle-parallax{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.5px)}}
+.atlas-motion{animation:flow 2s linear infinite}
+.atlas-motion.parallax{animation:gentle-parallax 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.bit{animation:bit 2.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.result{animation:result 2.5s ease-in-out infinite}
+.atlas-motion-off .atlas-motion{animation:none!important}
+</style><ellipse cx="240" cy="236" rx="150" ry="5" fill="#01080d" opacity=".34"/><g class="atlas-motion parallax" data-safe-bounds="42 32 396 234"><rect x="59" y="133" width="65" height="42" rx="5" fill="#0b2935" stroke="#ffc36b" stroke-width="1.5" opacity="0.98"/>
+<rect x="163" y="102" width="94" height="58" rx="5" fill="#0b2935" stroke="#55e7ec" stroke-width="1.5" opacity="0.98"/>
+<rect x="163" y="183" width="94" height="46" rx="5" fill="#0b2935" stroke="#ff78bd" stroke-width="1.5" opacity="0.98"/>
+<rect x="331" y="139" width="82" height="42" rx="5" fill="#0b2935" stroke="#69a7ff" stroke-width="1.5" opacity="0.98"/>
+<path d="M 124 146 L 163 131" fill="none" stroke="#55e7ec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="124" cy="146" r="3" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="163" cy="131" r="3" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 124 161 L 143 161 L 143 206 L 163 206" fill="none" stroke="#ff78bd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="124" cy="161" r="3" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="163" cy="206" r="3" fill="#ff78bd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 257 122 L 291 122 L 331 151" fill="none" stroke="#88efbd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="8 8" class="atlas-motion"/>
+<circle cx="257" cy="122" r="3" fill="#88efbd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<circle cx="331" cy="151" r="3" fill="#88efbd" stroke="#e8fcff" stroke-width="0.6" opacity="0.95"/>
+<path d="M 257 205 L 291 205 L 291 227 L 310 227" fill="none" stroke="#ff78bd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polygon points="310,211 375,211 379.8,208.2 314.8,208.2" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="375,211 375,228 379.8,225.2 379.8,208.2" fill="#092631" stroke="#ffc36b" stroke-width="1.5" opacity="0.98"/>
+<polygon points="310,211 375,211 375,228 310,228" fill="#155366" stroke="#ffc36b" stroke-width="1.6" opacity="0.98"/>
+<line x1="310" y1="211" x2="314.8" y2="208.2" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="375" y1="211" x2="379.8" y2="208.2" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<path d="M 343 228 L 404 228 L 404 181" fill="none" stroke="#ffc36b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" stroke-dasharray="5 5"/>
+<path d="M 331 157 L 303 157 L 303 174 L 257 204" fill="none" stroke="#69a7ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" stroke-dasharray="4 4"/>
+<line x1="340" y1="193" x2="340" y2="210" stroke="#55e7ec" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+<line x1="364" y1="193" x2="364" y2="210" stroke="#69a7ff" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+<line x1="388" y1="193" x2="388" y2="210" stroke="#ffc36b" stroke-width="2" stroke-linecap="round" opacity="0.9"/></g><text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">Hit ou défaut</text>
+<text x="240" y="75" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2" paint-order="stroke">un défaut suit un trajet plus long</text>
+<text x="145" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2" paint-order="stroke">Trajet court / long</text>
+<text x="335" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2" paint-order="stroke">Latence relative</text></svg>

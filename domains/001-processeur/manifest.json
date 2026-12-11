@@ -146,10 +146,51 @@
     {
       "metadata": "holograms/cpu-024-cycle-instruction.json",
       "svg": "holograms/cpu-024-cycle-instruction.svg"
+    },
+    {
+      "metadata": "holograms/cpu-026-conflit-structurel.json",
+      "svg": "holograms/cpu-026-conflit-structurel.svg"
+    },
+    {
+      "metadata": "holograms/cpu-027-dependances-donnees.json",
+      "svg": "holograms/cpu-027-dependances-donnees.svg"
+    },
+    {
+      "metadata": "holograms/cpu-028-forwarding-bulle.json",
+      "svg": "holograms/cpu-028-forwarding-bulle.svg"
+    },
+    {
+      "metadata": "holograms/cpu-030-speculation-retour-arriere.json",
+      "svg": "holograms/cpu-030-speculation-retour-arriere.svg"
+    },
+    {
+      "metadata": "holograms/cpu-031-cache-l1-instructions.json",
+      "svg": "holograms/cpu-031-cache-l1-instructions.svg"
+    },
+    {
+      "metadata": "holograms/cpu-033-cache-l2.json",
+      "svg": "holograms/cpu-033-cache-l2.svg"
+    },
+    {
+      "metadata": "holograms/cpu-034-cache-l3-llc-partage.json",
+      "svg": "holograms/cpu-034-cache-l3-llc-partage.svg"
+    },
+    {
+      "metadata": "holograms/cpu-036-ligne-cache-localite.json",
+      "svg": "holograms/cpu-036-ligne-cache-localite.svg"
+    },
+    {
+      "metadata": "holograms/cpu-037-ensembles-voies-tags.json",
+      "svg": "holograms/cpu-037-ensembles-voies-tags.svg"
+    },
+    {
+      "metadata": "holograms/cpu-038-succes-defaut-latence.json",
+      "svg": "holograms/cpu-038-succes-defaut-latence.svg"
     }
   ],
   "research_batches": [
     "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
   ]
 }

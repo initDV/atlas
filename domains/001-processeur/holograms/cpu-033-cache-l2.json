@@ -1,0 +1,11 @@
+{
+  "id": "cpu-033-cache-l2",
+  "title_fr": "CPU-033 — Cache L2",
+  "domain_id": "processor",
+  "description_fr": "Exemple de niveau intermédiaire : un défaut L1 se dirige vers le L2, qui peut répondre ou demander le niveau suivant.",
+  "triggers": [
+    "cache L2 niveau intermédiaire miss hiérarchie mémoire"
+  ],
+  "svg": "holograms/cpu-033-cache-l2.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}

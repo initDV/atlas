@@ -1,0 +1,11 @@
+{
+  "id": "cpu-030-speculation-retour-arriere",
+  "title_fr": "CPU-030 — Exécution spéculative et retour arrière",
+  "domain_id": "processor",
+  "description_fr": "Une voie prédite avance provisoirement; si la prédiction est fausse, les instructions transitoires sont annulées et le flot correct reprend.",
+  "triggers": [
+    "spéculation branchement mauvaise prédiction squash rollback retirement"
+  ],
+  "svg": "holograms/cpu-030-speculation-retour-arriere.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+}
