@@ -1,0 +1,11 @@
+{
+  "id": "cpu-005-contacts-pga-lga",
+  "title_fr": "CPU-005 — Contacts PGA et LGA",
+  "domain_id": "processor",
+  "description_fr": "Dessous schématique : les broches sont sur le CPU en PGA; les plages sont sur le CPU en LGA.",
+  "triggers": [
+    "PGA LGA broches plages contacts processeur"
+  ],
+  "svg": "holograms/cpu-005-contacts-pga-lga.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}

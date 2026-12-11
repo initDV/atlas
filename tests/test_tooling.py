@@ -153,16 +153,16 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertTrue(any("ID d'hologramme dupliqué" in error for error in errors))
         self.assertTrue(any("Déclencheur en collision" in error for error in errors))
 
-    def test_production_pilot_has_sixteen_valid_animated_and_static_assets(self) -> None:
+    def test_production_collection_has_valid_animated_and_static_assets(self) -> None:
         errors, records = validate_tree(ROOT / "domains")
         self.assertEqual(errors, [])
-        self.assertEqual(len(records), 16)
+        self.assertGreaterEqual(len(records), 16)
         output = self.root / "production-gallery"
-        self.assertEqual(build_gallery(ROOT / "domains", output), 16)
+        self.assertEqual(build_gallery(ROOT / "domains", output), len(records))
         animated = sorted((output / "animated").glob("*.svg"))
         static = sorted((output / "static").glob("*.svg"))
-        self.assertEqual(len(animated), 16)
-        self.assertEqual(len(static), 16)
+        self.assertEqual(len(animated), len(records))
+        self.assertEqual(len(static), len(records))
         self.assertTrue(all(path.stat().st_size < MAX_SVG_BYTES for path in animated + static))
         self.assertIn("aspect-ratio: 16 / 10", (output / "index.html").read_text(encoding="utf-8"))
 

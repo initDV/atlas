@@ -1,0 +1,11 @@
+{
+  "id": "cpu-010-histoire-moore",
+  "title_fr": "CPU-010 — Histoire et loi de Moore",
+  "domain_id": "processor",
+  "description_fr": "Tendance historique du nombre de composants intégrés et ralentissement de la croissance, sans loi physique garantie.",
+  "triggers": [
+    "histoire processeur Moore tendance intégration"
+  ],
+  "svg": "holograms/cpu-010-histoire-moore.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "cpu-009-binning",
+  "title_fr": "CPU-009 — Tri et binning des puces",
+  "domain_id": "processor",
+  "description_fr": "Tests de dies fonctionnels mesurant des caractéristiques électriques et les fonctions disponibles.",
+  "triggers": [
+    "binning tri fréquence tension puissance cores"
+  ],
+  "svg": "holograms/cpu-009-binning.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}

@@ -1,6 +1,6 @@
 {
   "domain_id": "processor",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "redesign_research": "../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
   "holograms": [
     {
@@ -66,6 +66,49 @@
     {
       "metadata": "holograms/cpu-035-cache-miss-isometrique-detail.json",
       "svg": "holograms/cpu-035-cache-miss-isometrique-detail.svg"
+    },
+    {
+      "metadata": "holograms/cpu-003-substrat-interposeur.json",
+      "svg": "holograms/cpu-003-substrat-interposeur.svg"
+    },
+    {
+      "metadata": "holograms/cpu-004-monolithique-chiplets.json",
+      "svg": "holograms/cpu-004-monolithique-chiplets.svg"
+    },
+    {
+      "metadata": "holograms/cpu-005-contacts-pga-lga.json",
+      "svg": "holograms/cpu-005-contacts-pga-lga.svg"
+    },
+    {
+      "metadata": "holograms/cpu-006-socket-detrompeur.json",
+      "svg": "holograms/cpu-006-socket-detrompeur.svg"
+    },
+    {
+      "metadata": "holograms/cpu-007-wafer-dies-rendement.json",
+      "svg": "holograms/cpu-007-wafer-dies-rendement.svg"
+    },
+    {
+      "metadata": "holograms/cpu-008-noeud-procede.json",
+      "svg": "holograms/cpu-008-noeud-procede.svg"
+    },
+    {
+      "metadata": "holograms/cpu-009-binning.json",
+      "svg": "holograms/cpu-009-binning.svg"
+    },
+    {
+      "metadata": "holograms/cpu-010-histoire-moore.json",
+      "svg": "holograms/cpu-010-histoire-moore.svg"
+    },
+    {
+      "metadata": "holograms/cpu-011-cmos-porte-logique.json",
+      "svg": "holograms/cpu-011-cmos-porte-logique.svg"
+    },
+    {
+      "metadata": "holograms/cpu-012-topologie-package-coeurs.json",
+      "svg": "holograms/cpu-012-topologie-package-coeurs.svg"
     }
+  ],
+  "research_batches": [
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "id": "cpu-008-noeud-procede",
+  "title_fr": "CPU-008 — Nœud de procédé et nanomètres",
+  "domain_id": "processor",
+  "description_fr": "Un nom de génération ne correspond pas à une unique dimension physique du transistor.",
+  "triggers": [
+    "noeud technologie nanometres transistor dimensions"
+  ],
+  "svg": "holograms/cpu-008-noeud-procede.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+}

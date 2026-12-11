@@ -15,4 +15,23 @@ Date de recherche : 2026-12-11. Cette recherche en ligne précède la création 
 | CPU-011 — CMOS et porte logique | [Montana State University, EELE414 CMOS inverter notes](https://www.montana.edu/aolson/eele414/lecture_notes/eele414_module_05_inverter.pdf); [UC Davis, EEC116 inverter lecture](https://www.ece.ucdavis.edu/~ramirtha/EEC116/F11/lecture3.pdf) | L'inverseur CMOS associe un pMOS en pull-up et un nMOS en pull-down; une entrée basse/haute donne des sorties hautes/basses, et en état stable un transistor coupe le chemin d'alimentation direct. | Schéma pédagogique de base seulement; ne pas inventer valeurs de tension, seuil, dimensions ou consommation universelles. |
 | CPU-012 — Package, cœur et processeur logique | [Linux kernel, x86 topology](https://docs.kernel.org/arch/x86/topology.html); [Linux kernel, topology export](https://docs.kernel.org/admin-guide/cputopology.html) | Les docs distinguent package, cœurs et threads; un thread matériel peut être une unité logique visible à l'OS. Plusieurs dies peuvent coexister dans un package sur certaines architectures. | « Socket », package, die, cœur, thread matériel et CPU logique ne sont pas synonymes; la topologie exacte dépend du processeur et du firmware. |
 
-**État de lot au moment de la recherche :** dix sujets étudiés; les dix dessins originaux restent à générer, valider et publier. Les recherches des lots suivants seront consignées séparément avant leur génération.
+## Génération et revue des aperçus
+
+Les dix dessins ont ensuite été générés en SVG original, projection isométrique, vueBox 480 × 300, trois libellés français de 16 unités dans des bandes réservées, lumière cyan et mouvement CSS contrôlable. Ils ont été rendus en PNG 960 × 600 et examinés individuellement.
+
+| Sujet | Lecture visuelle vérifiée | Reprise après première prévisualisation |
+|---|---|---|
+| CPU-003 | Deux dies reliés par un pont étroit posé sur le substrat; le pont local se distingue d'un interposeur complet. | Aucune. |
+| CPU-004 | Die unique à gauche, trois chiplets séparés et liaison die-à-die à droite. | Aucune. |
+| CPU-005 | Broches descendant du CPU pour le PGA; plages plates et contacts de socket pour le LGA. | Suppression de deux cadres flottants peu explicatifs. |
+| CPU-006 | Repère de coin, processeur au-dessus du socket et levier de rétention. | Aucune. |
+| CPU-007 | Wafer quadrillé, dies séparés, un die rejeté marqué distinctement. | Aucune. |
+| CPU-008 | Comparaison schématique planar/FinFET et plusieurs dimensions; le nom de nœud ne ressemble pas à une mesure unique. | Libellés du bas raccourcis pour rétablir un intervalle net. |
+| CPU-009 | Matrice de dies testés, tête de test et trois groupes triés selon des caractéristiques/fonctions. | Aucune. |
+| CPU-010 | Évolution historique du nombre de composants avec tendance qui s'aplatit; aucun chiffre ni promesse future. | Libellés raccourcis afin d'éviter le contact au centre. |
+| CPU-011 | pMOS en branche haute, nMOS en branche basse, entrée commune et sortie réunie. | Aucune. |
+| CPU-012 | Un package, trois cœurs physiques, deux threads matériels liés à deux unités logiques par cœur dans cet exemple. | Raccordement de chaque paire de threads à son cœur rendu explicite; libellés raccourcis. |
+
+**Reprises distinctes après revue : 4 des 10 SVG (CPU-005, CPU-008, CPU-010 et CPU-012).** Après correction, `python3 tooling/validate_atlas.py` accepte les 26 SVG de la collection, les 10 tests passent et la galerie locale se génère. Le navigateur n'a pas encore été relancé sur ce lot; il doit s'exécuter en CI pour vérifier animations, contrôles et captures.
+
+Taille du lot 01 : **6 056–15 511 octets par SVG**, total brut **101 246 octets** pour ses dix SVG. Les lots suivants feront l'objet de recherches séparées avant tout dessin.
