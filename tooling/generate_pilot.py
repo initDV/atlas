@@ -193,7 +193,11 @@ def alu_scene():
     s.trace([(136,104),(157,104),(171,153),(181,153)],BLUE,2.5)
     s.trace([(136,203),(157,203),(171,180),(181,180)],PINK,2.5)
     s.trace([(270,168),(305,168),(333,168)],GOLD,2.5)
-    for i,b in enumerate((1,0,0,1)):s.rect(344+i*19,148,14,29,"#173c45",GOLD,1.1,3,1 if b else .45,cls="atlas-motion result")
+    for i,b in enumerate((1,0,0,1)):
+        x=344+i*19;s.rect(x,148,14,29,"#173c45",GOLD,1.1,3,1 if b else .45,cls="atlas-motion result")
+        # Render each result bit explicitly; a dark slot alone reads as an empty box.
+        s.rect(x+4,157,6,11,GOLD if b else "#47656b","none",0,1,1 if b else .75)
+        s.line(x+3,173,x+11,173,CYAN,.7,.8)
     s.circle(145,104,4,BLUE,WHITE,.6,1,"atlas-motion bit");s.circle(145,203,4,PINK,WHITE,.6,1,"atlas-motion bit")
     return s
 
@@ -218,6 +222,10 @@ def branch_scene():
         x=162+c*31;y=90+r*24;s.rect(x,y,25,17,"#123743",CYAN,.8,2)
         for n in range((r+c)%4+1):s.rect(x+4+n*5,y+5,3,7,(GOLD,CYAN,BLUE,PINK)[n],"none",0,1)
     s.rect(322,101,87,54,"#103845",CYAN,1.4,5)
+    # Show the actual target-instruction payload instead of an empty fetch node.
+    for row in range(3):
+        s.rect(331,108+row*13,69,9,"#153f4b",BLUE,.8,2)
+        for bit in range(5):s.rect(335+bit*12,110+row*13,7,5,(CYAN,GOLD,PINK,BLUE,GREEN)[(row+bit)%5],"none",0,.7)
     s.circle(318,192,12,GOLD,WHITE,1.2)
     s.trace([(128,203),(151,203),(164,192),(305,192),(318,192)],BLUE,2.6)
     s.trace([(318,192),(343,166),(374,166),(400,147)],CYAN,2.6)
@@ -246,9 +254,19 @@ def mesi_scene():
     for i,(x,y,col) in enumerate(configs):
         package(s,x+61,y+48,77,col,True,False)
         s.rect(x+8,y+3,106,23,"#0a202b",col,1.2,4)
+        # Turn the state header into a populated coherence-controller panel.
+        s.rect(x+16,y+8,18,12,col,"#143b47",.8,2)
+        for j in range(4):s.rect(x+41+j*15,y+9,10,8,(CYAN,GOLD,PINK,BLUE)[(i+j)%4],"#193e48",.5,1)
         s.rect(x+21,y+61,80,14,"#132f3a",col,.9,2)
         for k in range(4):s.rect(x+27+k*17,y+65,12,6,col if k==i%4 else "#34535a","none",0,1)
     s.rect(181,124,116,37,"#122f39",GOLD,1.5,8)
+    # Populate the shared directory/controller: state bits and queued coherence messages.
+    s.rect(190,127,98,8,"#173b46",CYAN,.7,2)
+    for i,col in enumerate((PINK,GOLD,BLUE,GREEN)):
+        s.rect(194+i*22,129,15,4,col,"#234954",.5,1)
+    s.rect(190,147,98,8,"#173b46",GOLD,.7,2)
+    for i,col in enumerate((CYAN,BLUE,PINK,GOLD,GREEN)):
+        s.rect(194+i*17,149,10,4,col,"#234954",.5,1)
     for px,py in ((116,117),(324,117),(116,201),(324,201)):s.path([(px,py),(159,py),(181,143)],"#5aaab3",1.6,"3 5",.8,True)
     s.trace([(120,117),(160,117),(183,139),(296,139),(322,117)],PINK,2)
     return s
@@ -256,11 +274,26 @@ def mesi_scene():
 
 def smt_scene():
     s=Scene();board(s,218);package(s,240,224,184,CYAN,True,True)
-    for y,col in ((71,BLUE),(105,PINK)):
+    for thread,y,col in ((0,71,BLUE),(1,105,PINK)):
         s.rect(50,y,118,25,"#0b202b",col,1.4,5)
+        # Populate each hardware-thread context with visible instruction/operand slots.
+        for j in range(5):
+            x=59+j*20
+            s.rect(x,y+6,15,13,"#123744",col,.7,2)
+            s.rect(x+3,y+9,4,7,(GOLD,CYAN,GREEN,PINK,BLUE)[(j+thread)%5],"none",0,1)
+            s.rect(x+9,y+9,3,7,(CYAN,GOLD,BLUE,GREEN,PINK)[(j+2*thread)%5],"none",0,1)
         for j in range(4):s.rect(61+j*20,y+31,14,11,col,WHITE,.6,2)
         s.trace([(168,y+13),(192,y+13),(207,143+(y-71)//2)],col,2.3)
     s.rect(201,151,78,18,"#0c303c",GOLD,1.1,4);s.rect(201,178,78,18,"#0c303c",CYAN,1.1,4)
+    # Fill the physical core face with shared decode, issue, and execution units.
+    for i,(x,col) in enumerate(((167,BLUE),(202,GOLD),(237,CYAN),(272,PINK))):
+        s.rect(x,137,28,25,"#0b2d39",col,1,3)
+        s.rect(x+4,141,20,6,(CYAN,GOLD,BLUE,GREEN)[i],"#153d49",.6,1)
+        for j in range(3):s.rect(x+4+j*7,151,5,7,(GOLD,CYAN,PINK)[(i+j)%3],"none",0,1)
+    # The shared-resource queue below the core is also a populated bank, not a blank box.
+    for i in range(4):
+        s.rect(207+i*17,183,12,8,(BLUE,GOLD,CYAN,PINK)[i],"#153d49",.7,1)
+        s.rect(210+i*17,185,6,4,(CYAN,PINK,GOLD,GREEN)[i],"none",0,.6)
     s.circle(213,160,3.5,GOLD,WHITE,.5,1,"atlas-motion bit")
     return s
 
@@ -282,6 +315,12 @@ def boost_scene():
         s.rect(cx-16,145,32,36,"#0a2430",col,1.2,3);s.rect(cx-9,153,18,19,"url(#die)",col,.9,2)
         if i==1:s.ellipse(cx,139,24,14,"none",GOLD,1.5,.9);s.circle(cx,139,17,"none",GOLD,1.8,.9,"atlas-motion")
     s.rect(61,75,115,38,"#0c2530",GOLD,1.4,5);s.rect(304,75,117,38,"#0c2530",BLUE,1.4,5)
+    # Populate power and thermal budget telemetry feeding the boost decision.
+    for i,h in enumerate((12,18,24,15)):
+        s.rect(72+i*19,102-h,11,h,(GOLD,CYAN,GREEN,PINK)[i],"#153844",.7,2)
+    for i,w in enumerate((34,45,27)):
+        s.rect(365,83+i*9,w,4,(BLUE,CYAN,GOLD)[i],"#173b45",.6,1)
+    s.circle(167,86,3,GOLD,WHITE,.5,1,"atlas-motion bit")
     s.trace([(176,94),(198,94),(218,124)],GOLD,2.3);s.trace([(304,94),(280,94),(257,124)],BLUE,2.2)
     return s
 
