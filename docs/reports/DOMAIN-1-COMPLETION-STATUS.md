@@ -32,8 +32,14 @@ L'utilisateur autorise l'achèvement autonome de **100 hologrammes au total** po
 | 05 | CPU-051–060 | Recherche documentée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-05.md`](DOMAIN-1-RESEARCH-BATCH-05.md) | 0/10; dessins pas commencés | Pas exécuté | Pas exécuté | Pas commencé |
 | 06+ | À définir parmi les sujets restants | Pas commencé | 0 | Pas exécuté | Pas exécuté | Pas commencé |
 
+## Revue corrective déclenchée par le retour utilisateur
+
+Le 2026-12-11, l'utilisateur a signalé que beaucoup de visuels publiés paraissaient vides et ne répondaient pas à la demande. Le retour a identifié un vrai écart : plusieurs SVG des lots 02–04 étaient des schémas de boîtes et flèches, sans profondeur isométrique suffisante. La reprise corrective a redessiné 30 actifs; voir [`DOMAIN-1-VISUAL-QUALITY-REVIEW.md`](DOMAIN-1-VISUAL-QUALITY-REVIEW.md). Les autres 26 actifs restent inchangés.
+
+Le total **56/100 reste le nombre publié**. Les 30 nouveaux rendus ont passé le validateur et les dix tests locaux et ont été examinés sur rendus 960×600; la correction reste à publier et vérifier sur Pages. CPU-051–060 n'a pas été dessiné.
+
 ## Reprise
 
-1. Générer CPU-051–060 conformément à la recherche déjà consignée dans [`DOMAIN-1-RESEARCH-BATCH-05.md`](DOMAIN-1-RESEARCH-BATCH-05.md); aucune génération n'a commencé.
-2. Revoir chaque aperçu, valider, puis fusionner et vérifier Pages avant d'ouvrir la recherche du lot suivant.
-3. Continuer jusqu'à 100 actifs; assembler pack et index, mesurer la taille réelle, publier la release d'essai et consigner nombres de dessins/refaits, problèmes, tailles et liens.
+1. Exécuter les contrôles CI et Chromium mobile de la correction, la fusionner, puis attendre Pages.
+2. Vérifier les 30 dessins repris dans la galerie publiée; corriger tout défaut avant de poursuivre.
+3. Reprendre CPU-051–060 selon la recherche déjà documentée, puis progresser jusqu'à 100 actifs. Lectura et le domaine 2 restent hors périmètre.
