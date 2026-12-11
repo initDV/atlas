@@ -1,0 +1,11 @@
+{
+  "id": "cpu-040-tlb-traduction-adresse",
+  "title_fr": "CPU-040 — TLB et traduction d'adresse",
+  "domain_id": "processor",
+  "description_fr": "Le TLB peut fournir une traduction virtuelle-physique déjà mémorisée; sur un défaut, un parcours des tables de pages fournit une traduction, selon l'architecture.",
+  "triggers": [
+    "TLB · adresse virtuelle · table de pages · cadre physique"
+  ],
+  "svg": "holograms/cpu-040-tlb-traduction-adresse.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+}

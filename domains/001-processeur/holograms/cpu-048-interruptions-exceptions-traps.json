@@ -1,0 +1,11 @@
+{
+  "id": "cpu-048-interruptions-exceptions-traps",
+  "title_fr": "CPU-048 — Interruptions, exceptions et traps",
+  "domain_id": "processor",
+  "description_fr": "Une exception est liée à l'exécution; une interruption signale un événement asynchrone. Toutes deux peuvent transférer le contrôle vers un gestionnaire selon l'architecture.",
+  "triggers": [
+    "Exécution · événement · gestionnaire · retour"
+  ],
+  "svg": "holograms/cpu-048-interruptions-exceptions-traps.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+}

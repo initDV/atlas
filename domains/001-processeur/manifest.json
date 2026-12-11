@@ -186,11 +186,52 @@
     {
       "metadata": "holograms/cpu-038-succes-defaut-latence.json",
       "svg": "holograms/cpu-038-succes-defaut-latence.svg"
+    },
+    {
+      "metadata": "holograms/cpu-040-tlb-traduction-adresse.json",
+      "svg": "holograms/cpu-040-tlb-traduction-adresse.svg"
+    },
+    {
+      "metadata": "holograms/cpu-041-travail-parallele-coeurs.json",
+      "svg": "holograms/cpu-041-travail-parallele-coeurs.svg"
+    },
+    {
+      "metadata": "holograms/cpu-043-coeurs-performance-efficacite.json",
+      "svg": "holograms/cpu-043-coeurs-performance-efficacite.svg"
+    },
+    {
+      "metadata": "holograms/cpu-044-topologie-coeurs-clusters.json",
+      "svg": "holograms/cpu-044-topologie-coeurs-clusters.svg"
+    },
+    {
+      "metadata": "holograms/cpu-045-ordonnanceur-migration-thread.json",
+      "svg": "holograms/cpu-045-ordonnanceur-migration-thread.svg"
+    },
+    {
+      "metadata": "holograms/cpu-046-affinite-cpu-cpuset.json",
+      "svg": "holograms/cpu-046-affinite-cpu-cpuset.svg"
+    },
+    {
+      "metadata": "holograms/cpu-047-changement-contexte.json",
+      "svg": "holograms/cpu-047-changement-contexte.svg"
+    },
+    {
+      "metadata": "holograms/cpu-048-interruptions-exceptions-traps.json",
+      "svg": "holograms/cpu-048-interruptions-exceptions-traps.svg"
+    },
+    {
+      "metadata": "holograms/cpu-049-atomiques-barrieres-memoire.json",
+      "svg": "holograms/cpu-049-atomiques-barrieres-memoire.svg"
+    },
+    {
+      "metadata": "holograms/cpu-050-numa-sockets-memoire.json",
+      "svg": "holograms/cpu-050-numa-sockets-memoire.svg"
     }
   ],
   "research_batches": [
     "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
     "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
   ]
 }

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%"><title>CPU-044 — Topologie des cœurs et clusters</title><desc>Les cœurs peuvent être organisés en groupes ou clusters; certaines implémentations partagent à l'intérieur du cluster des ressources comme un cache de dernier niveau.</desc><defs>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#235b65"/><stop offset="1" stop-color="#071822"/></linearGradient>
+</defs>
+<style>
+@keyframes flow{from{stroke-dashoffset:0;opacity:.32}50%{opacity:1}to{stroke-dashoffset:-32;opacity:.42}}
+@keyframes bit{0%{transform:translateX(0);opacity:0}12%{opacity:1}82%{transform:translateX(82px);opacity:1}100%{transform:translateX(100px);opacity:0}}
+@keyframes result{0%,65%{opacity:.16}82%,100%{opacity:1}}
+@keyframes gentle-parallax{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.5px)}}
+.atlas-motion{animation:flow 2s linear infinite}
+.atlas-motion.parallax{animation:gentle-parallax 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.bit{animation:bit 2.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.result{animation:result 2.5s ease-in-out infinite}
+.atlas-motion-off .atlas-motion{animation:none!important}
+</style><ellipse cx="240" cy="235" rx="145" ry="5" fill="#01080d" opacity=".34"/><g class="atlas-motion parallax" data-safe-bounds="42 32 396 234"><rect x="61" y="99" width="143" height="128" rx="8" fill="#0a2632" stroke="#55e7ec" stroke-width="1.4" opacity="0.98"/>
+<polygon points="79,114 123,114 129.72,110.08 85.72,110.08" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="123,114 123,143 129.72,139.08 129.72,110.08" fill="#092631" stroke="#55e7ec" stroke-width="1.5" opacity="0.98"/>
+<polygon points="79,114 123,114 123,143 79,143" fill="#155366" stroke="#55e7ec" stroke-width="1.6" opacity="0.98"/>
+<line x1="79" y1="114" x2="85.72" y2="110.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="123" y1="114" x2="129.72" y2="110.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="143,114 187,114 193.72,110.08 149.72,110.08" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="187,114 187,143 193.72,139.08 193.72,110.08" fill="#092631" stroke="#ff78bd" stroke-width="1.5" opacity="0.98"/>
+<polygon points="143,114 187,114 187,143 143,143" fill="#155366" stroke="#ff78bd" stroke-width="1.6" opacity="0.98"/>
+<line x1="143" y1="114" x2="149.72" y2="110.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="187" y1="114" x2="193.72" y2="110.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<rect x="84" y="188" width="92" height="22" rx="3" fill="#102c38" stroke="#69a7ff" stroke-width="1.4" opacity="0.98"/>
+<rect x="270" y="99" width="143" height="128" rx="8" fill="#0a2632" stroke="#ffc36b" stroke-width="1.4" opacity="0.98"/>
+<polygon points="288,114 332,114 338.72,110.08 294.72,110.08" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="332,114 332,143 338.72,139.08 338.72,110.08" fill="#092631" stroke="#ffc36b" stroke-width="1.5" opacity="0.98"/>
+<polygon points="288,114 332,114 332,143 288,143" fill="#155366" stroke="#ffc36b" stroke-width="1.6" opacity="0.98"/>
+<line x1="288" y1="114" x2="294.72" y2="110.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="332" y1="114" x2="338.72" y2="110.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<polygon points="352,114 396,114 402.72,110.08 358.72,110.08" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="396,114 396,143 402.72,139.08 402.72,110.08" fill="#092631" stroke="#ff78bd" stroke-width="1.5" opacity="0.98"/>
+<polygon points="352,114 396,114 396,143 352,143" fill="#155366" stroke="#ff78bd" stroke-width="1.6" opacity="0.98"/>
+<line x1="352" y1="114" x2="358.72" y2="110.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="396" y1="114" x2="402.72" y2="110.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<rect x="293" y="188" width="92" height="22" rx="3" fill="#102c38" stroke="#69a7ff" stroke-width="1.4" opacity="0.98"/>
+<path d="M 204 153 L 270 153" fill="none" stroke="#88efbd" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="7 4"/>
+<circle cx="228" cy="143" r="2.4" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.4" opacity="1"/>
+<circle cx="228" cy="156" r="2.4" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.4" opacity="1"/>
+<circle cx="228" cy="169" r="2.4" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.4" opacity="1"/></g><text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">Topologie des cœurs et clusters</text>
+<text x="240" y="74" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2" paint-order="stroke">Organisation illustrative</text>
+<text x="145" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2" paint-order="stroke">Cluster A</text>
+<text x="335" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2" paint-order="stroke">Cluster B</text></svg>

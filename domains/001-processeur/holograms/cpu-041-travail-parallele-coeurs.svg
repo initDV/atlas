@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%"><title>CPU-041 — Travail parallèle sur plusieurs cœurs</title><desc>Une région de travail parallèle peut être répartie entre plusieurs threads et cœurs, puis rejoindre une étape de synchronisation.</desc><defs>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#235b65"/><stop offset="1" stop-color="#071822"/></linearGradient>
+</defs>
+<style>
+@keyframes flow{from{stroke-dashoffset:0;opacity:.32}50%{opacity:1}to{stroke-dashoffset:-32;opacity:.42}}
+@keyframes bit{0%{transform:translateX(0);opacity:0}12%{opacity:1}82%{transform:translateX(82px);opacity:1}100%{transform:translateX(100px);opacity:0}}
+@keyframes result{0%,65%{opacity:.16}82%,100%{opacity:1}}
+@keyframes gentle-parallax{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.5px)}}
+.atlas-motion{animation:flow 2s linear infinite}
+.atlas-motion.parallax{animation:gentle-parallax 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.bit{animation:bit 2.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.result{animation:result 2.5s ease-in-out infinite}
+.atlas-motion-off .atlas-motion{animation:none!important}
+</style><ellipse cx="240" cy="235" rx="145" ry="5" fill="#01080d" opacity=".34"/><g class="atlas-motion parallax" data-safe-bounds="42 32 396 234"><rect x="63" y="119" width="72" height="43" rx="4" fill="#0b2935" stroke="#ffc36b" stroke-width="1.4" opacity="0.98"/>
+<rect x="344" y="119" width="72" height="43" rx="4" fill="#0b2935" stroke="#88efbd" stroke-width="1.4" opacity="0.98"/>
+<polygon points="181,106 235,106 241.72,102.08 187.72,102.08" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="235,106 235,133 241.72,129.08 241.72,102.08" fill="#092631" stroke="#55e7ec" stroke-width="1.5" opacity="0.98"/>
+<polygon points="181,106 235,106 235,133 181,133" fill="#155366" stroke="#55e7ec" stroke-width="1.6" opacity="0.98"/>
+<line x1="181" y1="106" x2="187.72" y2="102.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="235" y1="106" x2="241.72" y2="102.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<path d="M 135 140 L 157 140 L 157 146 L 181 146" fill="none" stroke="#55e7ec" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 235 146 L 287 146 L 287 140 L 344 140" fill="none" stroke="#55e7ec" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<polygon points="181,157 235,157 241.72,153.08 187.72,153.08" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="235,157 235,184 241.72,180.08 241.72,153.08" fill="#092631" stroke="#69a7ff" stroke-width="1.5" opacity="0.98"/>
+<polygon points="181,157 235,157 235,184 181,184" fill="#155366" stroke="#69a7ff" stroke-width="1.6" opacity="0.98"/>
+<line x1="181" y1="157" x2="187.72" y2="153.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="235" y1="157" x2="241.72" y2="153.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<path d="M 135 140 L 157 140 L 157 197 L 181 197" fill="none" stroke="#69a7ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 235 197 L 287 197 L 287 140 L 344 140" fill="none" stroke="#69a7ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<polygon points="181,208 235,208 241.72,204.08 187.72,204.08" fill="#56bac2" stroke="#e8fcff" stroke-width="1.2" opacity="0.98"/>
+<polygon points="235,208 235,235 241.72,231.08 241.72,204.08" fill="#092631" stroke="#ff78bd" stroke-width="1.5" opacity="0.98"/>
+<polygon points="181,208 235,208 235,235 181,235" fill="#155366" stroke="#ff78bd" stroke-width="1.6" opacity="0.98"/>
+<line x1="181" y1="208" x2="187.72" y2="204.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+<line x1="235" y1="208" x2="241.72" y2="204.08" stroke="#e8fcff" stroke-width="1" stroke-linecap="round" opacity="0.65"/>
+<path d="M 135 140 L 157 140 L 157 248 L 181 248" fill="none" stroke="#ff78bd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 235 248 L 287 248 L 287 140 L 344 140" fill="none" stroke="#ff78bd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<circle cx="167" cy="107" r="2.7" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.5" opacity="1"/>
+<circle cx="167" cy="158" r="2.7" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.5" opacity="1"/>
+<circle cx="167" cy="209" r="2.7" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.5" opacity="1"/></g><text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">Travail parallèle sur plusieurs cœurs</text>
+<text x="240" y="74" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2" paint-order="stroke">Exemple de parallélisme</text>
+<text x="145" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2" paint-order="stroke">Découper</text>
+<text x="335" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2" paint-order="stroke">Synchroniser</text></svg>

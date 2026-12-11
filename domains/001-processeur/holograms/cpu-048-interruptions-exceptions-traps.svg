@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%"><title>CPU-048 — Interruptions, exceptions et traps</title><desc>Une exception est liée à l'exécution; une interruption signale un événement asynchrone. Toutes deux peuvent transférer le contrôle vers un gestionnaire selon l'architecture.</desc><defs>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#235b65"/><stop offset="1" stop-color="#071822"/></linearGradient>
+</defs>
+<style>
+@keyframes flow{from{stroke-dashoffset:0;opacity:.32}50%{opacity:1}to{stroke-dashoffset:-32;opacity:.42}}
+@keyframes bit{0%{transform:translateX(0);opacity:0}12%{opacity:1}82%{transform:translateX(82px);opacity:1}100%{transform:translateX(100px);opacity:0}}
+@keyframes result{0%,65%{opacity:.16}82%,100%{opacity:1}}
+@keyframes gentle-parallax{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.5px)}}
+.atlas-motion{animation:flow 2s linear infinite}
+.atlas-motion.parallax{animation:gentle-parallax 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.bit{animation:bit 2.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.result{animation:result 2.5s ease-in-out infinite}
+.atlas-motion-off .atlas-motion{animation:none!important}
+</style><ellipse cx="240" cy="235" rx="145" ry="5" fill="#01080d" opacity=".34"/><g class="atlas-motion parallax" data-safe-bounds="42 32 396 234"><rect x="55" y="117" width="116" height="52" rx="4" fill="#0b2935" stroke="#55e7ec" stroke-width="1.4" opacity="0.98"/>
+<rect x="55" y="183" width="116" height="52" rx="4" fill="#0b2935" stroke="#ffc36b" stroke-width="1.4" opacity="0.98"/>
+<rect x="201" y="139" width="89" height="54" rx="4" fill="#0b2935" stroke="#ff78bd" stroke-width="1.4" opacity="0.98"/>
+<rect x="341" y="139" width="87" height="54" rx="4" fill="#0b2935" stroke="#69a7ff" stroke-width="1.4" opacity="0.98"/>
+<path d="M 171 143 L 201 143" fill="none" stroke="#55e7ec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 171 209 L 185 209 L 185 180 L 201 180" fill="none" stroke="#ffc36b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 290 166 L 341 166" fill="none" stroke="#88efbd" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 384 193 L 384 220 L 244 220 L 244 193" fill="none" stroke="#69a7ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="5 4"/>
+<circle cx="185" cy="143" r="4" fill="#55e7ec" stroke="#e8fcff" stroke-width="0.5" opacity="1"/>
+<circle cx="185" cy="209" r="4" fill="#ffc36b" stroke="#e8fcff" stroke-width="0.5" opacity="1"/></g><text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">Interruptions, exceptions et traps</text>
+<text x="240" y="74" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2" paint-order="stroke">Trap vers le gestionnaire</text>
+<text x="145" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2" paint-order="stroke">Synchrone</text>
+<text x="335" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2" paint-order="stroke">Asynchrone</text></svg>
