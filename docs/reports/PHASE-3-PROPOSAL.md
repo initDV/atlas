@@ -1,6 +1,8 @@
-# Rapport — phase 3, proposition des sujets processeur
+# Rapport historique — proposition des sujets processeur
 
 Date : 2026-12-11
+
+> Ce rapport décrit l'état avant approbation. Rak a depuis validé le viewBox 480 × 300, la marge de sécurité de 8 %, les variantes CPU-002/025/035 et la liste des 100 sujets sous réserve de revue finale. Voir le [rapport de revue](PHASE-3-REVIEW.md).
 
 ## État de la feuille de route
 

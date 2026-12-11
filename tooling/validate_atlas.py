@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import sys
 import unicodedata
@@ -12,6 +13,8 @@ from pathlib import Path, PurePosixPath
 from typing import Any
 
 MAX_SVG_BYTES = 15_360
+VIEWBOX = (0.0, 0.0, 480.0, 300.0)
+SAFE_MARGIN_PERCENT = 8.0
 SVG_NS = "http://www.w3.org/2000/svg"
 SVG_TAG = f"{{{SVG_NS}}}svg"
 FORBIDDEN_TAGS = {"script", "foreignObject", "image", "feImage", "audio", "video", "iframe", "text", "use"}
@@ -30,9 +33,12 @@ def _local_name(tag: str) -> str:
 
 def _number(value: str, context: str) -> float:
     try:
-        return float(value)
+        number = float(value)
     except (TypeError, ValueError) as exc:
         raise ValidationError(f"{context}: valeur numérique invalide {value!r}") from exc
+    if not math.isfinite(number):
+        raise ValidationError(f"{context}: valeur non finie interdite {value!r}")
+    return number
 
 
 def _safe_path(path_value: str) -> PurePosixPath:
@@ -104,7 +110,9 @@ def _check_geometry(element: ET.Element, safe: tuple[float, float, float, float]
         bounds = attrs.get("data-safe-bounds", "").replace(",", " ").split()
         if len(bounds) != 4:
             raise ValidationError(f"{where}: un élément transformé doit déclarer data-safe-bounds='x y largeur hauteur'")
-        x, y, width, height = map(float, bounds)
+        x, y, width, height = (_number(value, where) for value in bounds)
+        if width < 0 or height < 0:
+            raise ValidationError(f"{where}: data-safe-bounds doit avoir une largeur et hauteur positives")
         inside(x, y, x + width, y + height)
 
     if name == "path":
@@ -159,23 +167,29 @@ def validate_svg(svg_path: Path) -> list[str]:
     if re.search(r"(?:^|;)\s*(?:width|height)\s*:", root_style, re.IGNORECASE):
         errors.append(f"{svg_path}: ne pas fixer width/height dans le style racine")
     vb = root.attrib.get("viewBox", "").replace(",", " ").split()
+    safe = (38.4, 24.0, 441.6, 276.0)
     if len(vb) != 4:
         errors.append(f"{svg_path}: viewBox requis au format x y largeur hauteur")
-        safe = (40.0, 40.0, 440.0, 440.0)
     else:
         try:
             vx, vy, vw, vh = map(float, vb)
-            if (vx, vy, vw, vh) != (0.0, 0.0, 480.0, 480.0):
-                errors.append(f"{svg_path}: la base de dessin doit être viewBox='0 0 480 480'")
-            if vw <= 0 or vh <= 0 or vw != vh:
-                errors.append(f"{svg_path}: viewBox doit être carré et de taille positive")
-            margin = _number(root.attrib.get("data-safe-margin", "0"), str(svg_path))
-            if margin < 38.4:
-                errors.append(f"{svg_path}: data-safe-margin doit réserver au moins 8 % de chaque côté")
-            safe = (vx + margin, vy + margin, vx + vw - margin, vy + vh - margin)
+            if (vx, vy, vw, vh) != VIEWBOX:
+                errors.append(f"{svg_path}: la base de dessin doit être viewBox='0 0 480 300'")
+            if vw <= 0 or vh <= 0:
+                errors.append(f"{svg_path}: viewBox doit avoir une taille positive")
+            margin_text = root.attrib.get("data-safe-margin", "")
+            margin_match = re.fullmatch(r"\s*([-+]?(?:\d*\.\d+|\d+\.?\d*))%\s*", margin_text)
+            if not margin_match:
+                raise ValidationError(f"{svg_path}: data-safe-margin doit être un pourcentage, par exemple '8%'")
+            margin = float(margin_match.group(1))
+            if not 0 <= margin < 50:
+                raise ValidationError(f"{svg_path}: data-safe-margin doit être compris entre 0 % et 50 %")
+            if margin < SAFE_MARGIN_PERCENT:
+                errors.append(f"{svg_path}: data-safe-margin doit réserver au moins 8 % de chaque bord")
+            safe = (vx + vw * margin / 100, vy + vh * margin / 100,
+                    vx + vw * (1 - margin / 100), vy + vh * (1 - margin / 100))
         except (ValueError, ValidationError) as exc:
             errors.append(str(exc))
-            safe = (40.0, 40.0, 440.0, 440.0)
     if root.attrib.get("preserveAspectRatio") != "xMidYMid meet":
         errors.append(f"{svg_path}: preserveAspectRatio='xMidYMid meet' requis pour éviter découpe et déformation")
     if "background" in root.attrib.get("style", "").lower():
@@ -212,10 +226,12 @@ def validate_svg(svg_path: Path) -> list[str]:
             try:
                 if len(bounds) != 4:
                     raise ValueError("attendu : x y largeur hauteur")
-                x, y, width, height = map(float, bounds)
+                x, y, width, height = (_number(value, str(svg_path)) for value in bounds)
+                if width < 0 or height < 0:
+                    raise ValueError("largeur et hauteur doivent être positives")
                 if x < safe[0] or y < safe[1] or x + width > safe[2] or y + height > safe[3]:
                     raise ValueError("boîte déclarée hors de la zone de sécurité")
-            except ValueError as exc:
+            except (ValueError, ValidationError) as exc:
                 errors.append(f"{svg_path}: <{name}> transformé : data-safe-bounds invalide ({exc})")
         for attr, value in element.attrib.items():
             attr_name = _local_name(attr).lower()

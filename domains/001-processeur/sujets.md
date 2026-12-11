@@ -1,6 +1,6 @@
-# Processeur — proposition de 100 sujets
+# Processeur — liste de 100 sujets
 
-**Statut : à valider par Rak.** Les identifiants sont provisoires. Aucun sujet n'est encore dessiné. Chaque famille contient 10 sujets distincts.
+**Statut : liste approuvée après revue finale des proximités.** La revue ne relève pas de doublon exact; les sujets proches sont séparés par leur échelle et leur question pédagogique. Les identifiants restent provisoires. Aucun sujet n'est encore dessiné. Chaque famille contient 10 sujets.
 
 ## Famille 1 — Anatomie, boîtier et fabrication
 
@@ -132,9 +132,24 @@
 99. **CPU-099 — Meltdown** : lecture spéculative liée aux contrôles de privilèges et mesures correctives.
 100. **CPU-100 — Processeur quantique et CPU classique** : bits contre qubits et différence entre calcul quantique et processeur généraliste.
 
-## Comparaison de projection proposée — 6 dessins supplémentaires
+## Pilote approuvé — 10 sujets ordinaires
 
-Ces variantes ne créent pas de sujets supplémentaires et ne sont pas encore dessinées. Elles s'ajouteront aux 10 hologrammes du pilote, soit 16 visuels de test au total :
+Sélection de travail pour représenter des échelles, mécanismes et formes pédagogiques variés; ces dessins ne changent pas le catalogue des 100 sujets :
+
+- CPU-001 — vue d'ensemble du processeur dans un ordinateur;
+- CPU-013 — ALU et addition entière;
+- CPU-019 — unité vectorielle SIMD;
+- CPU-029 — prédiction de branchement;
+- CPU-032 — cache L1 de données;
+- CPU-039 — cohérence MESI entre caches;
+- CPU-042 — SMT et partage des ressources d'un cœur;
+- CPU-064 — contrôleur mémoire et canaux DDR;
+- CPU-073 — turbo et boost par cœur;
+- CPU-087 — throttling thermique.
+
+## Comparaison de projection approuvée — 6 dessins supplémentaires
+
+Ces variantes ne créent pas de sujets supplémentaires. Elles s'ajouteront aux 10 hologrammes ordinaires du pilote, soit 16 visuels de test au total :
 
 - **CPU-002 — Boîtier et couches internes** : une version isométrique et une version en perspective à point de fuite léger.
 - **CPU-025 — Pipeline en cinq étapes** : une version isométrique et une version en perspective à point de fuite léger.

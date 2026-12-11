@@ -1,3 +1,3 @@
 # Domaine 001 — Processeur
 
-Dossier réservé au premier domaine. La liste de 100 sujets est proposée dans [`sujets.md`](sujets.md) et attend la validation de Rak. Aucun hologramme n'est dessiné.
+La liste approuvée sous réserve de revue finale se trouve dans [`sujets.md`](sujets.md). La revue n'a trouvé aucun doublon exact; les thèmes proches gardent des objectifs et des compositions distincts (voir [`PHASE-3-REVIEW.md`](../../docs/reports/PHASE-3-REVIEW.md)). Aucun hologramme du pilote n'est encore créé.

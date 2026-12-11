@@ -16,14 +16,14 @@ from build_packs import build_packs  # noqa: E402
 from validate_atlas import MAX_SVG_BYTES, validate_svg, validate_tree  # noqa: E402
 
 
-SVG_TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" preserveAspectRatio="xMidYMid meet" data-safe-margin="40">
+SVG_TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
 <title>Fixture de test</title><desc>Fichier temporaire pour tester les outils, pas un dessin de production.</desc>
 <style>
 @keyframes flow { from { opacity: .5; } to { opacity: 1; } }
 .atlas-motion { animation: flow 3s linear infinite; }
 .atlas-motion-off .atlas-motion { animation: none !important; }
 </style>
-<path d="M 90 120 L 390 120 L 390 360 L 90 360 Z" fill="none" stroke="#55e6e8" stroke-width="3"/>
+<path d="M 90 80 L 390 80 L 390 220 L 90 220 Z" fill="none" stroke="#55e6e8" stroke-width="3"/>
 <path class="atlas-motion" d="M 110 240 L 240 180 L 370 240" fill="none" stroke="#ffbf69" stroke-width="4"/>
 </svg>'''
 
@@ -67,16 +67,47 @@ class AtlasToolingTests(unittest.TestCase):
     def test_rejects_fixed_root_size_external_resource_and_unsafe_geometry(self) -> None:
         svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
         original = svg_path.read_text(encoding="utf-8")
-        svg_path.write_text(original.replace('viewBox="0 0 480 480"', 'width="480" viewBox="0 0 480 480"', 1), encoding="utf-8")
+        svg_path.write_text(original.replace('viewBox="0 0 480 300"', 'width="480" viewBox="0 0 480 300"', 1), encoding="utf-8")
         self.assertTrue(any("width/height" in error for error in validate_svg(svg_path)))
-        svg_path.write_text(original.replace('data-safe-margin="40"', 'data-safe-margin="40" href="https://example.invalid/x.svg"', 1), encoding="utf-8")
+        svg_path.write_text(original.replace('data-safe-margin="8%"', 'data-safe-margin="8%" href="https://example.invalid/x.svg"', 1), encoding="utf-8")
         self.assertTrue(any("référence externe" in error for error in validate_svg(svg_path)))
-        svg_path.write_text(original.replace("M 90 120", "M 20 120", 1), encoding="utf-8")
+        svg_path.write_text(original.replace("M 90 80", "M 20 80", 1), encoding="utf-8")
         self.assertTrue(any("zone centrale de sécurité" in error for error in validate_svg(svg_path)))
         svg_path.write_text(original.replace(".atlas-motion { animation: flow 3s linear infinite; }", ".atlas-motion { animation: none; }"), encoding="utf-8")
         self.assertTrue(any("active par défaut" in error for error in validate_svg(svg_path)))
         svg_path.write_text(original.replace("@keyframes flow", "@media (prefers-reduced-motion: reduce) { .atlas-motion { animation: none; } } @keyframes flow"), encoding="utf-8")
         self.assertTrue(any("préférence système" in error for error in validate_svg(svg_path)))
+
+    def test_requires_16_10_viewbox_and_eight_percent_per_edge(self) -> None:
+        svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
+        original = svg_path.read_text(encoding="utf-8")
+        self.assertEqual(validate_svg(svg_path), [])
+
+        svg_path.write_text(original.replace('viewBox="0 0 480 300"', 'viewBox="0 0 480 480"'), encoding="utf-8")
+        self.assertTrue(any("viewBox='0 0 480 300'" in error for error in validate_svg(svg_path)))
+
+        svg_path.write_text(original.replace('data-safe-margin="8%"', 'data-safe-margin="7.9%"'), encoding="utf-8")
+        self.assertTrue(any("au moins 8 % de chaque bord" in error for error in validate_svg(svg_path)))
+
+        svg_path.write_text(original.replace('data-safe-margin="8%"', 'data-safe-margin="24"'), encoding="utf-8")
+        self.assertTrue(any("doit être un pourcentage" in error for error in validate_svg(svg_path)))
+
+        svg_path.write_text(original.replace("M 90 80", "M 90 20"), encoding="utf-8")
+        self.assertTrue(any("zone centrale de sécurité" in error for error in validate_svg(svg_path)))
+        svg_path.write_text(original, encoding="utf-8")
+
+    def test_checks_transformed_bounds_against_rectangular_safe_area(self) -> None:
+        svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
+        original = svg_path.read_text(encoding="utf-8")
+        group = '<g transform="translate(0 0)" data-safe-bounds="50 25 20 20"><path d="M 60 40 L 70 40"/></g>'
+        svg_path.write_text(original.replace("</svg>", group + "</svg>"), encoding="utf-8")
+        self.assertEqual(validate_svg(svg_path), [])
+
+        svg_path.write_text(svg_path.read_text(encoding="utf-8").replace('data-safe-bounds="50 25 20 20"', 'data-safe-bounds="50 20 20 20"'), encoding="utf-8")
+        self.assertTrue(any("hors de la zone de sécurité" in error for error in validate_svg(svg_path)))
+
+        svg_path.write_text(svg_path.read_text(encoding="utf-8").replace('data-safe-bounds="50 20 20 20"', 'data-safe-bounds="50 NaN 20 20"'), encoding="utf-8")
+        self.assertTrue(any("valeur non finie interdite" in error for error in validate_svg(svg_path)))
 
     def test_rejects_duplicate_ids_and_triggers(self) -> None:
         metadata_path = self.domain / "holograms" / f"{self.ids[1]}.json"
