@@ -35,6 +35,7 @@ def main() -> None:
                 page.goto(base, wait_until="networkidle")
                 assert page.locator(".card").count() == count == 16
                 assert page.locator(".preview-toggle").count() == 16
+                print("Chromium: galerie responsive chargée avec 16 commandes individuelles", flush=True)
 
                 page.screenshot(path=str(artifact_dir / "gallery-mobile.png"), full_page=True)
                 page.locator(".preview-toggle").first.click()
@@ -44,11 +45,13 @@ def main() -> None:
                 assert page.locator(".card .still").count() == 16
                 assert page.locator(".card .still").evaluate_all("nodes => nodes.every(node => !node.hidden)")
                 page.locator("#motion-toggle").click()
+                print("Chromium: commandes individuelle et globale vérifiées", flush=True)
 
                 results = []
                 svg_paths = sorted((ROOT / "domains/001-processeur/holograms").glob("*.svg"))
                 assert len(svg_paths) == 16
                 for svg_path in svg_paths:
+                    print(f"Chromium: contrôle {svg_path.name}", flush=True)
                     svg_page = browser.new_page()
                     svg_page.goto(f"{base}/animated/{svg_path.name}", wait_until="load")
                     svg_page.wait_for_timeout(220)
