@@ -2,7 +2,7 @@
   "id": "cpu-019-simd-lanes",
   "title_fr": "CPU-019 — Unité vectorielle SIMD",
   "domain_id": "processor",
-  "description_fr": "Une instruction unique distribue plusieurs paires de valeurs vers quatre voies SIMD parallèles.",
+  "description_fr": "Une instruction distribue plusieurs paires de valeurs dans quatre voies parallèles.",
   "triggers": [
     "SIMD instruction voies vectorielles"
   ],

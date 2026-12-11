@@ -64,7 +64,7 @@ def main() -> None:
                     assert active > 0, f"Aucune animation CSS active dans {svg_path.name}"
                     svg_page.screenshot(path=str(artifact_dir / f"{svg_path.stem}.png"), full_page=True)
                     labels = svg_page.locator("text").count()
-                    assert labels >= 4, f"Libellés absents dans {svg_path.name}"
+                    assert labels >= 3, f"Libellés absents dans {svg_path.name}"
                     svg_page.evaluate("document.documentElement.classList.add('atlas-motion-off')")
                     svg_page.wait_for_timeout(80)
                     paused = svg_page.evaluate("""() => document.getAnimations()

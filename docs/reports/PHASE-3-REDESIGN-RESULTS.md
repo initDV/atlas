@@ -1,6 +1,8 @@
 # Résultats — refonte du pilote processeur
 
 Date : 2026-12-11
+
+> **Note de reprise (PR #8 ouverte, non fusionnée au moment de la rédaction).** Le pilote a été régénéré en isométrie uniquement; les trois versions en perspective ont été retirées et les détails restent isométriques. Chaque SVG a trois libellés courts de 16 unités. `python3 tooling/validate_atlas.py` accepte 16 visuels; la suite mise à jour passe **10/10 tests**. Les aperçus statiques ont été rendus et examinés séparément. Chromium ne peut pas être exécuté localement car le binaire manque `libnspr4.so` et `libnss3.so`, mais la CI de la [PR #8](https://github.com/initDV/atlas/pull/8) a réussi les contrôles navigateur pour les 16 SVG et la galerie au viewport mobile 390 × 844; captures dans le [run 48841910465](https://github.com/initDV/atlas/actions/runs/48841910465). Poids locaux : minimum **6 381 octets**, maximum **20 916 octets**, total brut **193 507 octets** pour les 16 SVG. La galerie locale a été générée; fusion et vérification Pages restent à confirmer. L'état détaillé est dans [`DOMAIN-1-COMPLETION-STATUS.md`](DOMAIN-1-COMPLETION-STATUS.md).
 Périmètre : uniquement les 16 visuels du pilote. Aucun des 84 autres dessins n'a été créé.
 
 ## Résumé

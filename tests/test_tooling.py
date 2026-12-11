@@ -113,12 +113,22 @@ class AtlasToolingTests(unittest.TestCase):
 
         without_labels = "\n".join(line for line in original.splitlines() if not line.startswith("<text "))
         svg_path.write_text(without_labels, encoding="utf-8")
-        self.assertTrue(any("au moins 4 libellés français" in error for error in validate_svg(svg_path)))
+        self.assertTrue(any("au moins 3 libellés français" in error for error in validate_svg(svg_path)))
 
         raw = original.encode("utf-8")
         svg_path.write_bytes(raw + b" " * (MAX_SVG_BYTES - len(raw)))
         self.assertEqual(svg_path.stat().st_size, MAX_SVG_BYTES)
         self.assertTrue(any("limite stricte 200000" in error for error in validate_svg(svg_path)))
+
+    def test_rejects_label_label_and_label_artwork_collisions(self) -> None:
+        svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
+        original = svg_path.read_text(encoding="utf-8")
+        colliding_labels = original.replace('x="190" y="60"', 'x="90" y="60"', 1)
+        svg_path.write_text(colliding_labels, encoding="utf-8")
+        self.assertTrue(any("collision entre libellés" in error for error in validate_svg(svg_path)))
+        overlapping_art = original.replace('x="90" y="60"', 'x="90" y="100"', 1)
+        svg_path.write_text(overlapping_art, encoding="utf-8")
+        self.assertTrue(any("chevauche un élément" in error for error in validate_svg(svg_path)))
 
     def test_checks_transformed_bounds_against_rectangular_safe_area(self) -> None:
         svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"

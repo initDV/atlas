@@ -2,7 +2,7 @@
   "id": "cpu-073-turbo-boost",
   "title_fr": "CPU-073 — Turbo et boost par cœur",
   "domain_id": "processor",
-  "description_fr": "Un cœur peut recevoir un boost de fréquence lorsque les limites de puissance et de température le permettent.",
+  "description_fr": "Un cœur peut recevoir un boost si la charge, la puissance et la température le permettent.",
   "triggers": [
     "turbo boost coeur frequence"
   ],

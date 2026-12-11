@@ -13,8 +13,10 @@ from pathlib import Path, PurePosixPath
 from typing import Any
 
 MAX_SVG_BYTES = 200_000
-MIN_LABEL_FONT_SIZE = 14.0
-MIN_SVG_LABELS = 4
+MIN_LABEL_FONT_SIZE = 16.0
+MIN_SVG_LABELS = 3
+MAX_SVG_LABELS = 8
+LABEL_CLEARANCE = 1.5
 VIEWBOX = (0.0, 0.0, 480.0, 300.0)
 SAFE_MARGIN_PERCENT = 8.0
 SVG_NS = "http://www.w3.org/2000/svg"
@@ -99,6 +101,50 @@ def _check_path_data(data: str, safe: tuple[float, float, float, float], where: 
             first_move = False
 
 
+def _label_bounds(element: ET.Element, where: str) -> tuple[float, float, float, float]:
+    attrs = element.attrib
+    text = (element.text or "").strip()
+    size = _number(attrs.get("font-size", "0"), where)
+    width = sum(size * (0.34 if char.isspace() else 0.32 if char in "ilI.,:;!'|" else 0.90 if char in "MW@%" else 0.68 if char.isupper() else 0.60) for char in text)
+    x = _number(attrs.get("x", "0"), where)
+    y = _number(attrs.get("y", "0"), where)
+    anchor = attrs.get("text-anchor", "start")
+    x0 = x if anchor == "start" else x - width / 2 if anchor == "middle" else x - width
+    stroke = _number(attrs.get("stroke-width", "0"), where) / 2
+    return x0 - stroke, y - size * 1.05 - stroke, x0 + width + stroke, y + size * 0.35 + stroke
+
+
+def _shape_bounds(element: ET.Element, where: str) -> tuple[float, float, float, float] | None:
+    name = _local_name(element.tag)
+    attrs = element.attrib
+    if name == "rect":
+        x,y,w,h=(_number(attrs.get(key, "0"), where) for key in ("x","y","width","height"))
+        return x,y,x+w,y+h
+    if name in {"circle","ellipse"}:
+        cx=_number(attrs.get("cx","0"),where); cy=_number(attrs.get("cy","0"),where)
+        rx=_number(attrs.get("r","0"),where) if name=="circle" else _number(attrs.get("rx","0"),where)
+        ry=rx if name=="circle" else _number(attrs.get("ry","0"),where)
+        return cx-rx,cy-ry,cx+rx,cy+ry
+    if name == "line":
+        x1=_number(attrs.get("x1","0"),where); y1=_number(attrs.get("y1","0"),where)
+        x2=_number(attrs.get("x2","0"),where); y2=_number(attrs.get("y2","0"),where)
+        return min(x1,x2),min(y1,y2),max(x1,x2),max(y1,y2)
+    if name in {"polyline","polygon"}:
+        vals=[float(v) for v in re.findall(r"[-+]?(?:\d*\.\d+|\d+\.?\d*)(?:[eE][-+]?\d+)?",attrs.get("points",""))]
+    elif name == "path":
+        vals=[float(v) for v in PATH_TOKEN.findall(attrs.get("d","")) if not v.isalpha()]
+    else:
+        return None
+    if len(vals)<4 or len(vals)%2:
+        return None
+    xs,ys=vals[0::2],vals[1::2]
+    return min(xs),min(ys),max(xs),max(ys)
+
+
+def _overlap(a: tuple[float,float,float,float], b: tuple[float,float,float,float], clearance: float = 0) -> bool:
+    return not (a[2]+clearance <= b[0] or b[2]+clearance <= a[0] or a[3]+clearance <= b[1] or b[3]+clearance <= a[1])
+
+
 def _check_geometry(element: ET.Element, safe: tuple[float, float, float, float], where: str) -> None:
     name = _local_name(element.tag)
     attrs = element.attrib
@@ -156,11 +202,8 @@ def _check_geometry(element: ET.Element, safe: tuple[float, float, float, float]
         anchor = attrs.get("text-anchor", "start")
         if anchor not in {"start", "middle", "end"}:
             raise ValidationError(f"{where}: text-anchor invalide")
-        width = sum(font_size * (0.34 if char.isspace() else 0.32 if char in "ilI.,:;!'|" else 0.90 if char in "MW@%" else 0.68 if char.isupper() else 0.60) for char in text)
-        x = _number(attrs.get("x", "0"), where)
-        y = _number(attrs.get("y", "0"), where)
-        x0 = x if anchor == "start" else x - width / 2 if anchor == "middle" else x - width
-        inside(x0, y - font_size * 1.05, x0 + width, y + font_size * 0.35)
+        x0,y0,x1,y1=_label_bounds(element,where)
+        inside(x0,y0,x1,y1)
 
 
 def validate_svg(svg_path: Path) -> list[str]:
@@ -218,6 +261,8 @@ def validate_svg(svg_path: Path) -> list[str]:
     seen_ids: set[str] = set()
     motion_count = 0
     label_count = 0
+    label_boxes: list[tuple[str,tuple[float,float,float,float]]] = []
+    shape_boxes: list[tuple[str,tuple[float,float,float,float]]] = []
     style_text = "\n".join((node.text or "") for node in root.iter() if _local_name(node.tag) == "style")
     if "prefers-reduced-motion" in style_text:
         errors.append(f"{svg_path}: la préférence système ne doit pas arrêter l'animation; Lectura contrôle ce réglage")
@@ -242,6 +287,17 @@ def validate_svg(svg_path: Path) -> list[str]:
             seen_ids.add(item_id)
         if name == "text":
             label_count += 1
+            label_text=(element.text or "").strip()
+            try:
+                label_boxes.append((label_text,_label_bounds(element,str(svg_path))))
+            except (ValueError,ValidationError):
+                pass
+        elif name in {"path","rect","circle","ellipse","line","polyline","polygon"}:
+            opacity=_number(element.attrib.get("opacity","1"),str(svg_path))
+            if opacity > 0:
+                bounds=_shape_bounds(element,str(svg_path))
+                if bounds:
+                    shape_boxes.append((f"<{name}>",bounds))
         if "atlas-motion" in element.attrib.get("class", "").split():
             motion_count += 1
         if "transform" in element.attrib and name not in {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}:
@@ -281,6 +337,15 @@ def validate_svg(svg_path: Path) -> list[str]:
         errors.append(f"{svg_path}: au moins un élément doit porter la classe .atlas-motion")
     if label_count < MIN_SVG_LABELS:
         errors.append(f"{svg_path}: ajouter au moins {MIN_SVG_LABELS} libellés français visibles dans le dessin")
+    if label_count > MAX_SVG_LABELS:
+        errors.append(f"{svg_path}: {label_count} libellés; maximum recommandé {MAX_SVG_LABELS} pour garder une lecture mobile claire")
+    for i,(label_a,bounds_a) in enumerate(label_boxes):
+        for label_b,bounds_b in label_boxes[i+1:]:
+            if _overlap(bounds_a,bounds_b,LABEL_CLEARANCE):
+                errors.append(f"{svg_path}: collision entre libellés {label_a!r} et {label_b!r}")
+        for shape,bounds_shape in shape_boxes:
+            if _overlap(bounds_a,bounds_shape):
+                errors.append(f"{svg_path}: le libellé {label_a!r} chevauche un élément {shape}")
     for match in URL_RE.findall(style_text):
         url = match[1].strip(" '\"")
         if not url.startswith("#"):

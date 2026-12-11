@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel : refonte des 16 visuels publiée.** La galerie a été redessinée après recherche individuelle, testée dans Chromium et déployée sur GitHub Pages. Aucun des 84 autres dessins n'a été commencé; ils attendent l'approbation de l'utilisateur. Lectura reste inchangé.
+> **État actuel :** correction locale du pilote de 16 visuels en cours de livraison. Les SVG isométriques sont générés et validés; les 10 tests passent et les aperçus statiques ont été examinés. La vérification Chromium/Pages doit encore être faite sur cette version. L'utilisateur a autorisé la réalisation des 100 hologrammes du domaine 1 par lots, sans validation intermédiaire; aucun autre domaine ne sera commencé. Lectura reste inchangé.
 
 ## Objectifs
 

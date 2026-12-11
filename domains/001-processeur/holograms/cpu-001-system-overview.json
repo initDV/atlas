@@ -2,7 +2,7 @@
   "id": "cpu-001-system-overview",
   "title_fr": "CPU-001 — Processeur dans un ordinateur",
   "domain_id": "processor",
-  "description_fr": "Le package carré du processeur, ses contacts, une barrette de RAM, une carte graphique à ventilateurs et un SSD M.2 sont reliés sur une carte mère.",
+  "description_fr": "Package CPU, DIMM, carte graphique à ventilateurs, SSD M.2 et carte mère reliés par leurs chemins de données.",
   "triggers": [
     "processeur ordinateur RAM GPU SSD"
   ],

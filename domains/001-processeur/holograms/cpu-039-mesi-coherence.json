@@ -2,7 +2,7 @@
   "id": "cpu-039-mesi-coherence",
   "title_fr": "CPU-039 — Cohérence MESI entre caches",
   "domain_id": "processor",
-  "description_fr": "Chaque cœur détient une ligne en état Modified, Exclusive, Shared ou Invalid; les messages d'invalidation gardent les copies cohérentes.",
+  "description_fr": "Les états M, E, S et I appartiennent à des lignes de cache; les messages gardent les copies cohérentes.",
   "triggers": [
     "MESI Modified Exclusive Shared Invalid"
   ],
