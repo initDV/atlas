@@ -2,9 +2,10 @@
   "id": "cpu-064-memory-channels",
   "title_fr": "CPU-064 — Contrôleur mémoire et canaux DDR",
   "domain_id": "processor",
-  "description_fr": "Le contrôleur relie deux canaux parallèles à plusieurs barrettes DDR; les voies parallèles augmentent le débit.",
+  "description_fr": "Le contrôleur mémoire dessert deux canaux DDR reliés à des barrettes DIMM distinctes.",
   "triggers": [
-    "controleur memoire canaux DDR"
+    "controleur memoire canaux DDR DIMM"
   ],
-  "svg": "holograms/cpu-064-memory-channels.svg"
+  "svg": "holograms/cpu-064-memory-channels.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }

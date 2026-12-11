@@ -12,12 +12,15 @@ import xml.etree.ElementTree as ET
 from pathlib import Path, PurePosixPath
 from typing import Any
 
-MAX_SVG_BYTES = 15_360
+MAX_SVG_BYTES = 200_000
+MIN_LABEL_FONT_SIZE = 14.0
+MIN_SVG_LABELS = 4
 VIEWBOX = (0.0, 0.0, 480.0, 300.0)
 SAFE_MARGIN_PERCENT = 8.0
 SVG_NS = "http://www.w3.org/2000/svg"
 SVG_TAG = f"{{{SVG_NS}}}svg"
-FORBIDDEN_TAGS = {"script", "foreignObject", "image", "feImage", "audio", "video", "iframe", "text", "use"}
+FORBIDDEN_TAGS = {"script", "foreignObject", "image", "feImage", "audio", "video", "iframe", "textPath", "use"}
+SAFE_FONT_FAMILIES = {"Arial, Helvetica, sans-serif", "Arial, sans-serif", "sans-serif"}
 PATH_TOKEN = re.compile(r"[A-Za-z]|[-+]?(?:\d*\.\d+|\d+\.?\d*)(?:[eE][-+]?\d+)?")
 EXTERNAL_SCHEME = re.compile(r"(?:https?:|data:|file:|javascript:|//)", re.IGNORECASE)
 URL_RE = re.compile(r"url\(\s*(['\"]?)(.*?)\1\s*\)", re.IGNORECASE)
@@ -104,7 +107,7 @@ def _check_geometry(element: ET.Element, safe: tuple[float, float, float, float]
 
     def inside(x0: float, y0: float, x1: float, y1: float) -> None:
         if x0 - stroke < min_x or y0 - stroke < min_y or x1 + stroke > max_x or y1 + stroke > max_y:
-            raise ValidationError(f"{where}: dessin ou trait hors de la zone centrale de sécurité")
+            raise ValidationError(f"{where}: dessin ou trait [{x0:g}, {y0:g}, {x1:g}, {y1:g}] hors de la zone centrale de sécurité [{min_x:g}, {min_y:g}, {max_x:g}, {max_y:g}]")
 
     if "transform" in attrs:
         bounds = attrs.get("data-safe-bounds", "").replace(",", " ").split()
@@ -141,6 +144,23 @@ def _check_geometry(element: ET.Element, safe: tuple[float, float, float, float]
             raise ValidationError(f"{where}: points invalide")
         xs, ys = vals[0::2], vals[1::2]
         inside(min(xs), min(ys), max(xs), max(ys))
+    elif name == "text":
+        text = (element.text or "").strip()
+        if not text or list(element):
+            raise ValidationError(f"{where}: une étiquette doit contenir du texte simple, sans tspan")
+        font_size = _number(attrs.get("font-size", "0"), where)
+        if font_size < MIN_LABEL_FONT_SIZE:
+            raise ValidationError(f"{where}: taille de libellé trop petite; minimum {MIN_LABEL_FONT_SIZE:g} unités")
+        if attrs.get("font-family") not in SAFE_FONT_FAMILIES:
+            raise ValidationError(f"{where}: utiliser une police système sûre (Arial, Helvetica, sans-serif)")
+        anchor = attrs.get("text-anchor", "start")
+        if anchor not in {"start", "middle", "end"}:
+            raise ValidationError(f"{where}: text-anchor invalide")
+        width = sum(font_size * (0.34 if char.isspace() else 0.32 if char in "ilI.,:;!'|" else 0.90 if char in "MW@%" else 0.68 if char.isupper() else 0.60) for char in text)
+        x = _number(attrs.get("x", "0"), where)
+        y = _number(attrs.get("y", "0"), where)
+        x0 = x if anchor == "start" else x - width / 2 if anchor == "middle" else x - width
+        inside(x0, y - font_size * 1.05, x0 + width, y + font_size * 0.35)
 
 
 def validate_svg(svg_path: Path) -> list[str]:
@@ -197,6 +217,7 @@ def validate_svg(svg_path: Path) -> list[str]:
 
     seen_ids: set[str] = set()
     motion_count = 0
+    label_count = 0
     style_text = "\n".join((node.text or "") for node in root.iter() if _local_name(node.tag) == "style")
     if "prefers-reduced-motion" in style_text:
         errors.append(f"{svg_path}: la préférence système ne doit pas arrêter l'animation; Lectura contrôle ce réglage")
@@ -219,6 +240,8 @@ def validate_svg(svg_path: Path) -> list[str]:
             if item_id in seen_ids:
                 errors.append(f"{svg_path}: id SVG dupliqué {item_id!r}")
             seen_ids.add(item_id)
+        if name == "text":
+            label_count += 1
         if "atlas-motion" in element.attrib.get("class", "").split():
             motion_count += 1
         if "transform" in element.attrib and name not in {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}:
@@ -243,7 +266,7 @@ def validate_svg(svg_path: Path) -> list[str]:
                 url = target[1].strip(" '\"")
                 if not url.startswith("#"):
                     errors.append(f"{svg_path}: URL externe interdite ({url})")
-        if name in {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}:
+        if name in {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon", "text"}:
             try:
                 _check_geometry(element, safe, f"{svg_path}: <{name}>")
             except (ValueError, ValidationError) as exc:
@@ -256,6 +279,8 @@ def validate_svg(svg_path: Path) -> list[str]:
                     errors.append(f"{svg_path}: fond opaque couvrant le viewBox; le fond doit être transparent")
     if motion_count == 0:
         errors.append(f"{svg_path}: au moins un élément doit porter la classe .atlas-motion")
+    if label_count < MIN_SVG_LABELS:
+        errors.append(f"{svg_path}: ajouter au moins {MIN_SVG_LABELS} libellés français visibles dans le dessin")
     for match in URL_RE.findall(style_text):
         url = match[1].strip(" '\"")
         if not url.startswith("#"):

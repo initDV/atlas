@@ -1,6 +1,7 @@
 {
   "domain_id": "processor",
-  "version": "0.1.0",
+  "version": "0.3.0",
+  "redesign_research": "../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
   "holograms": [
     {
       "metadata": "holograms/cpu-001-system-overview.json",

@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Verify all production SVG CSS motion and gallery controls in headless Chromium."""
+from __future__ import annotations
+
+import json
+import os
+import threading
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from functools import partial
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def main() -> None:
+    from build_gallery import build_gallery
+
+    with TemporaryDirectory(prefix="atlas-browser-") as temp:
+        site = Path(temp) / "gallery"
+        count = build_gallery(ROOT / "domains", site)
+        handler = partial(SimpleHTTPRequestHandler, directory=str(site))
+        server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        base = f"http://127.0.0.1:{server.server_port}"
+        try:
+            artifact_dir = Path(os.environ.get("ATLAS_BROWSER_ARTIFACTS", Path(temp) / "previews"))
+            artifact_dir.mkdir(parents=True, exist_ok=True)
+            with sync_playwright() as playwright:
+                browser = playwright.chromium.launch()
+                page = browser.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=1)
+                page_errors: list[str] = []
+                page.on("pageerror", lambda error: page_errors.append(str(error)))
+                page.goto(base, wait_until="networkidle")
+                check = lambda condition, message: (_ for _ in ()).throw(AssertionError(message)) if not condition else None
+                check(page.locator(".card").count() == count == 16, f"gallery cards expected 16, got {page.locator('.card').count()} / build {count}")
+                check(page.locator(".preview-toggle").count() == 16, f"preview controls expected 16, got {page.locator('.preview-toggle').count()}")
+                print("Chromium: galerie responsive chargée avec 16 commandes individuelles", flush=True)
+
+                page.screenshot(path=str(artifact_dir / "gallery-mobile.png"), full_page=True)
+                page.locator(".preview-toggle").first.click()
+                check(page.locator(".card").first.locator(".still").is_visible(), "per-card button did not show the still preview")
+                check(page.locator(".card").first.locator(".preview-toggle").get_attribute("aria-pressed") == "true", "per-card aria-pressed not true")
+                check(not page_errors, f"gallery JavaScript errors: {page_errors}")
+                page.locator("#motion-toggle").click()
+                check(page.locator(".card .still").count() == 16, "still asset count changed")
+                check(page.locator(".card .still").evaluate_all("nodes => nodes.every(node => !node.hidden)"), "global motion control did not pause every card")
+                page.locator("#motion-toggle").click()
+                print("Chromium: commandes individuelle et globale vérifiées", flush=True)
+
+                results = []
+                svg_paths = sorted((ROOT / "domains/001-processeur/holograms").glob("*.svg"))
+                check(len(svg_paths) == 16, f"expected 16 SVGs, found {len(svg_paths)}")
+                for svg_path in svg_paths:
+                    print(f"Chromium: contrôle {svg_path.name}", flush=True)
+                    svg_page = browser.new_page()
+                    svg_page.goto(f"{base}/animated/{svg_path.name}", wait_until="load")
+                    svg_page.wait_for_timeout(220)
+                    active = svg_page.evaluate("""() => document.getAnimations()
+                      .filter(animation => animation.playState === 'running').length""")
+                    assert active > 0, f"Aucune animation CSS active dans {svg_path.name}"
+                    svg_page.screenshot(path=str(artifact_dir / f"{svg_path.stem}.png"), full_page=True)
+                    labels = svg_page.locator("text").count()
+                    assert labels >= 4, f"Libellés absents dans {svg_path.name}"
+                    svg_page.evaluate("document.documentElement.classList.add('atlas-motion-off')")
+                    svg_page.wait_for_timeout(80)
+                    paused = svg_page.evaluate("""() => document.getAnimations()
+                      .every(animation => animation.playState !== 'running')""")
+                    assert paused, f"L'arrêt du mouvement échoue dans {svg_path.name}"
+                    results.append({"svg": svg_path.name, "running_animations": active, "french_labels": labels, "pausable": paused})
+                    svg_page.close()
+                browser.close()
+                print(json.dumps({"browser": "Chromium", "gallery_cards": count, "mobile_viewport": "390x844", "gallery_individual_and_global_controls": "passed", "svgs": results}, ensure_ascii=False, indent=2))
+        finally:
+            server.shutdown()
+            server.server_close()
+            thread.join(timeout=2)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as exc:
+        print(f"::error title=Chromium browser check::{type(exc).__name__}: {exc}", flush=True)
+        raise

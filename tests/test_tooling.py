@@ -18,6 +18,10 @@ from validate_atlas import MAX_SVG_BYTES, validate_svg, validate_tree  # noqa: E
 
 SVG_TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
 <title>Fixture de test</title><desc>Fichier temporaire pour tester les outils, pas un dessin de production.</desc>
+<text x="90" y="60" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">CPU</text>
+<text x="190" y="60" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">RAM</text>
+<text x="290" y="60" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">ALU</text>
+<text x="390" y="60" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">Cache</text>
 <style>
 @keyframes flow { from { opacity: .5; } to { opacity: 1; } }
 .atlas-motion { animation: flow 3s linear infinite; }
@@ -96,6 +100,26 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertTrue(any("zone centrale de sécurité" in error for error in validate_svg(svg_path)))
         svg_path.write_text(original, encoding="utf-8")
 
+    def test_enforces_mobile_labels_safe_fonts_and_200kb_limit(self) -> None:
+        svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
+        original = svg_path.read_text(encoding="utf-8")
+        self.assertEqual(validate_svg(svg_path), [])
+
+        svg_path.write_text(original.replace('font-size="16"', 'font-size="10"', 1), encoding="utf-8")
+        self.assertTrue(any("taille de libellé trop petite" in error for error in validate_svg(svg_path)))
+
+        svg_path.write_text(original.replace('font-family="Arial, Helvetica, sans-serif"', 'font-family="FancyWebFont"', 1), encoding="utf-8")
+        self.assertTrue(any("police système sûre" in error for error in validate_svg(svg_path)))
+
+        without_labels = "\n".join(line for line in original.splitlines() if not line.startswith("<text "))
+        svg_path.write_text(without_labels, encoding="utf-8")
+        self.assertTrue(any("au moins 4 libellés français" in error for error in validate_svg(svg_path)))
+
+        raw = original.encode("utf-8")
+        svg_path.write_bytes(raw + b" " * (MAX_SVG_BYTES - len(raw)))
+        self.assertEqual(svg_path.stat().st_size, MAX_SVG_BYTES)
+        self.assertTrue(any("limite stricte 200000" in error for error in validate_svg(svg_path)))
+
     def test_checks_transformed_bounds_against_rectangular_safe_area(self) -> None:
         svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
         original = svg_path.read_text(encoding="utf-8")
@@ -163,6 +187,8 @@ class AtlasToolingTests(unittest.TestCase):
         page = (output / "index.html").read_text(encoding="utf-8")
         self.assertIn("Réduire le mouvement", page)
         self.assertIn("static/fixture-cpu.svg", page)
+        self.assertEqual(page.count('class="preview-toggle"'), 3)
+        self.assertIn("Arrêter l’aperçu animé", page)
         self.assertNotIn("https://", page)
 
 

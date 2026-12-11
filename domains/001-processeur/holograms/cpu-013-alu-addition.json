@@ -2,9 +2,10 @@
   "id": "cpu-013-alu-addition",
   "title_fr": "CPU-013 — ALU et addition entière",
   "domain_id": "processor",
-  "description_fr": "Deux opérandes entrent dans l'ALU; les cellules figurent les bits, la retenue circule vers le résultat.",
+  "description_fr": "Les bits de deux opérandes circulent dans un additionneur à quatre colonnes; les retenues passent entre les colonnes et le résultat apparaît à la sortie.",
   "triggers": [
-    "ALU addition entiere"
+    "ALU addition bits retenue resultat"
   ],
-  "svg": "holograms/cpu-013-alu-addition.svg"
+  "svg": "holograms/cpu-013-alu-addition.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }

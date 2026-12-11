@@ -1,10 +1,11 @@
 {
   "id": "cpu-025-pipeline-isometrique",
-  "title_fr": "CPU-025 — Pipeline en cinq étapes (isométrie)",
+  "title_fr": "CPU-025 — Pipeline classique en cinq étapes (isométrie)",
   "domain_id": "processor",
-  "description_fr": "Cinq étages en volume montrent plusieurs instructions en cours d'avancement dans le pipeline, en projection isométrique.",
+  "description_fr": "Modèle pédagogique IF, ID, EX, MEM et WB; plusieurs instructions occupent des étages différents en parallèle, en isométrie.",
   "triggers": [
     "pipeline cinq etapes isometrique"
   ],
-  "svg": "holograms/cpu-025-pipeline-isometrique.svg"
+  "svg": "holograms/cpu-025-pipeline-isometrique.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }

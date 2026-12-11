@@ -2,9 +2,10 @@
   "id": "cpu-029-branch-prediction",
   "title_fr": "CPU-029 — Prédiction de branchement",
   "domain_id": "processor",
-  "description_fr": "Le prédicteur choisit une route probable; le chemin lumineux est anticipé et l'autre reste atténué.",
+  "description_fr": "Le prédicteur consulte ses compteurs et sa table de cibles, puis anticipe une voie; la décision réelle peut confirmer ou corriger ce choix.",
   "triggers": [
-    "prediction de branchement"
+    "prediction branchement BTB"
   ],
-  "svg": "holograms/cpu-029-branch-prediction.svg"
+  "svg": "holograms/cpu-029-branch-prediction.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }

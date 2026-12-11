@@ -35,8 +35,9 @@ def _page(records: list[dict]) -> str:
         triggers = ", ".join(html.escape(t) for t in meta["triggers"])
         cards.append(f'''<article class="card" data-search="{title} {domain} {description} {triggers}">
   <div class="visual">
-    <img class="animated" src="animated/{ident}.svg" alt="{title}, animation en cours" loading="lazy">
+    <img class="animated" src="animated/{ident}.svg" alt="{title}, aperçu animé" loading="lazy">
     <img class="still" src="static/{ident}.svg" alt="{title}, image fixe" loading="lazy" hidden>
+    <button class="preview-toggle" type="button" aria-pressed="false" aria-label="Arrêter l’aperçu animé : {title}">Arrêter l’aperçu animé</button>
   </div>
   <div class="details"><p class="domain">{domain}</p><h2>{title}</h2><p>{description}</p><p class="triggers"><strong>Déclencheurs :</strong> {triggers}</p></div>
 </article>''')
@@ -67,9 +68,10 @@ button:focus-visible, input:focus-visible {{ outline: 3px solid #ffbf69; outline
 main {{ padding: 1.2rem clamp(1rem, 4vw, 3rem) 3rem; }}
 .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }}
 .card {{ overflow: hidden; border: 1px solid #2b6470; border-radius: .9rem; background: #0c202a; }}
-.visual {{ display: grid; place-items: center; min-height: 15rem; padding: .4rem; background: radial-gradient(ellipse at center, #102a35 0, #091a22 72%); }}
+.visual {{ display: grid; grid-template-rows: 1fr auto; justify-items: center; min-height: 15rem; padding: .4rem; background: radial-gradient(ellipse at center, #102a35 0, #091a22 72%); }}
 .visual img {{ grid-area: 1 / 1; display: block; width: min(100%, 22rem); height: auto; aspect-ratio: 16 / 10; object-fit: contain; }}
 .visual img[hidden] {{ display: none; }}
+.preview-toggle {{ grid-area: 2 / 1; justify-self: end; margin: .25rem; padding: .4rem .55rem; font-size: .82rem; }}
 .details {{ padding: .9rem 1rem 1rem; }}
 .details h2 {{ margin: .25rem 0 .5rem; font-size: 1.15rem; }}
 .details p {{ line-height: 1.5; }}
@@ -95,14 +97,22 @@ main {{ padding: 1.2rem clamp(1rem, 4vw, 3rem) 3rem; }}
   const cards = [...document.querySelectorAll('.card')];
   const count = document.getElementById('count');
   let reduced = false;
+  const setCardMotion = (card, stopped) => {{
+    const button = card.querySelector('.preview-toggle');
+    button.setAttribute('aria-pressed', String(stopped));
+    button.textContent = stopped ? 'Lire l’aperçu animé' : 'Arrêter l’aperçu animé';
+    button.setAttribute('aria-label', stopped ? 'Lire l’aperçu animé : ' + card.querySelector('h2').textContent : 'Arrêter l’aperçu animé : ' + card.querySelector('h2').textContent);
+    card.querySelector('.animated').hidden = stopped;
+    card.querySelector('.still').hidden = !stopped;
+  }};
+  cards.forEach(card => card.querySelector('.preview-toggle').addEventListener('click', () => {{
+    setCardMotion(card, card.querySelector('.preview-toggle').getAttribute('aria-pressed') !== 'true');
+  }}));
   toggle.addEventListener('click', () => {{
     reduced = !reduced;
     toggle.setAttribute('aria-pressed', String(reduced));
     toggle.textContent = reduced ? 'Lire les animations' : 'Réduire le mouvement';
-    document.querySelectorAll('.card').forEach(card => {{
-      card.querySelector('.animated').hidden = reduced;
-      card.querySelector('.still').hidden = !reduced;
-    }});
+    cards.forEach(card => setCardMotion(card, reduced));
   }});
   search.addEventListener('input', () => {{
     const query = search.value.trim().toLocaleLowerCase('fr');

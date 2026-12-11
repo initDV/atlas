@@ -2,9 +2,10 @@
   "id": "cpu-087-thermal-throttling",
   "title_fr": "CPU-087 — Throttling thermique",
   "domain_id": "processor",
-  "description_fr": "La chaleur monte depuis le die; une limite réduit le débit des signaux pour protéger le processeur.",
+  "description_fr": "Une sonde surveille la chaleur; après le seuil, la gestion thermique réduit la fréquence pour protéger le processeur.",
   "triggers": [
-    "throttling thermique"
+    "throttling thermique sonde frequence"
   ],
-  "svg": "holograms/cpu-087-thermal-throttling.svg"
+  "svg": "holograms/cpu-087-thermal-throttling.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }

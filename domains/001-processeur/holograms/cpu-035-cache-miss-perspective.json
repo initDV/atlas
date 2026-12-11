@@ -2,9 +2,10 @@
   "id": "cpu-035-cache-miss-perspective",
   "title_fr": "CPU-035 — Parcours d'un défaut de cache (perspective)",
   "domain_id": "processor",
-  "description_fr": "Même parcours de défaut de L1 à L2, L3 et RAM, en perspective légère à un point de fuite.",
+  "description_fr": "Même parcours de L1 vers la RAM et retour, en perspective légère à un point de fuite.",
   "triggers": [
     "defaut cache L1 L2 L3 RAM perspective"
   ],
-  "svg": "holograms/cpu-035-cache-miss-perspective.svg"
+  "svg": "holograms/cpu-035-cache-miss-perspective.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
 }
