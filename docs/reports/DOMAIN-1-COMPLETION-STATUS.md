@@ -14,10 +14,10 @@ L'utilisateur autorise l'achèvement autonome de **100 hologrammes au total** po
 - **Lot 02 CPU-014 à CPU-018, CPU-020 à CPU-024 : 10/10 générés, examinés, testés, fusionnés et publiés.** Recherche dédiée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-02.md`](DOMAIN-1-RESEARCH-BATCH-02.md). Les 10 PNG Resvg finaux ont été examinés individuellement à 960×600; aucune reprise de contenu n'a été nécessaire après revue.
 - **Validations du lot 02 :** validateur accepte **36 SVG**; suite locale de **10 tests** réussie; Chromium mobile CI réussi ([PR run 48844834477](https://github.com/initDV/atlas/actions/runs/48844834477), [main run 48845047786](https://github.com/initDV/atlas/actions/runs/48845047786)). [PR #10](https://github.com/initDV/atlas/pull/10) fusionnée le 2026-12-11; Pages déployé ([run 48845047678](https://github.com/initDV/atlas/actions/runs/48845047678)). La galerie vérifiée avec cache busting affiche CPU-014 à CPU-024, en omettant CPU-019 déjà présent.
 - **Lot 03 CPU-026 à CPU-038 (hors CPU-029, CPU-032 et CPU-035 déjà pilotes) : 10/10 générés, examinés, fusionnés et publiés.** Recherche dédiée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-03.md`](DOMAIN-1-RESEARCH-BATCH-03.md). PR #12; Chromium mobile CI, CI `main` et Pages réussis.
-- **Lot 04 CPU-040, CPU-041 et CPU-043 à CPU-050 (CPU-042 déjà pilote) : 10/10 générés et examinés localement.** Recherche dédiée consignée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-04.md`](DOMAIN-1-RESEARCH-BATCH-04.md). Les dix rendus Resvg finaux ont été examinés individuellement à 960×600; aucun défaut nécessitant reprise n'a été retenu.
-- **Validations locales lot 04 :** validateur accepte **56 SVG**; galerie locale générée pour 56 actifs; 10 tests réussis; `git diff --check` propre. Chromium CI, PR et Pages restent à faire.
+- **Lot 04 CPU-040, CPU-041 et CPU-043 à CPU-050 (CPU-042 déjà pilote) : 10/10 générés, examinés, fusionnés et publiés.** Recherche dédiée consignée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-04.md`](DOMAIN-1-RESEARCH-BATCH-04.md). [PR #13](https://github.com/initDV/atlas/pull/13) fusionnée le 2026-12-11; Chromium CI, CI `main` et Pages réussis ([run 48847364565](https://github.com/initDV/atlas/actions/runs/48847364565), [run 48847364594](https://github.com/initDV/atlas/actions/runs/48847364594)). Dix rendus Resvg revus individuellement à 960×600.
+- **Validations locales lot 04 :** validateur accepte **56 SVG**; galerie locale générée pour 56 actifs; 10 tests réussis; `git diff --check` propre. Galerie publiée vérifiée à https://initdv.github.io/atlas/?v=56.
 - **Tailles lot 02 :** 3 938 à 8 166 octets, total 55 394 octets. **Tailles lot 03 :** 5 476 à 8 081 octets, total 65 887 octets. Le lot 04 et le cumul des 56 SVG sont suivis par le manifeste et les fichiers générés; plafond strict de 200 000 octets par fichier respecté.
-- **Total de l'objectif : 56/100 actifs produits; 44 actifs restent à produire.** Le pack final, son index complet et la release de test ne sont pas créés.
+- **Total de l'objectif : 56/100 actifs publiés; 44 actifs restent à produire.** Le pack final, son index complet et la release de test ne sont pas créés.
 - **Périmètre du lot 02 :** CPU-019 est sauté car déjà présent dans le pilote; les 10 sujets du lot recherché sont CPU-014 à CPU-018 et CPU-020 à CPU-024.
 
 ## Journal des lots
@@ -28,12 +28,12 @@ L'utilisateur autorise l'achèvement autonome de **100 hologrammes au total** po
 | 01 | CPU-003 à CPU-012, 10 actifs | Terminée et documentée | 10/10 générés; 4 SVG ayant reçu une reprise après aperçu | Validateur accepte 26 au total; 10 tests passent | 10 aperçus statiques examinés; Chromium CI réussi | PR #9 fusionnée; Pages vérifié |
 | 02 | CPU-014 à CPU-018, CPU-020 à CPU-024 | Terminée et documentée avant dessin | 10/10 générés; 0 reprise après revue | Validateur accepte 36 au total; 10 tests passent | 10 aperçus Resvg examinés; Chromium CI réussi | PR #10 fusionnée; Pages vérifié |
 | 03 | CPU-026–028, 030–031, 033–034, 036–038 | Terminée et documentée avant dessin | 10/10 générés; 0 reprise après revue | Validateur accepte 46 au total; 10 tests passent | 10 aperçus Resvg examinés; Chromium mobile CI réussi | PR #12 fusionnée; CI `main` et Pages réussis |
-| 04 | CPU-040, 041, 043–050 (CPU-042 déjà pilote) | Terminée et documentée avant dessin | 10/10 générés; aucune reprise après revue | Validateur accepte 56 au total; 10 tests passent | 10 aperçus Resvg examinés à 960×600; CI à faire | À lancer |
-| 05+ | À définir parmi les sujets restants | Pas commencé | 0 | Pas exécuté | Pas exécuté | Pas commencé |
+| 04 | CPU-040, 041, 043–050 (CPU-042 déjà pilote) | Terminée et documentée avant dessin | 10/10 générés; aucune reprise après revue | Validateur accepte 56 au total; 10 tests passent | 10 aperçus Resvg examinés à 960×600; Chromium mobile CI réussi | PR #13 fusionnée; CI `main`, Pages et galerie vérifiés |
+| 05 | CPU-051–060 | Recherche documentée avant dessin dans [`DOMAIN-1-RESEARCH-BATCH-05.md`](DOMAIN-1-RESEARCH-BATCH-05.md) | 0/10; dessins pas commencés | Pas exécuté | Pas exécuté | Pas commencé |
+| 06+ | À définir parmi les sujets restants | Pas commencé | 0 | Pas exécuté | Pas exécuté | Pas commencé |
 
 ## Reprise
 
-1. Publier le lot 04 via une PR dédiée; les 10 dessins sont générés, validés localement et examinés individuellement.
-2. Confirmer la CI Chromium mobile; corriger tout échec avant fusion.
-3. Fusionner et vérifier Pages avant de commencer la recherche du lot 05.
-4. Continuer jusqu'à 100 actifs; assembler pack et index, mesurer la taille réelle, publier la release d'essai et consigner nombres de dessins/refaits, problèmes, tailles et liens.
+1. Générer CPU-051–060 conformément à la recherche déjà consignée dans [`DOMAIN-1-RESEARCH-BATCH-05.md`](DOMAIN-1-RESEARCH-BATCH-05.md); aucune génération n'a commencé.
+2. Revoir chaque aperçu, valider, puis fusionner et vérifier Pages avant d'ouvrir la recherche du lot suivant.
+3. Continuer jusqu'à 100 actifs; assembler pack et index, mesurer la taille réelle, publier la release d'essai et consigner nombres de dessins/refaits, problèmes, tailles et liens.

@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel :** le pilote et les lots 01–03 sont publiés (PR #8 à #12; CI Chromium et Pages réussis). Le lot 04 (CPU-040, 041, 043–050; CPU-042 déjà présent) a sa recherche préalable consignée, ses 10 SVG créés et examinés individuellement; validation locale (56 SVG) et 10 tests réussis. PR/CI/Pages en attente. Domaine 1 : 56/100 actifs; CPU-042 exclu car déjà pilote. Seul le domaine 1 reste dans le périmètre; Lectura reste inchangé.
+> **État actuel :** le pilote et les lots 01–04 sont publiés (PR #8 à #10, #12 et #13; CI Chromium et Pages réussis). Le lot 04 comprend CPU-040, 041 et 043–050; CPU-042 était déjà présent. La galerie en ligne contient 56/100 actifs; 44 sujets restent à produire dans le seul domaine 1. Lectura reste inchangé.
 
 ## Objectifs
 
