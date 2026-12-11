@@ -1,6 +1,6 @@
 {
   "domain_id": "processor",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "redesign_research": "../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
   "holograms": [
     {
@@ -226,12 +226,53 @@
     {
       "metadata": "holograms/cpu-050-numa-sockets-memoire.json",
       "svg": "holograms/cpu-050-numa-sockets-memoire.svg"
+    },
+    {
+      "metadata": "holograms/cpu-051-isa-microarchitecture.json",
+      "svg": "holograms/cpu-051-isa-microarchitecture.svg"
+    },
+    {
+      "metadata": "holograms/cpu-052-modes-x86.json",
+      "svg": "holograms/cpu-052-modes-x86.svg"
+    },
+    {
+      "metadata": "holograms/cpu-053-arm-aarch64.json",
+      "svg": "holograms/cpu-053-arm-aarch64.svg"
+    },
+    {
+      "metadata": "holograms/cpu-054-riscv-base-extensions.json",
+      "svg": "holograms/cpu-054-riscv-base-extensions.svg"
+    },
+    {
+      "metadata": "holograms/cpu-055-risc-cisc.json",
+      "svg": "holograms/cpu-055-risc-cisc.svg"
+    },
+    {
+      "metadata": "holograms/cpu-056-extensions-vectorielles.json",
+      "svg": "holograms/cpu-056-extensions-vectorielles.svg"
+    },
+    {
+      "metadata": "holograms/cpu-057-intel-core-amd-ryzen.json",
+      "svg": "holograms/cpu-057-intel-core-amd-ryzen.svg"
+    },
+    {
+      "metadata": "holograms/cpu-058-apple-silicon-soc.json",
+      "svg": "holograms/cpu-058-apple-silicon-soc.svg"
+    },
+    {
+      "metadata": "holograms/cpu-059-snapdragon-soc-mobile.json",
+      "svg": "holograms/cpu-059-snapdragon-soc-mobile.svg"
+    },
+    {
+      "metadata": "holograms/cpu-060-extensions-virtualisation.json",
+      "svg": "holograms/cpu-060-extensions-virtualisation.svg"
     }
   ],
   "research_batches": [
     "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
     "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
     "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
-    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "id": "cpu-059-snapdragon-soc-mobile",
+  "title_fr": "CPU-059 — Snapdragon et SoC mobile",
+  "domain_id": "processor",
+  "description_fr": "Exemple de plateforme Snapdragon : CPU, GPU, DSP, imageur et connectivité sont intégrés autour d'un SoC; les blocs varient selon la génération.",
+  "triggers": [
+    "Snapdragon · CPU · GPU · DSP · ISP · modem"
+  ],
+  "svg": "holograms/cpu-059-snapdragon-soc-mobile.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}

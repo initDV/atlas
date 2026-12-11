@@ -1,0 +1,11 @@
+{
+  "id": "cpu-058-apple-silicon-soc",
+  "title_fr": "CPU-058 — Apple Silicon et SoC",
+  "domain_id": "processor",
+  "description_fr": "Exemple Apple silicon : un SoC peut réunir des cœurs de performance et d'efficacité avec d'autres blocs; topologie et nombre varient selon la puce.",
+  "triggers": [
+    "Apple silicon · SoC · performance · efficacité · mémoire"
+  ],
+  "svg": "holograms/cpu-058-apple-silicon-soc.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}

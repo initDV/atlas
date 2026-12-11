@@ -1,0 +1,11 @@
+{
+  "id": "cpu-051-isa-microarchitecture",
+  "title_fr": "CPU-051 — Jeu d'instructions et microarchitecture",
+  "domain_id": "processor",
+  "description_fr": "L'ISA définit le contrat visible par le logiciel; chaque microarchitecture peut l'implémenter avec une organisation interne différente.",
+  "triggers": [
+    "ISA · registres · décodage · unités d'exécution"
+  ],
+  "svg": "holograms/cpu-051-isa-microarchitecture.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}

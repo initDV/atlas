@@ -1,0 +1,11 @@
+{
+  "id": "cpu-053-arm-aarch64",
+  "title_fr": "CPU-053 — ARM, AArch32 et AArch64",
+  "domain_id": "processor",
+  "description_fr": "Arm décrit une famille d'architectures; AArch64 utilise A64, tandis qu'AArch32 peut utiliser A32 ou T32, selon le cœur.",
+  "triggers": [
+    "Arm · AArch64 · A64 · AArch32 · A32 · T32"
+  ],
+  "svg": "holograms/cpu-053-arm-aarch64.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}

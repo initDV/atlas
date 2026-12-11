@@ -1,0 +1,11 @@
+{
+  "id": "cpu-060-extensions-virtualisation",
+  "title_fr": "CPU-060 — Extensions de virtualisation",
+  "domain_id": "processor",
+  "description_fr": "Intel VMX, AMD SVM et Arm EL2 fournissent des mécanismes distincts de gestion des invités et des transitions vers l'hyperviseur.",
+  "triggers": [
+    "VMX · SVM · EL2 · invité · hyperviseur"
+  ],
+  "svg": "holograms/cpu-060-extensions-virtualisation.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}

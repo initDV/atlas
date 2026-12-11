@@ -1,0 +1,11 @@
+{
+  "id": "cpu-055-risc-cisc",
+  "title_fr": "CPU-055 — RISC et CISC sans raccourci",
+  "domain_id": "processor",
+  "description_fr": "RISC et CISC décrivent des tendances d'ISA et d'encodage, pas une mesure de vitesse; des microarchitectures modernes partagent plusieurs techniques.",
+  "triggers": [
+    "RISC · CISC · encodage · décodage · nuance"
+  ],
+  "svg": "holograms/cpu-055-risc-cisc.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}

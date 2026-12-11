@@ -12,7 +12,7 @@ Une reprise a remplacé **30 SVG** des lots 02–04 par des scènes isométrique
 
 Actifs repris : CPU-014–018, CPU-020–024, CPU-026–028, CPU-030–031, CPU-033–034, CPU-036–038, CPU-040–041 et CPU-043–050. Les 26 autres actifs (pilote et lot 01) n'ont pas été modifiés dans cette reprise.
 
-Les 30 nouveaux rendus ont été produits à 960×600 et examinés en planches visuelles regroupées par quatre. Les libellés restent sur la grille existante; les anims suggèrent les trajets, transferts ou états du mécanisme. La validation du manifeste accepte toujours 56 SVG; les dix tests unitaires passent et `git diff --check` est propre.
+Les 30 nouveaux rendus ont été produits à 960×600 et examinés en planches visuelles regroupées par quatre. Les libellés restent sur la grille existante; les animations suggèrent les trajets, transferts ou états du mécanisme. La validation accepte 56 SVG; les dix tests unitaires passent. CI Chromium mobile réussie dans le run `48854765432`. La PR [#15](https://github.com/initDV/atlas/pull/15) a été fusionnée. Pages a d'abord échoué faute d'artefact `github-pages`; le rerun du run `48854765419` a réussi. La galerie publiée `https://initdv.github.io/atlas/?v=56-visualfix` a été consultée et confirme les 56 cartes, dont les 30 entrées corrigées.
 
 ## Critères maintenus
 
@@ -26,8 +26,6 @@ Pour chaque actif repris :
 
 ## Suite de travail
 
-1. Soumettre les corrections à la CI et à Chromium mobile, fusionner et publier la galerie.
-2. Vérifier la galerie en ligne après le déploiement, notamment les 30 entrées reprises et la disposition finale des cartes.
-3. Reprendre CPU-051–060 après la publication validée, en appliquant d'emblée les mêmes critères visuels. Lectura reste inchangé; aucun sujet du domaine 2.
+La correction et sa publication sont terminées. La prochaine étape est CPU-051–060 selon la recherche déjà documentée dans `DOMAIN-1-RESEARCH-BATCH-05.md`, en appliquant d'emblée les critères visuels ci-dessus. Lectura reste inchangé; aucun sujet du domaine 2.
 
-Cette revue corrige les actifs signalés dans les lots 02–04; elle ne signifie pas que le pack domaine 1 de 100 actifs est achevé. Le compte actuel reste de 56 actifs, dont 30 ont été corrigés dans cette reprise.
+Cette revue corrige les actifs signalés dans les lots 02–04; elle ne signifie pas que le pack domaine 1 de 100 actifs est achevé. La galerie publiée contient encore 56 actifs; le workspace en contient 66 après la génération locale du lot 05, dont les dix restent à publier.

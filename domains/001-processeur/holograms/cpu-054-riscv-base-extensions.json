@@ -1,0 +1,11 @@
+{
+  "id": "cpu-054-riscv-base-extensions",
+  "title_fr": "CPU-054 — RISC-V : base et extensions",
+  "domain_id": "processor",
+  "description_fr": "RISC-V combine une base entière comme RV32I ou RV64I avec des extensions optionnelles; l'ensemble varie selon le processeur.",
+  "triggers": [
+    "RISC-V · base entière · M · A · F · D · V"
+  ],
+  "svg": "holograms/cpu-054-riscv-base-extensions.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+}
