@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%"><title>CPU-047 — Changement de contexte</title><desc>Lors d'un changement de contexte, le système suspend un thread et restaure l'état nécessaire pour reprendre un autre thread.</desc><defs>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#235b65"/><stop offset="1" stop-color="#071822"/></linearGradient>
+</defs>
+<style>
+@keyframes flow{from{stroke-dashoffset:0;opacity:.32}50%{opacity:1}to{stroke-dashoffset:-32;opacity:.42}}
+@keyframes bit{0%{transform:translateX(0);opacity:0}12%{opacity:1}82%{transform:translateX(82px);opacity:1}100%{transform:translateX(100px);opacity:0}}
+@keyframes result{0%,65%{opacity:.16}82%,100%{opacity:1}}
+@keyframes gentle-parallax{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.5px)}}
+.atlas-motion{animation:flow 2s linear infinite}
+.atlas-motion.parallax{animation:gentle-parallax 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.bit{animation:bit 2.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.result{animation:result 2.5s ease-in-out infinite}
+.atlas-motion-off .atlas-motion{animation:none!important}
+</style><ellipse cx="240" cy="235" rx="145" ry="5" fill="#01080d" opacity=".34"/><g class="atlas-motion parallax" data-safe-bounds="42 32 396 234"><rect x="58" y="114" width="110" height="83" rx="4" fill="#0b2935" stroke="#55e7ec" stroke-width="1.4" opacity="0.98"/>
+<rect x="312" y="114" width="110" height="83" rx="4" fill="#0b2935" stroke="#ff78bd" stroke-width="1.4" opacity="0.98"/>
+<rect x="75" y="128" width="75" height="9" rx="2" fill="#102c38" stroke="#55e7ec" stroke-width="1" opacity="1"/>
+<rect x="330" y="128" width="75" height="9" rx="2" fill="#102c38" stroke="#ff78bd" stroke-width="1" opacity="1"/>
+<rect x="75" y="142" width="75" height="9" rx="2" fill="#102c38" stroke="#ffc36b" stroke-width="1" opacity="1"/>
+<rect x="330" y="142" width="75" height="9" rx="2" fill="#102c38" stroke="#ffc36b" stroke-width="1" opacity="1"/>
+<rect x="75" y="156" width="75" height="9" rx="2" fill="#102c38" stroke="#69a7ff" stroke-width="1" opacity="1"/>
+<rect x="330" y="156" width="75" height="9" rx="2" fill="#102c38" stroke="#69a7ff" stroke-width="1" opacity="1"/>
+<rect x="75" y="170" width="75" height="9" rx="2" fill="#102c38" stroke="#88efbd" stroke-width="1" opacity="1"/>
+<rect x="330" y="170" width="75" height="9" rx="2" fill="#102c38" stroke="#88efbd" stroke-width="1" opacity="1"/>
+<rect x="195" y="129" width="90" height="49" rx="4" fill="#0b2935" stroke="#ffc36b" stroke-width="1.4" opacity="0.98"/>
+<path d="M 168 153 L 195 153" fill="none" stroke="#55e7ec" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 285 153 L 312 153" fill="none" stroke="#ff78bd" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 177 176 L 188 187 L 199 176" fill="none" stroke="#55e7ec" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<path d="M 301 176 L 290 187 L 279 176" fill="none" stroke="#ff78bd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/></g><text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">Changement de contexte</text>
+<text x="240" y="74" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2" paint-order="stroke">État repris ensuite</text>
+<text x="145" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2" paint-order="stroke">Thread A</text>
+<text x="335" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2" paint-order="stroke">Thread B</text></svg>

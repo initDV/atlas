@@ -1,0 +1,11 @@
+{
+  "id": "cpu-043-coeurs-performance-efficacite",
+  "title_fr": "CPU-043 — Cœurs de performance et d'efficacité",
+  "domain_id": "processor",
+  "description_fr": "Sur une plateforme hétérogène, des cœurs de capacités différentes peuvent recevoir des tâches selon les besoins et les politiques de l'ordonnanceur.",
+  "triggers": [
+    "Hétérogène · capacité · placement · exemple"
+  ],
+  "svg": "holograms/cpu-043-coeurs-performance-efficacite.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+}

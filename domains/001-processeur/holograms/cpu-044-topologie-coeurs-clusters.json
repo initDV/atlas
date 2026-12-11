@@ -1,0 +1,11 @@
+{
+  "id": "cpu-044-topologie-coeurs-clusters",
+  "title_fr": "CPU-044 — Topologie des cœurs et clusters",
+  "domain_id": "processor",
+  "description_fr": "Les cœurs peuvent être organisés en groupes ou clusters; certaines implémentations partagent à l'intérieur du cluster des ressources comme un cache de dernier niveau.",
+  "triggers": [
+    "Cœurs · clusters · interconnexion · partage"
+  ],
+  "svg": "holograms/cpu-044-topologie-coeurs-clusters.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+}

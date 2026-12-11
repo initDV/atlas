@@ -1,0 +1,11 @@
+{
+  "id": "cpu-045-ordonnanceur-migration-thread",
+  "title_fr": "CPU-045 — Ordonnanceur et migration d'un thread",
+  "domain_id": "processor",
+  "description_fr": "L'ordonnanceur choisit un thread exécutable et peut le déplacer entre processeurs autorisés pour tenir compte de l'équilibrage et de la topologie.",
+  "triggers": [
+    "File · choix · migration · CPU autorisé"
+  ],
+  "svg": "holograms/cpu-045-ordonnanceur-migration-thread.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+}

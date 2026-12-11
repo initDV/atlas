@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%"><title>CPU-043 — Cœurs de performance et d'efficacité</title><desc>Sur une plateforme hétérogène, des cœurs de capacités différentes peuvent recevoir des tâches selon les besoins et les politiques de l'ordonnanceur.</desc><defs>
+<linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5ffff"/><stop offset=".45" stop-color="#38d7df"/><stop offset="1" stop-color="#176278"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#235b65"/><stop offset="1" stop-color="#071822"/></linearGradient>
+</defs>
+<style>
+@keyframes flow{from{stroke-dashoffset:0;opacity:.32}50%{opacity:1}to{stroke-dashoffset:-32;opacity:.42}}
+@keyframes bit{0%{transform:translateX(0);opacity:0}12%{opacity:1}82%{transform:translateX(82px);opacity:1}100%{transform:translateX(100px);opacity:0}}
+@keyframes result{0%,65%{opacity:.16}82%,100%{opacity:1}}
+@keyframes gentle-parallax{0%,100%{transform:translateY(0px)}50%{transform:translateY(-1.5px)}}
+.atlas-motion{animation:flow 2s linear infinite}
+.atlas-motion.parallax{animation:gentle-parallax 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.bit{animation:bit 2.1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.atlas-motion.result{animation:result 2.5s ease-in-out infinite}
+.atlas-motion-off .atlas-motion{animation:none!important}
+</style><ellipse cx="240" cy="235" rx="145" ry="5" fill="#01080d" opacity=".34"/><g class="atlas-motion parallax" data-safe-bounds="42 32 396 234"><rect x="61" y="121" width="95" height="55" rx="4" fill="#0b2935" stroke="#69a7ff" stroke-width="1.4" opacity="0.98"/>
+<rect x="324" y="121" width="95" height="55" rx="4" fill="#0b2935" stroke="#88efbd" stroke-width="1.4" opacity="0.98"/>
+<rect x="190" y="118" width="78" height="43" rx="4" fill="#0b2935" stroke="#ff78bd" stroke-width="1.4" opacity="0.98"/>
+<rect x="187" y="177" width="85" height="32" rx="4" fill="#0b2935" stroke="#ffc36b" stroke-width="1.4" opacity="0.98"/>
+<path d="M 156 149 L 190 149" fill="none" stroke="#69a7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 268 149 L 324 149" fill="none" stroke="#88efbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<path d="M 229 161 L 229 177" fill="none" stroke="#ffc36b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="4 4"/>
+<rect x="80" y="135" width="14" height="24" rx="2" fill="#102c38" stroke="#55e7ec" stroke-width="1" opacity="1"/>
+<rect x="102" y="135" width="14" height="24" rx="2" fill="#102c38" stroke="#ffc36b" stroke-width="1" opacity="1"/>
+<rect x="124" y="135" width="14" height="24" rx="2" fill="#102c38" stroke="#ff78bd" stroke-width="1" opacity="1"/>
+<rect x="343" y="137" width="12" height="22" rx="2" fill="#102c38" stroke="#88efbd" stroke-width="1" opacity="1"/>
+<rect x="363" y="137" width="12" height="22" rx="2" fill="#102c38" stroke="#55e7ec" stroke-width="1" opacity="1"/>
+<rect x="383" y="137" width="12" height="22" rx="2" fill="#102c38" stroke="#ffc36b" stroke-width="1" opacity="1"/></g><text x="240" y="43" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#e8fcff" stroke="#06141d" stroke-width="2" paint-order="stroke">Cœurs de performance et d'efficacité</text>
+<text x="240" y="74" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#88efbd" stroke="#06141d" stroke-width="2" paint-order="stroke">Placement selon politique</text>
+<text x="145" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#69a7ff" stroke="#06141d" stroke-width="2" paint-order="stroke">Capacité</text>
+<text x="335" y="267" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#ffc36b" stroke="#06141d" stroke-width="2" paint-order="stroke">Tâche</text></svg>

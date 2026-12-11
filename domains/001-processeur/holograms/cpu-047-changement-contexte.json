@@ -1,0 +1,11 @@
+{
+  "id": "cpu-047-changement-contexte",
+  "title_fr": "CPU-047 — Changement de contexte",
+  "domain_id": "processor",
+  "description_fr": "Lors d'un changement de contexte, le système suspend un thread et restaure l'état nécessaire pour reprendre un autre thread.",
+  "triggers": [
+    "Sauvegarder · choisir · restaurer · reprendre"
+  ],
+  "svg": "holograms/cpu-047-changement-contexte.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+}

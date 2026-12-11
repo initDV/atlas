@@ -1,0 +1,11 @@
+{
+  "id": "cpu-041-travail-parallele-coeurs",
+  "title_fr": "CPU-041 — Travail parallèle sur plusieurs cœurs",
+  "domain_id": "processor",
+  "description_fr": "Une région de travail parallèle peut être répartie entre plusieurs threads et cœurs, puis rejoindre une étape de synchronisation.",
+  "triggers": [
+    "Travail · threads · cœurs · synchronisation"
+  ],
+  "svg": "holograms/cpu-041-travail-parallele-coeurs.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+}

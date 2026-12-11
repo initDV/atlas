@@ -1,0 +1,11 @@
+{
+  "id": "cpu-050-numa-sockets-memoire",
+  "title_fr": "CPU-050 — NUMA et processeurs à plusieurs sockets",
+  "domain_id": "processor",
+  "description_fr": "Dans une organisation NUMA, la proximité entre processeur et mémoire influe sur le trajet d'accès; les CPU peuvent généralement accéder à plusieurs nœuds mémoire.",
+  "triggers": [
+    "Nœud local · lien distant · mémoire"
+  ],
+  "svg": "holograms/cpu-050-numa-sockets-memoire.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+}
