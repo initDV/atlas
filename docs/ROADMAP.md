@@ -6,8 +6,8 @@ Les phases restent séquentielles. La validation de Rak est requise avant de com
 |---|---|---|
 | 0 | Installer le dépôt, sa documentation, GitHub Actions et Pages | Terminée; page d'attente publiée et vérifiée |
 | 1 | Rechercher et proposer le format, les informations, le style et les contrôles | Format, organisation et contrôles validés; style à juger sur le pilote |
-| 2 | Écrire et tester les scripts sur 2 ou 3 SVG temporaires | En cours dans ce bloc; validation Actions à vérifier |
-| 3 | Présenter 100 sujets processeur, puis réaliser un pilote de 10 hologrammes | À faire après rapport et validation de la phase 2 |
+| 2 | Écrire et tester les scripts sur 2 ou 3 SVG temporaires | Terminée; cinq tests locaux et GitHub Actions réussis; rapport remis |
+| 3 | Présenter 100 sujets processeur, puis réaliser un pilote de 10 hologrammes | En attente de validation du rapport de phase 2 |
 | 4 | Terminer le domaine processeur en lots validés, puis produire pack et index | À faire |
 | 5 | Traiter les autres domaines un par un, avec recherches, listes, pilotes et lots validés | À faire |
 | 6 | Intégrer à Lectura sur ordre explicite, Android d'abord puis Linux et Windows | Hors périmètre actuel |
