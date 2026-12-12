@@ -314,6 +314,26 @@
     {
       "metadata": "holograms/cpu-077-amdahl-parallel-speedup.json",
       "svg": "holograms/cpu-077-amdahl-parallel-speedup.svg"
+    },
+    {
+      "metadata": "holograms/cpu-078-resource-bottleneck.json",
+      "svg": "holograms/cpu-078-resource-bottleneck.svg"
+    },
+    {
+      "metadata": "holograms/cpu-079-tdp-package-power.json",
+      "svg": "holograms/cpu-079-tdp-package-power.svg"
+    },
+    {
+      "metadata": "holograms/cpu-080-dvfs-cstates.json",
+      "svg": "holograms/cpu-080-dvfs-cstates.svg"
+    },
+    {
+      "metadata": "holograms/cpu-081-die-ihs-heatsink-path.json",
+      "svg": "holograms/cpu-081-die-ihs-heatsink-path.svg"
+    },
+    {
+      "metadata": "holograms/cpu-082-thermal-paste-contact.json",
+      "svg": "holograms/cpu-082-thermal-paste-contact.svg"
     }
   ],
   "research_batches": [
