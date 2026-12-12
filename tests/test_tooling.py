@@ -221,8 +221,8 @@ class AtlasToolingTests(unittest.TestCase):
             for error in errors if ": ce sujet prioritaire doit déclarer et contrôler sa scène isométrique" in error
         }
         self.assertEqual(pending_ids, AUDIT_PENDING_ISOMETRIC_IDS)
-        self.assertEqual(len(pending_ids), 4)
-        self.assertEqual(len(errors), 4)
+        self.assertEqual(len(pending_ids), 0)
+        self.assertEqual(len(errors), 0)
         self.assertEqual(len(records), 100)
         self.assertFalse(any("ce sujet prioritaire" in error for error in errors if Path(error.split(":", 1)[0]).stem not in AUDIT_PENDING_ISOMETRIC_IDS))
         self.assertEqual(validate_tree(ROOT / "domains", allow_pending_isometric=True)[0], [])

@@ -51,10 +51,7 @@ ISOMETRIC_REQUIRED_IDS = {
 # Narrow grandfathering for the 61 visually rechecked legacy drawings; every new subject
 # must opt into the structural isometry contract, rather than silently passing as a flat SVG.
 ISOMETRIC_REVIEWED_LEGACY_NUMBERS = set(range(1, 37)) | set(range(38, 56)) | set(range(57, 61)) | {64, 73, 87}
-AUDIT_PENDING_ISOMETRIC_IDS = {
-    "cpu-097-bent-pins-socket-damage", "cpu-098-spectre-speculative-execution",
-    "cpu-099-meltdown-privilege-check", "cpu-100-classical-quantum-processor",
-}
+AUDIT_PENDING_ISOMETRIC_IDS: set[str] = set()
 FORBIDDEN_TRIGGER_TERMS = (
     "isométrique", "isometric", "exemple", "example", "capacité", "capacity",
     "placement", "hologramme", "asset", "batch", "gabarit", "template", "projet",
