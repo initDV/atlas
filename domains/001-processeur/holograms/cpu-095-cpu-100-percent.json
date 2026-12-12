@@ -1,0 +1,12 @@
+{
+  "id": "cpu-095-cpu-100-percent",
+  "title_fr": "CPU-095 — Comprendre un CPU à 100 %",
+  "domain_id": "processor",
+  "description_fr": "Un cœur saturé, un calcul normal et des tâches bloquées par les entrées-sorties ne signifient pas la même chose.",
+  "triggers": [
+    "CPU processeur 100% charge saturation processus bloqué occupation utilisation cœur"
+  ],
+  "svg": "holograms/cpu-095-cpu-100-percent.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-08.md",
+  "animation_description_fr": "Un cœur travaille à pleine capacité tandis que les autres attendent; un indicateur distinct suit les tâches bloquées."
+}

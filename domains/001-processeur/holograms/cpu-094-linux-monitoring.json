@@ -1,0 +1,12 @@
+{
+  "id": "cpu-094-linux-monitoring",
+  "title_fr": "CPU-094 — Surveiller CPU et température sous Linux",
+  "domain_id": "processor",
+  "description_fr": "Mesurer charge, fréquence et température ensemble pendant une tâche réelle.",
+  "triggers": [
+    "Linux surveiller fréquence température charge CPU turbostat mpstat monitoring système"
+  ],
+  "svg": "holograms/cpu-094-linux-monitoring.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-08.md",
+  "animation_description_fr": "Les trois séries de mesures évoluent au cours d’une tâche et sur des intervalles de mesure alignés."
+}
