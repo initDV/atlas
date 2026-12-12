@@ -4,6 +4,7 @@
     {
       "domain_id": "processor",
       "slug": "001-processeur",
+      "title_fr": "Processeur",
       "manifest": "../domains/001-processeur/manifest.json",
       "version": "0.7.0",
       "hologram_count": 100
