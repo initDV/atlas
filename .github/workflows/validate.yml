@@ -43,6 +43,12 @@ jobs:
         run: python3 tooling/optimize_thumbnails.py dist/thumbnails
       - name: Assembler les assets et valider l’index recalculé
         run: python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails --sync-index
+      - name: Refuser un bump de version sans changement SVG
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 tooling/check_versioned_pack_svgs.py --base-ref "$BASE_SHA" --head-ref "$HEAD_SHA"
       - name: Tester validation, packs et galerie
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production

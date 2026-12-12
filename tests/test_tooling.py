@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "tooling"))
 from build_domain_catalogs import build_catalogs  # noqa: E402
 from build_gallery import build_gallery  # noqa: E402
 from build_packs import build_packs  # noqa: E402
+from check_versioned_pack_svgs import assert_version_bump_changes_svgs  # noqa: E402
 from optimize_thumbnails import optimize_directory  # noqa: E402
 from validate_atlas import AUDIT_PENDING_ISOMETRIC_IDS, MAX_SVG_BYTES, find_similar_compositions, validate_svg, validate_tree  # noqa: E402
 
@@ -113,6 +114,19 @@ class AtlasToolingTests(unittest.TestCase):
             if optimized.mode == "P":
                 self.assertIn("transparency", optimized.info)
             self.assertEqual(optimized.convert("RGBA").getchannel("A").getextrema()[0], 0)
+
+    def test_version_bump_is_rejected_when_all_pack_svg_hashes_are_identical(self) -> None:
+        old = {"version": "0.7.0", "holograms": [{"svg": "one.svg"}, {"svg": "two.svg"}]}
+        new = {"version": "0.7.1", "holograms": [{"svg": "renamed.svg"}, {"svg": "two.svg"}]}
+        old_svgs = {"one.svg": b"same drawing A", "two.svg": b"same drawing B"}
+        new_svgs = {"renamed.svg": b"same drawing A", "two.svg": b"same drawing B"}
+        with self.assertRaisesRegex(ValueError, "multiset of SVG SHA-256 hashes is identical"):
+            assert_version_bump_changes_svgs("001-processeur", old, new, old_svgs.__getitem__, new_svgs.__getitem__)
+
+    def test_version_bump_passes_when_svg_artwork_changes(self) -> None:
+        old = {"version": "0.7.1", "holograms": [{"svg": "one.svg"}]}
+        new = {"version": "0.7.2", "holograms": [{"svg": "one.svg"}]}
+        self.assertTrue(assert_version_bump_changes_svgs("001-processeur", old, new, lambda _: b"before", lambda _: b"after"))
 
     def test_published_hologram_catalogs_are_svg_free_and_match_metadata(self) -> None:
         generated = build_catalogs(ROOT)
