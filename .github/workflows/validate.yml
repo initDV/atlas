@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Récupérer les fichiers
         uses: actions/checkout@v6
@@ -20,6 +20,29 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Installer Node pour le rendu Chromium épinglé des miniatures
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.22.3'
+      - name: Installer les dépendances d’assets Lectura
+        run: |
+          python3 -m pip install Pillow==13.0.0
+          npm install --prefix "$RUNNER_TEMP/atlas-thumbnail-deps" --no-save --no-audit --no-fund \
+            @sparticuz/chromium@158.0.1 puppeteer-core@26.0.0 @fontsource/open-sans@5.3.1
+      - name: Valider les hologrammes sources
+        run: python3 tooling/validate_atlas.py --allow-pending-isometric
+      - name: Vérifier les catalogues français
+        run: python3 tooling/build_domain_catalogs.py --check
+      - name: Construire le pack versionné
+        run: python3 tooling/build_packs.py --output dist/packs
+      - name: Rendre les miniatures Chromium
+        env:
+          NODE_PATH: ${{ runner.temp }}/atlas-thumbnail-deps/node_modules
+        run: node tooling/render_thumbnails.cjs dist/thumbnails
+      - name: Optimiser les miniatures sans perte de transparence
+        run: python3 tooling/optimize_thumbnails.py dist/thumbnails
+      - name: Assembler les assets et valider l’index recalculé
+        run: python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails --sync-index
       - name: Tester validation, packs et galerie
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
