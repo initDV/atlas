@@ -1,0 +1,12 @@
+{
+  "id": "cpu-091-read-cpu-name-specs",
+  "title_fr": "CPU-091 — Lire le nom et la fiche technique",
+  "domain_id": "processor",
+  "description_fr": "Le nom indique une famille et des variantes; la fiche du SKU exact confirme les caractéristiques.",
+  "triggers": [
+    "lire nom référence SKU processeur CPU suffixe génération fiche technique specs"
+  ],
+  "svg": "holograms/cpu-091-read-cpu-name-specs.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-07.md",
+  "animation_description_fr": "Les parties du nom se séparent puis se relient aux caractéristiques confirmées dans la fiche du modèle."
+}

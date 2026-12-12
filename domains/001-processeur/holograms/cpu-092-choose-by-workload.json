@@ -1,0 +1,12 @@
+{
+  "id": "cpu-092-choose-by-workload",
+  "title_fr": "CPU-092 — Choisir un CPU selon l’usage",
+  "domain_id": "processor",
+  "description_fr": "Comparer des processeurs avec des charges et des mesures qui ressemblent au travail réellement prévu.",
+  "triggers": [
+    "choisir CPU processeur usage jeu compilation création bureautique serveur benchmarks"
+  ],
+  "svg": "holograms/cpu-092-choose-by-workload.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-07.md",
+  "animation_description_fr": "Des profils d’usage différents mettent en évidence des métriques distinctes plutôt qu’un score global unique."
+}

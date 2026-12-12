@@ -1,0 +1,12 @@
+{
+  "id": "cpu-090-install-remove-socket",
+  "title_fr": "CPU-090 — Poser ou retirer un processeur",
+  "domain_id": "processor",
+  "description_fr": "Repérer l’orientation, déposer sans forcer, puis verrouiller selon la procédure du socket exact.",
+  "triggers": [
+    "installer retirer processeur CPU socket orientation repère pin 1 ESD verrou montage"
+  ],
+  "svg": "holograms/cpu-090-install-remove-socket.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-07.md",
+  "animation_description_fr": "Le repère d’orientation s’aligne, le processeur descend sans glisser et le levier du socket se ferme ensuite."
+}
