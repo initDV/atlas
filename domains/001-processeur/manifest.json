@@ -334,6 +334,26 @@
     {
       "metadata": "holograms/cpu-082-thermal-paste-contact.json",
       "svg": "holograms/cpu-082-thermal-paste-contact.svg"
+    },
+    {
+      "metadata": "holograms/cpu-083-heatpipes-heatsink.json",
+      "svg": "holograms/cpu-083-heatpipes-heatsink.svg"
+    },
+    {
+      "metadata": "holograms/cpu-084-case-airflow-noise.json",
+      "svg": "holograms/cpu-084-case-airflow-noise.svg"
+    },
+    {
+      "metadata": "holograms/cpu-085-aio-liquid-loop.json",
+      "svg": "holograms/cpu-085-aio-liquid-loop.svg"
+    },
+    {
+      "metadata": "holograms/cpu-086-thermal-sensor-limit.json",
+      "svg": "holograms/cpu-086-thermal-sensor-limit.svg"
+    },
+    {
+      "metadata": "holograms/cpu-088-overclock-stability.json",
+      "svg": "holograms/cpu-088-overclock-stability.svg"
     }
   ],
   "research_batches": [

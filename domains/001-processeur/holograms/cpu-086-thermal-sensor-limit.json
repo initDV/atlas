@@ -1,0 +1,12 @@
+{
+  "id": "cpu-086-thermal-sensor-limit",
+  "title_fr": "CPU-086 — Capteur thermique et limite du processeur",
+  "domain_id": "processor",
+  "description_fr": "Le capteur numérique surveille la jonction; à sa limite propre au modèle, la protection réduit la puissance.",
+  "triggers": [
+    "capteur température thermique Tjunction Tjmax throttling processeur limite protection"
+  ],
+  "svg": "holograms/cpu-086-thermal-sensor-limit.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-06.md",
+  "animation_description_fr": "L’indicateur thermique progresse vers la limite propre au processeur puis active une réduction de puissance protectrice."
+}

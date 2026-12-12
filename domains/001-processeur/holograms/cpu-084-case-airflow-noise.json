@@ -1,0 +1,12 @@
+{
+  "id": "cpu-084-case-airflow-noise",
+  "title_fr": "CPU-084 — Flux d’air du boîtier et bruit",
+  "domain_id": "processor",
+  "description_fr": "Les ventilateurs amènent de l’air frais et expulsent l’air chaud; le débit et le bruit varient avec le régime.",
+  "triggers": [
+    "ventilation boîtier airflow flux air admission extraction ventilateurs bruit régime fan curve"
+  ],
+  "svg": "holograms/cpu-084-case-airflow-noise.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-06.md",
+  "animation_description_fr": "Les pales tournent tandis que les flèches montrent le flux d’admission et d’extraction; régime et niveau sonore changent ensemble."
+}
