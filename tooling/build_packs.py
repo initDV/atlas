@@ -42,14 +42,14 @@ def _published_domains(domains_dir: Path, catalog_path: Path, records_by_domain:
         slug = item.get("slug")
         domain_id = item.get("domain_id")
         title_fr = item.get("title_fr")
-        if not isinstance(slug, str) or not slug or Path(slug).name != slug:
+        if not isinstance(slug, str) or not slug or slug in {".", ".."} or "/" in slug or "\\" in slug:
             raise ValueError(f"slug invalide dans catalog/domains.json : {slug!r}")
-        if slug in seen_slugs or domain_id in seen_ids:
-            raise ValueError(f"slug ou domain_id dupliqué dans catalog/domains.json : {slug}")
         if not isinstance(domain_id, str) or not domain_id:
             raise ValueError(f"domain_id invalide pour {slug}")
         if not isinstance(title_fr, str) or not title_fr.strip():
             raise ValueError(f"title_fr manquant pour le domaine {slug}")
+        if slug in seen_slugs or domain_id in seen_ids:
+            raise ValueError(f"slug ou domain_id dupliqué dans catalog/domains.json : {slug}")
 
         domain_dir = domains_dir / slug
         if domain_dir not in records_by_domain:
@@ -57,10 +57,11 @@ def _published_domains(domains_dir: Path, catalog_path: Path, records_by_domain:
         manifest_path = domain_dir / "manifest.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         declared_manifest = item.get("manifest")
-        if declared_manifest:
-            catalog_manifest = (catalog_path.parent / declared_manifest).resolve()
-            if catalog_manifest != manifest_path.resolve():
-                raise ValueError(f"chemin manifest incohérent pour {slug} : {declared_manifest}")
+        if not isinstance(declared_manifest, str) or not declared_manifest:
+            raise ValueError(f"chemin manifest manquant pour le domaine {slug}")
+        catalog_manifest = (catalog_path.parent / declared_manifest).resolve()
+        if catalog_manifest != manifest_path.resolve():
+            raise ValueError(f"chemin manifest incohérent pour {slug} : {declared_manifest}")
         if manifest.get("domain_id") != domain_id:
             raise ValueError(f"domain_id catalogue/manifeste incohérent pour {slug}")
         if item.get("version") != manifest.get("version"):
