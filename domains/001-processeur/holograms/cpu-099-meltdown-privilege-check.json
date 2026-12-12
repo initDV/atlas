@@ -1,0 +1,12 @@
+{
+  "id": "cpu-099-meltdown-privilege-check",
+  "title_fr": "CPU-099 — Meltdown et contrôle de privilège",
+  "domain_id": "processor",
+  "description_fr": "Une lecture transitoire peut laisser une trace microarchitecturale avant que l’accès interdit ne soit annulé.",
+  "triggers": [
+    "Meltdown vulnérabilité sécurité processeur CPU privilège exécution transitoire cache correctif"
+  ],
+  "svg": "holograms/cpu-099-meltdown-privilege-check.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-09.md",
+  "animation_description_fr": "Un accès transitoire franchit brièvement le contrôle, laisse un signal cache, puis l’état architectural revient au chemin sûr."
+}
