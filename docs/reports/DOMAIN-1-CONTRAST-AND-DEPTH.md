@@ -22,8 +22,8 @@ Le nouveau `tooling/audit_visual_quality.py` contrôle les SVG modifiés dans ch
 | 2 | CPU-011–020 | Revu à 390 px, dont la référence CPU-019; audit contrast/relief et validateur strict verts; PR [#48](https://github.com/initDV/atlas/pull/48) fusionnée, CI et Chromium mobile verts |
 | 3 | CPU-021–030 | Rendu 390 px examiné; audit contrast/relief et validateur strict passent; PR [#50](https://github.com/initDV/atlas/pull/50) fusionnée, CI et Chromium mobile verts |
 | 4 | CPU-031–040 | Rendus 390 px et audit strict réussis; PR [#51](https://github.com/initDV/atlas/pull/51) fusionnée après CI mobile |
-| 5 | CPU-041–050 | En préparation; à redessiner et examiner à 390 px |
-| 6 | CPU-051–060 | À faire |
+| 5 | CPU-041–050 | 10 rendus/audits réussis; PR [#52](https://github.com/initDV/atlas/pull/52) fusionnée après CI Chromium mobile |
+| 6 | CPU-051–060 | En préparation; à redessiner et examiner à 390 px |
 | 7 | CPU-061–070 | À faire |
 | 8 | CPU-071–080 | À faire |
 | 9 | CPU-081–090 | À faire |
