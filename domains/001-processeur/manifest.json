@@ -374,6 +374,26 @@
     {
       "metadata": "holograms/cpu-093-identify-linux-cpu.json",
       "svg": "holograms/cpu-093-identify-linux-cpu.svg"
+    },
+    {
+      "metadata": "holograms/cpu-094-linux-monitoring.json",
+      "svg": "holograms/cpu-094-linux-monitoring.svg"
+    },
+    {
+      "metadata": "holograms/cpu-095-cpu-100-percent.json",
+      "svg": "holograms/cpu-095-cpu-100-percent.svg"
+    },
+    {
+      "metadata": "holograms/cpu-096-no-post-diagnostic.json",
+      "svg": "holograms/cpu-096-no-post-diagnostic.svg"
+    },
+    {
+      "metadata": "holograms/cpu-097-bent-pins-socket-damage.json",
+      "svg": "holograms/cpu-097-bent-pins-socket-damage.svg"
+    },
+    {
+      "metadata": "holograms/cpu-098-spectre-speculative-execution.json",
+      "svg": "holograms/cpu-098-spectre-speculative-execution.svg"
     }
   ],
   "research_batches": [

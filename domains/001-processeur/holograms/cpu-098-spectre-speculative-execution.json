@@ -1,0 +1,12 @@
+{
+  "id": "cpu-098-spectre-speculative-execution",
+  "title_fr": "CPU-098 — Spectre et exécution spéculative",
+  "domain_id": "processor",
+  "description_fr": "Une prédiction erronée est annulée architecturalement, mais son passage peut laisser un effet mesurable dans le cache.",
+  "triggers": [
+    "Spectre exécution spéculative prédiction branche cache canal auxiliaire sécurité CPU"
+  ],
+  "svg": "holograms/cpu-098-spectre-speculative-execution.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-08.md",
+  "animation_description_fr": "La prédiction lance un chemin transitoire, son état architectural est annulé et un effet de cache demeure observable."
+}

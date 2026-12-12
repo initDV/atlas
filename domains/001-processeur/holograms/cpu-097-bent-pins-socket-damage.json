@@ -1,0 +1,12 @@
+{
+  "id": "cpu-097-bent-pins-socket-damage",
+  "title_fr": "CPU-097 — Broches tordues et socket abîmé",
+  "domain_id": "processor",
+  "description_fr": "Les contacts fragiles sont portés par le CPU en PGA ou par le socket en LGA; observer sans manipuler les broches.",
+  "triggers": [
+    "broches tordues CPU contacts socket PGA LGA dommages inspection processeur"
+  ],
+  "svg": "holograms/cpu-097-bent-pins-socket-damage.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-08.md",
+  "animation_description_fr": "Les deux vues agrandies distinguent broches CPU et contacts socket; l’élément déformé déclenche un arrêt de manipulation."
+}
