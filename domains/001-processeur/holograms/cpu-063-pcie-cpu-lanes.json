@@ -1,0 +1,12 @@
+{
+  "id": "cpu-063-pcie-cpu-lanes",
+  "title_fr": "CPU-063 — Lignes PCIe venant du CPU",
+  "domain_id": "processor",
+  "description_fr": "Les périphériques PCIe peuvent suivre un chemin direct CPU ou passer par le chipset.",
+  "triggers": [
+    "lignes PCIe processeur GPU SSD NVMe"
+  ],
+  "svg": "holograms/cpu-063-pcie-cpu-lanes.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-02.md",
+  "animation_description_fr": "Des paquets animés suivent les liaisons PCIe directes et celles qui passent par le chipset."
+}
