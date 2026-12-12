@@ -394,6 +394,14 @@
     {
       "metadata": "holograms/cpu-098-spectre-speculative-execution.json",
       "svg": "holograms/cpu-098-spectre-speculative-execution.svg"
+    },
+    {
+      "metadata": "holograms/cpu-099-meltdown-privilege-check.json",
+      "svg": "holograms/cpu-099-meltdown-privilege-check.svg"
+    },
+    {
+      "metadata": "holograms/cpu-100-classical-quantum-processor.json",
+      "svg": "holograms/cpu-100-classical-quantum-processor.svg"
     }
   ],
   "research_batches": [

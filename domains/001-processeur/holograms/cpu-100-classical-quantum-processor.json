@@ -1,0 +1,12 @@
+{
+  "id": "cpu-100-classical-quantum-processor",
+  "title_fr": "CPU-100 — Processeur classique et processeur quantique",
+  "domain_id": "processor",
+  "description_fr": "Un QPU spécialisé manipule des qubits dans un flux hybride orchestré par un ordinateur classique.",
+  "triggers": [
+    "processeur quantique CPU classique QPU qubit bit superposition mesure informatique hybride"
+  ],
+  "svg": "holograms/cpu-100-classical-quantum-processor.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-09.md",
+  "animation_description_fr": "Le CPU classique orchestre une opération QPU sur qubit; la mesure renvoie un seul résultat classique parmi les possibilités."
+}
