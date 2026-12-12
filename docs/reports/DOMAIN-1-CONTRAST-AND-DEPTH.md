@@ -1,0 +1,32 @@
+# Domaine 1 — passe de contraste, relief et lisibilité
+
+**Objectif :** renforcer les 100 dessins après le retour utilisateur, sans remplacer la palette cyan/ambre/rose ni les silhouettes matérielles. Les références de profondeur restent CPU-001, CPU-019 et CPU-032. La liste de similarité reste bloquante dans `tooling/validate_atlas.py`; aucune limite n’est relevée ni désactivée.
+
+## Mesures automatiques à 390 px
+
+Le nouveau `tooling/audit_visual_quality.py` contrôle les SVG modifiés dans chaque PR :
+
+- chaque grande face doit avoir un dégradé à exactement trois tons (reflet, ton moyen, ombre), avec le reflet à au moins 3:1 contre le fond sombre;
+- traits visibles à au moins 3.2:1 contre le fond et texte à 4.5:1;
+- corps d’étiquette rendu à au moins 13.7 px dans un viewport de 390 px (les valeurs usuelles montent de 16 à 18 unités, soit 14.6 px);
+- zone de scène mesurée à 390 px, dans la marge sûre, avec occupation suffisante;
+- scènes revérifiées par le validateur strict, qui conserve la similarité bloquante.
+
+`tooling/boost_visual_depth.py` applique trois tons aux surfaces volumétriques, traits renforcés, lueur légère aux arêtes principales, ombre douce sous la scène, échelle adaptée à la zone sûre et agrandissement des étiquettes. Les compositions et leurs éléments centraux sont conservés; la revue par lot vérifie les répétitions et la hiérarchie visuelle.
+
+## Suivi des lots de 10
+
+| Lot | Dessins | État |
+|---|---|---|
+| 1 | CPU-001–010 | Revu au rendu 390 px; contraste 3.2:1+, faces trois tons, étiquettes 13.8–14.6 px, ombre douce et validateur strict passent; PR en préparation |
+| 2 | CPU-011–020 | À faire |
+| 3 | CPU-021–030 | À faire |
+| 4 | CPU-031–040 | À faire |
+| 5 | CPU-041–050 | À faire |
+| 6 | CPU-051–060 | À faire |
+| 7 | CPU-061–070 | À faire |
+| 8 | CPU-071–080 | À faire |
+| 9 | CPU-081–090 | À faire |
+| 10 | CPU-091–100 | À faire |
+
+Après le lot 10, reconstruire le ZIP/index, lancer le workflow manuel sur la Release de test, retélécharger les deux assets et contrôler le SHA-256. Domaine 2 ne sera pas commencé avant l’accord explicite de l’utilisateur.

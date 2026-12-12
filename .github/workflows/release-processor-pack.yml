@@ -22,10 +22,10 @@ jobs:
   build-and-attach:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out tagged source
+      - name: Check out the source selected for this manual run
         uses: actions/checkout@v6
         with:
-          ref: ${{ inputs.release_tag }}
+          ref: ${{ github.sha }}
       - name: Set up Python
         uses: actions/setup-python@v6
         with:

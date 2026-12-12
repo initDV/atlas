@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Récupérer les fichiers
         uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
       - name: Installer Python
         uses: actions/setup-python@v6
         with:
@@ -22,6 +24,18 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
         run: python3 tooling/validate_atlas.py --allow-pending-isometric
+      - name: Mesurer relief, contraste et zone occupée à 390 px pour les SVG modifiés
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          mapfile -t svgs < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- 'domains/001-processeur/holograms/*.svg')
+          if ((${#svgs[@]})); then
+            python3 tooling/audit_visual_quality.py "${svgs[@]}"
+          else
+            echo 'Aucun SVG modifié dans cette PR.'
+          fi
       - name: Installer Playwright et Chromium
         run: |
           python3 -m pip install playwright
