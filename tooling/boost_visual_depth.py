@@ -148,28 +148,44 @@ def enhance_svg(svg_path: Path, scale_cap: float = 1.18) -> dict[str, float | in
         defs = ET.Element(f"{NS}defs")
         root.insert(0, defs)
 
-    # Small, visibly softer shadow beneath the actual scene (not a global frame shadow).
-    art_boxes = []
+    # Reuse a flattened, low-opacity ellipse already designed as a ground shadow;
+    # otherwise place a restrained new shadow just under the actual device footprint.
+    geometry: list[tuple[ET.Element, tuple[float, float, float, float]]] = []
     for node in visual_children:
         for element in node.iter():
             if local_name(element.tag) in SHAPES:
                 box = _shape_bounds(element, str(svg_path))
                 if box:
-                    art_boxes.append(box)
+                    geometry.append((element, box))
+    non_ellipses = [box for element, box in geometry if local_name(element.tag) != "ellipse"]
+    base_bottom = max((box[3] for box in non_ellipses), default=0.0)
+    floor_candidates = [
+        (element, box) for element, box in geometry
+        if local_name(element.tag) == "ellipse"
+        and box[2]-box[0] >= 100 and box[3]-box[1] <= 18
+        and box[1] >= base_bottom-15
+    ]
+    ground_shadow = max(floor_candidates, key=lambda pair: pair[1][2]-pair[1][0])[0] if floor_candidates else None
+    art_boxes = [box for element, box in geometry if element is not ground_shadow]
     if not art_boxes:
         raise ValueError(f"{svg_path}: impossible de mesurer la scène")
     ax0, ay0 = min(b[0] for b in art_boxes), min(b[1] for b in art_boxes)
     ax1, ay1 = max(b[2] for b in art_boxes), max(b[3] for b in art_boxes)
     aw = max(ax1 - ax0, 1)
-    shadow = ET.Element(f"{NS}ellipse", {
+    shadow = None if ground_shadow is not None else ET.Element(f"{NS}ellipse", {
         "class": "depth-ground-shadow", "cx": f"{(ax0+ax1)/2:.3f}",
-        "cy": f"{ay1:.3f}", "rx": f"{min(aw*.22, 115):.3f}", "ry": "2.4",
+        "cy": f"{min(ay1, 270.0):.3f}", "rx": f"{min(aw*.22, 115, max(5.0, min((ax0+ax1)/2-SAFE[0], SAFE[2]-(ax0+ax1)/2)-2)):.3f}", "ry": "2.4",
         "fill": "#01070c", "opacity": ".78", "filter": f"url(#{ident}-soft-shadow)",
     })
     soft_filter = ET.SubElement(defs, f"{NS}filter", {
         "id": f"{ident}-soft-shadow", "x": "-10%", "y": "-35%", "width": "120%", "height": "190%",
     })
     ET.SubElement(soft_filter, f"{NS}feGaussianBlur", {"stdDeviation": "2.4"})
+    if ground_shadow is not None:
+        ground_shadow.set("class", (ground_shadow.get("class", "") + " depth-ground-shadow").strip())
+        ground_shadow.set("fill", "#01070c")
+        ground_shadow.set("opacity", ".72")
+        ground_shadow.set("filter", f"url(#{ident}-soft-shadow)")
 
     edge_filter = ET.SubElement(defs, f"{NS}filter", {
         "id": f"{ident}-edge-glow", "x": "-20%", "y": "-20%", "width": "140%", "height": "140%",
@@ -280,20 +296,29 @@ def enhance_svg(svg_path: Path, scale_cap: float = 1.18) -> dict[str, float | in
                     edge_count += 1
 
     bbox = get_art_bbox(visual_children, svg_path)
+    if shadow is not None:
+        shadow_box = _shape_bounds(shadow, str(svg_path))
+        if shadow_box:
+            bbox = (min(bbox[0], shadow_box[0]), min(bbox[1], shadow_box[1]), max(bbox[2], shadow_box[2]), max(bbox[3], shadow_box[3]))
     width, height = bbox[2] - bbox[0], bbox[3] - bbox[1]
     if width <= 0 or height <= 0:
         raise ValueError(f"{svg_path}: zone de dessin vide")
-    scale = min(scale_cap, (SAFE[2]-SAFE[0])/width, (SAFE[3]-SAFE[1])/height)
-    # Avoid any accidental shrinking; original source files already meet the safe area.
-    scale = max(1.0, scale)
     cx, cy = (bbox[0]+bbox[2])/2, (bbox[1]+bbox[3])/2
+    # Fit around the artwork's own center (not the viewport center) so asymmetric
+    # illustrations remain aligned with their labels and never leak out of the safe zone.
+    max_width = 2 * min(cx - SAFE[0], SAFE[2] - cx)
+    max_height = 2 * min(cy - SAFE[1], SAFE[3] - cy)
+    scale = min(scale_cap, max_width/width, max_height/height)
+    # Avoid any accidental shrinking; the unscaled sources already pass the safe area.
+    scale = max(1.0, scale)
     dx, dy = cx*(1-scale), cy*(1-scale)
     transformed = (cx-width*scale/2, cy-height*scale/2, cx+width*scale/2, cy+height*scale/2)
     wrapper = ET.Element(f"{NS}g", {
         "class": "depth-scene", "data-safe-bounds": f"{transformed[0]:.3f} {transformed[1]:.3f} {transformed[2]-transformed[0]:.3f} {transformed[3]-transformed[1]:.3f}",
         "transform": f"translate({dx:.4f} {dy:.4f}) scale({scale:.4f})",
     })
-    wrapper.append(shadow)
+    if shadow is not None:
+        wrapper.append(shadow)
     for node in visual_children:
         root.remove(node)
         wrapper.append(node)
