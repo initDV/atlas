@@ -1,0 +1,12 @@
+{
+  "id": "cpu-070-reset-vector-post",
+  "title_fr": "CPU-070 — Démarrage, reset vector et POST",
+  "domain_id": "processor",
+  "description_fr": "Après reset, le processeur commence au vecteur de reset puis le firmware initialise la plateforme et choisit le démarrage.",
+  "triggers": [
+    "démarrage ordinateur reset vector POST firmware BIOS UEFI"
+  ],
+  "svg": "holograms/cpu-070-reset-vector-post.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-03.md",
+  "animation_description_fr": "Un témoin suit les étapes du reset vers le firmware, l’initialisation mémoire et le choix du périphérique de démarrage."
+}

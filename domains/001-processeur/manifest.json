@@ -274,6 +274,26 @@
     {
       "metadata": "holograms/cpu-066-integrated-discrete-gpu.json",
       "svg": "holograms/cpu-066-integrated-discrete-gpu.svg"
+    },
+    {
+      "metadata": "holograms/cpu-067-nvme-dma.json",
+      "svg": "holograms/cpu-067-nvme-dma.svg"
+    },
+    {
+      "metadata": "holograms/cpu-068-socket-chipset-bios.json",
+      "svg": "holograms/cpu-068-socket-chipset-bios.svg"
+    },
+    {
+      "metadata": "holograms/cpu-069-vrm-eps-power.json",
+      "svg": "holograms/cpu-069-vrm-eps-power.svg"
+    },
+    {
+      "metadata": "holograms/cpu-070-reset-vector-post.json",
+      "svg": "holograms/cpu-070-reset-vector-post.svg"
+    },
+    {
+      "metadata": "holograms/cpu-071-quartz-clock-pll.json",
+      "svg": "holograms/cpu-071-quartz-clock-pll.svg"
     }
   ],
   "research_batches": [
