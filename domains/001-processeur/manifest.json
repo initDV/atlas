@@ -254,6 +254,26 @@
     {
       "metadata": "holograms/cpu-060-extensions-virtualisation.json",
       "svg": "holograms/cpu-060-extensions-virtualisation.svg"
+    },
+    {
+      "metadata": "holograms/cpu-061-bus-address-data-control.json",
+      "svg": "holograms/cpu-061-bus-address-data-control.svg"
+    },
+    {
+      "metadata": "holograms/cpu-062-ring-mesh-fabric.json",
+      "svg": "holograms/cpu-062-ring-mesh-fabric.svg"
+    },
+    {
+      "metadata": "holograms/cpu-063-pcie-cpu-lanes.json",
+      "svg": "holograms/cpu-063-pcie-cpu-lanes.svg"
+    },
+    {
+      "metadata": "holograms/cpu-065-cpu-chipset-link.json",
+      "svg": "holograms/cpu-065-cpu-chipset-link.svg"
+    },
+    {
+      "metadata": "holograms/cpu-066-integrated-discrete-gpu.json",
+      "svg": "holograms/cpu-066-integrated-discrete-gpu.svg"
     }
   ],
   "research_batches": [

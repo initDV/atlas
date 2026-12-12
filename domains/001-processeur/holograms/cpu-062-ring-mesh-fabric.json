@@ -1,0 +1,12 @@
+{
+  "id": "cpu-062-ring-mesh-fabric",
+  "title_fr": "CPU-062 — Anneau, mesh ou fabric",
+  "domain_id": "processor",
+  "description_fr": "Des topologies différentes relient les cœurs et les autres blocs d’un processeur.",
+  "triggers": [
+    "interconnexion anneau mesh réseau sur puce"
+  ],
+  "svg": "holograms/cpu-062-ring-mesh-fabric.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-02.md",
+  "animation_description_fr": "Un marqueur se déplace entre des nœuds pour comparer les chemins en boucle, grille et fabric."
+}

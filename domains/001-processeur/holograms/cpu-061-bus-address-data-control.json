@@ -1,0 +1,12 @@
+{
+  "id": "cpu-061-bus-address-data-control",
+  "title_fr": "CPU-061 — Bus de données, d’adresses et de contrôle",
+  "domain_id": "processor",
+  "description_fr": "Trois rôles complémentaires organisent un échange entre le processeur et la mémoire.",
+  "triggers": [
+    "bus de données adresse contrôle lecture écriture"
+  ],
+  "svg": "holograms/cpu-061-bus-address-data-control.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-02.md",
+  "animation_description_fr": "Les impulsions lumineuses circulent sur les trois voies pour différencier adresse, valeur et commande."
+}
