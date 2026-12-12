@@ -41,11 +41,11 @@ Passe de domaine 1 terminée (100/100, dix lots fusionnés, CI mobile verte). Le
 
 ## Release stable v0.7.0
 
-À la demande de l’utilisateur, le pack a aussi été publié dans la Release stable [v0.7.0](https://github.com/initDV/atlas/releases/tag/v0.7.0), marquée non-prérelease. Le workflow [#59](https://github.com/initDV/atlas/pull/59) permet de cibler cette release stable; le workflow [#60](https://github.com/initDV/atlas/pull/60) ajoute l’alias ZIP fixe, le retélécharge et le compare octet à octet. Son exécution stable [#48980513495](https://github.com/initDV/atlas/actions/runs/48980513495) a réussi.
+À la demande de l’utilisateur, le pack est publié dans la Release stable [v0.7.0](https://github.com/initDV/atlas/releases/tag/v0.7.0), marquée non-prérelease. La correction d’index complet et auto-descriptif a été intégrée par la PR [#62](https://github.com/initDV/atlas/pull/62); le workflow [#48983199688](https://github.com/initDV/atlas/actions/runs/48983199688) a republié tous les assets stables, les a téléchargés et comparés octet à octet.
 
 - **Adresse stable fixe du ZIP** : https://github.com/initDV/atlas/releases/latest/download/001-processeur-latest.zip
 - **Adresse stable fixe de l’index** : https://github.com/initDV/atlas/releases/latest/download/packs-index.json
 - Téléchargements épinglés à v0.7.0 : [ZIP versionné](https://github.com/initDV/atlas/releases/download/v0.7.0/001-processeur-v0.7.0.zip) · [index](https://github.com/initDV/atlas/releases/download/v0.7.0/packs-index.json)
-- ZIP stable : **305 168 octets**, SHA-256 `ada7ed890b20ea4744fe9cf307deeb1b93ea49eb49abfe06c0fa87153a4ec8d4`.
+- ZIP : **305 168 octets**, SHA-256 `ada7ed890b20ea4744fe9cf307deeb1b93ea49eb49abfe06c0fa87153a4ec8d4`.
 
-L’alias `001-processeur-latest.zip` a la même taille et la même empreinte SHA-256 que le ZIP versionné. L’API Releases confirme que v0.7.0 est la dernière Release non-prérelease et que les trois assets sont en état `uploaded`.
+L’index présente maintenant `title_fr: "Processeur"` et l’URL stable du ZIP. `catalog/packs-index.json` est identique octet à octet à l’index généré et téléversé. Empreinte SHA-256 de l’index : `d991ede1bb6b29e4576a7782fa3df1479c99aa974eb9b7bfe48cd605da2e3f9c`. Le contenu publié confirme `size_bytes: 305168` et le SHA-256 du ZIP ci-dessus. Le workflow construit un ZIP et un alias stable par domaine présent dans `catalog/domains.json`, puis inclut tous ces domaines dans le même index et la même Release. L’API confirme que v0.7.0 est la dernière Release stable et que les trois assets sont téléversés.

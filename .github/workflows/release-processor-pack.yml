@@ -51,7 +51,8 @@ jobs:
               digest = hashlib.sha256(archive.read_bytes()).hexdigest()
               assert digest == pack['sha256'], (pack['slug'], digest, pack['sha256'])
               assert archive.stat().st_size == pack['size_bytes'], pack['slug']
-              assert pack['title_fr'] and pack['url'].endswith(f"/{pack['slug']}-latest.zip"), pack
+              expected_url = f"https://github.com/initDV/atlas/releases/latest/download/{pack['slug']}-latest.zip"
+              assert pack['title_fr'] and pack['url'] == expected_url, pack
               with zipfile.ZipFile(archive) as zf:
                   assert zf.testzip() is None, pack['slug']
                   assert sum(name.endswith('.svg') for name in zf.namelist()) == pack['hologram_count'], pack['slug']
