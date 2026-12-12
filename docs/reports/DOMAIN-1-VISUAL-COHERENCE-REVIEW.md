@@ -28,4 +28,4 @@
 
 ## État d'exécution
 
-0/35 harmonisés au début de la passe. **Lots A et B fusionnés : 10/35 harmonisés — PR #39 (`a459d873df075f847bdfee8ed96e15c6ec59d552`) et PR #40 (`5abe318078c0d8bb0c2606d65832a7825a9730ac`). Lot C (CPU-070–075) : rendus mobiles revus, validation locale verte; PR #41 en préparation.** Ordre strict des lots : A → B → C → D → E → F → G; ne pas commencer le lot suivant avant fusion du précédent. Après la passe : générer le pack/index, faire la Release de test et écrire le rapport final complet du domaine 1.
+0/35 harmonisés au début de la passe. **Lots A, B et C fusionnés : 15/35 harmonisés — PR #39 (`a459d873df075f847bdfee8ed96e15c6ec59d552`), #40 (`5abe318078c0d8bb0c2606d65832a7825a9730ac`) et #41 (`4fab354225655769d4593803f6a8eb695b634921`). Lot D (CPU-076–080) : rendus mobiles revus, validation locale verte; PR #42 en préparation.** Ordre strict des lots : A → B → C → D → E → F → G; ne pas commencer le lot suivant avant fusion du précédent. Après la passe : générer le pack/index, faire la Release de test et écrire le rapport final complet du domaine 1.
