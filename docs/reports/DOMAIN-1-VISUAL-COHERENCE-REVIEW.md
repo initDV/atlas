@@ -28,4 +28,4 @@
 
 ## État d'exécution
 
-0/35 harmonisés au début de la passe. **Lot A (CPU-037, 056, 061–063) : SVG redessinés, rendus mobiles revus et validations locales vertes; PR #39 en CI.** Ordre strict des lots : A → B → C → D → E → F → G; ne pas commencer le lot suivant avant fusion du précédent. Après la passe : générer le pack/index, faire la Release de test et écrire le rapport final complet du domaine 1.
+0/35 harmonisés au début de la passe. **Lot A fusionné : 5/35 harmonisés — PR #39 (`a459d873df075f847bdfee8ed96e15c6ec59d552`). Lot B (CPU-065–069) : rendus mobiles revus, validation locale verte; PR #40 en préparation.** Ordre strict des lots : A → B → C → D → E → F → G; ne pas commencer le lot suivant avant fusion du précédent. Après la passe : générer le pack/index, faire la Release de test et écrire le rapport final complet du domaine 1.
