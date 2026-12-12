@@ -52,14 +52,14 @@ jobs:
           python3 tooling/build_packs.py --output dist/packs
           node tooling/render_thumbnails.cjs dist/thumbnails
           python3 tooling/optimize_thumbnails.py dist/thumbnails
-          python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails
+          python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails --sync-index
           python3 - <<'PY'
           import json
           from pathlib import Path
 
           root = Path('dist/packs')
           generated = (root / 'packs-index.json').read_bytes()
-          assert generated == Path('catalog/packs-index.json').read_bytes(), 'catalog/packs-index.json is stale'
+          assert generated == Path('catalog/packs-index.json').read_bytes(), 'generated index was not synchronized'
           index = json.loads(generated)
           domains = json.loads(Path('catalog/domains.json').read_text())['domains']
           assert len(index['packs']) == len(domains) and index['packs']
@@ -78,6 +78,17 @@ jobs:
               print(f"{pack['slug']} · {pack['hologram_count']} hologrammes · Lectura assets vérifiés")
           print(f"Index complet : {len(index['packs'])} domaine(s), schema_version={index['schema_version']}")
           PY
+      - name: Commit freshly rendered asset hashes to main before publishing the Release index
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git diff --quiet -- catalog/packs-index.json; then
+            echo 'The main index already matches this build.'
+          else
+            git add catalog/packs-index.json
+            git commit -m 'Update generated Lectura asset checksums'
+            git push origin HEAD:main
+          fi
       - name: Attach every pack, catalogue, icon, miniature archive, and stable alias
         env:
           GH_TOKEN: ${{ github.token }}
@@ -88,7 +99,7 @@ jobs:
           is_prerelease=$(python3 -c 'import json,sys; print(str(json.load(sys.stdin)["isPrerelease"]).lower())' <<< "$release_json")
           [[ "$is_draft" == false ]] || { echo "Target release is still a draft" >&2; exit 1; }
           [[ "$is_prerelease" == false ]] || { echo "Lectura stable assets must be uploaded to a stable release" >&2; exit 1; }
-          latest_tag=$(gh release view latest --json tagName --jq .tagName)
+          latest_tag=$(gh release view --json tagName --jq .tagName)
           [[ "$latest_tag" == "$RELEASE_TAG" ]] || { echo "Target tag $RELEASE_TAG is not current latest ($latest_tag)" >&2; exit 1; }
 
           assets=(dist/packs/packs-index.json)

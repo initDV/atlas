@@ -23,7 +23,7 @@ USER_AGENT = "Atlas-Lectura-Release-Check/1.0"
 
 
 def fetch(url: str) -> bytes:
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/octet-stream"})
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/octet-stream", "Cache-Control": "no-cache"})
     last_error: Exception | None = None
     for attempt in range(5):
         try:
@@ -97,7 +97,7 @@ def check_thumbnails(data: bytes, catalog: dict, slug: str) -> None:
 def verify(local_index_path: Path) -> None:
     local_bytes = local_index_path.read_bytes()
     latest_bytes = fetch(f"{LATEST_BASE}/packs-index.json")
-    main_bytes = fetch(MAIN_INDEX_URL)
+    main_bytes = fetch(f"{MAIN_INDEX_URL}?cacheBust={time.time_ns()}")
     if latest_bytes != local_bytes:
         raise ValueError("l’index de la Release latest diffère de l’index du checkout main")
     if main_bytes != latest_bytes:

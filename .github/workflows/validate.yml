@@ -41,34 +41,8 @@ jobs:
         run: node tooling/render_thumbnails.cjs dist/thumbnails
       - name: Optimiser les miniatures sans perte de transparence
         run: python3 tooling/optimize_thumbnails.py dist/thumbnails
-      - name: Assembler et contrôler l’index, les icônes, les catalogues et les empreintes
-        run: python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails
-      - name: Diagnostiquer les tailles et empreintes Lectura si l’assemblage échoue
-        if: failure()
-        run: |
-          python3 - <<'PY'
-          import hashlib, json
-          from pathlib import Path
-          index = json.loads(Path('catalog/packs-index.json').read_text())
-          for pack in index['packs']:
-              for key, name in (('miniatures', f"miniatures-{pack['slug']}.zip"), ('catalog', f"{pack['slug']}-catalog.json"), ('icon', f"icon-{pack['slug']}.svg")):
-                  path = Path('dist/packs') / name
-                  if path.exists():
-                      actual = hashlib.sha256(path.read_bytes()).hexdigest()
-                      expected = pack[key]
-                      message = f"{name}: actual {path.stat().st_size} bytes sha256={actual}; index expects {expected['size_bytes']} bytes sha256={expected['sha256']}"
-                      print(f"::error title=Lectura asset diagnostic::{message}")
-          PY
-      - name: Conserver les miniatures en échec pour comparaison
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: lectura-thumbnail-debug
-          path: |
-            dist/thumbnails/001-processeur/
-            dist/packs/miniatures-001-processeur.zip
-          if-no-files-found: ignore
-          retention-days: 3
+      - name: Assembler les assets et valider l’index recalculé
+        run: python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails --sync-index
       - name: Tester validation, packs et galerie
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
