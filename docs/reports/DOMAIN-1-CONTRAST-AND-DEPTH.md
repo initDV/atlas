@@ -27,6 +27,14 @@ Le nouveau `tooling/audit_visual_quality.py` contrôle les SVG modifiés dans ch
 | 7 | CPU-061–070 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts, 15 tests passés; PR [#54](https://github.com/initDV/atlas/pull/54) fusionnée après CI mobile |
 | 8 | CPU-071–080 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts; PR [#55](https://github.com/initDV/atlas/pull/55) fusionnée après CI mobile |
 | 9 | CPU-081–090 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts; PR [#56](https://github.com/initDV/atlas/pull/56) fusionnée après CI mobile |
-| 10 | CPU-091–100 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts, 15 tests passés; PR à ouvrir |
+| 10 | CPU-091–100 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts; PR [#57](https://github.com/initDV/atlas/pull/57) fusionnée après CI mobile |
 
-Après le lot 10, reconstruire le ZIP/index, lancer le workflow manuel sur la Release de test, retélécharger les deux assets et contrôler le SHA-256. Domaine 2 ne sera pas commencé avant l’accord explicite de l’utilisateur.
+## Publication finale du pack
+
+Après l’intégration des 100 illustrations, le workflow manuel [#57](https://github.com/initDV/atlas/actions/runs/48978025532) a reconstruit le pack et remplacé le ZIP/index de la Release de test [v0.7.0-rc.1](https://github.com/initDV/atlas/releases/tag/v0.7.0-rc.1). Validation du corpus, vérification de l’archive, téléchargement de contrôle des deux assets, comparaison octet à octet et contrôle SHA-256 : réussis.
+
+- ZIP : [001-processeur-v0.7.0.zip](https://github.com/initDV/atlas/releases/download/v0.7.0-rc.1/001-processeur-v0.7.0.zip) — **305 168 octets** (≈298 KiB)
+- Index : [packs-index.json](https://github.com/initDV/atlas/releases/download/v0.7.0-rc.1/packs-index.json)
+- SHA-256 : `ada7ed890b20ea4744fe9cf307deeb1b93ea49eb49abfe06c0fa87153a4ec8d4`
+
+Passe de domaine 1 terminée (100/100, dix lots fusionnés, CI mobile verte). Le domaine 2 reste en attente d’un accord explicite de l’utilisateur.
