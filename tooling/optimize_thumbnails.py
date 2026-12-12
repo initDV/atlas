@@ -29,12 +29,16 @@ def optimize_directory(directory: Path) -> tuple[int, int]:
             alpha = rgba.getchannel("A")
             if alpha.getextrema()[0] != 0 or alpha.getextrema()[1] == 0:
                 raise ValueError(f"la miniature doit conserver un fond transparent et un dessin visible : {path}")
-            indexed = rgba.quantize(
-                colors=PALETTE_COLORS,
-                method=Image.Quantize.FASTOCTREE,
-                dither=Image.Dither.FLOYDSTEINBERG,
-            )
-            indexed.save(temporary, format="PNG", optimize=True, compress_level=9)
+            if source.mode == "P" and "transparency" in source.info:
+                # Already indexed by this optimizer: recompress losslessly to remain idempotent.
+                source.save(temporary, format="PNG", optimize=True, compress_level=9)
+            else:
+                indexed = rgba.quantize(
+                    colors=PALETTE_COLORS,
+                    method=Image.Quantize.FASTOCTREE,
+                    dither=Image.Dither.FLOYDSTEINBERG,
+                )
+                indexed.save(temporary, format="PNG", optimize=True, compress_level=9)
         if temporary.stat().st_size >= path.stat().st_size:
             temporary.unlink()
             after += path.stat().st_size

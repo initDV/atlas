@@ -102,6 +102,10 @@ class AtlasToolingTests(unittest.TestCase):
         image.save(path, compress_level=0)
         before, after = optimize_directory(directory)
         self.assertLess(after, before)
+        first_bytes = path.read_bytes()
+        _, second_size = optimize_directory(directory)
+        self.assertEqual(path.read_bytes(), first_bytes)
+        self.assertEqual(second_size, after)
         with Image.open(path) as optimized:
             self.assertEqual(optimized.format, "PNG")
             self.assertIn(optimized.mode, {"P", "RGBA"})
