@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel :** le manifeste de travail, après retrait des variantes qui répétaient CPU-002, CPU-025 et CPU-035, contient **63 sujets CPU distincts**. Le lot 01 de reprise (CPU-048, CPU-049, CPU-023, CPU-036 et CPU-024) vise à corriger cinq compositions avant de poursuivre; le rapport de statut détaille le contrôle et l'état de fusion. **37 sujets restent** à ajouter pour couvrir CPU-001–CPU-100 sans trou. Lectura reste inchangé; aucun sujet du domaine 2 n'est commencé.
+> **État actuel :** le domaine 1 est achevé : 100 hologrammes validés, les 39 reprises approuvées et 35 harmonisations supplémentaires terminées, avec pack v0.7.0, index et Release de test. Voir le [rapport final du domaine 1](docs/reports/DOMAIN-1-FINAL-REPORT.md). Domaine 2 et Lectura restent hors périmètre.
 
 ## Objectifs
 
