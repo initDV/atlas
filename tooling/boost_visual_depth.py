@@ -223,7 +223,7 @@ def enhance_svg(svg_path: Path, scale_cap: float = 1.18) -> dict[str, float | in
         collisions = False
         for i, first in enumerate(labels):
             for second in labels[i+1:]:
-                if _overlap(_label_bounds(first, str(svg_path)), _label_bounds(second, str(svg_path)), 1.6):
+                if _overlap(_label_bounds(first, str(svg_path)), _label_bounds(second, str(svg_path)), .8):
                     collisions = True
                     if abs(float(first.get("y", "0")) - float(second.get("y", "0"))) < 4:
                         left, right = (first, second) if float(first.get("x", "0")) < float(second.get("x", "0")) else (second, first)
@@ -231,13 +231,7 @@ def enhance_svg(svg_path: Path, scale_cap: float = 1.18) -> dict[str, float | in
                         left.set("x", f"{float(left.get('x', '0'))-shift:.3f}")
                         right.set("x", f"{float(right.get('x', '0'))+shift:.3f}")
                         clamp_label(left); clamp_label(right)
-                    else:
-                        upper, lower = (first, second) if float(first.get("y", "0")) < float(second.get("y", "0")) else (second, first)
-                        upper_box = _label_bounds(upper, str(svg_path)); lower_box = _label_bounds(lower, str(svg_path))
-                        delta = max(2.0, upper_box[3] - lower_box[1] + 2.0)
-                        lower.set("y", f"{float(lower.get('y', '0'))+delta:.3f}")
-                        clamp_label(lower)
-                    if _overlap(_label_bounds(first, str(svg_path)), _label_bounds(second, str(svg_path)), 1.6):
+                    if _overlap(_label_bounds(first, str(svg_path)), _label_bounds(second, str(svg_path)), .8):
                         if float(first.get("font-size", "18")) > 17:
                             first.set("font-size", "17")
                         if float(second.get("font-size", "18")) > 17:
