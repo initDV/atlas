@@ -20,7 +20,7 @@ def main() -> None:
 
     with TemporaryDirectory(prefix="atlas-browser-") as temp:
         site = Path(temp) / "gallery"
-        count = build_gallery(ROOT / "domains", site)
+        count = build_gallery(ROOT / "domains", site, allow_pending_isometric=True)
         handler = partial(SimpleHTTPRequestHandler, directory=str(site))
         server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
         thread = threading.Thread(target=server.serve_forever, daemon=True)

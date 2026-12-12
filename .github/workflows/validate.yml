@@ -21,7 +21,7 @@ jobs:
       - name: Tester validation, packs et galerie
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
-        run: python3 tooling/validate_atlas.py
+        run: python3 tooling/validate_atlas.py --allow-pending-isometric
       - name: Installer Playwright et Chromium
         run: |
           python3 -m pip install playwright

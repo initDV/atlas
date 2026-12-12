@@ -131,8 +131,8 @@ main {{ padding: 1.2rem clamp(1rem, 4vw, 3rem) 3rem; }}
 '''
 
 
-def build_gallery(domains_dir: Path, output_dir: Path) -> int:
-    errors, records = validate_tree(domains_dir)
+def build_gallery(domains_dir: Path, output_dir: Path, *, allow_pending_isometric: bool = False) -> int:
+    errors, records = validate_tree(domains_dir, allow_pending_isometric=allow_pending_isometric)
     if errors:
         raise ValueError("\n".join(errors))
     if output_dir.exists():
@@ -153,9 +153,10 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--domains", type=Path, default=repo_root / "domains")
     parser.add_argument("--output", type=Path, default=repo_root / "dist" / "gallery")
+    parser.add_argument("--allow-pending-isometric", action="store_true", help="ignore uniquement les scènes en attente de reprise de l’audit visuel approuvé")
     args = parser.parse_args()
     try:
-        count = build_gallery(args.domains, args.output)
+        count = build_gallery(args.domains, args.output, allow_pending_isometric=args.allow_pending_isometric)
     except (OSError, ValueError, ET.ParseError) as exc:
         print(f"ÉCHEC — génération de la galerie : {exc}", file=sys.stderr)
         return 1
