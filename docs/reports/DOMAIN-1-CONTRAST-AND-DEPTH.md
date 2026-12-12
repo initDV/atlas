@@ -41,7 +41,7 @@ Passe de domaine 1 terminée (100/100, dix lots fusionnés, CI mobile verte). Le
 
 ## Release stable v0.7.0
 
-À la demande de l’utilisateur, le pack est publié dans la Release stable [v0.7.0](https://github.com/initDV/atlas/releases/tag/v0.7.0), marquée non-prérelease. La correction d’index complet et auto-descriptif a été intégrée par la PR [#62](https://github.com/initDV/atlas/pull/62); le workflow [#48983199688](https://github.com/initDV/atlas/actions/runs/48983199688) a republié tous les assets stables, les a téléchargés et comparés octet à octet.
+À la demande de l’utilisateur, le pack est publié dans la Release stable [v0.7.0](https://github.com/initDV/atlas/releases/tag/v0.7.0), marquée non-prérelease. La correction d’index complet et auto-descriptif a été intégrée par la PR [#62](https://github.com/initDV/atlas/pull/62); le workflow final [#48983474516](https://github.com/initDV/atlas/actions/runs/48983474516) a republié tous les assets stables, les a téléchargés et comparés octet à octet.
 
 - **Adresse stable fixe du ZIP** : https://github.com/initDV/atlas/releases/latest/download/001-processeur-latest.zip
 - **Adresse stable fixe de l’index** : https://github.com/initDV/atlas/releases/latest/download/packs-index.json
