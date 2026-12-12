@@ -43,6 +43,22 @@ jobs:
         run: python3 tooling/optimize_thumbnails.py dist/thumbnails
       - name: Assembler et contrôler l’index, les icônes, les catalogues et les empreintes
         run: python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails
+      - name: Diagnostiquer les tailles et empreintes Lectura si l’assemblage échoue
+        if: failure()
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          index = json.loads(Path('catalog/packs-index.json').read_text())
+          for pack in index['packs']:
+              for key, name in (('miniatures', f"miniatures-{pack['slug']}.zip"), ('catalog', f"{pack['slug']}-catalog.json"), ('icon', f"icon-{pack['slug']}.svg")):
+                  path = Path('dist/packs') / name
+                  if path.exists():
+                      actual = hashlib.sha256(path.read_bytes()).hexdigest()
+                      expected = pack[key]
+                      message = f"{name}: actual {path.stat().st_size} bytes sha256={actual}; index expects {expected['size_bytes']} bytes sha256={expected['sha256']}"
+                      print(f"::error title=Lectura asset diagnostic::{message}")
+          PY
       - name: Tester validation, packs et galerie
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
