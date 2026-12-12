@@ -25,8 +25,8 @@ Le nouveau `tooling/audit_visual_quality.py` contrôle les SVG modifiés dans ch
 | 5 | CPU-041–050 | 10 rendus/audits réussis; PR [#52](https://github.com/initDV/atlas/pull/52) fusionnée après CI Chromium mobile |
 | 6 | CPU-051–060 | Rendus 390 px/audits verts; CPU-054 avec composition orbitale distincte; PR [#53](https://github.com/initDV/atlas/pull/53) fusionnée après CI mobile |
 | 7 | CPU-061–070 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts, 15 tests passés; PR [#54](https://github.com/initDV/atlas/pull/54) fusionnée après CI mobile |
-| 8 | CPU-071–080 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts, 15 tests passés; PR à ouvrir |
-| 9 | CPU-081–090 | À faire |
+| 8 | CPU-071–080 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts; PR [#55](https://github.com/initDV/atlas/pull/55) fusionnée après CI mobile |
+| 9 | CPU-081–090 | Rendus 390 px examinés; audit contraste/relief et validateur strict verts, 15 tests passés; PR à ouvrir |
 | 10 | CPU-091–100 | À faire |
 
 Après le lot 10, reconstruire le ZIP/index, lancer le workflow manuel sur la Release de test, retélécharger les deux assets et contrôler le SHA-256. Domaine 2 ne sera pas commencé avant l’accord explicite de l’utilisateur.
