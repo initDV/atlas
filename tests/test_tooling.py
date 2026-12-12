@@ -10,11 +10,15 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest.mock import patch
 
+from PIL import Image
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tooling"))
 
+from build_domain_catalogs import build_catalogs  # noqa: E402
 from build_gallery import build_gallery  # noqa: E402
 from build_packs import build_packs  # noqa: E402
+from optimize_thumbnails import optimize_directory  # noqa: E402
 from validate_atlas import AUDIT_PENDING_ISOMETRIC_IDS, MAX_SVG_BYTES, find_similar_compositions, validate_svg, validate_tree  # noqa: E402
 
 
@@ -86,16 +90,56 @@ class AtlasToolingTests(unittest.TestCase):
     def tearDown(self) -> None:
         self.tmp.cleanup()
 
+    def test_thumbnail_optimizer_keeps_alpha_dimensions_and_uses_small_palette_png(self) -> None:
+        directory = self.root / "thumbnails"
+        directory.mkdir()
+        path = directory / "fixture.png"
+        image = Image.new("RGBA", (240, 150), (0, 0, 0, 0))
+        for x in range(20, 220):
+            color = (x % 255, (x * 3) % 255, (x * 7) % 255, 255)
+            for y in range(40, 110):
+                image.putpixel((x, y), color)
+        image.save(path, compress_level=0)
+        before, after = optimize_directory(directory)
+        self.assertLess(after, before)
+        with Image.open(path) as optimized:
+            self.assertEqual(optimized.format, "PNG")
+            self.assertIn(optimized.mode, {"P", "RGBA"})
+            self.assertEqual(optimized.size, (240, 150))
+            if optimized.mode == "P":
+                self.assertIn("transparency", optimized.info)
+            self.assertEqual(optimized.convert("RGBA").getchannel("A").getextrema()[0], 0)
+
+    def test_published_hologram_catalogs_are_svg_free_and_match_metadata(self) -> None:
+        generated = build_catalogs(ROOT)
+        self.assertIn("001-processeur-catalog.json", generated)
+        stored_path = ROOT / "catalog" / "001-processeur-catalog.json"
+        self.assertEqual(stored_path.read_bytes(), generated[stored_path.name])
+        catalog = json.loads(stored_path.read_text(encoding="utf-8"))
+        self.assertEqual(catalog["schema_version"], 1)
+        self.assertEqual(catalog["domain_id"], "processor")
+        self.assertEqual(len(catalog["holograms"]), 100)
+        self.assertEqual(catalog["holograms"][0], {
+            "id": "cpu-001-system-overview",
+            "title_fr": "Processeur dans un ordinateur",
+            "thumb": "cpu-001-system-overview.png",
+        })
+        self.assertTrue(all(set(item) == {"id", "title_fr", "thumb"} for item in catalog["holograms"]))
+
     def test_published_domain_icons_are_small_single_color_strokes(self) -> None:
         catalog = json.loads((ROOT / "catalog" / "domains.json").read_text(encoding="utf-8"))
         for domain in catalog["domains"]:
             icon_path = ROOT / "domains" / domain["slug"] / "icon.svg"
             self.assertLess(icon_path.stat().st_size, 2048)
             root = ET.parse(icon_path).getroot()
+            self.assertEqual(root.get("viewBox"), "0 0 24 24")
             strokes = {element.get("stroke") for element in root.iter() if element.get("stroke")}
             fills = {element.get("fill") for element in root.iter() if element.get("fill")}
-            self.assertEqual(strokes, {"#3CCBD0"})
+            self.assertEqual(strokes, {"#000000"})
             self.assertEqual(fills, {"none"})
+            self.assertFalse(any(element.tag.endswith("}style") or "style" in element.attrib for element in root.iter()))
+            self.assertFalse(any(element.tag.rsplit("}", 1)[-1].lower().startswith("animate") for element in root.iter()))
+            self.assertFalse(any(name.endswith("}href") or name == "href" for element in root.iter() for name in element.attrib))
 
     def test_three_temporary_svg_records_pass_validation(self) -> None:
         errors, records = validate_tree(self.domains)
