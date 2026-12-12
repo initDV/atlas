@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 import zipfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from unittest.mock import patch
 
@@ -84,6 +85,17 @@ class AtlasToolingTests(unittest.TestCase):
 
     def tearDown(self) -> None:
         self.tmp.cleanup()
+
+    def test_published_domain_icons_are_small_single_color_strokes(self) -> None:
+        catalog = json.loads((ROOT / "catalog" / "domains.json").read_text(encoding="utf-8"))
+        for domain in catalog["domains"]:
+            icon_path = ROOT / "domains" / domain["slug"] / "icon.svg"
+            self.assertLess(icon_path.stat().st_size, 2048)
+            root = ET.parse(icon_path).getroot()
+            strokes = {element.get("stroke") for element in root.iter() if element.get("stroke")}
+            fills = {element.get("fill") for element in root.iter() if element.get("fill")}
+            self.assertEqual(strokes, {"#3CCBD0"})
+            self.assertEqual(fills, {"none"})
 
     def test_three_temporary_svg_records_pass_validation(self) -> None:
         errors, records = validate_tree(self.domains)
