@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Processeur</title>
+  <desc id="desc">Puce carrée à contacts périphériques.</desc>
+  <g fill="none" stroke="#3CCBD0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="18" y="18" width="28" height="28" rx="2"/>
+    <rect x="24" y="24" width="16" height="16" rx="1"/>
+    <path d="M23 18v-5m6 5v-5m6 5v-5m6 5v-5M23 51v-5m6 5v-5m6 5v-5m6 5v-5M18 23h-5m5 6h-5m5 6h-5m5 6h-5m38-18h-5m5 6h-5m5 6h-5m5 6h-5"/>
+  </g>
+</svg>
