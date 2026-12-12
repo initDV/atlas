@@ -29,16 +29,20 @@ jobs:
           python3 -m pip install Pillow==13.0.0
           npm install --prefix "$RUNNER_TEMP/atlas-thumbnail-deps" --no-save --no-audit --no-fund \
             @sparticuz/chromium@158.0.1 puppeteer-core@26.0.0
-      - name: Vérifier le catalogue, les miniatures, les empreintes et les icônes
+      - name: Valider les hologrammes sources
+        run: python3 tooling/validate_atlas.py --allow-pending-isometric
+      - name: Vérifier les catalogues français
+        run: python3 tooling/build_domain_catalogs.py --check
+      - name: Construire le pack versionné
+        run: python3 tooling/build_packs.py --output dist/packs
+      - name: Rendre les miniatures Chromium
         env:
           NODE_PATH: ${{ runner.temp }}/atlas-thumbnail-deps/node_modules
-        run: |
-          python3 tooling/validate_atlas.py --allow-pending-isometric
-          python3 tooling/build_domain_catalogs.py --check
-          python3 tooling/build_packs.py --output dist/packs
-          node tooling/render_thumbnails.cjs dist/thumbnails
-          python3 tooling/optimize_thumbnails.py dist/thumbnails
-          python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails
+        run: node tooling/render_thumbnails.cjs dist/thumbnails
+      - name: Optimiser les miniatures sans perte de transparence
+        run: python3 tooling/optimize_thumbnails.py dist/thumbnails
+      - name: Assembler et contrôler l’index, les icônes, les catalogues et les empreintes
+        run: python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails
       - name: Tester validation, packs et galerie
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
