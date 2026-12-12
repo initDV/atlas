@@ -21,6 +21,8 @@ def audit_svg(path: Path) -> tuple[list[str], dict[str, float | int]]:
     errors: list[str] = []
     if root.get("data-depth-pass") != "1":
         errors.append(f"{path}: dessin absent de la passe de relief")
+    if not any(local_name(node.tag) == "ellipse" and "depth-ground-shadow" in node.get("class", "").split() for node in root.iter()):
+        errors.append(f"{path}: ombre portée de sol absente")
     gradients = [node for node in root.iter() if local_name(node.tag) == "linearGradient" and node.get("data-volume-tone-count") == "3"]
     if not gradients:
         errors.append(f"{path}: aucune face volumique à trois tons")
