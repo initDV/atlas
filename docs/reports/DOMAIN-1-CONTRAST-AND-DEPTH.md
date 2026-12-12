@@ -38,3 +38,14 @@ Après l’intégration des 100 illustrations, le workflow manuel [#57](https://
 - SHA-256 : `ada7ed890b20ea4744fe9cf307deeb1b93ea49eb49abfe06c0fa87153a4ec8d4`
 
 Passe de domaine 1 terminée (100/100, dix lots fusionnés, CI mobile verte). Le domaine 2 reste en attente d’un accord explicite de l’utilisateur.
+
+## Release stable v0.7.0
+
+À la demande de l’utilisateur, le pack a aussi été publié dans la Release stable [v0.7.0](https://github.com/initDV/atlas/releases/tag/v0.7.0), marquée non-prérelease. Le workflow [#59](https://github.com/initDV/atlas/pull/59) permet de cibler cette release stable; le workflow [#60](https://github.com/initDV/atlas/pull/60) ajoute l’alias ZIP fixe, le retélécharge et le compare octet à octet. Son exécution stable [#48980513495](https://github.com/initDV/atlas/actions/runs/48980513495) a réussi.
+
+- **Adresse stable fixe du ZIP** : https://github.com/initDV/atlas/releases/latest/download/001-processeur-latest.zip
+- **Adresse stable fixe de l’index** : https://github.com/initDV/atlas/releases/latest/download/packs-index.json
+- Téléchargements épinglés à v0.7.0 : [ZIP versionné](https://github.com/initDV/atlas/releases/download/v0.7.0/001-processeur-v0.7.0.zip) · [index](https://github.com/initDV/atlas/releases/download/v0.7.0/packs-index.json)
+- ZIP stable : **305 168 octets**, SHA-256 `ada7ed890b20ea4744fe9cf307deeb1b93ea49eb49abfe06c0fa87153a4ec8d4`.
+
+L’alias `001-processeur-latest.zip` a la même taille et la même empreinte SHA-256 que le ZIP versionné. L’API Releases confirme que v0.7.0 est la dernière Release non-prérelease et que les trois assets sont en état `uploaded`.
