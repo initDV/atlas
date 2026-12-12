@@ -214,14 +214,15 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertTrue(any("ID d'hologramme dupliqué" in error for error in errors))
         self.assertTrue(any("Déclencheur en collision" in error for error in errors))
 
-    def test_production_isometry_audit_rejects_exactly_the_39_approved_reworks(self) -> None:
+    def test_production_isometry_audit_rejects_only_unfinished_approved_reworks(self) -> None:
         errors, records = validate_tree(ROOT / "domains")
         pending_ids = {
             Path(error.split(": ce sujet prioritaire", 1)[0]).stem
             for error in errors if ": ce sujet prioritaire doit déclarer et contrôler sa scène isométrique" in error
         }
         self.assertEqual(pending_ids, AUDIT_PENDING_ISOMETRIC_IDS)
-        self.assertEqual(len(errors), 39)
+        self.assertEqual(len(pending_ids), 34)
+        self.assertEqual(len(errors), 34)
         self.assertEqual(len(records), 100)
         self.assertFalse(any("ce sujet prioritaire" in error for error in errors if Path(error.split(":", 1)[0]).stem not in AUDIT_PENDING_ISOMETRIC_IDS))
         self.assertEqual(validate_tree(ROOT / "domains", allow_pending_isometric=True)[0], [])

@@ -10,6 +10,6 @@ Outils Atlas, écrits avec la bibliothèque standard de Python (aucune dépendan
 
 Exécution : `python3 tooling/validate_atlas.py`, `python3 tooling/build_packs.py` et `python3 tooling/build_gallery.py`. Les deux générateurs écrivent dans `dist/`, ignoré par Git. Aucun pack généré n'est ajouté au dépôt.
 
-Pendant la reprise visuelle approuvée du domaine 1, le validateur strict rejette les 39 CPU listés dans `AUDIT_PENDING_ISOMETRIC_IDS` tant qu’ils n’ont pas une scène explicitement marquée et des faces connectées contrôlées. Pour les seuls contrôles de transition (CI et galerie Pages), `--allow-pending-isometric` ignore uniquement l’absence de marqueur de ces identifiants précis; toute géométrie isométrique explicitement marquée mais invalide reste bloquante. Supprimer cette tolérance transitoire une fois les 39 dessins repris.
+Pendant la reprise visuelle approuvée du domaine 1, le validateur strict rejette les CPU restant listés dans `AUDIT_PENDING_ISOMETRIC_IDS` tant qu’ils n’ont pas une scène explicitement marquée et des faces connectées contrôlées. Pour les seuls contrôles de transition (CI et galerie Pages), `--allow-pending-isometric` ignore uniquement l’absence de marqueur de ces identifiants précis; toute géométrie isométrique explicitement marquée mais invalide reste bloquante. Supprimer cette tolérance transitoire une fois les 39 dessins repris.
 
 Les tests automatisés se trouvent dans `tests/`; leurs SVG sont créés temporairement et ne font pas partie de la collection de production.
