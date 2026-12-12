@@ -33,6 +33,39 @@ ISOMETRIC_REQUIRED_IDS = {
     "cpu-048-interruptions-exceptions-traps", "cpu-049-atomiques-barrieres-memoire",
     "cpu-023-format-instruction-binaire", "cpu-036-ligne-cache-localite",
     "cpu-024-cycle-instruction",
+    "cpu-037-ensembles-voies-tags", "cpu-056-extensions-vectorielles",
+    "cpu-061-bus-address-data-control", "cpu-062-ring-mesh-fabric", "cpu-063-pcie-cpu-lanes",
+    "cpu-065-cpu-chipset-link", "cpu-066-integrated-discrete-gpu", "cpu-067-nvme-dma",
+    "cpu-068-socket-chipset-bios", "cpu-069-vrm-eps-power", "cpu-070-reset-vector-post",
+    "cpu-071-quartz-clock-pll", "cpu-072-frequency-ghz", "cpu-074-ipc",
+    "cpu-075-latency-throughput", "cpu-076-benchmark-reproducible", "cpu-077-amdahl-parallel-speedup",
+    "cpu-078-resource-bottleneck", "cpu-079-tdp-package-power", "cpu-080-dvfs-cstates",
+    "cpu-081-die-ihs-heatsink-path", "cpu-082-thermal-paste-contact", "cpu-083-heatpipes-heatsink",
+    "cpu-084-case-airflow-noise", "cpu-085-aio-liquid-loop", "cpu-086-thermal-sensor-limit",
+    "cpu-088-overclock-stability", "cpu-089-undervolting-stability", "cpu-090-install-remove-socket",
+    "cpu-091-read-cpu-name-specs", "cpu-092-choose-by-workload", "cpu-093-identify-linux-cpu",
+    "cpu-094-linux-monitoring", "cpu-095-cpu-100-percent", "cpu-096-no-post-diagnostic",
+    "cpu-097-bent-pins-socket-damage", "cpu-098-spectre-speculative-execution",
+    "cpu-099-meltdown-privilege-check", "cpu-100-classical-quantum-processor",
+}
+# Narrow grandfathering for the 61 visually rechecked legacy drawings; every new subject
+# must opt into the structural isometry contract, rather than silently passing as a flat SVG.
+ISOMETRIC_REVIEWED_LEGACY_NUMBERS = set(range(1, 37)) | set(range(38, 56)) | set(range(57, 61)) | {64, 73, 87}
+AUDIT_PENDING_ISOMETRIC_IDS = {
+    "cpu-037-ensembles-voies-tags", "cpu-056-extensions-vectorielles",
+    "cpu-061-bus-address-data-control", "cpu-062-ring-mesh-fabric", "cpu-063-pcie-cpu-lanes",
+    "cpu-065-cpu-chipset-link", "cpu-066-integrated-discrete-gpu", "cpu-067-nvme-dma",
+    "cpu-068-socket-chipset-bios", "cpu-069-vrm-eps-power", "cpu-070-reset-vector-post",
+    "cpu-071-quartz-clock-pll", "cpu-072-frequency-ghz", "cpu-074-ipc",
+    "cpu-075-latency-throughput", "cpu-076-benchmark-reproducible", "cpu-077-amdahl-parallel-speedup",
+    "cpu-078-resource-bottleneck", "cpu-079-tdp-package-power", "cpu-080-dvfs-cstates",
+    "cpu-081-die-ihs-heatsink-path", "cpu-082-thermal-paste-contact", "cpu-083-heatpipes-heatsink",
+    "cpu-084-case-airflow-noise", "cpu-085-aio-liquid-loop", "cpu-086-thermal-sensor-limit",
+    "cpu-088-overclock-stability", "cpu-089-undervolting-stability", "cpu-090-install-remove-socket",
+    "cpu-091-read-cpu-name-specs", "cpu-092-choose-by-workload", "cpu-093-identify-linux-cpu",
+    "cpu-094-linux-monitoring", "cpu-095-cpu-100-percent", "cpu-096-no-post-diagnostic",
+    "cpu-097-bent-pins-socket-damage", "cpu-098-spectre-speculative-execution",
+    "cpu-099-meltdown-privilege-check", "cpu-100-classical-quantum-processor",
 }
 FORBIDDEN_TRIGGER_TERMS = (
     "isométrique", "isometric", "exemple", "example", "capacité", "capacity",
@@ -222,7 +255,7 @@ def _check_geometry(element: ET.Element, safe: tuple[float, float, float, float]
 
 
 def _isometric_face_errors(root: ET.Element, svg_path: Path) -> list[str]:
-    """Check marked solid faces: world-horizontal axes must project at ±30°, verticals at 90°."""
+    """Check explicit iso faces, projected axes and a connected, three-sided component."""
     if root.attrib.get("data-isometric-scene") != "true":
         return []
     errors: list[str] = []
@@ -230,6 +263,9 @@ def _isometric_face_errors(root: ET.Element, svg_path: Path) -> list[str]:
     if len(faces) < 6:
         errors.append(f"{svg_path}: une scène isométrique doit contenir au moins six faces contrôlées")
         return errors
+
+    parsed: list[tuple[list[tuple[float, float]], tuple[float, float]]] = []
+    valid_geometry = True
     for index, face in enumerate(faces, start=1):
         raw_points = face.attrib.get("points", "").replace(",", " ").split()
         try:
@@ -239,11 +275,14 @@ def _isometric_face_errors(root: ET.Element, svg_path: Path) -> list[str]:
             points = list(zip(values[0::2], values[1::2]))
         except (ValueError, ValidationError) as exc:
             errors.append(f"{svg_path}: face isométrique {index} invalide ({exc})")
+            valid_geometry = False
             continue
+        orientations: list[float] = []
         for edge, (start, end) in enumerate(zip(points, points[1:] + points[:1]), start=1):
             dx, dy = end[0] - start[0], end[1] - start[1]
             if math.hypot(dx, dy) < 1e-6:
                 errors.append(f"{svg_path}: arête nulle sur la face isométrique {index}")
+                valid_geometry = False
                 continue
             angle = math.degrees(math.atan2(abs(dy), abs(dx)))
             nearest_axis = min((30.0, 90.0), key=lambda axis: abs(angle - axis))
@@ -252,6 +291,54 @@ def _isometric_face_errors(root: ET.Element, svg_path: Path) -> list[str]:
                     f"{svg_path}: arête {edge} de la face isométrique {index} à {angle:.1f}°; "
                     f"axes attendus ±30° ou verticale 90° (tolérance ±{ISOMETRIC_TOLERANCE_DEG:g}°)"
                 )
+                valid_geometry = False
+            # Keep an undirected orientation family for testing the three distinct visible planes.
+            direction = math.degrees(math.atan2(dy, dx)) % 180
+            orientations.append(direction)
+        unique_axes: list[float] = []
+        for direction in orientations:
+            axis = min((0.0, 30.0, 90.0, 150.0), key=lambda value: min(abs(direction-value), 180-abs(direction-value)))
+            if not any(min(abs(axis-old), 180-abs(axis-old)) < 1e-3 for old in unique_axes):
+                unique_axes.append(axis)
+        if len(points) != 4 or len(unique_axes) != 2:
+            errors.append(f"{svg_path}: chaque face contrôlée doit être un parallélogramme à quatre arêtes isométriques")
+            valid_geometry = False
+        parsed.append((points, tuple(sorted(unique_axes[:2])) if len(unique_axes) >= 2 else (0.0, 0.0)))
+
+    if not valid_geometry or len(parsed) != len(faces):
+        return errors
+
+    def edge_key(start: tuple[float, float], end: tuple[float, float]) -> tuple[tuple[float, float], tuple[float, float]]:
+        return tuple(sorted(((round(start[0], 2), round(start[1], 2)), (round(end[0], 2), round(end[1], 2)))))
+
+    face_edges = [
+        {edge_key(start, end) for start, end in zip(points, points[1:] + points[:1])}
+        for points, _ in parsed
+    ]
+    has_three_connected_faces = False
+    for first in range(len(parsed)):
+        for second in range(first + 1, len(parsed)):
+            if parsed[first][1] == parsed[second][1] or not face_edges[first].intersection(face_edges[second]):
+                continue
+            for third in range(second + 1, len(parsed)):
+                orientations = {parsed[first][1], parsed[second][1], parsed[third][1]}
+                if (
+                    len(orientations) == 3
+                    and face_edges[first].intersection(face_edges[third])
+                    and face_edges[second].intersection(face_edges[third])
+                ):
+                    points = parsed[first][0] + parsed[second][0] + parsed[third][0]
+                    width = max(point[0] for point in points) - min(point[0] for point in points)
+                    height = max(point[1] for point in points) - min(point[1] for point in points)
+                    if width >= 30.0 and height >= 20.0:
+                        has_three_connected_faces = True
+                        break
+            if has_three_connected_faces:
+                break
+        if has_three_connected_faces:
+            break
+    if not has_three_connected_faces:
+        errors.append(f"{svg_path}: faces isométriques non reliées ou trop petites; montrer trois faces distinctes d’un même composant en volume (au moins 30 × 20 unités)")
     return errors
 
 
@@ -571,7 +658,9 @@ def validate_domain(domain_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
                         valid_entry = False
         if not valid_entry:
             continue
-        if meta["id"] in ISOMETRIC_REQUIRED_IDS:
+        subject_match = re.match(r"cpu-(\d+)-", meta["id"])
+        reviewed_legacy = bool(subject_match and int(subject_match.group(1)) in ISOMETRIC_REVIEWED_LEGACY_NUMBERS)
+        if meta["id"] in ISOMETRIC_REQUIRED_IDS or (subject_match and not reviewed_legacy):
             try:
                 svg_root = ET.parse(svg_path).getroot()
                 if svg_root.attrib.get("data-isometric-scene") != "true":
@@ -583,7 +672,15 @@ def validate_domain(domain_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
     return errors, validated
 
 
-def validate_tree(domains_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
+def _is_pending_isometric_marker_error(error: str) -> bool:
+    marker_message = ": ce sujet prioritaire doit déclarer et contrôler sa scène isométrique"
+    if marker_message not in error:
+        return False
+    svg_path = error.split(marker_message, 1)[0]
+    return Path(svg_path).stem in AUDIT_PENDING_ISOMETRIC_IDS
+
+
+def validate_tree(domains_dir: Path, *, allow_pending_isometric: bool = False) -> tuple[list[str], list[dict[str, Any]]]:
     errors: list[str] = []
     records: list[dict[str, Any]] = []
     manifests = sorted(domains_dir.glob("*/manifest.json")) if domains_dir.exists() else []
@@ -626,20 +723,30 @@ def validate_tree(domains_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
             f"Composition trop similaire ({finding['score']:.3f} >= {COMPOSITION_SIMILARITY_WARNING_THRESHOLD:.2f}): "
             f"{finding['first_id']} ({finding['first_path']}) / {finding['second_id']} ({finding['second_path']})"
         )
+    if allow_pending_isometric:
+        errors = [error for error in errors if not _is_pending_isometric_marker_error(error)]
     return errors, records
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--domains", type=Path, default=Path(__file__).resolve().parents[1] / "domains")
+    parser.add_argument("--allow-pending-isometric", action="store_true", help="transition temporaire : tolérer uniquement l’absence de balisage sur la liste de reprises approuvée")
     args = parser.parse_args()
-    errors, records = validate_tree(args.domains)
+    errors, records = validate_tree(args.domains, allow_pending_isometric=args.allow_pending_isometric)
     if errors:
         print("ÉCHEC — contrôles Atlas :", file=sys.stderr)
         for error in errors:
             print(f"- {error}", file=sys.stderr)
         return 1
-    print(f"OK — {len(records)} hologramme(s) contrôlé(s) dans {len(list(args.domains.glob('*/manifest.json')))} domaine(s).")
+    pending_count = sum(
+        1 for item in records
+        if args.allow_pending_isometric
+        and item["metadata"].get("id") in AUDIT_PENDING_ISOMETRIC_IDS
+        and ET.parse(item["svg_path"]).getroot().attrib.get("data-isometric-scene") != "true"
+    )
+    suffix = f" ({pending_count} reprise(s) isométrique(s) explicitement en attente)" if pending_count else ""
+    print(f"OK — {len(records)} hologramme(s) contrôlé(s) dans {len(list(args.domains.glob('*/manifest.json')))} domaine(s){suffix}.")
     return 0
 
 

@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "tooling"))
 
 from build_gallery import build_gallery  # noqa: E402
 from build_packs import build_packs  # noqa: E402
-from validate_atlas import MAX_SVG_BYTES, find_similar_compositions, validate_svg, validate_tree  # noqa: E402
+from validate_atlas import AUDIT_PENDING_ISOMETRIC_IDS, MAX_SVG_BYTES, find_similar_compositions, validate_svg, validate_tree  # noqa: E402
 
 
 SVG_TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
@@ -151,6 +151,14 @@ class AtlasToolingTests(unittest.TestCase):
         svg_path.write_text(svg_path.read_text(encoding="utf-8").replace('data-safe-bounds="50 20 20 20"', 'data-safe-bounds="50 NaN 20 20"'), encoding="utf-8")
         self.assertTrue(any("valeur non finie interdite" in error for error in validate_svg(svg_path)))
 
+    def test_audited_flat_asset_is_rejected_without_explicit_isometric_scene(self) -> None:
+        metadata_path = self.domain / "holograms" / f"{self.ids[0]}.json"
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+        metadata["id"] = "cpu-061-bus-address-data-control"
+        metadata_path.write_text(json.dumps(metadata), encoding="utf-8")
+        errors, _ = validate_tree(self.domains)
+        self.assertTrue(any("doit déclarer et contrôler sa scène isométrique" in error for error in errors))
+
     def test_isometric_scene_requires_plus_minus_30_degree_axes_and_verticals(self) -> None:
         svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
         faces = []
@@ -177,6 +185,15 @@ class AtlasToolingTests(unittest.TestCase):
         svg_path.write_text(invalid, encoding="utf-8")
         self.assertTrue(any("axes attendus ±30°" in error for error in validate_svg(svg_path)))
 
+        disconnected = []
+        for x in (55, 115, 175, 235, 295, 355):
+            points = f"{x},120 {x+20},132 {x+20},152 {x},140"
+            disconnected.append(f'<polygon data-iso-face="true" points="{points}"/>')
+        flat_scene = SVG_TEMPLATE.replace('data-safe-margin="8%"', 'data-safe-margin="8%" data-isometric-scene="true"')
+        flat_scene = flat_scene.replace("</svg>", "".join(disconnected) + "</svg>")
+        svg_path.write_text(flat_scene, encoding="utf-8")
+        self.assertTrue(any("trois faces distinctes" in error for error in validate_svg(svg_path)))
+
     def test_similarity_screen_blocks_repeated_scene_geometry(self) -> None:
         for ident in self.ids:
             (self.domain / "holograms" / f"{ident}.svg").write_text(SVG_TEMPLATE, encoding="utf-8")
@@ -197,12 +214,19 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertTrue(any("ID d'hologramme dupliqué" in error for error in errors))
         self.assertTrue(any("Déclencheur en collision" in error for error in errors))
 
-    def test_production_collection_has_valid_animated_and_static_assets(self) -> None:
+    def test_production_isometry_audit_rejects_exactly_the_39_approved_reworks(self) -> None:
         errors, records = validate_tree(ROOT / "domains")
-        self.assertEqual(errors, [])
-        self.assertGreaterEqual(len(records), 16)
+        pending_ids = {
+            Path(error.split(": ce sujet prioritaire", 1)[0]).stem
+            for error in errors if ": ce sujet prioritaire doit déclarer et contrôler sa scène isométrique" in error
+        }
+        self.assertEqual(pending_ids, AUDIT_PENDING_ISOMETRIC_IDS)
+        self.assertEqual(len(errors), 39)
+        self.assertEqual(len(records), 100)
+        self.assertFalse(any("ce sujet prioritaire" in error for error in errors if Path(error.split(":", 1)[0]).stem not in AUDIT_PENDING_ISOMETRIC_IDS))
+        self.assertEqual(validate_tree(ROOT / "domains", allow_pending_isometric=True)[0], [])
         output = self.root / "production-gallery"
-        self.assertEqual(build_gallery(ROOT / "domains", output), len(records))
+        self.assertEqual(build_gallery(ROOT / "domains", output, allow_pending_isometric=True), len(records))
         animated = sorted((output / "animated").glob("*.svg"))
         static = sorted((output / "static").glob("*.svg"))
         self.assertEqual(len(animated), len(records))
