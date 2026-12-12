@@ -7,5 +7,6 @@
     "cache set associative ensembles voies tags index offset"
   ],
   "svg": "holograms/cpu-037-ensembles-voies-tags.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "L’index sélectionne un ensemble, les tags des voies sont comparés et la voie gagnante s’ouvre."
 }

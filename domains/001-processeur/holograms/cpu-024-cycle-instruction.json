@@ -1,11 +1,14 @@
 {
   "id": "cpu-024-cycle-instruction",
-  "title_fr": "CPU-024 — Cycle d'une instruction",
+  "title_fr": "CPU-024 — Cycle d'instruction",
   "domain_id": "processor",
-  "description_fr": "Modèle pédagogique : fetch, décodage, exécution, mémoire éventuelle et écriture éventuelle; un pipeline chevauche plusieurs instructions.",
+  "description_fr": "Le modèle suit la récupération, le décodage, l'exécution et l'écriture; un détour mémoire dépend de l'instruction.",
   "triggers": [
-    "cycle instruction fetch decode execute memory writeback pipeline"
+    "cycle d'instruction",
+    "boucle de traitement d'une instruction",
+    "fetch et exécution"
   ],
   "svg": "holograms/cpu-024-cycle-instruction.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les cinq stations s'allument à tour de rôle pour distinguer les phases; le trajet en pointillés signale l'accès mémoire facultatif."
 }

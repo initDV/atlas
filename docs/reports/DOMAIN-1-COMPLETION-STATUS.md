@@ -1,10 +1,12 @@
 # État de réalisation — Domaine 1 : processeur
 
-Mis à jour : 2026-12-11
+Mis à jour : 2026-12-12
+
+> **État de fusion du lot 01 — PR #20, CI verte.** Le manifeste contient **63 actifs pour 63 numéros CPU distincts**. Le lot comprend CPU-048, CPU-049, CPU-023, CPU-036 et CPU-024; les cinq scènes isométriques ont été examinées individuellement à 960×600, et la PR passe le contrôle Chromium à 390×844 ainsi que les contrôles locaux. **Compteurs à la fusion de la PR #20 :** **5/24** reprises prioritaires validées et fusionnées; **19** compositions prioritaires restent à refaire; **37** sujets restent à créer (**CPU-061–063, CPU-065–072, CPU-074–086 et CPU-088–100**). Le validateur bloque les faces isométriques hors axes ±30°/90°. Le workflow installe Playwright/Chromium, mesure pour chaque SVG la hauteur de texte réellement rendue (minimum 9 px), produit ses captures et publie un résumé et un artefact. PR : [#20](https://github.com/initDV/atlas/pull/20); contrôle Chromium : [run 48960973801](https://github.com/initDV/atlas/actions/runs/48960973801). Les dix anciens brouillons non conformes sont conservés hors PR dans `.drafts/pre-main-alignment/` (archive locale ignorée par Git); les contraintes de session interdisent la création d'une branche distincte. Aucun sujet du domaine 2 n'est commencé; Lectura reste inchangé. Ne pas commencer le lot 02 avant la fusion effective et l'état final de cette PR.
 
 ## Autorisation et périmètre
 
-L'utilisateur autorise l'achèvement autonome de **100 hologrammes au total** pour le domaine 1, en lots de 10 à 15, sans validation intermédiaire. Aucun sujet du domaine 2 ne doit être commencé. Lectura reste inchangé.
+L'utilisateur autorise l'achèvement autonome de **100 hologrammes au total** pour le domaine 1, en lots stricts de **5**, sans validation intermédiaire. Chaque lot est recherché, dessiné, revu, contrôlé, fusionné dans `main`, puis inscrit dans ce rapport avant tout travail sur le lot suivant. Aucun sujet du domaine 2 ne doit être commencé. Lectura reste inchangé.
 
 ## État exact
 
@@ -38,8 +40,46 @@ Le 2026-12-11, l'utilisateur a signalé que beaucoup de visuels publiés paraiss
 
 Après la reprise visuelle de 30 SVG, le lot 05 a ajouté dix sujets. Le total **66/100 est publié**. La PR [#16](https://github.com/initDV/atlas/pull/16) est fusionnée; validation 66 SVG et 10 tests réussis, Chromium mobile `48855944145` et Pages `48855944061` réussis. Galerie publiée consultée à https://initdv.github.io/atlas/?v=66-batch05.
 
-## Reprise
+## Audit visuel complet des actifs publiés — 2026-12-11
 
-1. Consigner la recherche préalable du lot 06 (CPU-061–070) avant tout dessin, en excluant les sujets déjà actifs.
-2. Générer les dix scènes avec la direction artistique corrigée, revoir chaque aperçu, puis valider, fusionner, publier et vérifier la galerie.
-3. Continuer jusqu'à 100 actifs. Lectura et le domaine 2 restent hors périmètre.
+Les 66 entrées du manifeste ont maintenant été rendues individuellement en PNG à 960×600 et regardées une par une. La correspondance suit l'ordre du manifeste, **pas** la numérotation CPU. Aucune reprise de dessin n'a encore été faite pendant cet audit.
+
+### Résultat de tri
+
+- **Compositions à redessiner (24 actifs) :** CPU-026, CPU-027, CPU-028, CPU-030, CPU-031, CPU-033 et tous les actifs CPU-043 à CPU-060. Les six premiers sont les entrées génériques de la plage que l'utilisateur a signalée, après exclusion des références positives CPU-029 et CPU-032. Pour CPU-043–060, l'examen confirme un langage visuel trop répétitif : petits blocs/boîtes et trajets en pointillés sur la même plateforme, sans grande forme principale assez spécifique au sujet. La diversité des couleurs et des libellés ne suffit pas à différencier ces compositions.
+- **Références positives conservées comme modèles de qualité :** CPU-001, CPU-007, CPU-010, CPU-011, CPU-019, CPU-029 et CPU-032. La composition CPU-007 est conservée; sa légende reste dans les limites du SVG, mais sa taille devra être confirmée à 390 px avec les autres légendes.
+- **Lisibilité mobile à revalider :** les SVG déclarent des polices de 16 unités; les rendus 960 px ne suffisent pas à prouver la lisibilité à 390 px. Les limites géométriques du validateur ne montrent pas de débordement des légendes CPU-007, CPU-009 ou CPU-025; leur texte n'est donc pas listé comme tronqué. Tester leur taille réelle au viewport mobile avant de conclure.
+- **Variantes d'un même sujet à résoudre avant de compter des sujets uniques :** deux actifs CPU-002, deux CPU-025 et deux CPU-035. Les paires CPU-025 et CPU-035 sont particulièrement proches dans leur structure et leur idée; pour CPU-002, les deux scènes package sont différentes (vue/coupe), mais restent un seul numéro de sujet. Les 66 actifs publiés correspondent donc à **63 numéros CPU distincts**, pas à 66 sujets distincts. Les numéros CPU-001 à CPU-060 sont tous présents (avec ces trois répétitions); CPU-064, CPU-073 et CPU-087 complètent le manifeste. Dans la plage 061–066, seul CPU-064 existe : CPU-061, 062, 063, 065 et 066 sont absents.
+- **Déclencheurs non conformes repérés :** `isométrique` dans CPU-002, CPU-025 et CPU-035; `exemple`, `capacité` et `placement` dans CPU-043; `placement` dans CPU-046. Le contrôle animation/voix-à-voix n'est pas établi par un examen de PNG statiques; le code actuel réutilise seulement deux familles de styles d'animation, ce qui ne démontre pas une animation explicative distincte pour chacun des 66 sujets.
+- **Contrôle de ressemblance ajouté au validateur :** signatures géométriques simplifiées (grille d'occupation, sans textes ni plinthe), seuil d'avertissement 0,95; il passe sur toute la collection et signale six paires à revue humaine. CPU-035/CPU-035-detail est un doublon visuel confirmé; CPU-048/049 partagent aussi une structure très proche et sont déjà dans la plage à redessiner. Les quatre autres avertissements (CPU-023/057, CPU-036/053, CPU-024/052, CPU-016/024) ont des sujets et organisations visibles différents à l'examen des PNG; ils restent des alertes de similarité grossière, pas des verdicts de conformité. Ce contrôle est consultatif et non sémantique : il ne remplace pas l'examen humain. Résultat courant : `python3 tooling/validate_atlas.py` accepte 66 SVG avec six avertissements; `python3 -m unittest discover -s tests -v` passe 11 tests.
+
+### Liste exacte des actifs à reprendre
+
+| Priorité | Identifiants | Motif observé |
+|---|---|---|
+| Redessin de composition | CPU-026, 027, 028, 030, 031, 033 | Forme dominante trop abstraite/générique; schémas de blocs réutilisant le même plateau et des pointillés |
+| Redessin de composition | CPU-043 à CPU-060 (043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060) | Plage explicitement signalée comme générique; scène centrale et grammaire de composition insuffisamment distinctes |
+| Révision de variantes/doublons | CPU-002 (2 actifs), CPU-025 (2 actifs), CPU-035 (2 actifs) | Un même sujet est compté plusieurs fois; différencier radicalement ou remplacer une variante par un sujet inédit |
+| Revalidation mobile | CPU-007, CPU-009, CPU-025 | Légendes dans la zone du SVG selon le validateur; lisibilité effective à 390 px encore à vérifier |
+| Métadonnées de déclencheurs | CPU-002, CPU-025, CPU-035, CPU-043, CPU-046 | Retirer les termes techniques interdits; reformuler en expressions naturelles, uniques |
+
+Les références positives CPU-029 et CPU-032 ne sont **pas** dans la liste de redessin. Les autres actifs examinés (CPU-001–025 hors variantes notées, CPU-029, CPU-032, CPU-034–042, CPU-064, CPU-073 et CPU-087) ne sont pas dans la liste de reprise visuelle prioritaire à ce stade. Leur acceptation graphique n'exempte pas les futurs contrôles automatiques de ressemblance et de lisibilité.
+
+### Suivi de la revue par lots d'examen
+
+| Entrées du manifeste revues | Sujets correspondants | Résultat consigné |
+|---|---|---|
+| 01–10 | CPU-001, 013, 019, 029, 032, 039, 042, 064, 073, 087 | Revue faite; quatre des sept références positives sont dans cette tranche (CPU-007/010/011 sont plus loin); voir la réserve CPU-009 ci-dessus |
+| 11–20 | CPU-002 (2 variantes), 003–006, 025 (2 variantes), 035 (2 variantes) | Revue faite; variantes et similitudes CPU-025/035 notées, légende CPU-025 à revérifier sur téléphone |
+| 21–30 | CPU-007–012, 014–017 | Revue faite; CPU-007 positif avec réserve de légende; aucun redessin complet dans cette tranche |
+| 31–40 | CPU-018, 020–024, 026–028, 030 | Revue faite; CPU-026–028/030 à redessiner |
+| 41–50 | CPU-031, 033–034, 036–038, 040–041, 043–044 | Revue faite; CPU-031/033 et CPU-043/044 à redessiner |
+| 51–60 | CPU-045–050 | Revue faite; toute la tranche à redessiner; déclencheur CPU-046 à revoir |
+| 61–66 | CPU-051–060 | Revue faite; toute la tranche à redessiner |
+
+### Reprise
+
+1. Le contrôle géométrique consultatif est en place; examiner ses six paires averties et améliorer sa précision sans masquer les vrais doublons. Le convertir en blocage uniquement après avoir réduit les faux positifs et ajouté des tests pour compositions répétées et distinctes.
+2. Reprendre les 24 compositions prioritaires et résoudre les variantes CPU-002/025/035, avec une vraie grande forme reconnaissable, des structures différentes, une animation informative par dessin, des titres/légendes mobiles lisibles et des déclencheurs uniques/naturels.
+3. Travailler exclusivement par lots de 5 : recherche préalable, dessin isométrique, examen de chaque rendu, corrections, contrôles, PR et fusion, puis mise à jour de ce rapport. Ne jamais commencer le lot suivant avant la fusion et l'état à jour du précédent.
+4. Créer ensuite les actifs restants jusqu'à 100 **actifs publiés**, en donnant la priorité à des numéros de sujets réellement nouveaux. Aucun dessin n'a été repris et le domaine 2 n'a pas commencé; Lectura reste inchangé.

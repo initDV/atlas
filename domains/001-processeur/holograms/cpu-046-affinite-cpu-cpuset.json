@@ -4,8 +4,11 @@
   "domain_id": "processor",
   "description_fr": "L'affinité limite les processeurs admissibles d'un thread; les contraintes effectives dépendent aussi des processeurs disponibles et du cpuset.",
   "triggers": [
-    "Thread · masque permis · cpuset · placement"
+    "thread autorisé",
+    "masque processeur",
+    "cœurs disponibles"
   ],
   "svg": "holograms/cpu-046-affinite-cpu-cpuset.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le masque filtre les processeurs interdits et ne laisse actifs que les cœurs admissibles."
 }

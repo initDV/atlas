@@ -7,5 +7,6 @@
     "cache hit miss succès défaut latence mémoire"
   ],
   "svg": "holograms/cpu-038-succes-defaut-latence.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le hit suit le trajet court tandis que le défaut parcourt le chemin long jusqu’à la mémoire."
 }

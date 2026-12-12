@@ -7,5 +7,6 @@
     "histoire processeur Moore tendance intégration"
   ],
   "svg": "holograms/cpu-010-histoire-moore.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les points de données s’ajoutent à la courbe pour montrer une tendance qui ralentit."
 }

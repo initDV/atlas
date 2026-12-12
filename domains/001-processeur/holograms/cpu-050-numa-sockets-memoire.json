@@ -7,5 +7,6 @@
     "Nœud local · lien distant · mémoire"
   ],
   "svg": "holograms/cpu-050-numa-sockets-memoire.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La requête mémoire rejoint d’abord le nœud local puis compare son trajet au nœud distant."
 }

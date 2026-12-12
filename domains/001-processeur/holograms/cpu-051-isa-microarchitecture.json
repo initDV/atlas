@@ -7,5 +7,6 @@
     "ISA · registres · décodage · unités d'exécution"
   ],
   "svg": "holograms/cpu-051-isa-microarchitecture.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Une instruction de l’ISA se traduit en chemins internes différents selon la microarchitecture."
 }

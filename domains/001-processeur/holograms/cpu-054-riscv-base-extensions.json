@@ -7,5 +7,6 @@
     "RISC-V · base entière · M · A · F · D · V"
   ],
   "svg": "holograms/cpu-054-riscv-base-extensions.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La base RISC-V reste active pendant que les extensions optionnelles s’ajoutent une par une."
 }

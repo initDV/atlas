@@ -7,5 +7,6 @@
     "Apple silicon · SoC · performance · efficacité · mémoire"
   ],
   "svg": "holograms/cpu-058-apple-silicon-soc.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les cœurs P et E et les blocs du SoC se révèlent autour de la mémoire unifiée."
 }

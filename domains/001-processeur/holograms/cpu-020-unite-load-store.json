@@ -7,5 +7,6 @@
     "LSU load store unité mémoire ports exécution"
   ],
   "svg": "holograms/cpu-020-unite-load-store.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "La LSU calcule l’adresse puis déplace la donnée entre registre et mémoire."
 }

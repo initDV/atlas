@@ -14,6 +14,8 @@ from typing import Any
 
 MAX_SVG_BYTES = 200_000
 MIN_LABEL_FONT_SIZE = 16.0
+MOBILE_VIEWPORT_WIDTH = 390.0
+MIN_RENDERED_LABEL_PX = 9.0
 MIN_SVG_LABELS = 3
 MAX_SVG_LABELS = 8
 LABEL_CLEARANCE = 1.5
@@ -23,6 +25,19 @@ SVG_NS = "http://www.w3.org/2000/svg"
 SVG_TAG = f"{{{SVG_NS}}}svg"
 FORBIDDEN_TAGS = {"script", "foreignObject", "image", "feImage", "audio", "video", "iframe", "textPath", "use"}
 SAFE_FONT_FAMILIES = {"Arial, Helvetica, sans-serif", "Arial, sans-serif", "sans-serif"}
+COMPOSITION_SIMILARITY_WARNING_THRESHOLD = 0.95
+COMPOSITION_GRID_COLUMNS = 12
+COMPOSITION_GRID_ROWS = 12
+ISOMETRIC_TOLERANCE_DEG = 3.0
+ISOMETRIC_REQUIRED_IDS = {
+    "cpu-048-interruptions-exceptions-traps", "cpu-049-atomiques-barrieres-memoire",
+    "cpu-023-format-instruction-binaire", "cpu-036-ligne-cache-localite",
+    "cpu-024-cycle-instruction",
+}
+FORBIDDEN_TRIGGER_TERMS = (
+    "isométrique", "isometric", "exemple", "example", "capacité", "capacity",
+    "placement", "hologramme", "asset", "batch", "gabarit", "template", "projet",
+)
 PATH_TOKEN = re.compile(r"[A-Za-z]|[-+]?(?:\d*\.\d+|\d+\.?\d*)(?:[eE][-+]?\d+)?")
 EXTERNAL_SCHEME = re.compile(r"(?:https?:|data:|file:|javascript:|//)", re.IGNORECASE)
 URL_RE = re.compile(r"url\(\s*(['\"]?)(.*?)\1\s*\)", re.IGNORECASE)
@@ -206,6 +221,40 @@ def _check_geometry(element: ET.Element, safe: tuple[float, float, float, float]
         inside(x0,y0,x1,y1)
 
 
+def _isometric_face_errors(root: ET.Element, svg_path: Path) -> list[str]:
+    """Check marked solid faces: world-horizontal axes must project at ±30°, verticals at 90°."""
+    if root.attrib.get("data-isometric-scene") != "true":
+        return []
+    errors: list[str] = []
+    faces = [element for element in root.iter() if _local_name(element.tag) == "polygon" and element.attrib.get("data-iso-face") == "true"]
+    if len(faces) < 6:
+        errors.append(f"{svg_path}: une scène isométrique doit contenir au moins six faces contrôlées")
+        return errors
+    for index, face in enumerate(faces, start=1):
+        raw_points = face.attrib.get("points", "").replace(",", " ").split()
+        try:
+            values = [_number(value, str(svg_path)) for value in raw_points]
+            if len(values) < 6 or len(values) % 2:
+                raise ValueError("polygone isométrique mal formé")
+            points = list(zip(values[0::2], values[1::2]))
+        except (ValueError, ValidationError) as exc:
+            errors.append(f"{svg_path}: face isométrique {index} invalide ({exc})")
+            continue
+        for edge, (start, end) in enumerate(zip(points, points[1:] + points[:1]), start=1):
+            dx, dy = end[0] - start[0], end[1] - start[1]
+            if math.hypot(dx, dy) < 1e-6:
+                errors.append(f"{svg_path}: arête nulle sur la face isométrique {index}")
+                continue
+            angle = math.degrees(math.atan2(abs(dy), abs(dx)))
+            nearest_axis = min((30.0, 90.0), key=lambda axis: abs(angle - axis))
+            if abs(angle - nearest_axis) > ISOMETRIC_TOLERANCE_DEG:
+                errors.append(
+                    f"{svg_path}: arête {edge} de la face isométrique {index} à {angle:.1f}°; "
+                    f"axes attendus ±30° ou verticale 90° (tolérance ±{ISOMETRIC_TOLERANCE_DEG:g}°)"
+                )
+    return errors
+
+
 def validate_svg(svg_path: Path) -> list[str]:
     errors: list[str] = []
     try:
@@ -224,6 +273,7 @@ def validate_svg(svg_path: Path) -> list[str]:
     if root.tag != SVG_TAG:
         errors.append(f"{svg_path}: la racine doit être un SVG dans l'espace de noms SVG")
         return errors
+    errors.extend(_isometric_face_errors(root, svg_path))
     if any(name.lower() in {"width", "height"} for name in root.attrib):
         errors.append(f"{svg_path}: ne pas fixer width/height sur la racine; le conteneur fournit la taille")
     root_style = root.attrib.get("style", "")
@@ -289,6 +339,10 @@ def validate_svg(svg_path: Path) -> list[str]:
             label_count += 1
             label_text=(element.text or "").strip()
             try:
+                label_font_size = _number(element.attrib.get("font-size", "0"), str(svg_path))
+                rendered_size = label_font_size * MOBILE_VIEWPORT_WIDTH / VIEWBOX[2]
+                if rendered_size < MIN_RENDERED_LABEL_PX:
+                    errors.append(f"{svg_path}: libellé rendu à {rendered_size:.2f}px sur 390px; minimum {MIN_RENDERED_LABEL_PX:g}px")
                 label_boxes.append((label_text,_label_bounds(element,str(svg_path))))
             except (ValueError,ValidationError):
                 pass
@@ -366,6 +420,87 @@ def normalize_trigger(text: str) -> str:
     return " ".join(unicodedata.normalize("NFKC", text).casefold().split())
 
 
+def _fold_forbidden_term(text: str) -> str:
+    decomposed = unicodedata.normalize("NFKD", text.casefold())
+    return "".join(char for char in decomposed if not unicodedata.combining(char))
+
+
+def _composition_signature(svg_path: Path) -> tuple[set[tuple[int, int]], tuple[int, ...]]:
+    """Build a coarse geometry-only signature, excluding labels and the shared display plinth."""
+    root = ET.parse(svg_path).getroot()
+    occupied: set[tuple[int, int]] = set()
+    horizontal_profile = [0] * COMPOSITION_GRID_COLUMNS
+    view_x, view_y, view_width, view_height = VIEWBOX
+    cell_width = view_width / COMPOSITION_GRID_COLUMNS
+    cell_height = view_height / COMPOSITION_GRID_ROWS
+    for element in root.iter():
+        name = _local_name(element.tag)
+        if name in {"svg", "text", "title", "desc", "style", "defs", "ellipse"}:
+            continue
+        try:
+            bounds = _shape_bounds(element, str(svg_path))
+        except (ValidationError, ValueError):
+            continue
+        if bounds is None:
+            continue
+        x0, y0, x1, y1 = bounds
+        width, height = x1 - x0, y1 - y0
+        if width <= 0 or height <= 0 or width * height < 24 or max(width, height) < 7:
+            continue
+        # Every current illustration uses a long, thin base/plinth near the bottom;
+        # it is stage furniture, not the subject's composition.
+        if y0 >= 205 and width >= 180 and height <= 35:
+            continue
+        left = max(0, min(COMPOSITION_GRID_COLUMNS - 1, int((x0 - view_x) / cell_width)))
+        right = max(0, min(COMPOSITION_GRID_COLUMNS - 1, int((x1 - view_x) / cell_width)))
+        top = max(0, min(COMPOSITION_GRID_ROWS - 1, int((y0 - view_y) / cell_height)))
+        bottom = max(0, min(COMPOSITION_GRID_ROWS - 1, int((y1 - view_y) / cell_height)))
+        for row in range(top, bottom + 1):
+            for column in range(left, right + 1):
+                occupied.add((column, row))
+        horizontal_profile[left] += 1
+    return occupied, tuple(horizontal_profile)
+
+
+def find_similar_compositions(
+    records: list[dict[str, Any]], threshold: float = COMPOSITION_SIMILARITY_WARNING_THRESHOLD
+) -> list[dict[str, Any]]:
+    """Return blocking geometry-signature collisions for collection-wide review.
+
+    The score is a calibrated structural heuristic, not semantic image recognition;
+    it complements manual review but cannot prove that a low-scoring pair is distinct.
+    """
+    signatures: list[tuple[str, Path, set[tuple[int, int]], tuple[int, ...]]] = []
+    for item in records:
+        try:
+            cells, profile = _composition_signature(item["svg_path"])
+        except (OSError, ET.ParseError):
+            continue
+        signatures.append((item["metadata"].get("id", ""), item["svg_path"], cells, profile))
+
+    findings: list[dict[str, Any]] = []
+    for index, first in enumerate(signatures):
+        for second in signatures[index + 1:]:
+            union = first[2] | second[2]
+            if not union:
+                continue
+            jaccard = len(first[2] & second[2]) / len(union)
+            dot = sum(a * b for a, b in zip(first[3], second[3]))
+            norm_a = math.sqrt(sum(value * value for value in first[3]))
+            norm_b = math.sqrt(sum(value * value for value in second[3]))
+            cosine = dot / (norm_a * norm_b) if norm_a and norm_b else 0.0
+            score = 0.75 * jaccard + 0.25 * cosine
+            if score >= threshold:
+                findings.append({
+                    "first_id": first[0],
+                    "first_path": first[1],
+                    "second_id": second[0],
+                    "second_path": second[1],
+                    "score": score,
+                })
+    return sorted(findings, key=lambda finding: finding["score"], reverse=True)
+
+
 def validate_domain(domain_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
     errors: list[str] = []
     validated: list[dict[str, Any]] = []
@@ -402,7 +537,7 @@ def validate_domain(domain_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
         except ValidationError as exc:
             errors.append(str(exc))
             continue
-        fields = {"id", "title_fr", "domain_id", "description_fr", "triggers", "svg"}
+        fields = {"id", "title_fr", "domain_id", "description_fr", "triggers", "svg", "animation_description_fr"}
         if not isinstance(meta, dict) or not fields.issubset(meta):
             errors.append(f"{metadata_path}: champs requis: {sorted(fields)}")
             continue
@@ -411,9 +546,15 @@ def validate_domain(domain_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
         if meta["svg"] != str(svg_rel):
             errors.append(f"{metadata_path}: svg doit correspondre à {svg_rel}")
         valid_entry = True
-        for field in ("id", "title_fr", "description_fr"):
+        for field in ("id", "title_fr", "description_fr", "animation_description_fr"):
             if not isinstance(meta[field], str) or not meta[field].strip():
                 errors.append(f"{metadata_path}: {field} doit être une chaîne non vide")
+                valid_entry = False
+        animation_description = meta.get("animation_description_fr", "")
+        if isinstance(animation_description, str) and animation_description.strip():
+            endings = re.findall(r"[.!?](?:\s|$)", animation_description.strip())
+            if len(endings) != 1 or not animation_description.strip().endswith((".", "!", "?")):
+                errors.append(f"{metadata_path}: animation_description_fr doit être une phrase unique")
                 valid_entry = False
         if isinstance(meta.get("id"), str) and not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", meta["id"]):
             errors.append(f"{metadata_path}: id doit utiliser des minuscules, chiffres et tirets")
@@ -421,8 +562,22 @@ def validate_domain(domain_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
         if not isinstance(meta["triggers"], list) or not meta["triggers"] or any(not isinstance(t, str) or not t.strip() for t in meta["triggers"]):
             errors.append(f"{metadata_path}: triggers doit contenir des expressions non vides")
             valid_entry = False
+        elif all(isinstance(trigger, str) for trigger in meta["triggers"]):
+            for trigger in meta["triggers"]:
+                folded = _fold_forbidden_term(trigger)
+                for forbidden in FORBIDDEN_TRIGGER_TERMS:
+                    if re.search(rf"(?<!\w){re.escape(_fold_forbidden_term(forbidden))}(?!\w)", folded):
+                        errors.append(f"{metadata_path}: terme de projet interdit dans un déclencheur: {forbidden!r} ({trigger!r})")
+                        valid_entry = False
         if not valid_entry:
             continue
+        if meta["id"] in ISOMETRIC_REQUIRED_IDS:
+            try:
+                svg_root = ET.parse(svg_path).getroot()
+                if svg_root.attrib.get("data-isometric-scene") != "true":
+                    errors.append(f"{svg_path}: ce sujet prioritaire doit déclarer et contrôler sa scène isométrique")
+            except (OSError, ET.ParseError):
+                pass  # validate_svg reports the underlying unreadable/invalid SVG.
         errors.extend(validate_svg(svg_path))
         validated.append({"manifest": manifest, "metadata": meta, "metadata_path": metadata_path, "svg_path": svg_path, "domain_dir": domain_dir})
     return errors, validated
@@ -437,19 +592,40 @@ def validate_tree(domains_dir: Path) -> tuple[list[str], list[dict[str, Any]]]:
         errors.extend(domain_errors)
         records.extend(domain_records)
     ids: dict[str, str] = {}
+    subject_numbers: dict[str, str] = {}
+    animation_descriptions: dict[str, str] = {}
     triggers: dict[str, str] = {}
     for item in records:
         meta = item["metadata"]
         ident = meta.get("id", "")
+        path = str(item["metadata_path"])
         if ident in ids:
-            errors.append(f"ID d'hologramme dupliqué {ident!r} ({ids[ident]} et {item['metadata_path']})")
-        ids[ident] = str(item["metadata_path"])
+            errors.append(f"ID d'hologramme dupliqué {ident!r} ({ids[ident]} et {path})")
+        ids[ident] = path
+        subject_match = re.match(r"cpu-(\d+)-", ident) if isinstance(ident, str) else None
+        if subject_match:
+            subject_number = subject_match.group(1)
+            if subject_number in subject_numbers:
+                errors.append(f"Sujet CPU-{subject_number} en doublon ({subject_numbers[subject_number]} et {path})")
+            subject_numbers[subject_number] = path
+        animation = meta.get("animation_description_fr", "")
+        if isinstance(animation, str) and animation.strip():
+            animation_key = normalize_trigger(animation)
+            if animation_key in animation_descriptions:
+                errors.append(f"Description d'animation partagée ({animation_descriptions[animation_key]} et {path})")
+            else:
+                animation_descriptions[animation_key] = path
         for trigger in meta.get("triggers", []) if isinstance(meta.get("triggers", []), list) else []:
             key = normalize_trigger(trigger)
             if key in triggers:
-                errors.append(f"Déclencheur en collision {trigger!r} ({triggers[key]} et {item['metadata_path']})")
+                errors.append(f"Déclencheur en collision {trigger!r} ({triggers[key]} et {path})")
             else:
-                triggers[key] = str(item["metadata_path"])
+                triggers[key] = path
+    for finding in find_similar_compositions(records):
+        errors.append(
+            f"Composition trop similaire ({finding['score']:.3f} >= {COMPOSITION_SIMILARITY_WARNING_THRESHOLD:.2f}): "
+            f"{finding['first_id']} ({finding['first_path']}) / {finding['second_id']} ({finding['second_path']})"
+        )
     return errors, records
 
 

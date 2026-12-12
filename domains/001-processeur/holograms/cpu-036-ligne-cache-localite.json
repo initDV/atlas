@@ -1,11 +1,14 @@
 {
   "id": "cpu-036-ligne-cache-localite",
-  "title_fr": "CPU-036 — Ligne de cache et localité",
+  "title_fr": "CPU-036 — Ligne de cache",
   "domain_id": "processor",
-  "description_fr": "Une demande à une adresse peut remplir une ligne contenant des adresses voisines; leur réutilisation illustre la localité spatiale.",
+  "description_fr": "Un accès peut remplir une ligne avec des mots voisins de l'adresse demandée; taille et politique dépendent du processeur.",
   "triggers": [
-    "cache line ligne bloc localité spatiale adresse"
+    "ligne de cache",
+    "mots voisins en mémoire",
+    "localité des données"
   ],
   "svg": "holograms/cpu-036-ligne-cache-localite.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Après le mot demandé, les mots voisins s'illuminent en séquence pour expliquer leur arrivée dans une même ligne."
 }

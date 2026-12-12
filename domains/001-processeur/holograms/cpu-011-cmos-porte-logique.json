@@ -7,5 +7,6 @@
     "transistor CMOS inverseur pMOS nMOS logique"
   ],
   "svg": "holograms/cpu-011-cmos-porte-logique.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "La conduction traverse alternativement le transistor haut ou bas selon le signal d’entrée."
 }

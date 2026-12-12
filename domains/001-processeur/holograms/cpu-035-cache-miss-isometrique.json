@@ -4,8 +4,11 @@
   "domain_id": "processor",
   "description_fr": "La requête manquante progresse de L1 vers les niveaux lointains et la RAM.",
   "triggers": [
-    "defaut cache L1 L2 L3 RAM isometrique"
+    "donnée absente du cache",
+    "recherche dans la mémoire",
+    "cache introuvable"
   ],
   "svg": "holograms/cpu-035-cache-miss-isometrique.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "La requête manquée descend les niveaux de cache jusqu’à la mémoire puis remonte avec la ligne."
 }

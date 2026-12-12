@@ -7,5 +7,6 @@
     "File · choix · migration · CPU autorisé"
   ],
   "svg": "holograms/cpu-045-ordonnanceur-migration-thread.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le thread quitte la file, s’exécute sur un CPU permis puis migre quand l’équilibrage le demande."
 }

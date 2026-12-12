@@ -1,11 +1,14 @@
 {
   "id": "cpu-016-registre-etat-drapeaux",
-  "title_fr": "CPU-016 — Registre d'état et drapeaux x86",
+  "title_fr": "CPU-016 — Drapeaux x86",
   "domain_id": "processor",
-  "description_fr": "Exemple x86 : CF, ZF, SF et OF résument certains résultats; leur mise à jour dépend de l'instruction.",
+  "description_fr": "CF, ZF, SF et OF changent selon le résultat et l'instruction exécutée.",
   "triggers": [
-    "x86 registre état EFLAGS flags CF ZF SF OF"
+    "drapeaux x86",
+    "indicateurs du processeur",
+    "résultat signé"
   ],
   "svg": "holograms/cpu-016-registre-etat-drapeaux.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les quatre voyants CF, ZF, SF et OF s'actualisent après le résultat de l'opération."
 }

@@ -7,5 +7,6 @@
     "cache L1 donnees hit ligne"
   ],
   "svg": "holograms/cpu-032-l1-data-cache.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "L’étiquette d’adresse est comparée avant que la ligne de données L1 rejoigne le cœur."
 }

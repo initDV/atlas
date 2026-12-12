@@ -1,11 +1,14 @@
 {
   "id": "cpu-026-conflit-structurel",
-  "title_fr": "CPU-026 — Conflit structurel du pipeline",
+  "title_fr": "CPU-026 — Conflit structurel",
   "domain_id": "processor",
-  "description_fr": "Deux opérations simultanées réclament un port matériel unique; l'arbitrage retarde l'une d'elles. Un cœur avec caches séparées est présenté comme une autre organisation possible.",
+  "description_fr": "Deux opérations réclament la même ressource au même instant; l'arbitre fait attendre une requête.",
   "triggers": [
-    "hazard structurel pipeline ressource conflit stall mémoire"
+    "ressource processeur occupée",
+    "deux requêtes simultanées",
+    "attente du pipeline"
   ],
   "svg": "holograms/cpu-026-conflit-structurel.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Une requête attend dans la file puis avance quand l'arbitre libère l'unique port."
 }

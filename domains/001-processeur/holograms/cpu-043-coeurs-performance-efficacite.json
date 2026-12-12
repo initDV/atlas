@@ -4,8 +4,11 @@
   "domain_id": "processor",
   "description_fr": "Sur une plateforme hétérogène, des cœurs de capacités différentes peuvent recevoir des tâches selon les besoins et les politiques de l'ordonnanceur.",
   "triggers": [
-    "Hétérogène · capacité · placement · exemple"
+    "cœur rapide",
+    "cœur économe",
+    "charge du processeur"
   ],
   "svg": "holograms/cpu-043-coeurs-performance-efficacite.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La charge sélectionnée rejoint le cœur dont la capacité disponible convient au travail."
 }

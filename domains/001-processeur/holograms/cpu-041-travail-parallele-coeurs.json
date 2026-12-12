@@ -7,5 +7,6 @@
     "Travail · threads · cœurs · synchronisation"
   ],
   "svg": "holograms/cpu-041-travail-parallele-coeurs.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le travail se divise entre threads, s’exécute en parallèle puis se rejoint à la barrière."
 }

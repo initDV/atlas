@@ -1,11 +1,14 @@
 {
   "id": "cpu-049-atomiques-barrieres-memoire",
-  "title_fr": "CPU-049 — Opérations atomiques et barrières mémoire",
+  "title_fr": "CPU-049 — Atomique et barrière",
   "domain_id": "processor",
-  "description_fr": "Une opération atomique évite un état intermédiaire observable pour sa mise à jour; les barrières ou ordres acquire-release contraignent l'ordre des accès mémoire.",
+  "description_fr": "Une mise à jour atomique apparaît comme un seul changement; une barrière impose séparément l'ordre des accès mémoire.",
   "triggers": [
-    "Deux cœurs · RMW atomique · ordre mémoire"
+    "opération atomique",
+    "barrière mémoire",
+    "ordre des accès mémoire"
   ],
   "svg": "holograms/cpu-049-atomiques-barrieres-memoire.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La capsule de mise à jour se soulève d'un seul mouvement; les trois marqueurs franchissent ensuite le seuil un par un."
 }

@@ -7,5 +7,6 @@
     "RAW WAR WAW dépendance données registre pipeline"
   ],
   "svg": "holograms/cpu-027-dependances-donnees.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "La valeur produite rejoint le consommateur tandis que les liens WAR et WAW marquent les noms réutilisés."
 }
