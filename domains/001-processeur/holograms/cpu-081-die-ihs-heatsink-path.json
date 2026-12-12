@@ -1,0 +1,12 @@
+{
+  "id": "cpu-081-die-ihs-heatsink-path",
+  "title_fr": "CPU-081 — Trajet thermique du die au radiateur",
+  "domain_id": "processor",
+  "description_fr": "La chaleur traverse les interfaces du package puis se répartit dans le dissipateur et ses ailettes.",
+  "triggers": [
+    "trajet thermique die IHS dissipateur ailettes transfert chaleur CPU"
+  ],
+  "svg": "holograms/cpu-081-die-ihs-heatsink-path.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-05.md",
+  "animation_description_fr": "Les impulsions de chaleur montent du die vers l’IHS puis se propagent dans les ailettes du radiateur."
+}
