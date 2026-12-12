@@ -1,0 +1,12 @@
+{
+  "id": "cpu-075-latency-throughput",
+  "title_fr": "CPU-075 — Latence et débit",
+  "domain_id": "processor",
+  "description_fr": "La latence mesure l’attente d’un résultat; le débit compte les résultats livrés au fil du temps.",
+  "triggers": [
+    "latence débit temps résultat opérations par seconde"
+  ],
+  "svg": "holograms/cpu-075-latency-throughput.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
+  "animation_description_fr": "Un résultat isolé attend sa latence tandis que plusieurs résultats sortent à intervalles réguliers dans le flux."
+}

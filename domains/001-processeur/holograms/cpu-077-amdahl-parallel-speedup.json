@@ -1,0 +1,12 @@
+{
+  "id": "cpu-077-amdahl-parallel-speedup",
+  "title_fr": "CPU-077 — Gain multicœur et loi d’Amdahl",
+  "domain_id": "processor",
+  "description_fr": "La partie sérielle reste un plancher de temps même lorsque davantage de travail peut s’exécuter en parallèle.",
+  "triggers": [
+    "loi Amdahl multicœur gain accélération fraction sérielle parallèle"
+  ],
+  "svg": "holograms/cpu-077-amdahl-parallel-speedup.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
+  "animation_description_fr": "Les tâches se divisent en parallèle mais le bloc sériel demeure et la courbe de gain s’aplatit."
+}

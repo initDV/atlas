@@ -294,6 +294,26 @@
     {
       "metadata": "holograms/cpu-071-quartz-clock-pll.json",
       "svg": "holograms/cpu-071-quartz-clock-pll.svg"
+    },
+    {
+      "metadata": "holograms/cpu-072-frequency-ghz.json",
+      "svg": "holograms/cpu-072-frequency-ghz.svg"
+    },
+    {
+      "metadata": "holograms/cpu-074-ipc.json",
+      "svg": "holograms/cpu-074-ipc.svg"
+    },
+    {
+      "metadata": "holograms/cpu-075-latency-throughput.json",
+      "svg": "holograms/cpu-075-latency-throughput.svg"
+    },
+    {
+      "metadata": "holograms/cpu-076-benchmark-reproducible.json",
+      "svg": "holograms/cpu-076-benchmark-reproducible.svg"
+    },
+    {
+      "metadata": "holograms/cpu-077-amdahl-parallel-speedup.json",
+      "svg": "holograms/cpu-077-amdahl-parallel-speedup.svg"
     }
   ],
   "research_batches": [
