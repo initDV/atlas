@@ -16,7 +16,7 @@ Dernière mise à jour : 2026-12-11
 - **Lot 04 CPU-040, CPU-041 et CPU-043–050 :** recherche préalable et 10 SVG originaux; CPU-042 déjà dans le pilote. Validateur (56 actifs), 10 tests et revue Resvg réussis. PR #13 fusionnée; Chromium CI et Pages réussis.
 - **Reprise qualité visuelle :** 30 SVG des lots 02–04 redessinés en scènes isométriques spécifiques et publiés via PR #15. CI Chromium mobile réussie (run `48854765432`); Pages a réussi après rerun (`48854765419`). Galerie en ligne consultée. Détails : [`DOMAIN-1-VISUAL-QUALITY-REVIEW.md`](reports/DOMAIN-1-VISUAL-QUALITY-REVIEW.md).
 - **Lot 05 CPU-051–060 :** recherche préalable documentée; 10/10 scènes originales générées et revues à 960×600 avec les critères visuels corrigés. PR #16 fusionnée; validateur 66 SVG, 10 tests, Chromium CI (run `48855944145`) et Pages (run `48855944061`) réussis. Galerie des 66 entrées consultée.
-- **Domaine 1 terminé :** 100 hologrammes validés; 39 reprises et 35 harmonisations visuelles fusionnées. Pack/index v0.7.0 prêts et Release de test v0.7.0-rc.1 documentée dans [`DOMAIN-1-FINAL-REPORT.md`](reports/DOMAIN-1-FINAL-REPORT.md). Domaine 2 hors périmètre.
+- **Domaine 1 terminé :** 100 hologrammes validés; 39 reprises et 35 harmonisations visuelles fusionnées. Pack/index v0.7.0 prêts et Release de test v0.7.0-rc.1 créée; upload des pièces jointes en échec EOF, détails dans [`DOMAIN-1-FINAL-REPORT.md`](reports/DOMAIN-1-FINAL-REPORT.md). Domaine 2 hors périmètre.
 
 ## Galerie, PR et Actions
 

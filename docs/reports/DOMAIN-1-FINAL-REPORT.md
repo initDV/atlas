@@ -31,7 +31,7 @@
 | Validation du corpus | 100/100 SVG acceptés |
 | Tests outillage | 13/13 réussis |
 | Pack et index | Pack v0.7.0 reproductible; SHA-256 ci-dessus; index commité |
-| Release de test | En attente de publication de la Release v0.7.0-rc.1 et de ses pièces jointes |
+| Release de test | [v0.7.0-rc.1 créée](https://github.com/initDV/atlas/releases/tag/v0.7.0-rc.1); assets non attachés, upload interrompu par EOF |
 | Domaine 2 / Lectura | Non touchés |
 
 ## Limites et suites
