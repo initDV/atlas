@@ -56,17 +56,27 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ inputs.release_tag }}
         run: |
-          gh release upload "$RELEASE_TAG" \
-            dist/packs/001-processeur-v0.7.0.zip \
-            dist/packs/packs-index.json \
-            --clobber
+          assets=(
+            dist/packs/001-processeur-v0.7.0.zip
+            dist/packs/packs-index.json
+          )
+          patterns=(
+            --pattern '001-processeur-v0.7.0.zip'
+            --pattern 'packs-index.json'
+          )
+          if [[ "$RELEASE_TAG" != *-rc.* ]]; then
+            cp dist/packs/001-processeur-v0.7.0.zip dist/packs/001-processeur-latest.zip
+            assets+=(dist/packs/001-processeur-latest.zip)
+            patterns+=(--pattern '001-processeur-latest.zip')
+          fi
+          gh release upload "$RELEASE_TAG" "${assets[@]}" --clobber
           mkdir -p /tmp/release-verify
-          gh release download "$RELEASE_TAG" \
-            --pattern '001-processeur-v0.7.0.zip' \
-            --pattern 'packs-index.json' \
-            --dir /tmp/release-verify
+          gh release download "$RELEASE_TAG" "${patterns[@]}" --dir /tmp/release-verify
           cmp dist/packs/001-processeur-v0.7.0.zip /tmp/release-verify/001-processeur-v0.7.0.zip
           cmp dist/packs/packs-index.json /tmp/release-verify/packs-index.json
+          if [[ "$RELEASE_TAG" != *-rc.* ]]; then
+            cmp dist/packs/001-processeur-latest.zip /tmp/release-verify/001-processeur-latest.zip
+          fi
       - name: Verify downloadable release assets and checksum
         env:
           GH_TOKEN: ${{ github.token }}
@@ -81,14 +91,21 @@ jobs:
           ], text=True))
           assets = {asset['name']: asset for asset in release['assets']}
           expected = {'001-processeur-v0.7.0.zip', 'packs-index.json'}
+          stable = '-rc.' not in tag
+          if stable:
+              expected.add('001-processeur-latest.zip')
+              assert release['prerelease'] is False
           assert expected <= assets.keys(), (expected, assets.keys())
           archive = Path('dist/packs/001-processeur-v0.7.0.zip')
           digest = hashlib.sha256(archive.read_bytes()).hexdigest()
           index = json.loads(Path('dist/packs/packs-index.json').read_text())
           assert index['packs'][0]['sha256'] == digest
-          assert assets['001-processeur-v0.7.0.zip']['state'] == 'uploaded'
-          assert assets['packs-index.json']['state'] == 'uploaded'
-          print('ZIP direct:', assets['001-processeur-v0.7.0.zip']['browser_download_url'])
-          print('Index direct:', assets['packs-index.json']['browser_download_url'])
+          for name in expected:
+              assert assets[name]['state'] == 'uploaded'
+          if stable:
+              assert assets['001-processeur-latest.zip']['size'] == archive.stat().st_size
+              print('Fixed stable ZIP:', f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/latest/download/001-processeur-latest.zip")
+          print('ZIP versionné:', assets['001-processeur-v0.7.0.zip']['browser_download_url'])
+          print('Index:', assets['packs-index.json']['browser_download_url'])
           print('SHA-256:', digest)
           PY
