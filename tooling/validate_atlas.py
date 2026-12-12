@@ -52,8 +52,6 @@ ISOMETRIC_REQUIRED_IDS = {
 # must opt into the structural isometry contract, rather than silently passing as a flat SVG.
 ISOMETRIC_REVIEWED_LEGACY_NUMBERS = set(range(1, 37)) | set(range(38, 56)) | set(range(57, 61)) | {64, 73, 87}
 AUDIT_PENDING_ISOMETRIC_IDS = {
-    "cpu-037-ensembles-voies-tags", "cpu-056-extensions-vectorielles",
-    "cpu-061-bus-address-data-control", "cpu-062-ring-mesh-fabric", "cpu-063-pcie-cpu-lanes",
     "cpu-065-cpu-chipset-link", "cpu-066-integrated-discrete-gpu", "cpu-067-nvme-dma",
     "cpu-068-socket-chipset-bios", "cpu-069-vrm-eps-power", "cpu-070-reset-vector-post",
     "cpu-071-quartz-clock-pll", "cpu-072-frequency-ghz", "cpu-074-ipc",
