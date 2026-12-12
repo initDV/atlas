@@ -52,8 +52,6 @@ ISOMETRIC_REQUIRED_IDS = {
 # must opt into the structural isometry contract, rather than silently passing as a flat SVG.
 ISOMETRIC_REVIEWED_LEGACY_NUMBERS = set(range(1, 37)) | set(range(38, 56)) | set(range(57, 61)) | {64, 73, 87}
 AUDIT_PENDING_ISOMETRIC_IDS = {
-    "cpu-076-benchmark-reproducible", "cpu-077-amdahl-parallel-speedup",
-    "cpu-078-resource-bottleneck", "cpu-079-tdp-package-power", "cpu-080-dvfs-cstates",
     "cpu-081-die-ihs-heatsink-path", "cpu-082-thermal-paste-contact", "cpu-083-heatpipes-heatsink",
     "cpu-084-case-airflow-noise", "cpu-085-aio-liquid-loop", "cpu-086-thermal-sensor-limit",
     "cpu-088-overclock-stability", "cpu-089-undervolting-stability", "cpu-090-install-remove-socket",
