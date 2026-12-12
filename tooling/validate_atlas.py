@@ -52,9 +52,7 @@ ISOMETRIC_REQUIRED_IDS = {
 # must opt into the structural isometry contract, rather than silently passing as a flat SVG.
 ISOMETRIC_REVIEWED_LEGACY_NUMBERS = set(range(1, 37)) | set(range(38, 56)) | set(range(57, 61)) | {64, 73, 87}
 AUDIT_PENDING_ISOMETRIC_IDS = {
-    "cpu-086-thermal-sensor-limit",
-    "cpu-088-overclock-stability", "cpu-089-undervolting-stability", "cpu-090-install-remove-socket",
-    "cpu-091-read-cpu-name-specs", "cpu-092-choose-by-workload", "cpu-093-identify-linux-cpu",
+    "cpu-092-choose-by-workload", "cpu-093-identify-linux-cpu",
     "cpu-094-linux-monitoring", "cpu-095-cpu-100-percent", "cpu-096-no-post-diagnostic",
     "cpu-097-bent-pins-socket-damage", "cpu-098-spectre-speculative-execution",
     "cpu-099-meltdown-privilege-check", "cpu-100-classical-quantum-processor",
