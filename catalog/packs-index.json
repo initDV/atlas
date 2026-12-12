@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "packs": [
+    {
+      "domain_id": "processor",
+      "slug": "001-processeur",
+      "version": "0.7.0",
+      "file": "001-processeur-v0.7.0.zip",
+      "size_bytes": 243519,
+      "sha256": "bc8f897a764d7a84b0a4f68c0bac88f8b65d1f8359d75f49396ff0b5a2eb546a",
+      "hologram_count": 100
+    }
+  ]
+}

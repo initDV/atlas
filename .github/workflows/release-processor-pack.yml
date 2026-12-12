@@ -1,0 +1,93 @@
+name: Build and attach processor domain pack
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Existing prerelease tag to receive the processor pack assets
+        required: true
+        type: choice
+        options:
+          - v0.7.0-rc.1
+        default: v0.7.0-rc.1
+
+permissions:
+  contents: write
+
+concurrency:
+  group: processor-pack-release-${{ inputs.release_tag }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-attach:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out tagged source
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ inputs.release_tag }}
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate source and build deterministic pack and index
+        run: |
+          python3 tooling/validate_atlas.py
+          python3 tooling/build_packs.py --output dist/packs
+          python3 - <<'PY'
+          import hashlib, json, zipfile
+          from pathlib import Path
+          root = Path('dist/packs')
+          index = json.loads((root / 'packs-index.json').read_text())
+          assert len(index['packs']) == 1, index
+          pack = index['packs'][0]
+          archive = root / pack['file']
+          digest = hashlib.sha256(archive.read_bytes()).hexdigest()
+          assert digest == pack['sha256'], (digest, pack['sha256'])
+          with zipfile.ZipFile(archive) as zf:
+              assert zf.testzip() is None
+              assert sum(n.endswith('.svg') for n in zf.namelist()) == 100
+              assert sum(n.endswith('.json') for n in zf.namelist()) == 101
+          print(f"Pack {pack['file']} · {pack['size_bytes']} bytes · SHA-256 {digest}")
+          PY
+      - name: Attach archive and index to the existing GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          gh release upload "$RELEASE_TAG" \
+            dist/packs/001-processeur-v0.7.0.zip \
+            dist/packs/packs-index.json \
+            --clobber
+          mkdir -p /tmp/release-verify
+          gh release download "$RELEASE_TAG" \
+            --pattern '001-processeur-v0.7.0.zip' \
+            --pattern 'packs-index.json' \
+            --dir /tmp/release-verify
+          cmp dist/packs/001-processeur-v0.7.0.zip /tmp/release-verify/001-processeur-v0.7.0.zip
+          cmp dist/packs/packs-index.json /tmp/release-verify/packs-index.json
+      - name: Verify downloadable release assets and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, subprocess
+          from pathlib import Path
+          tag = os.environ['RELEASE_TAG']
+          release = json.loads(subprocess.check_output([
+              'gh', 'api', f'repos/{os.environ["GITHUB_REPOSITORY"]}/releases/tags/{tag}'
+          ], text=True))
+          assets = {asset['name']: asset for asset in release['assets']}
+          expected = {'001-processeur-v0.7.0.zip', 'packs-index.json'}
+          assert expected <= assets.keys(), (expected, assets.keys())
+          archive = Path('dist/packs/001-processeur-v0.7.0.zip')
+          digest = hashlib.sha256(archive.read_bytes()).hexdigest()
+          index = json.loads(Path('dist/packs/packs-index.json').read_text())
+          assert index['packs'][0]['sha256'] == digest
+          assert assets['001-processeur-v0.7.0.zip']['state'] == 'uploaded'
+          assert assets['packs-index.json']['state'] == 'uploaded'
+          print('ZIP direct:', assets['001-processeur-v0.7.0.zip']['browser_download_url'])
+          print('Index direct:', assets['packs-index.json']['browser_download_url'])
+          print('SHA-256:', digest)
+          PY

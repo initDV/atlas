@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "domains": [
+    {
+      "domain_id": "processor",
+      "slug": "001-processeur",
+      "manifest": "../domains/001-processeur/manifest.json",
+      "version": "0.7.0",
+      "hologram_count": 100
+    }
+  ]
+}
