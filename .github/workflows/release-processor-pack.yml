@@ -42,7 +42,7 @@ jobs:
         run: |
           python3 -m pip install Pillow==13.0.0
           npm install --prefix "$RUNNER_TEMP/atlas-thumbnail-deps" --no-save --no-audit --no-fund \
-            @sparticuz/chromium@158.0.1 puppeteer-core@26.0.0
+            @sparticuz/chromium@158.0.1 puppeteer-core@26.0.0 @fontsource/open-sans@5.3.1
       - name: Validate source and build all Lectura assets
         env:
           NODE_PATH: ${{ runner.temp }}/atlas-thumbnail-deps/node_modules

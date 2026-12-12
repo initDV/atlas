@@ -19,6 +19,15 @@ async function render() {
     .filter(Boolean)
     .join(path.delimiter);
 
+  const [openSansRegular, openSansBold] = await Promise.all([
+    fs.readFile(require.resolve("@fontsource/open-sans/files/open-sans-latin-400-normal.woff2")),
+    fs.readFile(require.resolve("@fontsource/open-sans/files/open-sans-latin-700-normal.woff2")),
+  ]);
+  const fontCss = `
+    @font-face{font-family:AtlasOpenSans;font-style:normal;font-weight:400;src:url(data:font/woff2;base64,${openSansRegular.toString("base64")}) format("woff2")}
+    @font-face{font-family:AtlasOpenSans;font-style:normal;font-weight:700;src:url(data:font/woff2;base64,${openSansBold.toString("base64")}) format("woff2")}
+  `;
+
   const browser = await puppeteer.launch({
     args: chromium.args,
     executablePath: await chromium.executablePath(),
@@ -53,14 +62,22 @@ async function render() {
         }
         const svg = await fs.readFile(svgPath, "utf8");
         const html = `<!doctype html><html><head><meta charset="utf-8"><style>
+          ${fontCss}
           html,body{margin:0;padding:0;width:240px;height:150px;overflow:hidden;background:transparent}
           body>svg{display:block;width:240px!important;height:150px!important}
-          svg text{font-family:"Open Sans",Arial,Helvetica,sans-serif!important}
+          svg text{font-family:AtlasOpenSans,Arial,Helvetica,sans-serif!important}
           svg,svg *{animation-play-state:paused!important;transition:none!important}
         </style></head><body>${svg}</body></html>`;
         await page.setContent(html, { waitUntil: "load" });
         const frozenAnimations = await page.evaluate(async () => {
+          await Promise.all([
+            document.fonts.load('400 16px "AtlasOpenSans"'),
+            document.fonts.load('700 16px "AtlasOpenSans"'),
+          ]);
           await document.fonts.ready;
+          if (!document.fonts.check('400 16px "AtlasOpenSans"') || !document.fonts.check('700 16px "AtlasOpenSans"')) {
+            throw new Error("Les polices Open Sans intégrées n’ont pas été chargées");
+          }
           await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
           const animations = document.getAnimations();
           for (const animation of animations) {
