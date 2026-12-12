@@ -354,6 +354,26 @@
     {
       "metadata": "holograms/cpu-088-overclock-stability.json",
       "svg": "holograms/cpu-088-overclock-stability.svg"
+    },
+    {
+      "metadata": "holograms/cpu-089-undervolting-stability.json",
+      "svg": "holograms/cpu-089-undervolting-stability.svg"
+    },
+    {
+      "metadata": "holograms/cpu-090-install-remove-socket.json",
+      "svg": "holograms/cpu-090-install-remove-socket.svg"
+    },
+    {
+      "metadata": "holograms/cpu-091-read-cpu-name-specs.json",
+      "svg": "holograms/cpu-091-read-cpu-name-specs.svg"
+    },
+    {
+      "metadata": "holograms/cpu-092-choose-by-workload.json",
+      "svg": "holograms/cpu-092-choose-by-workload.svg"
+    },
+    {
+      "metadata": "holograms/cpu-093-identify-linux-cpu.json",
+      "svg": "holograms/cpu-093-identify-linux-cpu.svg"
     }
   ],
   "research_batches": [
