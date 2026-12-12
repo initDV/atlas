@@ -7,6 +7,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tooling"))
@@ -66,6 +67,20 @@ class AtlasToolingTests(unittest.TestCase):
             entries.append({"metadata": meta_rel, "svg": svg_rel})
         manifest = {"domain_id": "processor", "version": "0.1.0", "holograms": entries}
         (self.domain / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+        catalog_dir = self.root / "catalog"
+        catalog_dir.mkdir()
+        published_domains = {
+            "schema_version": 1,
+            "domains": [{
+                "domain_id": "processor",
+                "slug": "001-processeur",
+                "title_fr": "Processeur",
+                "manifest": "../domains/001-processeur/manifest.json",
+                "version": "0.1.0",
+                "hologram_count": len(entries),
+            }],
+        }
+        (catalog_dir / "domains.json").write_text(json.dumps(published_domains, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     def tearDown(self) -> None:
         self.tmp.cleanup()
@@ -252,6 +267,44 @@ class AtlasToolingTests(unittest.TestCase):
             self.assertEqual(sum(name.endswith(".json") for name in names), 4)
         stored_index = json.loads((output / "packs-index.json").read_text(encoding="utf-8"))
         self.assertEqual(stored_index, second)
+        pack_info = second["packs"][0]
+        self.assertEqual(pack_info["title_fr"], "Processeur")
+        self.assertEqual(pack_info["url"], "https://github.com/initDV/atlas/releases/latest/download/001-processeur-latest.zip")
+
+    def test_indexes_every_published_domain_in_the_release(self) -> None:
+        _, processor_records = validate_tree(self.domains)
+        second_domain = self.domains / "002-memoire"
+        (second_domain / "holograms").mkdir(parents=True)
+        metadata_path = second_domain / "holograms" / "memory-basics.json"
+        svg_path = second_domain / "holograms" / "memory-basics.svg"
+        metadata_path.write_text("{}\n", encoding="utf-8")
+        svg_path.write_text("<svg/>\n", encoding="utf-8")
+        manifest = {"domain_id": "memory", "version": "0.2.0", "holograms": [{"metadata": "holograms/memory-basics.json", "svg": "holograms/memory-basics.svg"}]}
+        manifest_path = second_domain / "manifest.json"
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+
+        catalog_path = self.root / "catalog" / "domains.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog["domains"].append({
+            "domain_id": "memory",
+            "slug": "002-memoire",
+            "title_fr": "Mémoire",
+            "manifest": "../domains/002-memoire/manifest.json",
+            "version": "0.2.0",
+            "hologram_count": 1,
+        })
+        catalog_path.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+        processor = self.domain
+        records = [record for record in processor_records if record["domain_dir"] == processor]
+        records.append({"domain_dir": second_domain, "metadata_path": metadata_path, "svg_path": svg_path})
+        with patch("build_packs.validate_tree", return_value=([], records)):
+            index = build_packs(self.domains, self.root / "multi-packs", catalog_path)
+
+        self.assertEqual([pack["slug"] for pack in index["packs"]], ["001-processeur", "002-memoire"])
+        self.assertEqual([pack["title_fr"] for pack in index["packs"]], ["Processeur", "Mémoire"])
+        self.assertEqual(index["packs"][1]["url"], "https://github.com/initDV/atlas/releases/latest/download/002-memoire-latest.zip")
+        self.assertTrue((self.root / "multi-packs" / index["packs"][1]["file"]).is_file())
 
     def test_generates_animated_and_static_gallery_views(self) -> None:
         output = self.root / "gallery"
