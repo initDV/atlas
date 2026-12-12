@@ -59,6 +59,16 @@ jobs:
                       message = f"{name}: actual {path.stat().st_size} bytes sha256={actual}; index expects {expected['size_bytes']} bytes sha256={expected['sha256']}"
                       print(f"::error title=Lectura asset diagnostic::{message}")
           PY
+      - name: Conserver les miniatures en échec pour comparaison
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lectura-thumbnail-debug
+          path: |
+            dist/thumbnails/001-processeur/
+            dist/packs/miniatures-001-processeur.zip
+          if-no-files-found: ignore
+          retention-days: 3
       - name: Tester validation, packs et galerie
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
