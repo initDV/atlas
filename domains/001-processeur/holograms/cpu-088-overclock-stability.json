@@ -1,0 +1,12 @@
+{
+  "id": "cpu-088-overclock-stability",
+  "title_fr": "CPU-088 — Overclock et stabilité thermique",
+  "domain_id": "processor",
+  "description_fr": "Une hausse de fréquence ou de tension doit être évaluée en charge par des tests de stabilité et de température.",
+  "triggers": [
+    "overclocking fréquence tension stabilité température CPU test charge throttling"
+  ],
+  "svg": "holograms/cpu-088-overclock-stability.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-06.md",
+  "animation_description_fr": "Le réglage modifié est testé sous charge; l’indicateur thermique et les résultats déterminent si la configuration reste stable."
+}
