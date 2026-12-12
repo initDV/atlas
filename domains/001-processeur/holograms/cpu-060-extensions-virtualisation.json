@@ -7,5 +7,6 @@
     "VMX · SVM · EL2 · invité · hyperviseur"
   ],
   "svg": "holograms/cpu-060-extensions-virtualisation.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le contrôle transfère l’exécution entre invité et hyperviseur lors d’une transition VM."
 }

@@ -7,5 +7,6 @@
     "unité contrôle decoder signaux chemin données RISC-V"
   ],
   "svg": "holograms/cpu-014-unite-controle.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le décodeur sélectionne une opération puis active les commandes correspondantes du cœur."
 }

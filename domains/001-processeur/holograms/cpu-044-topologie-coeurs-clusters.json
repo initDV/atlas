@@ -7,5 +7,6 @@
     "Cœurs · clusters · interconnexion · partage"
   ],
   "svg": "holograms/cpu-044-topologie-coeurs-clusters.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Les cœurs d’un cluster accèdent au cache partagé avant de communiquer avec l’autre groupe."
 }

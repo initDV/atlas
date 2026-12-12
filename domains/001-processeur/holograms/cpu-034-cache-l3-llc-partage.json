@@ -7,5 +7,6 @@
     "cache L3 LLC partagé cœurs mémoire hiérarchie"
   ],
   "svg": "holograms/cpu-034-cache-l3-llc-partage.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les caches des cœurs convergent vers le LLC partagé avant la mémoire."
 }

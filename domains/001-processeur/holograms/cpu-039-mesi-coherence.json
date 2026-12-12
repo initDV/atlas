@@ -7,5 +7,6 @@
     "MESI Modified Exclusive Shared Invalid"
   ],
   "svg": "holograms/cpu-039-mesi-coherence.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "Les états MESI des copies changent quand une requête de cohérence traverse les cœurs."
 }

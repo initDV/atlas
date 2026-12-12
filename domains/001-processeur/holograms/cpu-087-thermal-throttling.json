@@ -7,5 +7,6 @@
     "throttling thermique sonde frequence"
   ],
   "svg": "holograms/cpu-087-thermal-throttling.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "La sonde détecte la chaleur et le processeur ralentit pour revenir sous la limite thermique."
 }

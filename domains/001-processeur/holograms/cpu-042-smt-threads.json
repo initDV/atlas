@@ -7,5 +7,6 @@
     "SMT threads coeur ressources partagees"
   ],
   "svg": "holograms/cpu-042-smt-threads.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "Deux contextes alimentent tour à tour les unités d’exécution partagées du cœur SMT."
 }

@@ -1,11 +1,14 @@
 {
   "id": "cpu-053-arm-aarch64",
-  "title_fr": "CPU-053 — ARM, AArch32 et AArch64",
+  "title_fr": "CPU-053 — États Arm",
   "domain_id": "processor",
-  "description_fr": "Arm décrit une famille d'architectures; AArch64 utilise A64, tandis qu'AArch32 peut utiliser A32 ou T32, selon le cœur.",
+  "description_fr": "AArch64 utilise A64; AArch32 peut utiliser A32 ou T32 selon le processeur.",
   "triggers": [
-    "Arm · AArch64 · A64 · AArch32 · A32 · T32"
+    "état AArch64",
+    "jeu A64",
+    "état AArch32"
   ],
   "svg": "holograms/cpu-053-arm-aarch64.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le tracé lumineux suit la branche AArch64 ou AArch32 puis indique son jeu d'instructions."
 }

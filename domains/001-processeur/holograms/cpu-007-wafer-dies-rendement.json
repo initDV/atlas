@@ -7,5 +7,6 @@
     "wafer dies découpe rendement test défauts"
   ],
   "svg": "holograms/cpu-007-wafer-dies-rendement.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "La galette tourne pendant que les dies se détachent et que le défectueux est écarté."
 }

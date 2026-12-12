@@ -1,6 +1,6 @@
 {
   "domain_id": "processor",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "redesign_research": "../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
   "holograms": [
     {
@@ -48,24 +48,12 @@
       "svg": "holograms/cpu-002-package-isometrique.svg"
     },
     {
-      "metadata": "holograms/cpu-002-package-isometrique-detail.json",
-      "svg": "holograms/cpu-002-package-isometrique-detail.svg"
-    },
-    {
       "metadata": "holograms/cpu-025-pipeline-isometrique.json",
       "svg": "holograms/cpu-025-pipeline-isometrique.svg"
     },
     {
-      "metadata": "holograms/cpu-025-pipeline-isometrique-detail.json",
-      "svg": "holograms/cpu-025-pipeline-isometrique-detail.svg"
-    },
-    {
       "metadata": "holograms/cpu-035-cache-miss-isometrique.json",
       "svg": "holograms/cpu-035-cache-miss-isometrique.svg"
-    },
-    {
-      "metadata": "holograms/cpu-035-cache-miss-isometrique-detail.json",
-      "svg": "holograms/cpu-035-cache-miss-isometrique-detail.svg"
     },
     {
       "metadata": "holograms/cpu-003-substrat-interposeur.json",

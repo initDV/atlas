@@ -7,5 +7,6 @@
     "turbo boost coeur frequence"
   ],
   "svg": "holograms/cpu-073-turbo-boost.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "Le cœur actif augmente sa fréquence puis la réduit quand la limite de puissance est atteinte."
 }

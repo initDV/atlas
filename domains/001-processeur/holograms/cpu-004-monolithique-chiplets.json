@@ -7,5 +7,6 @@
     "monolithique chiplets die package interconnexion"
   ],
   "svg": "holograms/cpu-004-monolithique-chiplets.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le die monolithique reste entier tandis que les chiplets s’écartent puis se reconnectent."
 }

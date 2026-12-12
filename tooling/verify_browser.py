@@ -56,24 +56,49 @@ def main() -> None:
                 check(len(svg_paths) == count, f"expected {count} SVGs, found {len(svg_paths)}")
                 for svg_path in svg_paths:
                     print(f"Chromium: contrôle {svg_path.name}", flush=True)
-                    svg_page = browser.new_page()
+                    svg_page = browser.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=1)
                     svg_page.goto(f"{base}/animated/{svg_path.name}", wait_until="load")
                     svg_page.wait_for_timeout(220)
                     active = svg_page.evaluate("""() => document.getAnimations()
                       .filter(animation => animation.playState === 'running').length""")
                     assert active > 0, f"Aucune animation CSS active dans {svg_path.name}"
                     svg_page.screenshot(path=str(artifact_dir / f"{svg_path.stem}.png"), full_page=True)
-                    labels = svg_page.locator("text").count()
+                    label_nodes = svg_page.locator("text")
+                    labels = label_nodes.count()
                     assert labels >= 3, f"Libellés absents dans {svg_path.name}"
+                    rendered_heights = label_nodes.evaluate_all("nodes => nodes.map(node => node.getBoundingClientRect().height)")
+                    min_rendered_height = min(rendered_heights, default=0)
+                    assert min_rendered_height >= 9, (
+                        f"Libellé trop petit à 390px dans {svg_path.name}: "
+                        f"hauteur rendue minimale {min_rendered_height:.2f}px (minimum 9px)"
+                    )
                     svg_page.evaluate("document.documentElement.classList.add('atlas-motion-off')")
                     svg_page.wait_for_timeout(80)
                     paused = svg_page.evaluate("""() => document.getAnimations()
                       .every(animation => animation.playState !== 'running')""")
                     assert paused, f"L'arrêt du mouvement échoue dans {svg_path.name}"
-                    results.append({"svg": svg_path.name, "running_animations": active, "french_labels": labels, "pausable": paused})
+                    results.append({"svg": svg_path.name, "viewport": "390x844", "running_animations": active, "french_labels": labels, "min_rendered_label_height_px": round(min_rendered_height, 2), "pausable": paused})
                     svg_page.close()
                 browser.close()
-                print(json.dumps({"browser": "Chromium", "gallery_cards": count, "mobile_viewport": "390x844", "gallery_individual_and_global_controls": "passed", "svgs": results}, ensure_ascii=False, indent=2))
+                report = {"browser": "Chromium", "gallery_cards": count, "mobile_viewport": "390x844", "gallery_individual_and_global_controls": "passed", "svgs": results}
+                report_json = json.dumps(report, ensure_ascii=False, indent=2)
+                (artifact_dir / "browser-report.json").write_text(report_json + "\n", encoding="utf-8")
+                summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+                if summary_path:
+                    rows = "\n".join(
+                        f"| `{item['svg']}` | {item['running_animations']} | {item['french_labels']} | {item['min_rendered_label_height_px']:.2f}px | {'OK' if item['pausable'] else 'ÉCHEC'} |"
+                        for item in results
+                    )
+                    with open(summary_path, "a", encoding="utf-8") as summary:
+                        summary.write(
+                            f"\n## Vérification Chromium mobile\n\n"
+                            f"- Galerie : **{count}** actifs, commandes individuelle et globale vérifiées.\n"
+                            f"- Viewport SVG : **390 × 844 px**; hauteur rendue minimale des textes : **9 px**.\n\n"
+                            f"| SVG | Animations actives | Libellés | Hauteur rendue min. | Pause |\n"
+                            f"|---|---:|---:|---:|---|\n{rows}\n"
+                            f"\nLe JSON détaillé et les captures par dessin sont conservés dans l'artefact `atlas-browser-previews`.\n"
+                        )
+                print(report_json)
         finally:
             server.shutdown()
             server.server_close()

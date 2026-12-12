@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "tooling"))
 
 from build_gallery import build_gallery  # noqa: E402
 from build_packs import build_packs  # noqa: E402
-from validate_atlas import MAX_SVG_BYTES, validate_svg, validate_tree  # noqa: E402
+from validate_atlas import MAX_SVG_BYTES, find_similar_compositions, validate_svg, validate_tree  # noqa: E402
 
 
 SVG_TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
@@ -45,12 +45,20 @@ class AtlasToolingTests(unittest.TestCase):
         for index, ident in enumerate(self.ids, start=1):
             svg_rel = f"holograms/{ident}.svg"
             meta_rel = f"holograms/{ident}.json"
-            (self.domain / svg_rel).write_text(SVG_TEMPLATE, encoding="utf-8")
+            svg = SVG_TEMPLATE
+            if index == 2:
+                svg = svg.replace("M 90 80 L 390 80 L 390 220 L 90 220 Z", "M 70 85 L 180 85 L 180 205 L 70 205 Z", 1)
+                svg = svg.replace("M 110 240 L 240 180 L 370 240", "M 70 235 L 125 180 L 180 235", 1)
+            elif index == 3:
+                svg = svg.replace("M 90 80 L 390 80 L 390 220 L 90 220 Z", "M 300 90 L 420 90 L 420 205 L 300 205 Z", 1)
+                svg = svg.replace("M 110 240 L 240 180 L 370 240", "M 300 235 L 360 180 L 420 235", 1)
+            (self.domain / svg_rel).write_text(svg, encoding="utf-8")
             metadata = {
                 "id": ident,
                 "title_fr": f"Fixture {index}",
                 "domain_id": "processor",
                 "description_fr": "Élément de test temporaire; ce n'est pas un hologramme de production.",
+                "animation_description_fr": f"Le symbole {index} se déplace pour illustrer son effet unique.",
                 "triggers": self.triggers[index - 1],
                 "svg": svg_rel,
             }
@@ -142,6 +150,42 @@ class AtlasToolingTests(unittest.TestCase):
 
         svg_path.write_text(svg_path.read_text(encoding="utf-8").replace('data-safe-bounds="50 20 20 20"', 'data-safe-bounds="50 NaN 20 20"'), encoding="utf-8")
         self.assertTrue(any("valeur non finie interdite" in error for error in validate_svg(svg_path)))
+
+    def test_isometric_scene_requires_plus_minus_30_degree_axes_and_verticals(self) -> None:
+        svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
+        faces = []
+        for x in (100.0, 160.0):
+            y, w, h, depth = 170.0, 24.0, 22.0, 12.0
+            ux, uy = w * 0.8660254, w * 0.5
+            vx, vy = depth * 0.8660254, -depth * 0.5
+            a, b = (x, y), (x + ux, y + uy)
+            c, d = (b[0] + vx, b[1] + vy), (x + vx, y + vy)
+            A, B = (a[0], a[1] - h), (b[0], b[1] - h)
+            C, D = (c[0], c[1] - h), (d[0], d[1] - h)
+            for points in ([A, B, C, D], [B, b, c, C], [A, B, b, a]):
+                encoded = " ".join(f"{px:.2f},{py:.2f}" for px, py in points)
+                faces.append(f'<polygon data-iso-face="true" points="{encoded}"/>')
+        valid = SVG_TEMPLATE.replace('data-safe-margin="8%"', 'data-safe-margin="8%" data-isometric-scene="true"')
+        valid = valid.replace("</svg>", "".join(faces) + "</svg>")
+        svg_path.write_text(valid, encoding="utf-8")
+        self.assertEqual(validate_svg(svg_path), [])
+
+        # Change a known projected edge to horizontal while keeping the scene marker.
+        first = faces[0].split('points="', 1)[1].split('"', 1)[0]
+        first_horizontal = first.replace("120.78,160.00", "120.78,148.00", 1)
+        invalid = valid.replace(first, first_horizontal, 1)
+        svg_path.write_text(invalid, encoding="utf-8")
+        self.assertTrue(any("axes attendus ±30°" in error for error in validate_svg(svg_path)))
+
+    def test_similarity_screen_blocks_repeated_scene_geometry(self) -> None:
+        for ident in self.ids:
+            (self.domain / "holograms" / f"{ident}.svg").write_text(SVG_TEMPLATE, encoding="utf-8")
+        errors, records = validate_tree(self.domains)
+        findings = find_similar_compositions(records)
+        self.assertEqual(len(findings), 3)
+        self.assertTrue(all(finding["score"] >= 0.95 for finding in findings))
+        self.assertEqual(sum("Composition trop similaire" in error for error in errors), 3)
+        self.assertEqual({finding["first_id"] for finding in findings} | {finding["second_id"] for finding in findings}, set(self.ids))
 
     def test_rejects_duplicate_ids_and_triggers(self) -> None:
         metadata_path = self.domain / "holograms" / f"{self.ids[1]}.json"

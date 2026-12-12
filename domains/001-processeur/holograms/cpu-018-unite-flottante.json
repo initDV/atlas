@@ -7,5 +7,6 @@
     "FPU RISC-V extension F flottant IEEE 754 fcsr"
   ],
   "svg": "holograms/cpu-018-unite-flottante.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le signe et l’exposant rejoignent la fraction avant que l’unité produise le résultat flottant."
 }

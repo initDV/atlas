@@ -7,5 +7,6 @@
     "prediction branchement BTB"
   ],
   "svg": "holograms/cpu-029-branch-prediction.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "La prédiction choisit une voie et la résolution confirme ou corrige la cible."
 }

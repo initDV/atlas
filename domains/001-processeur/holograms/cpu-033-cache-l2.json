@@ -7,5 +7,6 @@
     "cache L2 niveau intermédiaire miss hiérarchie mémoire"
   ],
   "svg": "holograms/cpu-033-cache-l2.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Un défaut L1 descend vers L2, puis la ligne remonte si elle y est trouvée."
 }

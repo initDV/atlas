@@ -7,5 +7,6 @@
     "binning tri fréquence tension puissance cores"
   ],
   "svg": "holograms/cpu-009-binning.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Chaque puce testée rejoint un bac selon sa fréquence et ses fonctions validées."
 }

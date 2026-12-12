@@ -1,11 +1,14 @@
 {
   "id": "cpu-052-modes-x86",
-  "title_fr": "CPU-052 — Modes x86 32 bits et 64 bits",
+  "title_fr": "CPU-052 — Modes x86",
   "domain_id": "processor",
-  "description_fr": "Les processeurs x86-64 peuvent exposer des modes legacy, compatibilité et 64 bits; les capacités effectives dépendent de l'implémentation.",
+  "description_fr": "Legacy, compatibilité et mode 64 bits sont des contextes d'exécution différents; les adresses utiles ne sont pas toutes de 64 bits.",
   "triggers": [
-    "x86 · legacy · compatibilité · 64 bits"
+    "mode x86 64 bits",
+    "compatibilité 32 bits",
+    "mode legacy"
   ],
   "svg": "holograms/cpu-052-modes-x86.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le sélecteur pivote entre les modes x86 et met en évidence un seul contexte à la fois."
 }

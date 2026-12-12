@@ -7,5 +7,6 @@
     "controleur memoire canaux DDR DIMM"
   ],
   "svg": "holograms/cpu-064-memory-channels.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "Le contrôleur distribue les requêtes sur les deux canaux DDR puis collecte les réponses."
 }

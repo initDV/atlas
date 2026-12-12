@@ -7,5 +7,6 @@
     "instruction fetch PC mémoire cache réponse"
   ],
   "svg": "holograms/cpu-021-recuperation-instruction.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le fetch demande l’instruction au PC, attend la réponse valide ou repart vers la cible du saut."
 }

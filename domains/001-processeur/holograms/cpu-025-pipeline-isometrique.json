@@ -4,8 +4,11 @@
   "domain_id": "processor",
   "description_fr": "Modèle pédagogique IF, ID, EX, MEM et WB en projection isométrique.",
   "triggers": [
-    "pipeline cinq etapes isometrique"
+    "étapes du processeur",
+    "instructions en chaîne",
+    "travail du pipeline"
   ],
   "svg": "holograms/cpu-025-pipeline-isometrique.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "Les cinq étapes du pipeline prennent leur tour puis se chevauchent avec des instructions différentes."
 }

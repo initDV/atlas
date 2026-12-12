@@ -7,5 +7,6 @@
     "program counter PC RISC-V fetch branchement saut"
   ],
   "svg": "holograms/cpu-017-compteur-programme.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le compteur avance à l’instruction suivante ou saute vers l’adresse cible."
 }

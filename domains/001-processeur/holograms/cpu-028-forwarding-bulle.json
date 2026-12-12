@@ -7,5 +7,6 @@
     "forwarding bypass pipeline bulle load-use hazard"
   ],
   "svg": "holograms/cpu-028-forwarding-bulle.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le résultat ALU contourne les registres vers son consommateur tandis qu’une charge attend sa donnée."
 }

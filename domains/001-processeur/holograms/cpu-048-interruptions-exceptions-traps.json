@@ -1,11 +1,14 @@
 {
   "id": "cpu-048-interruptions-exceptions-traps",
-  "title_fr": "CPU-048 — Interruptions, exceptions et traps",
+  "title_fr": "CPU-048 — Interruptions et exceptions",
   "domain_id": "processor",
-  "description_fr": "Une exception est liée à l'exécution; une interruption signale un événement asynchrone. Toutes deux peuvent transférer le contrôle vers un gestionnaire selon l'architecture.",
+  "description_fr": "Une exception liée à l'instruction et une interruption externe suivent des voies distinctes vers le gestionnaire de traps.",
   "triggers": [
-    "Exécution · événement · gestionnaire · retour"
+    "interruption processeur",
+    "exception synchrone",
+    "gestionnaire de traps"
   ],
   "svg": "holograms/cpu-048-interruptions-exceptions-traps.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le sélecteur pivote entre la cause liée à l'instruction et l'événement externe avant de diriger chacun vers le gestionnaire."
 }

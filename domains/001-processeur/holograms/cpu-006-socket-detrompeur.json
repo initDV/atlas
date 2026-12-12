@@ -7,5 +7,6 @@
     "socket detrompeur orientation plaque charge retention"
   ],
   "svg": "holograms/cpu-006-socket-detrompeur.svg",
-  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md"
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le levier pivote, la plaque se ferme et le repère maintient l’orientation du processeur."
 }

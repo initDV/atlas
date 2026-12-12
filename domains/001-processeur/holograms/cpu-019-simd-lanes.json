@@ -7,5 +7,6 @@
     "SIMD instruction voies vectorielles"
   ],
   "svg": "holograms/cpu-019-simd-lanes.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "Une instruction se diffuse simultanément dans les voies SIMD et chaque voie calcule sa paire."
 }

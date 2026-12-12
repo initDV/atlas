@@ -4,8 +4,11 @@
   "domain_id": "processor",
   "description_fr": "Vue éclatée isométrique du capot thermique, du die, du substrat et des contacts.",
   "triggers": [
-    "package die substrat dissipateur isometrique"
+    "package CPU",
+    "puce et dissipateur",
+    "contacts du processeur"
   ],
   "svg": "holograms/cpu-002-package-isometrique.svg",
-  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md"
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "Les couches du boîtier se soulèvent l’une après l’autre pour révéler le die et ses contacts."
 }
