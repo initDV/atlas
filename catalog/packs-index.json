@@ -23,8 +23,8 @@
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-001-processeur.zip",
-        "size_bytes": 519380,
-        "sha256": "ebd2e51f274bb206ab0bf6afb011f6343653118fae424ceb4a5fbc7299c50b2c"
+        "size_bytes": 519327,
+        "sha256": "c497ebf916e81f2ae877bdb73eba6b5a838f16e208944058a2f93cf113fa3358"
       },
       "access": "free",
       "price_label": ""
@@ -51,8 +51,8 @@
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-002-electronique.zip",
-        "size_bytes": 368552,
-        "sha256": "66de36f05dd2e1e0a195712589a6d026a38159eb055f8c1616b2901f304923e6"
+        "size_bytes": 368571,
+        "sha256": "ceb31082dd3e32b9b4833226bf5dd7e560d2c59ab7c3875ae918d13c9199da06"
       },
       "access": "free",
       "price_label": ""
@@ -79,8 +79,8 @@
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-003-informatique.zip",
-        "size_bytes": 370077,
-        "sha256": "9fd3818040dfca5ae904b067b87e134ec239b4b46eff69b237b4b1059906b1a5"
+        "size_bytes": 369997,
+        "sha256": "7c34090a8173c0fec8524ea8aea944e05ea6244c8bff7f5167681373d23bfbbf"
       },
       "access": "free",
       "price_label": ""
