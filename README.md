@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel :** le domaine 1 est achevé (100 hologrammes et pack v0.7.0); le domaine 003 Informatique est publié avec 100 hologrammes. Le domaine 002 Matériel électronique dispose de 100 paires sources, mais n’est pas inclus dans le catalogue public. Le domaine 004 Réseaux et télécommunications est en cours d’intégration avec 50 hologrammes originaux en perspective. Lectura n’est pas modifié. Voir le [rapport final du domaine 1](docs/reports/DOMAIN-1-FINAL-REPORT.md).
+> **État actuel :** cinq domaines et 400 hologrammes sont préparés pour Lectura : packs par domaine, miniatures PNG transparentes, icônes, catalogues et index SHA-256. Le domaine 002 Électronique (100 sujets) est maintenant inclus dans le catalogue de préparation. Le paquet de transfert `dist/LECTURA-READY-5-DOMAINS.zip` est généré; il reste à publier les assets dans une Release stable puis à connecter Lectura. L’application Lectura n’a pas été modifiée. Voir le [dossier de transfert Lectura](docs/LECTURA-ASSETS-HANDOFF.md) et le [rapport final du domaine 1](docs/reports/DOMAIN-1-FINAL-REPORT.md).
 
 ## Objectifs
 

@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/net-019-paquet-ipv6.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le voisin IPv6 est découvert sur le lien avant l’envoi local."
+  "animation_description_fr": "Un paquet IPv6 transporte des adresses de 128 bits et peut être suivi d’en-têtes d’extension."
 }

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="3" data-isometric-scene="true" data-isometric-tolerance-deg="3">
-<title>NET-036 · point d’accès</title><desc>un point d’accès coordonne des stations sur un réseau sans fil local selon le mode et la configuration.</desc><defs>
+<title>NET-036 · point d’accès</title><desc>un point d’accès relie des stations au réseau local en mode infrastructure; les échanges et fonctions dépendent du standard et de la configuration.</desc><defs>
 <filter id="net-036-shadow" x="-20%" y="-40%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.1"/></filter>
 <linearGradient id="net-036-front" x1="0%" y1="0%" x2="0%" y2="100%" data-volume-tone-count="3"><stop offset="0%" stop-color="#e9a84f"/><stop offset="48%" stop-color="#594126"/><stop offset="100%" stop-color="#332819"/></linearGradient>
 <linearGradient id="net-036-top" x1="0%" y1="0%" x2="100%" y2="100%" data-volume-tone-count="3"><stop offset="0%" stop-color="#eafaff"/><stop offset="48%" stop-color="#e9a84f"/><stop offset="100%" stop-color="#ffc36b"/></linearGradient>

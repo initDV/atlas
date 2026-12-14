@@ -1,6 +1,6 @@
 # Domaine 004 — Réseaux et télécommunications : proposition de 50 sujets
 
-**État :** proposition initiale de 50 sujets; aucune illustration n’est encore produite. Le domaine 004 est le prochain domaine autorisé dans la feuille de route.
+**État :** catalogue de 50 sujets NET-001 à NET-050 produit, illustré et soumis à une revue factuelle/normative sujet par sujet; voir les cinq rapports de recherche associés. Le domaine 004 est le domaine Réseaux et télécommunications.
 
 **Frontières éditoriales :** expliquer les réseaux informatiques, protocoles, topologies, supports et opérations. L’électronique détaillée des composants relève du domaine 002; les structures de données et logiciels relèvent du domaine 003. Les débits, portées, délais et fonctions dépendent des normes, versions, équipements et conditions de déploiement; les scènes resteront explicites sur leurs exemples.
 
@@ -62,7 +62,7 @@
 
 ## Famille 8 — Réseaux sans fil et accès
 
-36. **NET-036 — Cellule Wi-Fi et point d’accès** : un point d’accès coordonne des stations sur un réseau sans fil local selon le mode et la configuration.
+36. **NET-036 — Cellule Wi-Fi et point d’accès** : un point d’accès relie des stations au réseau local en mode infrastructure; les échanges et fonctions dépendent du standard et de la configuration.
 37. **NET-037 — Canaux et largeur de canal Wi-Fi** : les canaux occupent des bandes qui se chevauchent ou non selon la région, la bande et la norme.
 38. **NET-038 — CSMA/CA et accès radio** : Wi-Fi coordonne l’accès au médium partagé par écoute et évitement de collisions, sans garantir l’absence de collisions.
 39. **NET-039 — Itinérance entre points d’accès** : un client peut changer de point d’accès; le moment et la fluidité dépendent du client, du réseau et des mécanismes utilisés.

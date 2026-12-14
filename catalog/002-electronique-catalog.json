@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "domain_id": "electronics",
+  "holograms": [
+    {
+      "id": "elec-001-resistance-dissipation",
+      "title_fr": "Résistance — valeur et dissipation",
+      "thumb": "elec-001-resistance-dissipation.png"
+    },
+    {
+      "id": "elec-002-condensateur-champ",
+      "title_fr": "Condensateur — charge et champ",
+      "thumb": "elec-002-condensateur-champ.png"
+    },
+    {
+      "id": "elec-003-mlcc-multicouche",
+      "title_fr": "MLCC — condensateur céramique multicouche",
+      "thumb": "elec-003-mlcc-multicouche.png"
+    },
+    {
+      "id": "elec-004-electrolytique-polarite",
+      "title_fr": "Électrolytique — polarité et ondulation",
+      "thumb": "elec-004-electrolytique-polarite.png"
+    },
+    {
+      "id": "elec-005-inductance-noyau",
+      "title_fr": "Inductance — bobinage et saturation",
+      "thumb": "elec-005-inductance-noyau.png"
+    },
+    {
+      "id": "elec-006-potentiometre-curseur",
+      "title_fr": "Potentiomètre — piste et curseur",
+      "thumb": "elec-006-potentiometre-curseur.png"
+    },
+    {
+      "id": "elec-007-transformateur-couplage",
+      "title_fr": "Transformateur — couplage magnétique",
+      "thumb": "elec-007-transformateur-couplage.png"
+    },
+    {
+      "id": "elec-008-fusible-coupure",
+      "title_fr": "Fusible — surintensité et coupure",
+      "thumb": "elec-008-fusible-coupure.png"
+    },
+    {
+      "id": "elec-009-relais-electromecanique",
+      "title_fr": "Relais électromécanique — bobine et contacts",
+      "thumb": "elec-009-relais-electromecanique.png"
+    },
+    {
+      "id": "elec-010-interrupteur-rebond",
+      "title_fr": "Interrupteur — contact et rebond",
+      "thumb": "elec-010-interrupteur-rebond.png"
+    },
+    {
+      "id": "elec-011-dopage-pn-porteurs",
+      "title_fr": "Dopage P/N et porteurs",
+      "thumb": "elec-011-dopage-pn-porteurs.png"
+    },
+    {
+      "id": "elec-012-jonction-pn-equilibre",
+      "title_fr": "Jonction PN à l’équilibre",
+      "thumb": "elec-012-jonction-pn-equilibre.png"
+    },
+    {
+      "id": "elec-013-diode-redressement",
+      "title_fr": "Diode de redressement",
+      "thumb": "elec-013-diode-redressement.png"
+    },
+    {
+      "id": "elec-014-diode-schottky",
+      "title_fr": "Diode Schottky",
+      "thumb": "elec-014-diode-schottky.png"
+    },
+    {
+      "id": "elec-015-diode-zener-regulation",
+      "title_fr": "Diode Zener en régulation",
+      "thumb": "elec-015-diode-zener-regulation.png"
+    },
+    {
+      "id": "elec-016-tvs-protection-transitoire",
+      "title_fr": "Diode TVS de protection transitoire",
+      "thumb": "elec-016-tvs-protection-transitoire.png"
+    },
+    {
+      "id": "elec-017-led-emission-lumiere",
+      "title_fr": "DEL — émission de lumière",
+      "thumb": "elec-017-led-emission-lumiere.png"
+    },
+    {
+      "id": "elec-018-photodiode-courant-photo",
+      "title_fr": "Photodiode et photocourant",
+      "thumb": "elec-018-photodiode-courant-photo.png"
+    },
+    {
+      "id": "elec-019-transistor-bipolaire-npn-pnp",
+      "title_fr": "Transistor bipolaire NPN et PNP",
+      "thumb": "elec-019-transistor-bipolaire-npn-pnp.png"
+    },
+    {
+      "id": "elec-020-mosfet-enrichissement-vgs",
+      "title_fr": "MOSFET d’enrichissement — commande VGS",
+      "thumb": "elec-020-mosfet-enrichissement-vgs.png"
+    },
+    {
+      "id": "elec-021-bjt-interrupteur-sature",
+      "title_fr": "BJT en interrupteur saturé",
+      "thumb": "elec-021-bjt-interrupteur-sature.png"
+    },
+    {
+      "id": "elec-022-bjt-emetteur-commun",
+      "title_fr": "BJT amplificateur à émetteur commun",
+      "thumb": "elec-022-bjt-emetteur-commun.png"
+    },
+    {
+      "id": "elec-023-mosfet-n-cote-bas",
+      "title_fr": "MOSFET canal N côté bas",
+      "thumb": "elec-023-mosfet-n-cote-bas.png"
+    },
+    {
+      "id": "elec-024-mosfet-p-cote-haut",
+      "title_fr": "MOSFET canal P côté haut",
+      "thumb": "elec-024-mosfet-p-cote-haut.png"
+    },
+    {
+      "id": "elec-025-mosfet-puissance-pertes-thermiques",
+      "title_fr": "MOSFET de puissance — pertes et chaleur",
+      "thumb": "elec-025-mosfet-puissance-pertes-thermiques.png"
+    },
+    {
+      "id": "elec-026-driver-charge-grille-mosfet",
+      "title_fr": "Charge de grille et driver MOSFET",
+      "thumb": "elec-026-driver-charge-grille-mosfet.png"
+    },
+    {
+      "id": "elec-027-igbt-grille-mos-conduction-bipolaire",
+      "title_fr": "IGBT — grille MOS et conduction bipolaire",
+      "thumb": "elec-027-igbt-grille-mos-conduction-bipolaire.png"
+    },
+    {
+      "id": "elec-028-thyristor-scr-verrouillage",
+      "title_fr": "Thyristor SCR et verrouillage",
+      "thumb": "elec-028-thyristor-scr-verrouillage.png"
+    },
+    {
+      "id": "elec-029-triac-commutation-alternatif",
+      "title_fr": "TRIAC pour charge alternative",
+      "thumb": "elec-029-triac-commutation-alternatif.png"
+    },
+    {
+      "id": "elec-030-optocoupleur-barriere-optique",
+      "title_fr": "Optocoupleur et barrière d’isolation",
+      "thumb": "elec-030-optocoupleur-barriere-optique.png"
+    },
+    {
+      "id": "elec-031-aop-entrees-retroaction",
+      "title_fr": "Amplificateur opérationnel et rétroaction",
+      "thumb": "elec-031-aop-entrees-retroaction.png"
+    },
+    {
+      "id": "elec-032-comparateur-hysteresis-schmitt",
+      "title_fr": "Comparateur et hystérésis de Schmitt",
+      "thumb": "elec-032-comparateur-hysteresis-schmitt.png"
+    },
+    {
+      "id": "elec-033-amplificateur-differentiel",
+      "title_fr": "Amplificateur différentiel",
+      "thumb": "elec-033-amplificateur-differentiel.png"
+    },
+    {
+      "id": "elec-034-amplificateur-instrumentation",
+      "title_fr": "Amplificateur d’instrumentation",
+      "thumb": "elec-034-amplificateur-instrumentation.png"
+    },
+    {
+      "id": "elec-035-filtre-rc-passe-bas",
+      "title_fr": "Filtre RC passe-bas",
+      "thumb": "elec-035-filtre-rc-passe-bas.png"
+    },
+    {
+      "id": "elec-036-filtre-rc-passe-haut",
+      "title_fr": "Filtre RC passe-haut",
+      "thumb": "elec-036-filtre-rc-passe-haut.png"
+    },
+    {
+      "id": "elec-037-filtre-actif-aop",
+      "title_fr": "Filtre actif à amplificateur opérationnel",
+      "thumb": "elec-037-filtre-actif-aop.png"
+    },
+    {
+      "id": "elec-038-oscillateur-quartz",
+      "title_fr": "Oscillateur à quartz",
+      "thumb": "elec-038-oscillateur-quartz.png"
+    },
+    {
+      "id": "elec-039-oscillateur-rc-boucle",
+      "title_fr": "Générateur RC et oscillation",
+      "thumb": "elec-039-oscillateur-rc-boucle.png"
+    },
+    {
+      "id": "elec-040-reference-tension",
+      "title_fr": "Référence de tension",
+      "thumb": "elec-040-reference-tension.png"
+    },
+    {
+      "id": "elec-041-inverseur-cmos",
+      "title_fr": "Inverseur CMOS",
+      "thumb": "elec-041-inverseur-cmos.png"
+    },
+    {
+      "id": "elec-042-porte-nand-cmos",
+      "title_fr": "Porte NAND CMOS",
+      "thumb": "elec-042-porte-nand-cmos.png"
+    },
+    {
+      "id": "elec-043-porte-nor-cmos",
+      "title_fr": "Porte NOR CMOS",
+      "thumb": "elec-043-porte-nor-cmos.png"
+    },
+    {
+      "id": "elec-044-trigger-schmitt",
+      "title_fr": "Trigger de Schmitt logique",
+      "thumb": "elec-044-trigger-schmitt.png"
+    },
+    {
+      "id": "elec-045-latch-sr",
+      "title_fr": "Latch SR",
+      "thumb": "elec-045-latch-sr.png"
+    },
+    {
+      "id": "elec-046-bascule-d-front",
+      "title_fr": "Bascule D sur front",
+      "thumb": "elec-046-bascule-d-front.png"
+    },
+    {
+      "id": "elec-047-compteur-binaire",
+      "title_fr": "Compteur binaire",
+      "thumb": "elec-047-compteur-binaire.png"
+    },
+    {
+      "id": "elec-048-multiplexeur-numerique",
+      "title_fr": "Multiplexeur numérique",
+      "thumb": "elec-048-multiplexeur-numerique.png"
+    },
+    {
+      "id": "elec-049-ne555-astable",
+      "title_fr": "NE555 en astable",
+      "thumb": "elec-049-ne555-astable.png"
+    },
+    {
+      "id": "elec-050-niveaux-logiques-marges-bruit",
+      "title_fr": "Niveaux logiques et marges de bruit",
+      "thumb": "elec-050-niveaux-logiques-marges-bruit.png"
+    },
+    {
+      "id": "elec-051-pont-redresseur",
+      "title_fr": "Pont redresseur",
+      "thumb": "elec-051-pont-redresseur.png"
+    },
+    {
+      "id": "elec-052-condensateur-filtrage",
+      "title_fr": "Filtrage par condensateur",
+      "thumb": "elec-052-condensateur-filtrage.png"
+    },
+    {
+      "id": "elec-053-regulateur-lineaire",
+      "title_fr": "Régulateur linéaire",
+      "thumb": "elec-053-regulateur-lineaire.png"
+    },
+    {
+      "id": "elec-054-regulateur-ldo",
+      "title_fr": "Régulateur LDO",
+      "thumb": "elec-054-regulateur-ldo.png"
+    },
+    {
+      "id": "elec-055-convertisseur-buck",
+      "title_fr": "Convertisseur abaisseur buck",
+      "thumb": "elec-055-convertisseur-buck.png"
+    },
+    {
+      "id": "elec-056-convertisseur-boost",
+      "title_fr": "Convertisseur élévateur boost",
+      "thumb": "elec-056-convertisseur-boost.png"
+    },
+    {
+      "id": "elec-057-convertisseur-buck-boost",
+      "title_fr": "Buck-boost inverseur",
+      "thumb": "elec-057-convertisseur-buck-boost.png"
+    },
+    {
+      "id": "elec-058-convertisseur-flyback",
+      "title_fr": "Convertisseur flyback isolé",
+      "thumb": "elec-058-convertisseur-flyback.png"
+    },
+    {
+      "id": "elec-059-charge-pump",
+      "title_fr": "Charge pump capacitive",
+      "thumb": "elec-059-charge-pump.png"
+    },
+    {
+      "id": "elec-060-batterie-gestion-charge",
+      "title_fr": "Batterie et gestion de charge",
+      "thumb": "elec-060-batterie-gestion-charge.png"
+    },
+    {
+      "id": "elec-061-ntc-diviseur",
+      "title_fr": "Thermistance NTC",
+      "thumb": "elec-061-ntc-diviseur.png"
+    },
+    {
+      "id": "elec-062-rtd-mesure",
+      "title_fr": "Mesure RTD",
+      "thumb": "elec-062-rtd-mesure.png"
+    },
+    {
+      "id": "elec-063-pont-wheatstone-jauge",
+      "title_fr": "Pont de Wheatstone et jauge",
+      "thumb": "elec-063-pont-wheatstone-jauge.png"
+    },
+    {
+      "id": "elec-064-capteur-hall",
+      "title_fr": "Capteur à effet Hall",
+      "thumb": "elec-064-capteur-hall.png"
+    },
+    {
+      "id": "elec-065-phototransistor",
+      "title_fr": "Phototransistor",
+      "thumb": "elec-065-phototransistor.png"
+    },
+    {
+      "id": "elec-066-conditionnement-capteur",
+      "title_fr": "Conditionnement capteur faible niveau",
+      "thumb": "elec-066-conditionnement-capteur.png"
+    },
+    {
+      "id": "elec-067-echantillonneur-bloqueur",
+      "title_fr": "Échantillonneur-bloqueur",
+      "thumb": "elec-067-echantillonneur-bloqueur.png"
+    },
+    {
+      "id": "elec-068-adc-sar",
+      "title_fr": "ADC à approximation successive",
+      "thumb": "elec-068-adc-sar.png"
+    },
+    {
+      "id": "elec-069-dac-r2r",
+      "title_fr": "DAC en échelle R-2R",
+      "thumb": "elec-069-dac-r2r.png"
+    },
+    {
+      "id": "elec-070-quantification-bruit-adc",
+      "title_fr": "Quantification et bruit ADC",
+      "thumb": "elec-070-quantification-bruit-adc.png"
+    },
+    {
+      "id": "elec-071-pcb-multicouche",
+      "title_fr": "Carte PCB multicouche",
+      "thumb": "elec-071-pcb-multicouche.png"
+    },
+    {
+      "id": "elec-072-piste-cuivre-thermique",
+      "title_fr": "Piste cuivre et échauffement",
+      "thumb": "elec-072-piste-cuivre-thermique.png"
+    },
+    {
+      "id": "elec-073-vias-pcb",
+      "title_fr": "Vias traversant, borgne, enterré",
+      "thumb": "elec-073-vias-pcb.png"
+    },
+    {
+      "id": "elec-074-plan-masse-retour",
+      "title_fr": "Plan de masse et retour",
+      "thumb": "elec-074-plan-masse-retour.png"
+    },
+    {
+      "id": "elec-075-condensateur-decouplage-pcb",
+      "title_fr": "Découplage au plus près",
+      "thumb": "elec-075-condensateur-decouplage-pcb.png"
+    },
+    {
+      "id": "elec-076-paire-differentielle-pcb",
+      "title_fr": "Paire différentielle PCB",
+      "thumb": "elec-076-paire-differentielle-pcb.png"
+    },
+    {
+      "id": "elec-077-boitiers-tht-smd",
+      "title_fr": "Traversant et montage SMD",
+      "thumb": "elec-077-boitiers-tht-smd.png"
+    },
+    {
+      "id": "elec-078-joint-soudure",
+      "title_fr": "Joint de soudure",
+      "thumb": "elec-078-joint-soudure.png"
+    },
+    {
+      "id": "elec-079-empreinte-pinout",
+      "title_fr": "Empreinte PCB et pin 1",
+      "thumb": "elec-079-empreinte-pinout.png"
+    },
+    {
+      "id": "elec-080-dissipateur-chemin-thermique",
+      "title_fr": "Dissipateur et chemin thermique",
+      "thumb": "elec-080-dissipateur-chemin-thermique.png"
+    },
+    {
+      "id": "elec-081-multimetre-mesure-tension",
+      "title_fr": "Mesure de tension au multimètre",
+      "thumb": "elec-081-multimetre-mesure-tension.png"
+    },
+    {
+      "id": "elec-082-multimetre-mesure-courant",
+      "title_fr": "Mesure de courant au multimètre",
+      "thumb": "elec-082-multimetre-mesure-courant.png"
+    },
+    {
+      "id": "elec-083-test-resistance-diode-hors-tension",
+      "title_fr": "Résistance et diode hors tension",
+      "thumb": "elec-083-test-resistance-diode-hors-tension.png"
+    },
+    {
+      "id": "elec-084-oscilloscope-sonde-x1-x10",
+      "title_fr": "Sonde oscilloscope ×1 et ×10",
+      "thumb": "elec-084-oscilloscope-sonde-x1-x10.png"
+    },
+    {
+      "id": "elec-085-sonde-differentielle-masse",
+      "title_fr": "Sonde différentielle et référence de masse",
+      "thumb": "elec-085-sonde-differentielle-masse.png"
+    },
+    {
+      "id": "elec-086-analyseur-logique-echantillonnage",
+      "title_fr": "Analyseur logique et seuils",
+      "thumb": "elec-086-analyseur-logique-echantillonnage.png"
+    },
+    {
+      "id": "elec-087-alimentation-laboratoire-cc-cv",
+      "title_fr": "Alimentation de laboratoire CC/CV",
+      "thumb": "elec-087-alimentation-laboratoire-cc-cv.png"
+    },
+    {
+      "id": "elec-088-decharge-condensateur-verification",
+      "title_fr": "Décharge d’un condensateur",
+      "thumb": "elec-088-decharge-condensateur-verification.png"
+    },
+    {
+      "id": "elec-089-protection-esd-plan-bracelet",
+      "title_fr": "Protection ESD au poste de travail",
+      "thumb": "elec-089-protection-esd-plan-bracelet.png"
+    },
+    {
+      "id": "elec-090-isolation-galvanique-barriere",
+      "title_fr": "Isolation galvanique et barrière",
+      "thumb": "elec-090-isolation-galvanique-barriere.png"
+    },
+    {
+      "id": "elec-091-tirage-pullup-pulldown",
+      "title_fr": "Résistances pull-up et pull-down",
+      "thumb": "elec-091-tirage-pullup-pulldown.png"
+    },
+    {
+      "id": "elec-092-open-drain-push-pull",
+      "title_fr": "Sorties open-drain et push-pull",
+      "thumb": "elec-092-open-drain-push-pull.png"
+    },
+    {
+      "id": "elec-093-adaptation-niveau-logique",
+      "title_fr": "Adaptation de niveau logique",
+      "thumb": "elec-093-adaptation-niveau-logique.png"
+    },
+    {
+      "id": "elec-094-protection-tvs-entree-carte",
+      "title_fr": "Protection TVS à l’entrée d’une carte",
+      "thumb": "elec-094-protection-tvs-entree-carte.png"
+    },
+    {
+      "id": "elec-095-pont-en-h-pilote-moteur",
+      "title_fr": "Pont en H pour moteur DC",
+      "thumb": "elec-095-pont-en-h-pilote-moteur.png"
+    },
+    {
+      "id": "elec-096-driver-moteur-pas-a-pas",
+      "title_fr": "Driver de moteur pas à pas",
+      "thumb": "elec-096-driver-moteur-pas-a-pas.png"
+    },
+    {
+      "id": "elec-097-commande-pwm-charge",
+      "title_fr": "Commande PWM d’une charge",
+      "thumb": "elec-097-commande-pwm-charge.png"
+    },
+    {
+      "id": "elec-098-snubber-rc-commutation",
+      "title_fr": "Snubber RC et surtension de commutation",
+      "thumb": "elec-098-snubber-rc-commutation.png"
+    },
+    {
+      "id": "elec-099-compatibilite-electromagnetique-carte",
+      "title_fr": "Compatibilité électromagnétique PCB",
+      "thumb": "elec-099-compatibilite-electromagnetique-carte.png"
+    },
+    {
+      "id": "elec-100-diagnostic-carte-hors-service",
+      "title_fr": "Diagnostic d’une carte électronique",
+      "thumb": "elec-100-diagnostic-carte-hors-service.png"
+    }
+  ]
+}
