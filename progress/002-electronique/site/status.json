@@ -1,42 +1,42 @@
 {
   "domain": "002 — Matériel électronique",
-  "state": "Lot 08 clos — lot 09 recherché; dessins à produire",
+  "state": "Catalogue électronique complet — 100 sujets; lots 09 et 10 clos après validation et revue visuelle.",
   "overall": {
     "planned": 100,
-    "researched": 90,
-    "drawn": 80,
-    "validated": 80,
-    "corrected": 80,
-    "closedLots": 8,
-    "visualReviewed": 80
+    "researched": 100,
+    "drawn": 100,
+    "validated": 100,
+    "corrected": 100,
+    "closedLots": 10,
+    "visualReviewed": 100
   },
-  "currentLot": 9,
-  "updatedAt": "2026-12-11T12:45:00Z",
-  "closureNote": "Lots 01–08 clos jusqu’à ELEC-080. Les dix sujets du lot 09 sont recherchés; dessins et validation restent à faire. Domaine toujours non publié.",
+  "currentLot": 10,
+  "updatedAt": "2026-12-11T12:00:00Z",
+  "closureNote": "Lots 01–10 clos jusqu’à ELEC-100. Les 100 sujets sont documentés, dessinés en SVG avec JSON compagnon, validés, corrigés et revus visuellement. Catalogue électronique distinct du processeur; publication à reconstruire depuis les sources.",
   "process": [
     {
       "name": "Recherche de chaque sujet",
-      "state": "terminée — 10 fiches ELEC-081–090"
+      "state": "terminée — 100/100; rapports de recherche par lot"
     },
     {
-      "name": "Production des 10 SVG et JSON en perspective",
-      "state": "à faire — lot 09"
+      "name": "Production SVG et JSON",
+      "state": "terminée — 100/100"
     },
     {
-      "name": "Validation automatique des 10",
-      "state": "à faire"
+      "name": "Validation automatique",
+      "state": "terminée — 100/100; validate_atlas.py OK"
     },
     {
       "name": "Revue des rendus Chromium",
-      "state": "à faire"
+      "state": "terminée — revue des dix dessins des lots 09 et 10"
     },
     {
       "name": "Corrections puis nouvelle validation",
-      "state": "à faire"
+      "state": "terminée — corrections de lisibilité et validation réussie"
     },
     {
-      "name": "Clôture du lot avant ouverture du suivant",
-      "state": "en attente dessins/revue — lots 01–08 clos"
+      "name": "Clôture des lots et publication",
+      "state": "lots 09 et 10 clos; galeries distinctes prêtes à reconstruire"
     }
   ],
   "subjects": [
@@ -1168,10 +1168,10 @@
       "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1182,10 +1182,10 @@
       "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1196,10 +1196,10 @@
       "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1210,10 +1210,10 @@
       "url": "https://github.com/florentbr/OWON-VDS1022",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1224,10 +1224,10 @@
       "url": "https://github.com/florentbr/OWON-VDS1022",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1238,10 +1238,10 @@
       "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1252,10 +1252,10 @@
       "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1266,10 +1266,10 @@
       "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1280,10 +1280,10 @@
       "url": "https://gist.github.com/nup002/912383615b12dc1ec44ae9004c40b11f",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     },
     {
@@ -1294,10 +1294,10 @@
       "url": "https://github.com/nup002/912383615b12dc1ec44ae9004c40b11f",
       "progress": {
         "researched": true,
-        "drawn": false,
-        "validated": false,
-        "corrected": false,
-        "visualReviewed": false
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
       }
     }
   ],
@@ -1306,17 +1306,19 @@
     "Lot 02 : dessin en perspective/coupe 3D; marques de dopant fixe distinguées des porteurs mobiles; labels resserrés dans la marge sûre.",
     "À confirmer pendant la revue du lot 02 : direction N→P du champ à l’équilibre; sens anode→cathode; TVS en dérivation; distinction photodiode/DEL; diode de corps MOSFET.",
     "Toujours éviter des seuils universels, ratings ou spécifications de pièce sans fiche de référence actuelle.",
-    "Pour les lots suivants : ne pas présenter β BJT comme constant, VGS(th) comme pleinement passant, ni l’AOP comme comparateur idéal."
+    "Pour les lots suivants : ne pas présenter β BJT comme constant, VGS(th) comme pleinement passant, ni l’AOP comme comparateur idéal.",
+    "Lot 09 (ELEC-081–090) : simplification des libellés secondaires et retrait des annotations trop petites après revue Chromium; 10/10 repassés au validateur et revus individuellement.",
+    "Lot 10 (ELEC-091–100) : réduction des légendes qui se chevauchaient (ELEC-092, 093, 097, 098), différenciation de la composition CEM (ELEC-099), validation réussie et revue individuelle des rendus."
   ],
-  "report": "/report/09",
+  "report": "/report/10",
   "subjectPlan": "/topics",
   "currentBatch": {
-    "range": "ELEC-081 à ELEC-090",
+    "range": "ELEC-091 à ELEC-100",
     "researched": 10,
-    "drawn": 0,
-    "validated": 0,
-    "visualReviewed": 0,
-    "corrected": 0,
-    "closed": false
+    "drawn": 10,
+    "validated": 10,
+    "visualReviewed": 10,
+    "corrected": 10,
+    "closed": true
   }
 }

@@ -18,9 +18,11 @@ NS='{http://www.w3.org/2000/svg}'
 KEEP_TEXT_Y={'43','72','260','266'}
 
 def main():
- for lo,hi in ((41,50),(51,60),(61,70),(71,80)):
+ for lo,hi in ((41,50),(51,60),(61,70),(71,80),(81,90),(91,100)):
   for n in range(lo,hi+1):
-   path=next(ART.glob(f'elec-{n:03d}-*.svg'))
+   matches=list(ART.glob(f'elec-{n:03d}-*.svg'))
+   if not matches:continue
+   path=matches[0]
    tree=ET.parse(path);root=tree.getroot()
    parents={child:parent for parent in root.iter() for child in parent}
    for el in list(root.iter()):
@@ -49,5 +51,5 @@ def main():
     if el.get('font-family')=='Arial,Helvetica,sans-serif':el.set('font-family','Arial, Helvetica, sans-serif')
     if el.get('y') in {'72','260','266'}:el.set('font-size','16')
    tree.write(path,encoding='unicode',xml_declaration=True)
- print('Normalized SVG paths and visible labels for ELEC-041–080')
+ print('Normalized SVG paths and visible labels for ELEC-041–100')
 if __name__=='__main__':main()

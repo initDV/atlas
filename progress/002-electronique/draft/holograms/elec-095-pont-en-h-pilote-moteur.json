@@ -1,0 +1,12 @@
+{
+  "id": "elec-095-pont-en-h-pilote-moteur",
+  "title_fr": "ELEC-095 — Pont en H pour moteur DC",
+  "domain_id": "electronics",
+  "description_fr": "Quatre interrupteurs inversent la polarité du moteur; états interdits, temps morts et recirculation dépendent du pilote retenu.",
+  "triggers": [
+    "Pont en H pour moteur DC électronique interface protection actionneur"
+  ],
+  "svg": "holograms/elec-095-pont-en-h-pilote-moteur.svg",
+  "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour pont en h pour moteur dc.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+}

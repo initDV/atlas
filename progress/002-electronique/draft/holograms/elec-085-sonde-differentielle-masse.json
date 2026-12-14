@@ -1,0 +1,12 @@
+{
+  "id": "elec-085-sonde-differentielle-masse",
+  "title_fr": "ELEC-085 — Sonde différentielle et référence de masse",
+  "domain_id": "electronics",
+  "description_fr": "La sonde mesure deux potentiels; la masse commune d’un oscilloscope peut être reliée à la terre. Limites à vérifier dans la notice.",
+  "triggers": [
+    "Sonde différentielle et référence de masse électronique mesure sécurité multimètre"
+  ],
+  "svg": "holograms/elec-085-sonde-differentielle-masse.svg",
+  "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour sonde différentielle et référence de masse.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+}

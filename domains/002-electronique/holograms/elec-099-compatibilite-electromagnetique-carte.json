@@ -1,0 +1,12 @@
+{
+  "id": "elec-099-compatibilite-electromagnetique-carte",
+  "title_fr": "ELEC-099 — Compatibilité électromagnétique PCB",
+  "domain_id": "electronics",
+  "description_fr": "La maîtrise CEM lie source de bruit, boucles de courant, retour, filtre et câbles; analyse communautaire ne garantit pas la conformité.",
+  "triggers": [
+    "Compatibilité électromagnétique PCB électronique interface protection actionneur"
+  ],
+  "svg": "holograms/elec-099-compatibilite-electromagnetique-carte.svg",
+  "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour compatibilité électromagnétique pcb.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-084-oscilloscope-sonde-x1-x10",
+  "title_fr": "ELEC-084 — Sonde oscilloscope ×1 et ×10",
+  "domain_id": "electronics",
+  "description_fr": "Le ratio et la capacité d’entrée de la sonde influencent atténuation et charge; réglages instrument et sonde doivent correspondre.",
+  "triggers": [
+    "Sonde oscilloscope ×1 et ×10 électronique mesure sécurité multimètre"
+  ],
+  "svg": "holograms/elec-084-oscilloscope-sonde-x1-x10.svg",
+  "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour sonde oscilloscope ×1 et ×10.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+}

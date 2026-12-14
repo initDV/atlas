@@ -1,0 +1,12 @@
+{
+  "id": "elec-097-commande-pwm-charge",
+  "title_fr": "ELEC-097 — Commande PWM d’une charge",
+  "domain_id": "electronics",
+  "description_fr": "Le rapport cyclique règle les durées de commutation; forme du courant et valeur moyenne dépendent de la charge et du filtrage.",
+  "triggers": [
+    "Commande PWM d’une charge électronique interface protection actionneur"
+  ],
+  "svg": "holograms/elec-097-commande-pwm-charge.svg",
+  "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour commande pwm d’une charge.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+}

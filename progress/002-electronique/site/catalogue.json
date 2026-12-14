@@ -558,5 +558,145 @@
     "description": "La chaleur suit jonction, boîtier, interface, dissipateur puis air; dimensionnement exige puissance et conditions réelles.",
     "svg": "/assets/elec-080-dissipateur-chemin-thermique.svg",
     "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-081",
+    "title": "Mesure de tension au multimètre",
+    "description": "Le voltmètre se branche en parallèle; impédance d’entrée et gamme influencent la mesure.",
+    "svg": "/assets/elec-081-multimetre-mesure-tension.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-082",
+    "title": "Mesure de courant au multimètre",
+    "description": "L’ampèremètre s’insère en série; un branchement parallèle sur une source peut court-circuiter.",
+    "svg": "/assets/elec-082-multimetre-mesure-courant.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-083",
+    "title": "Résistance et diode hors tension",
+    "description": "L’ohmmètre injecte son propre stimulus; isoler le circuit et vérifier l’absence d’énergie selon une procédure adaptée.",
+    "svg": "/assets/elec-083-test-resistance-diode-hors-tension.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-084",
+    "title": "Sonde oscilloscope ×1 et ×10",
+    "description": "Le ratio et la capacité d’entrée de la sonde influencent atténuation et charge; réglages instrument et sonde doivent correspondre.",
+    "svg": "/assets/elec-084-oscilloscope-sonde-x1-x10.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-085",
+    "title": "Sonde différentielle et référence de masse",
+    "description": "La sonde mesure deux potentiels; la masse commune d’un oscilloscope peut être reliée à la terre. Limites à vérifier dans la notice.",
+    "svg": "/assets/elec-085-sonde-differentielle-masse.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-086",
+    "title": "Analyseur logique et seuils",
+    "description": "Seuils d’entrée et paramètres d’échantillonnage conditionnent la capture numérique et son décodage.",
+    "svg": "/assets/elec-086-analyseur-logique-echantillonnage.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-087",
+    "title": "Alimentation de laboratoire CC/CV",
+    "description": "Les modes tension constante et limitation de courant dépendent de la charge et des réglages propres à l’alimentation.",
+    "svg": "/assets/elec-087-alimentation-laboratoire-cc-cv.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-088",
+    "title": "Décharge d’un condensateur",
+    "description": "Un condensateur peut conserver une tension après coupure; procédure et vérification adaptées précèdent toute intervention.",
+    "svg": "/assets/elec-088-decharge-condensateur-verification.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-089",
+    "title": "Protection ESD au poste de travail",
+    "description": "Tapis, bracelet et emballage adaptés aident à limiter les décharges vers des composants sensibles; ESD ne protège pas des chocs électriques.",
+    "svg": "/assets/elec-089-protection-esd-plan-bracelet.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-090",
+    "title": "Isolation galvanique et barrière",
+    "description": "Les exigences d’isolation et de distances dépendent de la tension, de l’environnement et de la norme produit; aucun espacement universel.",
+    "svg": "/assets/elec-090-isolation-galvanique-barriere.svg",
+    "lot": "Lot 09 · clos"
+  },
+  {
+    "id": "ELEC-091",
+    "title": "Résistances pull-up et pull-down",
+    "description": "Une résistance de tirage fixe un état par défaut; valeur et comportement dépendent des fuites, seuils et fréquence du circuit.",
+    "svg": "/assets/elec-091-tirage-pullup-pulldown.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-092",
+    "title": "Sorties open-drain et push-pull",
+    "description": "Une sortie open-drain relâche un état qui dépend du tirage; push-pull commande activement les deux niveaux.",
+    "svg": "/assets/elec-092-open-drain-push-pull.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-093",
+    "title": "Adaptation de niveau logique",
+    "description": "Un traducteur doit convenir aux types de sortie, directions, tensions, tolérances et fréquence; un exemple MOSFET n’est pas universel.",
+    "svg": "/assets/elec-093-adaptation-niveau-logique.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-094",
+    "title": "Protection TVS à l’entrée d’une carte",
+    "description": "Une protection proche du connecteur raccourcit le trajet de décharge; choix et implantation dépendent de l’interface et du transitoire.",
+    "svg": "/assets/elec-094-protection-tvs-entree-carte.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-095",
+    "title": "Pont en H pour moteur DC",
+    "description": "Quatre interrupteurs inversent la polarité du moteur; états interdits, temps morts et recirculation dépendent du pilote retenu.",
+    "svg": "/assets/elec-095-pont-en-h-pilote-moteur.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-096",
+    "title": "Driver de moteur pas à pas",
+    "description": "Le pilote commute deux phases et peut réguler le courant; séquence, micro-pas et dissipation dépendent du moteur et du circuit intégré.",
+    "svg": "/assets/elec-096-driver-moteur-pas-a-pas.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-097",
+    "title": "Commande PWM d’une charge",
+    "description": "Le rapport cyclique règle les durées de commutation; forme du courant et valeur moyenne dépendent de la charge et du filtrage.",
+    "svg": "/assets/elec-097-commande-pwm-charge.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-098",
+    "title": "Snubber RC et surtension de commutation",
+    "description": "Un snubber peut amortir une résonance; sa topologie et son dimensionnement exigent des formes d’onde réelles et composants adaptés.",
+    "svg": "/assets/elec-098-snubber-rc-commutation.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-099",
+    "title": "Compatibilité électromagnétique PCB",
+    "description": "La maîtrise CEM lie source de bruit, boucles de courant, retour, filtre et câbles; analyse communautaire ne garantit pas la conformité.",
+    "svg": "/assets/elec-099-compatibilite-electromagnetique-carte.svg",
+    "lot": "Lot 10 · clos"
+  },
+  {
+    "id": "ELEC-100",
+    "title": "Diagnostic d’une carte électronique",
+    "description": "Un diagnostic progresse de l’inspection aux vérifications d’alimentation et mesures adaptées; énergie résiduelle et procédures priment.",
+    "svg": "/assets/elec-100-diagnostic-carte-hors-service.svg",
+    "lot": "Lot 10 · clos"
   }
 ]

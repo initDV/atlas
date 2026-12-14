@@ -1,0 +1,12 @@
+{
+  "id": "elec-091-tirage-pullup-pulldown",
+  "title_fr": "ELEC-091 — Résistances pull-up et pull-down",
+  "domain_id": "electronics",
+  "description_fr": "Une résistance de tirage fixe un état par défaut; valeur et comportement dépendent des fuites, seuils et fréquence du circuit.",
+  "triggers": [
+    "Résistances pull-up et pull-down électronique interface protection actionneur"
+  ],
+  "svg": "holograms/elec-091-tirage-pullup-pulldown.svg",
+  "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour résistances pull-up et pull-down.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+}
