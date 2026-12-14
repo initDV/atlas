@@ -1,0 +1,12 @@
+{
+  "id": "info-061-modele-relationnel",
+  "title_fr": "INFO-061 — Modèle relationnel",
+  "domain_id": "computer-science",
+  "description_fr": "Le modèle relationnel représente les données dans des relations dont les tuples sont souvent présentés comme des lignes de table.",
+  "triggers": [
+    "modèle relationnel tables tuples"
+  ],
+  "svg": "holograms/info-061-modele-relationnel.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "Les tuples s’assemblent dans une relation structurée par ses attributs."
+}

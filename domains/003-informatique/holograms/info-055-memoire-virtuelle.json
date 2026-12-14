@@ -1,0 +1,12 @@
+{
+  "id": "info-055-memoire-virtuelle",
+  "title_fr": "INFO-055 — Mémoire virtuelle",
+  "domain_id": "computer-science",
+  "description_fr": "La mémoire virtuelle donne à un processus un espace d’adresses abstrait que le système traduit vers des emplacements physiques.",
+  "triggers": [
+    "mémoire virtuelle traduction adresse"
+  ],
+  "svg": "holograms/info-055-memoire-virtuelle.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "Une adresse virtuelle suit la table de traduction vers un cadre physique."
+}

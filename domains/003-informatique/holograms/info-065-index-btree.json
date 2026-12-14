@@ -1,0 +1,12 @@
+{
+  "id": "info-065-index-btree",
+  "title_fr": "INFO-065 — Index de base de données",
+  "domain_id": "computer-science",
+  "description_fr": "Un index organise des clés et pointeurs afin d’aider un moteur à localiser des lignes sans parcourir toute la table.",
+  "triggers": [
+    "index base données B-tree localisation"
+  ],
+  "svg": "holograms/info-065-index-btree.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "La clé suit des branches puis atteint une page de données."
+}

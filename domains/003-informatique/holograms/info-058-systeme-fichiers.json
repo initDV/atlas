@@ -1,0 +1,12 @@
+{
+  "id": "info-058-systeme-fichiers",
+  "title_fr": "INFO-058 — Arborescence de fichiers",
+  "domain_id": "computer-science",
+  "description_fr": "Un système de fichiers organise des noms et métadonnées dans des répertoires et associe les chemins à des objets stockés.",
+  "triggers": [
+    "arborescence répertoires chemins fichier"
+  ],
+  "svg": "holograms/info-058-systeme-fichiers.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "Le chemin descend par les répertoires jusqu’à l’objet visé."
+}

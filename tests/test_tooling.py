@@ -132,6 +132,13 @@ class AtlasToolingTests(unittest.TestCase):
     def test_published_hologram_catalogs_are_svg_free_and_match_metadata(self) -> None:
         generated = build_catalogs(ROOT)
         self.assertIn("001-processeur-catalog.json", generated)
+        self.assertIn("003-informatique-catalog.json", generated)
+        info_path = ROOT / "catalog" / "003-informatique-catalog.json"
+        self.assertEqual(info_path.read_bytes(), generated[info_path.name])
+        info_catalog = json.loads(info_path.read_text(encoding="utf-8"))
+        self.assertEqual(info_catalog["domain_id"], "computer-science")
+        self.assertEqual(len(info_catalog["holograms"]), 100)
+        self.assertTrue(all(item["id"].startswith("info-") for item in info_catalog["holograms"]))
         stored_path = ROOT / "catalog" / "001-processeur-catalog.json"
         self.assertEqual(stored_path.read_bytes(), generated[stored_path.name])
         catalog = json.loads(stored_path.read_text(encoding="utf-8"))
@@ -393,6 +400,7 @@ class AtlasToolingTests(unittest.TestCase):
         selector = (output / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="001-processeur/"', selector)
         self.assertIn('href="002-electronique/"', selector)
+        self.assertIn('href="003-informatique/"', selector)
 
     def test_builds_repeatable_offline_pack_and_hash_index(self) -> None:
         output = self.root / "packs"

@@ -1,0 +1,12 @@
+{
+  "id": "info-088-sandbox",
+  "title_fr": "INFO-088 — Bac à sable logiciel",
+  "domain_id": "computer-science",
+  "description_fr": "Un bac à sable restreint des opérations ou ressources accessibles à un programme dans une configuration donnée.",
+  "triggers": [
+    "sandbox isolation processus"
+  ],
+  "svg": "holograms/info-088-sandbox.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "Le programme reste dans le périmètre permis par les règles d’isolation."
+}

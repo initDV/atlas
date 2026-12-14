@@ -1,0 +1,12 @@
+{
+  "id": "info-083-hachage-mot-de-passe",
+  "title_fr": "INFO-083 — Stockage de mots de passe",
+  "domain_id": "computer-science",
+  "description_fr": "Un service stocke des vérificateurs dérivés des mots de passe, avec sel unique et fonction conçue pour ralentir les essais.",
+  "triggers": [
+    "stockage mot de passe hachage sel"
+  ],
+  "svg": "holograms/info-083-hachage-mot-de-passe.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "Le secret ne traverse pas la frontière de stockage; un vérificateur salé est comparé à la vérification."
+}

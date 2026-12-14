@@ -1,0 +1,12 @@
+{
+  "id": "info-047-exceptions",
+  "title_fr": "INFO-047 — Exceptions",
+  "domain_id": "computer-science",
+  "description_fr": "Une exception signale un événement non traité localement et peut remonter la chaîne d’appels jusqu’à un gestionnaire.",
+  "triggers": [
+    "exception propagation gestionnaire"
+  ],
+  "svg": "holograms/info-047-exceptions.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le signal remonte les cadres jusqu’au premier gestionnaire compatible."
+}

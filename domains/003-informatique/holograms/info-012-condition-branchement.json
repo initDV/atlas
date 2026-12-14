@@ -1,0 +1,12 @@
+{
+  "id": "info-012-condition-branchement",
+  "title_fr": "INFO-012 — Branchement conditionnel",
+  "domain_id": "computer-science",
+  "description_fr": "Une condition choisit une voie d’exécution selon l’évaluation d’un prédicat.",
+  "triggers": [
+    "branchement conditionnel prédicat"
+  ],
+  "svg": "holograms/info-012-condition-branchement.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le jeton suit la branche vraie ou la branche fausse selon le test."
+}

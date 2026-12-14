@@ -1,0 +1,12 @@
+{
+  "id": "info-028-arbre-recherche-binaire",
+  "title_fr": "INFO-028 — Arbre de recherche",
+  "domain_id": "computer-science",
+  "description_fr": "Un arbre de recherche binaire place les clés selon une relation d’ordre entre sous-arbres gauche et droit.",
+  "triggers": [
+    "arbre recherche binaire ordre"
+  ],
+  "svg": "holograms/info-028-arbre-recherche-binaire.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "La comparaison guide la descente vers un sous-arbre jusqu’à la clé ou une branche vide."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-063-requete-selection",
+  "title_fr": "INFO-063 — Sélection et projection",
+  "domain_id": "computer-science",
+  "description_fr": "Une requête relationnelle peut sélectionner des lignes qui satisfont un prédicat puis projeter certaines colonnes.",
+  "triggers": [
+    "requête sélection projection SQL"
+  ],
+  "svg": "holograms/info-063-requete-selection.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "Le filtre écarte des lignes et les colonnes utiles composent le résultat."
+}

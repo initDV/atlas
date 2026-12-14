@@ -1,0 +1,12 @@
+{
+  "id": "info-094-classification",
+  "title_fr": "INFO-094 — Classification",
+  "domain_id": "computer-science",
+  "description_fr": "Un classifieur attribue une ou plusieurs catégories à une entrée selon un modèle appris ou défini.",
+  "triggers": [
+    "classification catégories modèle"
+  ],
+  "svg": "holograms/info-094-classification.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Les éléments de part et d’autre d’une frontière reçoivent des classes illustratives."
+}

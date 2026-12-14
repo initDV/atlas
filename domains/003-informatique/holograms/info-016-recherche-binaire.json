@@ -1,0 +1,12 @@
+{
+  "id": "info-016-recherche-binaire",
+  "title_fr": "INFO-016 — Recherche binaire",
+  "domain_id": "computer-science",
+  "description_fr": "La recherche binaire compare la cible au milieu d’une collection ordonnée et conserve la moitié pertinente.",
+  "triggers": [
+    "recherche binaire collection triée"
+  ],
+  "svg": "holograms/info-016-recherche-binaire.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Chaque comparaison élimine une moitié de l’intervalle de recherche."
+}

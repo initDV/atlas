@@ -1,0 +1,12 @@
+{
+  "id": "info-017-tri-comparaison",
+  "title_fr": "INFO-017 — Tri par comparaison",
+  "domain_id": "computer-science",
+  "description_fr": "Un algorithme de tri réordonne les éléments selon une relation de comparaison définie.",
+  "triggers": [
+    "algorithme tri comparaison stabilité"
+  ],
+  "svg": "holograms/info-017-tri-comparaison.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les éléments échangent leur place jusqu’à former une suite ordonnée."
+}

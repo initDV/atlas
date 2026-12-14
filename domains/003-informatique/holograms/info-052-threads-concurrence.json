@@ -1,0 +1,12 @@
+{
+  "id": "info-052-threads-concurrence",
+  "title_fr": "INFO-052 — Threads",
+  "domain_id": "computer-science",
+  "description_fr": "Des threads partagent généralement un espace d’adressage de processus tout en ayant leur propre contexte d’exécution.",
+  "triggers": [
+    "threads concurrence ressources partagées"
+  ],
+  "svg": "holograms/info-052-threads-concurrence.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "Deux fils avancent en parallèle vers une ressource partagée."
+}

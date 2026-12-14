@@ -1,0 +1,12 @@
+{
+  "id": "info-086-signature-numerique",
+  "title_fr": "INFO-086 — Signature numérique",
+  "domain_id": "computer-science",
+  "description_fr": "Une signature numérique lie une clé privée à un message et se vérifie avec la clé publique correspondante.",
+  "triggers": [
+    "signature numérique clé publique intégrité"
+  ],
+  "svg": "holograms/info-086-signature-numerique.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "Le message signé rejoint un vérificateur qui contrôle la signature avec la clé publique."
+}

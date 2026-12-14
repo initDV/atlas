@@ -1,0 +1,12 @@
+{
+  "id": "info-022-liste-chainee",
+  "title_fr": "INFO-022 — Liste chaînée",
+  "domain_id": "computer-science",
+  "description_fr": "Une liste chaînée relie des nœuds contenant une valeur et une référence au nœud suivant.",
+  "triggers": [
+    "liste chaînée noeuds pointeurs"
+  ],
+  "svg": "holograms/info-022-liste-chainee.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "La référence parcourt les nœuds successifs jusqu’au marqueur de fin."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-093-regression-lineaire",
+  "title_fr": "INFO-093 — Régression",
+  "domain_id": "computer-science",
+  "description_fr": "La régression estime une valeur numérique à partir de caractéristiques au moyen d’un modèle ajusté.",
+  "triggers": [
+    "régression valeur numérique modèle"
+  ],
+  "svg": "holograms/info-093-regression-lineaire.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Une ligne ajustée résume les données puis prolonge une prédiction."
+}

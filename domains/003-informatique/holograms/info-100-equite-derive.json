@@ -1,0 +1,12 @@
+{
+  "id": "info-100-equite-derive",
+  "title_fr": "INFO-100 — Dérive et équité",
+  "domain_id": "computer-science",
+  "description_fr": "La distribution des entrées ou des résultats peut changer après déploiement; l’évaluation doit suivre les sous-groupes pertinents.",
+  "triggers": [
+    "dérive données équité sous-groupes"
+  ],
+  "svg": "holograms/info-100-equite-derive.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Les mesures de groupes évoluent séparément et déclenchent une réévaluation."
+}

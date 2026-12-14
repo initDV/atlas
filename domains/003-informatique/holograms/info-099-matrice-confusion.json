@@ -1,0 +1,12 @@
+{
+  "id": "info-099-matrice-confusion",
+  "title_fr": "INFO-099 — Matrice de confusion",
+  "domain_id": "computer-science",
+  "description_fr": "Une matrice de confusion croise classes réelles et prédites pour compter les catégories correctement et incorrectement classées.",
+  "triggers": [
+    "matrice confusion précision rappel"
+  ],
+  "svg": "holograms/info-099-matrice-confusion.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Les résultats se répartissent entre cases correctes et erreurs de classe."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-044-recursion-empilee",
+  "title_fr": "INFO-044 — Pile de récursion",
+  "domain_id": "computer-science",
+  "description_fr": "Les appels récursifs actifs conservent chacun un cadre jusqu’au retour du cas de base.",
+  "triggers": [
+    "pile d’appels récursifs"
+  ],
+  "svg": "holograms/info-044-recursion-empilee.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les cadres s’empilent pendant la descente et se dépilent au retour."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-060-appel-systeme",
+  "title_fr": "INFO-060 — Appel système",
+  "domain_id": "computer-science",
+  "description_fr": "Un appel système demande au noyau une opération protégée depuis un programme en espace utilisateur.",
+  "triggers": [
+    "appel système espace utilisateur noyau"
+  ],
+  "svg": "holograms/info-060-appel-systeme.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "La requête franchit l’interface contrôlée puis revient avec un résultat."
+}

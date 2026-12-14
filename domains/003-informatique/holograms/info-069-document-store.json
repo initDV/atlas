@@ -1,0 +1,12 @@
+{
+  "id": "info-069-document-store",
+  "title_fr": "INFO-069 — Base orientée documents",
+  "domain_id": "computer-science",
+  "description_fr": "Une base orientée documents stocke des enregistrements structurés, souvent sous forme de documents imbriqués.",
+  "triggers": [
+    "base document JSON collection"
+  ],
+  "svg": "holograms/info-069-document-store.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "Les champs du document se rangent dans une collection puis sont relus par requête."
+}

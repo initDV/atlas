@@ -1,0 +1,12 @@
+{
+  "id": "info-035-dijkstra",
+  "title_fr": "INFO-035 — Plus court chemin",
+  "domain_id": "computer-science",
+  "description_fr": "Dijkstra sélectionne progressivement le sommet non traité de distance provisoire minimale pour des poids non négatifs.",
+  "triggers": [
+    "Dijkstra plus court chemin poids positifs"
+  ],
+  "svg": "holograms/info-035-dijkstra.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La distance provisoire minimale devient définitive puis met à jour les voisins."
+}

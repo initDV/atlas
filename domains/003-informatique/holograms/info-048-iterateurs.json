@@ -1,0 +1,12 @@
+{
+  "id": "info-048-iterateurs",
+  "title_fr": "INFO-048 — Itérateur",
+  "domain_id": "computer-science",
+  "description_fr": "Un itérateur fournit successivement des éléments sans nécessairement matérialiser la collection entière.",
+  "triggers": [
+    "itérateur next parcours paresseux"
+  ],
+  "svg": "holograms/info-048-iterateurs.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les éléments sont produits un par un jusqu’au marqueur de fin."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-008-compression-sans-perte",
+  "title_fr": "INFO-008 — Compression sans perte",
+  "domain_id": "computer-science",
+  "description_fr": "Une compression sans perte code des motifs pour reconstruire exactement la séquence originale après décodage.",
+  "triggers": [
+    "compression sans perte décodage"
+  ],
+  "svg": "holograms/info-008-compression-sans-perte.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un groupe répétitif se réduit en code compact puis se restitue sans altération."
+}

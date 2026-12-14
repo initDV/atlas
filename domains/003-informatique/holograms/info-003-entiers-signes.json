@@ -1,0 +1,12 @@
+{
+  "id": "info-003-entiers-signes",
+  "title_fr": "INFO-003 — Entiers signés",
+  "domain_id": "computer-science",
+  "description_fr": "Un entier signé représente des valeurs positives et négatives selon une convention de codage, souvent le complément à deux.",
+  "triggers": [
+    "complément à deux entier signé"
+  ],
+  "svg": "holograms/info-003-entiers-signes.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le repère de signe et les bits de magnitude se recomposent en une valeur sur la ligne numérique."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-030-trie-prefixe",
+  "title_fr": "INFO-030 — Trie de préfixes",
+  "domain_id": "computer-science",
+  "description_fr": "Un trie partage les préfixes de clés et descend par symbole jusqu’au chemin recherché.",
+  "triggers": [
+    "trie préfixe recherche chaîne"
+  ],
+  "svg": "holograms/info-030-trie-prefixe.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les caractères communs suivent des branches partagées avant la divergence."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-062-cles-primaires",
+  "title_fr": "INFO-062 — Clés et références",
+  "domain_id": "computer-science",
+  "description_fr": "Une clé candidate identifie des tuples; une clé étrangère exprime une référence entre relations selon les contraintes définies.",
+  "triggers": [
+    "clé primaire clé étrangère relation"
+  ],
+  "svg": "holograms/info-062-cles-primaires.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "La valeur de clé d’une table rejoint la référence correspondante d’une autre."
+}

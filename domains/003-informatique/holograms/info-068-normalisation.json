@@ -1,0 +1,12 @@
+{
+  "id": "info-068-normalisation",
+  "title_fr": "INFO-068 — Normalisation relationnelle",
+  "domain_id": "computer-science",
+  "description_fr": "La normalisation structure les relations pour réduire certaines redondances et anomalies selon les dépendances retenues.",
+  "triggers": [
+    "normalisation relationnelle dépendances fonctionnelles"
+  ],
+  "svg": "holograms/info-068-normalisation.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "La table se décompose en relations qui conservent les dépendances décrites."
+}

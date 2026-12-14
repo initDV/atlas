@@ -1,0 +1,12 @@
+{
+  "id": "info-006-booleens",
+  "title_fr": "INFO-006 — Valeurs booléennes",
+  "domain_id": "computer-science",
+  "description_fr": "Une valeur booléenne exprime vrai ou faux; son stockage machine dépend de l’implémentation.",
+  "triggers": [
+    "valeur booléenne vrai faux"
+  ],
+  "svg": "holograms/info-006-booleens.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le sélecteur passe de faux à vrai et propage l’état au résultat."
+}

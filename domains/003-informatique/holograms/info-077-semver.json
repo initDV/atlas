@@ -1,0 +1,12 @@
+{
+  "id": "info-077-semver",
+  "title_fr": "INFO-077 — Version sémantique",
+  "domain_id": "computer-science",
+  "description_fr": "La version sémantique utilise des numéros majeur, mineur et correctif sous une promesse de compatibilité définie.",
+  "triggers": [
+    "version sémantique semver compatibilité"
+  ],
+  "svg": "holograms/info-077-semver.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
+  "animation_description_fr": "Le niveau de changement fait avancer une partie de la version."
+}

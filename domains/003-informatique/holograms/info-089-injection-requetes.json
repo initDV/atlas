@@ -1,0 +1,12 @@
+{
+  "id": "info-089-injection-requetes",
+  "title_fr": "INFO-089 — Paramètres de requête",
+  "domain_id": "computer-science",
+  "description_fr": "Les requêtes paramétrées séparent les données fournies des instructions SQL afin de prévenir l’interprétation involontaire de fragments comme du code.",
+  "triggers": [
+    "requête paramétrée injection SQL prévention"
+  ],
+  "svg": "holograms/info-089-injection-requetes.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "Les valeurs voyagent dans des emplacements de paramètres distincts du texte de requête."
+}

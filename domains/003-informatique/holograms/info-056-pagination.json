@@ -1,0 +1,12 @@
+{
+  "id": "info-056-pagination",
+  "title_fr": "INFO-056 — Pagination mémoire",
+  "domain_id": "computer-science",
+  "description_fr": "La pagination découpe l’espace virtuel en pages et la mémoire physique en cadres associés par des tables.",
+  "triggers": [
+    "pagination mémoire pages cadres"
+  ],
+  "svg": "holograms/info-056-pagination.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "Les pages traversent la table puis occupent les cadres indiqués."
+}

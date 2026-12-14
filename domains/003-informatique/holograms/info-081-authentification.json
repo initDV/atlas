@@ -1,0 +1,12 @@
+{
+  "id": "info-081-authentification",
+  "title_fr": "INFO-081 — Authentification",
+  "domain_id": "computer-science",
+  "description_fr": "L’authentification vérifie des éléments présentés pour établir une identité ou une session selon une politique définie.",
+  "triggers": [
+    "authentification identité session"
+  ],
+  "svg": "holograms/info-081-authentification.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "Les preuves passent par un vérificateur avant l’émission d’un jeton de session."
+}

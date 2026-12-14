@@ -1,0 +1,12 @@
+{
+  "id": "info-042-portee-lexicale",
+  "title_fr": "INFO-042 — Portée lexicale",
+  "domain_id": "computer-science",
+  "description_fr": "La portée lexicale détermine quelles déclarations sont visibles depuis une région du programme selon sa structure textuelle.",
+  "triggers": [
+    "portée lexicale variable bloc"
+  ],
+  "svg": "holograms/info-042-portee-lexicale.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le bloc imbriqué révèle les noms hérités et ceux masqués localement."
+}

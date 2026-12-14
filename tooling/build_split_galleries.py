@@ -13,6 +13,7 @@ from build_gallery import build_gallery
 DOMAINS = (
     ("001-processeur", "Processeur", "Circuits, architecture et fonctionnement des processeurs."),
     ("002-electronique", "Matériel électronique", "Composants, circuits et mesures électroniques."),
+    ("003-informatique", "Informatique", "Programmation, algorithmes, systèmes, données et sécurité logicielle."),
 )
 
 

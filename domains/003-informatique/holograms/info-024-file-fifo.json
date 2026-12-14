@@ -1,0 +1,12 @@
+{
+  "id": "info-024-file-fifo",
+  "title_fr": "INFO-024 — File FIFO",
+  "domain_id": "computer-science",
+  "description_fr": "Une file ajoute en queue et retire en tête, suivant l’ordre premier entré, premier sorti.",
+  "triggers": [
+    "file FIFO enfiler défiler"
+  ],
+  "svg": "holograms/info-024-file-fifo.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les éléments progressent de la queue vers la tête dans leur ordre d’arrivée."
+}
