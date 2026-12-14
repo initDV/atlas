@@ -28,6 +28,34 @@
       },
       "access": "free",
       "price_label": ""
+    },
+    {
+      "domain_id": "computer-science",
+      "slug": "003-informatique",
+      "title_fr": "Informatique",
+      "version": "0.1.0",
+      "file": "003-informatique-v0.1.0.zip",
+      "url": "https://github.com/initDV/atlas/releases/latest/download/003-informatique-latest.zip",
+      "size_bytes": 253654,
+      "sha256": "768acd567481238cd438967628444eddbc668f0fdbf86cc4e352f0e0c806f63f",
+      "hologram_count": 100,
+      "icon": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/icon-003-informatique.svg",
+        "size_bytes": 519,
+        "sha256": "876066a5fca9d4448468925a3fd56a9893e325007176718e849464d444aca2c3"
+      },
+      "catalog": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/003-informatique-catalog.json",
+        "size_bytes": 14071,
+        "sha256": "fe943b8f38e8160cd729589b9871bdf7cf32ef8ef5183bad49b3797a5e2f33dc"
+      },
+      "miniatures": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-003-informatique.zip",
+        "size_bytes": 368891,
+        "sha256": "a90a9fa5996d24850c7e278ba6290c47d7ac611f6668e3b7f1bcd22b12aefcac"
+      },
+      "access": "free",
+      "price_label": ""
     }
   ]
 }

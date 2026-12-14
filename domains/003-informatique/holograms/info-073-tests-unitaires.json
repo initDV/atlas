@@ -1,0 +1,12 @@
+{
+  "id": "info-073-tests-unitaires",
+  "title_fr": "INFO-073 — Test unitaire",
+  "domain_id": "computer-science",
+  "description_fr": "Un test unitaire vérifie le comportement d’une unité logicielle ciblée dans des conditions contrôlées.",
+  "triggers": [
+    "test unitaire assertion fonction"
+  ],
+  "svg": "holograms/info-073-tests-unitaires.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
+  "animation_description_fr": "L’unité reçoit une entrée et la sortie observée rejoint l’assertion attendue."
+}

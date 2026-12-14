@@ -1,0 +1,12 @@
+{
+  "id": "info-076-ci-pipeline",
+  "title_fr": "INFO-076 — Intégration continue",
+  "domain_id": "computer-science",
+  "description_fr": "Une chaîne d’intégration continue exécute des vérifications automatisées sur des changements avant leur intégration.",
+  "triggers": [
+    "intégration continue pipeline tests"
+  ],
+  "svg": "holograms/info-076-ci-pipeline.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
+  "animation_description_fr": "Le changement traverse compilation, tests puis rapport de validation."
+}

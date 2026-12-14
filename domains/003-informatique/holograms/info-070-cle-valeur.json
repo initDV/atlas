@@ -1,0 +1,12 @@
+{
+  "id": "info-070-cle-valeur",
+  "title_fr": "INFO-070 — Magasin clé-valeur",
+  "domain_id": "computer-science",
+  "description_fr": "Un magasin clé-valeur associe une clé à une valeur qui peut être retrouvée par cette clé.",
+  "triggers": [
+    "magasin clé valeur cache"
+  ],
+  "svg": "holograms/info-070-cle-valeur.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "La clé sélectionne directement la valeur associée dans le magasin."
+}

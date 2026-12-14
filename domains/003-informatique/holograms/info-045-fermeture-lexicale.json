@@ -1,0 +1,12 @@
+{
+  "id": "info-045-fermeture-lexicale",
+  "title_fr": "INFO-045 — Fermeture lexicale",
+  "domain_id": "computer-science",
+  "description_fr": "Une fermeture associe une fonction à l’environnement lexical dont elle a besoin quand elle est utilisée plus tard.",
+  "triggers": [
+    "fermeture lexicale environnement variable"
+  ],
+  "svg": "holograms/info-045-fermeture-lexicale.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La fonction emporte les références nécessaires et les réutilise lors de l’appel différé."
+}

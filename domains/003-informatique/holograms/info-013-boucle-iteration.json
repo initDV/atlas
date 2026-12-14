@@ -1,0 +1,12 @@
+{
+  "id": "info-013-boucle-iteration",
+  "title_fr": "INFO-013 — Boucle",
+  "domain_id": "computer-science",
+  "description_fr": "Une boucle répète un bloc jusqu’à ce qu’une condition d’arrêt soit satisfaite ou qu’une limite définie soit atteinte.",
+  "triggers": [
+    "boucle itération condition arrêt"
+  ],
+  "svg": "holograms/info-013-boucle-iteration.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le jeton effectue plusieurs tours puis sort au point d’arrêt."
+}

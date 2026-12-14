@@ -1,0 +1,12 @@
+{
+  "id": "info-038-etat-fini",
+  "title_fr": "INFO-038 — Machine à états",
+  "domain_id": "computer-science",
+  "description_fr": "Une machine à états décrit des états discrets et les transitions déclenchées par des événements.",
+  "triggers": [
+    "machine à états transitions événement"
+  ],
+  "svg": "holograms/info-038-etat-fini.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un événement fait passer le jeton d’un état à un autre."
+}

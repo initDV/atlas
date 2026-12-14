@@ -1,0 +1,12 @@
+{
+  "id": "info-071-git-commits",
+  "title_fr": "INFO-071 — Historique Git",
+  "domain_id": "computer-science",
+  "description_fr": "Git enregistre des commits reliés par des parents afin de conserver l’historique des changements d’un dépôt.",
+  "triggers": [
+    "Git commit historique versionné"
+  ],
+  "svg": "holograms/info-071-git-commits.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
+  "animation_description_fr": "Un nouvel instantané rejoint la chaîne des commits existants."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-034-chemin-pondere",
+  "title_fr": "INFO-034 — Chemin pondéré",
+  "domain_id": "computer-science",
+  "description_fr": "Un graphe pondéré associe une valeur aux arêtes pour représenter un coût ou une mesure.",
+  "triggers": [
+    "graphe pondéré coût des arêtes"
+  ],
+  "svg": "holograms/info-034-chemin-pondere.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le chemin mis en évidence suit des poids indiqués séparément des nœuds."
+}

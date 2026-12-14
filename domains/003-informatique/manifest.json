@@ -1,0 +1,407 @@
+{
+  "domain_id": "computer-science",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
+  "holograms": [
+    {
+      "metadata": "holograms/info-001-bits-octets.json",
+      "svg": "holograms/info-001-bits-octets.svg"
+    },
+    {
+      "metadata": "holograms/info-002-representation-binaire-hex.json",
+      "svg": "holograms/info-002-representation-binaire-hex.svg"
+    },
+    {
+      "metadata": "holograms/info-003-entiers-signes.json",
+      "svg": "holograms/info-003-entiers-signes.svg"
+    },
+    {
+      "metadata": "holograms/info-004-nombres-flottants.json",
+      "svg": "holograms/info-004-nombres-flottants.svg"
+    },
+    {
+      "metadata": "holograms/info-005-unicode-scalaires.json",
+      "svg": "holograms/info-005-unicode-scalaires.svg"
+    },
+    {
+      "metadata": "holograms/info-006-booleens.json",
+      "svg": "holograms/info-006-booleens.svg"
+    },
+    {
+      "metadata": "holograms/info-007-logique-propositions.json",
+      "svg": "holograms/info-007-logique-propositions.svg"
+    },
+    {
+      "metadata": "holograms/info-008-compression-sans-perte.json",
+      "svg": "holograms/info-008-compression-sans-perte.svg"
+    },
+    {
+      "metadata": "holograms/info-009-empreinte-controle.json",
+      "svg": "holograms/info-009-empreinte-controle.svg"
+    },
+    {
+      "metadata": "holograms/info-010-serialisation.json",
+      "svg": "holograms/info-010-serialisation.svg"
+    },
+    {
+      "metadata": "holograms/info-011-algorithme-sequence.json",
+      "svg": "holograms/info-011-algorithme-sequence.svg"
+    },
+    {
+      "metadata": "holograms/info-012-condition-branchement.json",
+      "svg": "holograms/info-012-condition-branchement.svg"
+    },
+    {
+      "metadata": "holograms/info-013-boucle-iteration.json",
+      "svg": "holograms/info-013-boucle-iteration.svg"
+    },
+    {
+      "metadata": "holograms/info-014-recursion-algorithme.json",
+      "svg": "holograms/info-014-recursion-algorithme.svg"
+    },
+    {
+      "metadata": "holograms/info-015-recherche-lineaire.json",
+      "svg": "holograms/info-015-recherche-lineaire.svg"
+    },
+    {
+      "metadata": "holograms/info-016-recherche-binaire.json",
+      "svg": "holograms/info-016-recherche-binaire.svg"
+    },
+    {
+      "metadata": "holograms/info-017-tri-comparaison.json",
+      "svg": "holograms/info-017-tri-comparaison.svg"
+    },
+    {
+      "metadata": "holograms/info-018-diviser-regner.json",
+      "svg": "holograms/info-018-diviser-regner.svg"
+    },
+    {
+      "metadata": "holograms/info-019-programmation-dynamique.json",
+      "svg": "holograms/info-019-programmation-dynamique.svg"
+    },
+    {
+      "metadata": "holograms/info-020-complexite-asymptotique.json",
+      "svg": "holograms/info-020-complexite-asymptotique.svg"
+    },
+    {
+      "metadata": "holograms/info-021-array-tableau.json",
+      "svg": "holograms/info-021-array-tableau.svg"
+    },
+    {
+      "metadata": "holograms/info-022-liste-chainee.json",
+      "svg": "holograms/info-022-liste-chainee.svg"
+    },
+    {
+      "metadata": "holograms/info-023-pile-lifo.json",
+      "svg": "holograms/info-023-pile-lifo.svg"
+    },
+    {
+      "metadata": "holograms/info-024-file-fifo.json",
+      "svg": "holograms/info-024-file-fifo.svg"
+    },
+    {
+      "metadata": "holograms/info-025-deque.json",
+      "svg": "holograms/info-025-deque.svg"
+    },
+    {
+      "metadata": "holograms/info-026-hachage-dictionnaire.json",
+      "svg": "holograms/info-026-hachage-dictionnaire.svg"
+    },
+    {
+      "metadata": "holograms/info-027-arbre-binaire.json",
+      "svg": "holograms/info-027-arbre-binaire.svg"
+    },
+    {
+      "metadata": "holograms/info-028-arbre-recherche-binaire.json",
+      "svg": "holograms/info-028-arbre-recherche-binaire.svg"
+    },
+    {
+      "metadata": "holograms/info-029-tas-priorite.json",
+      "svg": "holograms/info-029-tas-priorite.svg"
+    },
+    {
+      "metadata": "holograms/info-030-trie-prefixe.json",
+      "svg": "holograms/info-030-trie-prefixe.svg"
+    },
+    {
+      "metadata": "holograms/info-031-graphe-sommets-aretes.json",
+      "svg": "holograms/info-031-graphe-sommets-aretes.svg"
+    },
+    {
+      "metadata": "holograms/info-032-parcours-largeur.json",
+      "svg": "holograms/info-032-parcours-largeur.svg"
+    },
+    {
+      "metadata": "holograms/info-033-parcours-profondeur.json",
+      "svg": "holograms/info-033-parcours-profondeur.svg"
+    },
+    {
+      "metadata": "holograms/info-034-chemin-pondere.json",
+      "svg": "holograms/info-034-chemin-pondere.svg"
+    },
+    {
+      "metadata": "holograms/info-035-dijkstra.json",
+      "svg": "holograms/info-035-dijkstra.svg"
+    },
+    {
+      "metadata": "holograms/info-036-tri-topologique.json",
+      "svg": "holograms/info-036-tri-topologique.svg"
+    },
+    {
+      "metadata": "holograms/info-037-arbre-couvrant.json",
+      "svg": "holograms/info-037-arbre-couvrant.svg"
+    },
+    {
+      "metadata": "holograms/info-038-etat-fini.json",
+      "svg": "holograms/info-038-etat-fini.svg"
+    },
+    {
+      "metadata": "holograms/info-039-automate-regulier.json",
+      "svg": "holograms/info-039-automate-regulier.svg"
+    },
+    {
+      "metadata": "holograms/info-040-arbre-syntaxique.json",
+      "svg": "holograms/info-040-arbre-syntaxique.svg"
+    },
+    {
+      "metadata": "holograms/info-041-valeurs-types.json",
+      "svg": "holograms/info-041-valeurs-types.svg"
+    },
+    {
+      "metadata": "holograms/info-042-portee-lexicale.json",
+      "svg": "holograms/info-042-portee-lexicale.svg"
+    },
+    {
+      "metadata": "holograms/info-043-appel-fonction.json",
+      "svg": "holograms/info-043-appel-fonction.svg"
+    },
+    {
+      "metadata": "holograms/info-044-recursion-empilee.json",
+      "svg": "holograms/info-044-recursion-empilee.svg"
+    },
+    {
+      "metadata": "holograms/info-045-fermeture-lexicale.json",
+      "svg": "holograms/info-045-fermeture-lexicale.svg"
+    },
+    {
+      "metadata": "holograms/info-046-module-interface.json",
+      "svg": "holograms/info-046-module-interface.svg"
+    },
+    {
+      "metadata": "holograms/info-047-exceptions.json",
+      "svg": "holograms/info-047-exceptions.svg"
+    },
+    {
+      "metadata": "holograms/info-048-iterateurs.json",
+      "svg": "holograms/info-048-iterateurs.svg"
+    },
+    {
+      "metadata": "holograms/info-049-compilateur-interprete.json",
+      "svg": "holograms/info-049-compilateur-interprete.svg"
+    },
+    {
+      "metadata": "holograms/info-050-bytecode-machine-virtuelle.json",
+      "svg": "holograms/info-050-bytecode-machine-virtuelle.svg"
+    },
+    {
+      "metadata": "holograms/info-051-processus-etats.json",
+      "svg": "holograms/info-051-processus-etats.svg"
+    },
+    {
+      "metadata": "holograms/info-052-threads-concurrence.json",
+      "svg": "holograms/info-052-threads-concurrence.svg"
+    },
+    {
+      "metadata": "holograms/info-053-ordonnanceur.json",
+      "svg": "holograms/info-053-ordonnanceur.svg"
+    },
+    {
+      "metadata": "holograms/info-054-commutation-contexte.json",
+      "svg": "holograms/info-054-commutation-contexte.svg"
+    },
+    {
+      "metadata": "holograms/info-055-memoire-virtuelle.json",
+      "svg": "holograms/info-055-memoire-virtuelle.svg"
+    },
+    {
+      "metadata": "holograms/info-056-pagination.json",
+      "svg": "holograms/info-056-pagination.svg"
+    },
+    {
+      "metadata": "holograms/info-057-permissions-fichiers.json",
+      "svg": "holograms/info-057-permissions-fichiers.svg"
+    },
+    {
+      "metadata": "holograms/info-058-systeme-fichiers.json",
+      "svg": "holograms/info-058-systeme-fichiers.svg"
+    },
+    {
+      "metadata": "holograms/info-059-inode-blocs.json",
+      "svg": "holograms/info-059-inode-blocs.svg"
+    },
+    {
+      "metadata": "holograms/info-060-appel-systeme.json",
+      "svg": "holograms/info-060-appel-systeme.svg"
+    },
+    {
+      "metadata": "holograms/info-061-modele-relationnel.json",
+      "svg": "holograms/info-061-modele-relationnel.svg"
+    },
+    {
+      "metadata": "holograms/info-062-cles-primaires.json",
+      "svg": "holograms/info-062-cles-primaires.svg"
+    },
+    {
+      "metadata": "holograms/info-063-requete-selection.json",
+      "svg": "holograms/info-063-requete-selection.svg"
+    },
+    {
+      "metadata": "holograms/info-064-joindre-relations.json",
+      "svg": "holograms/info-064-joindre-relations.svg"
+    },
+    {
+      "metadata": "holograms/info-065-index-btree.json",
+      "svg": "holograms/info-065-index-btree.svg"
+    },
+    {
+      "metadata": "holograms/info-066-btree.json",
+      "svg": "holograms/info-066-btree.svg"
+    },
+    {
+      "metadata": "holograms/info-067-transaction-acid.json",
+      "svg": "holograms/info-067-transaction-acid.svg"
+    },
+    {
+      "metadata": "holograms/info-068-normalisation.json",
+      "svg": "holograms/info-068-normalisation.svg"
+    },
+    {
+      "metadata": "holograms/info-069-document-store.json",
+      "svg": "holograms/info-069-document-store.svg"
+    },
+    {
+      "metadata": "holograms/info-070-cle-valeur.json",
+      "svg": "holograms/info-070-cle-valeur.svg"
+    },
+    {
+      "metadata": "holograms/info-071-git-commits.json",
+      "svg": "holograms/info-071-git-commits.svg"
+    },
+    {
+      "metadata": "holograms/info-072-git-branches.json",
+      "svg": "holograms/info-072-git-branches.svg"
+    },
+    {
+      "metadata": "holograms/info-073-tests-unitaires.json",
+      "svg": "holograms/info-073-tests-unitaires.svg"
+    },
+    {
+      "metadata": "holograms/info-074-tests-integration.json",
+      "svg": "holograms/info-074-tests-integration.svg"
+    },
+    {
+      "metadata": "holograms/info-075-debugger-breakpoints.json",
+      "svg": "holograms/info-075-debugger-breakpoints.svg"
+    },
+    {
+      "metadata": "holograms/info-076-ci-pipeline.json",
+      "svg": "holograms/info-076-ci-pipeline.svg"
+    },
+    {
+      "metadata": "holograms/info-077-semver.json",
+      "svg": "holograms/info-077-semver.svg"
+    },
+    {
+      "metadata": "holograms/info-078-verrou-dependances.json",
+      "svg": "holograms/info-078-verrou-dependances.svg"
+    },
+    {
+      "metadata": "holograms/info-079-architecture-couches.json",
+      "svg": "holograms/info-079-architecture-couches.svg"
+    },
+    {
+      "metadata": "holograms/info-080-contrat-api.json",
+      "svg": "holograms/info-080-contrat-api.svg"
+    },
+    {
+      "metadata": "holograms/info-081-authentification.json",
+      "svg": "holograms/info-081-authentification.svg"
+    },
+    {
+      "metadata": "holograms/info-082-autorisation.json",
+      "svg": "holograms/info-082-autorisation.svg"
+    },
+    {
+      "metadata": "holograms/info-083-hachage-mot-de-passe.json",
+      "svg": "holograms/info-083-hachage-mot-de-passe.svg"
+    },
+    {
+      "metadata": "holograms/info-084-chiffrement-symetrique.json",
+      "svg": "holograms/info-084-chiffrement-symetrique.svg"
+    },
+    {
+      "metadata": "holograms/info-085-cryptographie-asymetrique.json",
+      "svg": "holograms/info-085-cryptographie-asymetrique.svg"
+    },
+    {
+      "metadata": "holograms/info-086-signature-numerique.json",
+      "svg": "holograms/info-086-signature-numerique.svg"
+    },
+    {
+      "metadata": "holograms/info-087-moindre-privilege.json",
+      "svg": "holograms/info-087-moindre-privilege.svg"
+    },
+    {
+      "metadata": "holograms/info-088-sandbox.json",
+      "svg": "holograms/info-088-sandbox.svg"
+    },
+    {
+      "metadata": "holograms/info-089-injection-requetes.json",
+      "svg": "holograms/info-089-injection-requetes.svg"
+    },
+    {
+      "metadata": "holograms/info-090-chaine-mise-a-jour.json",
+      "svg": "holograms/info-090-chaine-mise-a-jour.svg"
+    },
+    {
+      "metadata": "holograms/info-091-separation-donnees-ml.json",
+      "svg": "holograms/info-091-separation-donnees-ml.svg"
+    },
+    {
+      "metadata": "holograms/info-092-variables-entrees-ml.json",
+      "svg": "holograms/info-092-variables-entrees-ml.svg"
+    },
+    {
+      "metadata": "holograms/info-093-regression-lineaire.json",
+      "svg": "holograms/info-093-regression-lineaire.svg"
+    },
+    {
+      "metadata": "holograms/info-094-classification.json",
+      "svg": "holograms/info-094-classification.svg"
+    },
+    {
+      "metadata": "holograms/info-095-arbre-decision.json",
+      "svg": "holograms/info-095-arbre-decision.svg"
+    },
+    {
+      "metadata": "holograms/info-096-reseau-neurones.json",
+      "svg": "holograms/info-096-reseau-neurones.svg"
+    },
+    {
+      "metadata": "holograms/info-097-descente-gradient.json",
+      "svg": "holograms/info-097-descente-gradient.svg"
+    },
+    {
+      "metadata": "holograms/info-098-surapprentissage.json",
+      "svg": "holograms/info-098-surapprentissage.svg"
+    },
+    {
+      "metadata": "holograms/info-099-matrice-confusion.json",
+      "svg": "holograms/info-099-matrice-confusion.svg"
+    },
+    {
+      "metadata": "holograms/info-100-equite-derive.json",
+      "svg": "holograms/info-100-equite-derive.svg"
+    }
+  ]
+}

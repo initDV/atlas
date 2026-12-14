@@ -1,0 +1,12 @@
+{
+  "id": "info-010-serialisation",
+  "title_fr": "INFO-010 — Sérialisation",
+  "domain_id": "computer-science",
+  "description_fr": "La sérialisation transforme une structure en représentation transmissible ou stockable que le lecteur peut reconstruire.",
+  "triggers": [
+    "sérialisation désérialisation objet"
+  ],
+  "svg": "holograms/info-010-serialisation.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les champs structurés sont empaquetés en flux puis relus comme objets."
+}

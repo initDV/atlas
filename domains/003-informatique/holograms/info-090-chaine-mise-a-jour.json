@@ -1,0 +1,12 @@
+{
+  "id": "info-090-chaine-mise-a-jour",
+  "title_fr": "INFO-090 — Mise à jour logicielle",
+  "domain_id": "computer-science",
+  "description_fr": "Un système de mise à jour vérifie origine et intégrité des artefacts selon une chaîne de confiance et des règles de déploiement.",
+  "triggers": [
+    "mise à jour signée vérification intégrité"
+  ],
+  "svg": "holograms/info-090-chaine-mise-a-jour.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "L’artefact passe par un vérificateur avant de rejoindre l’installation."
+}

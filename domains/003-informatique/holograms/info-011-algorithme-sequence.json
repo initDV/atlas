@@ -1,0 +1,12 @@
+{
+  "id": "info-011-algorithme-sequence",
+  "title_fr": "INFO-011 — Séquence d’instructions",
+  "domain_id": "computer-science",
+  "description_fr": "Un algorithme décrit une suite finie d’étapes qui transforme des entrées en résultat selon une règle.",
+  "triggers": [
+    "séquence instructions algorithme"
+  ],
+  "svg": "holograms/info-011-algorithme-sequence.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les stations s’allument l’une après l’autre de l’entrée au résultat."
+}

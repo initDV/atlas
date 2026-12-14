@@ -1,0 +1,12 @@
+{
+  "id": "info-027-arbre-binaire",
+  "title_fr": "INFO-027 — Arbre binaire",
+  "domain_id": "computer-science",
+  "description_fr": "Un arbre binaire est une structure hiérarchique où chaque nœud a au plus deux enfants.",
+  "triggers": [
+    "arbre binaire noeuds feuilles"
+  ],
+  "svg": "holograms/info-027-arbre-binaire.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "La racine se ramifie en nœuds puis en feuilles."
+}

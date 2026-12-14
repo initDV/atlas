@@ -1,0 +1,12 @@
+{
+  "id": "info-037-arbre-couvrant",
+  "title_fr": "INFO-037 — Arbre couvrant",
+  "domain_id": "computer-science",
+  "description_fr": "Un arbre couvrant relie tous les sommets d’un graphe connexe sans créer de cycle.",
+  "triggers": [
+    "arbre couvrant graphe connexe"
+  ],
+  "svg": "holograms/info-037-arbre-couvrant.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Certaines arêtes restent brillantes; d’autres sont écartées pour former un arbre."
+}

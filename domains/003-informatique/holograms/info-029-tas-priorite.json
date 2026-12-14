@@ -1,0 +1,12 @@
+{
+  "id": "info-029-tas-priorite",
+  "title_fr": "INFO-029 — Tas binaire",
+  "domain_id": "computer-science",
+  "description_fr": "Un tas binaire maintient une relation de priorité entre parent et enfants afin d’exposer rapidement un extrême.",
+  "triggers": [
+    "tas binaire file priorité"
+  ],
+  "svg": "holograms/info-029-tas-priorite.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le meilleur élément remonte au sommet puis se remplace par le suivant."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-021-array-tableau",
+  "title_fr": "INFO-021 — Tableau contigu",
+  "domain_id": "computer-science",
+  "description_fr": "Un tableau stocke des éléments dans un ordre indexé, souvent dans une zone contiguë pour les tableaux natifs.",
+  "triggers": [
+    "tableau index accès indexé"
+  ],
+  "svg": "holograms/info-021-array-tableau.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "L’index sélectionné ouvre la case correspondante de la rangée."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-074-tests-integration",
+  "title_fr": "INFO-074 — Niveaux de tests",
+  "domain_id": "computer-science",
+  "description_fr": "Un test d’intégration vérifie les interactions entre plusieurs composants, contrairement à un test limité à une unité.",
+  "triggers": [
+    "test intégration composant logiciel"
+  ],
+  "svg": "holograms/info-074-tests-integration.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
+  "animation_description_fr": "Les unités séparées se combinent et les échanges sont contrôlés."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-007-logique-propositions",
+  "title_fr": "INFO-007 — Opérateurs logiques",
+  "domain_id": "computer-science",
+  "description_fr": "Les opérateurs ET, OU et NON combinent des propositions selon des tables de vérité définies.",
+  "triggers": [
+    "opérateurs booléens table de vérité"
+  ],
+  "svg": "holograms/info-007-logique-propositions.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les deux entrées parcourent des états et la sortie suit la règle de l’opérateur."
+}

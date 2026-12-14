@@ -1,0 +1,12 @@
+{
+  "id": "info-082-autorisation",
+  "title_fr": "INFO-082 — Autorisation",
+  "domain_id": "computer-science",
+  "description_fr": "L’autorisation décide si une identité ou un processus peut effectuer une action sur une ressource donnée.",
+  "triggers": [
+    "autorisation contrôle accès rôle permission"
+  ],
+  "svg": "holograms/info-082-autorisation.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "Une règle de politique laisse passer ou bloque l’accès à une ressource."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-095-arbre-decision",
+  "title_fr": "INFO-095 — Arbre de décision",
+  "domain_id": "computer-science",
+  "description_fr": "Un arbre de décision enchaîne des tests sur des caractéristiques et aboutit à une prédiction dans une feuille.",
+  "triggers": [
+    "arbre décision règles caractéristiques"
+  ],
+  "svg": "holograms/info-095-arbre-decision.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "La donnée suit les embranchements correspondant à ses valeurs jusqu’à une feuille."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-015-recherche-lineaire",
+  "title_fr": "INFO-015 — Recherche linéaire",
+  "domain_id": "computer-science",
+  "description_fr": "La recherche linéaire examine les éléments un à un jusqu’à trouver la cible ou épuiser la collection.",
+  "triggers": [
+    "recherche linéaire séquentielle"
+  ],
+  "svg": "holograms/info-015-recherche-lineaire.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "La cible se déplace de cellule en cellule jusqu’à correspondance ou fin de parcours."
+}

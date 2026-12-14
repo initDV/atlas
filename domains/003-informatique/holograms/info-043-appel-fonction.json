@@ -1,0 +1,12 @@
+{
+  "id": "info-043-appel-fonction",
+  "title_fr": "INFO-043 — Appel de fonction",
+  "domain_id": "computer-science",
+  "description_fr": "Un appel de fonction transmet des arguments et crée un contexte d’exécution pour ses variables locales et son retour.",
+  "triggers": [
+    "fonction paramètres cadre appel"
+  ],
+  "svg": "holograms/info-043-appel-fonction.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le cadre apparaît à l’appel puis disparaît au retour de résultat."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "info-023-pile-lifo",
+  "title_fr": "INFO-023 — Pile LIFO",
+  "domain_id": "computer-science",
+  "description_fr": "Une pile autorise l’ajout et le retrait au sommet, suivant l’ordre dernier entré, premier sorti.",
+  "triggers": [
+    "pile LIFO push pop"
+  ],
+  "svg": "holograms/info-023-pile-lifo.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le dernier élément posé au sommet ressort en premier."
+}

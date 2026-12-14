@@ -72,7 +72,7 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
-          mapfile -t svgs < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- 'domains/001-processeur/holograms/*.svg')
+          mapfile -t svgs < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- 'domains/*/holograms/*.svg')
           if ((${#svgs[@]})); then
             python3 tooling/audit_visual_quality.py "${svgs[@]}"
           else

@@ -1,0 +1,12 @@
+{
+  "id": "info-020-complexite-asymptotique",
+  "title_fr": "INFO-020 — Complexité asymptotique",
+  "domain_id": "computer-science",
+  "description_fr": "La complexité asymptotique décrit l’évolution d’une ressource lorsque la taille d’entrée augmente.",
+  "triggers": [
+    "notation grand O complexité algorithmique"
+  ],
+  "svg": "holograms/info-020-complexite-asymptotique.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les colonnes de travail grandissent différemment quand la taille d’entrée augmente."
+}

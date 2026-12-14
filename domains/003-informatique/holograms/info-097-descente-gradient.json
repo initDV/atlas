@@ -1,0 +1,12 @@
+{
+  "id": "info-097-descente-gradient",
+  "title_fr": "INFO-097 — Descente de gradient",
+  "domain_id": "computer-science",
+  "description_fr": "La descente de gradient met à jour des paramètres dans une direction liée au gradient d’une fonction de perte.",
+  "triggers": [
+    "descente gradient fonction perte"
+  ],
+  "svg": "holograms/info-097-descente-gradient.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Le point de paramètres se déplace vers une région de perte plus faible selon le gradient indiqué."
+}

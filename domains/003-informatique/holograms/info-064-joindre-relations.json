@@ -1,0 +1,12 @@
+{
+  "id": "info-064-joindre-relations",
+  "title_fr": "INFO-064 — Jointure",
+  "domain_id": "computer-science",
+  "description_fr": "Une jointure combine des tuples de relations selon une condition de correspondance.",
+  "triggers": [
+    "jointure SQL relations condition"
+  ],
+  "svg": "holograms/info-064-joindre-relations.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "Les lignes de deux relations se rencontrent sur leur clé commune."
+}

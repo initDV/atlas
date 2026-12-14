@@ -1,0 +1,12 @@
+{
+  "id": "info-084-chiffrement-symetrique",
+  "title_fr": "INFO-084 — Chiffrement symétrique",
+  "domain_id": "computer-science",
+  "description_fr": "Le chiffrement symétrique utilise une clé secrète commune pour protéger et déchiffrer des données selon un schéma adapté.",
+  "triggers": [
+    "chiffrement symétrique clé secrète"
+  ],
+  "svg": "holograms/info-084-chiffrement-symetrique.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "La donnée entre dans une boîte de chiffrement puis ressort sous forme protégée."
+}

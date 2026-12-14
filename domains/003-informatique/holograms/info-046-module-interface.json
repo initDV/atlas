@@ -1,0 +1,12 @@
+{
+  "id": "info-046-module-interface",
+  "title_fr": "INFO-046 — Module logiciel",
+  "domain_id": "computer-science",
+  "description_fr": "Un module regroupe des éléments de code et expose une interface aux autres modules.",
+  "triggers": [
+    "module logiciel interface dépendances"
+  ],
+  "svg": "holograms/info-046-module-interface.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La dépendance passe par une interface publique plutôt que par les détails internes."
+}

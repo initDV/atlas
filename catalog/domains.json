@@ -8,6 +8,14 @@
       "manifest": "../domains/001-processeur/manifest.json",
       "version": "0.7.2",
       "hologram_count": 100
+    },
+    {
+      "domain_id": "computer-science",
+      "slug": "003-informatique",
+      "title_fr": "Informatique",
+      "manifest": "../domains/003-informatique/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 100
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "id": "info-018-diviser-regner",
+  "title_fr": "INFO-018 — Diviser pour régner",
+  "domain_id": "computer-science",
+  "description_fr": "La méthode diviser pour régner décompose un problème, résout ses parties, puis combine les résultats.",
+  "triggers": [
+    "diviser pour régner sous-problèmes"
+  ],
+  "svg": "holograms/info-018-diviser-regner.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le bloc principal se sépare en sous-blocs qui convergent vers un résultat combiné."
+}

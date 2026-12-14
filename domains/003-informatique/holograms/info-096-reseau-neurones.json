@@ -1,0 +1,12 @@
+{
+  "id": "info-096-reseau-neurones",
+  "title_fr": "INFO-096 — Réseau de neurones",
+  "domain_id": "computer-science",
+  "description_fr": "Un réseau de neurones combine des transformations de couches pour produire une sortie à partir d’entrées.",
+  "triggers": [
+    "réseau neurones couches calcul"
+  ],
+  "svg": "holograms/info-096-reseau-neurones.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "L’activation progresse à travers les couches vers une sortie."
+}

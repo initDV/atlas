@@ -1,0 +1,12 @@
+{
+  "id": "info-019-programmation-dynamique",
+  "title_fr": "INFO-019 — Programmation dynamique",
+  "domain_id": "computer-science",
+  "description_fr": "La programmation dynamique réutilise des sous-résultats qui se recouvrent afin d’éviter des recalculs répétitifs.",
+  "triggers": [
+    "programmation dynamique mémoïsation table"
+  ],
+  "svg": "holograms/info-019-programmation-dynamique.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les cases déjà calculées se remplissent puis alimentent les états suivants."
+}

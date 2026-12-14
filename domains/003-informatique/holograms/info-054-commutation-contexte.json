@@ -1,0 +1,12 @@
+{
+  "id": "info-054-commutation-contexte",
+  "title_fr": "INFO-054 — Commutation de contexte",
+  "domain_id": "computer-science",
+  "description_fr": "Une commutation de contexte sauvegarde l’état d’une tâche et restaure celui d’une autre.",
+  "triggers": [
+    "commutation contexte registres tâche"
+  ],
+  "svg": "holograms/info-054-commutation-contexte.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "Les registres passent par une zone de sauvegarde avant la reprise de l’autre tâche."
+}

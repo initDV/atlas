@@ -1,0 +1,12 @@
+{
+  "id": "info-041-valeurs-types",
+  "title_fr": "INFO-041 — Types de données",
+  "domain_id": "computer-science",
+  "description_fr": "Un type décrit les opérations admises et l’interprétation d’une valeur dans un langage ou un système.",
+  "triggers": [
+    "type de données valeur opération"
+  ],
+  "svg": "holograms/info-041-valeurs-types.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La valeur rejoint une famille de type qui ouvre des opérations compatibles."
+}

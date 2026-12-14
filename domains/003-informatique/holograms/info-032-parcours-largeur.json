@@ -1,0 +1,12 @@
+{
+  "id": "info-032-parcours-largeur",
+  "title_fr": "INFO-032 — Parcours en largeur",
+  "domain_id": "computer-science",
+  "description_fr": "Le parcours en largeur visite d’abord les voisins proches, généralement à l’aide d’une file.",
+  "triggers": [
+    "parcours largeur graphe BFS"
+  ],
+  "svg": "holograms/info-032-parcours-largeur.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La frontière s’étend d’abord aux voisins puis aux niveaux successifs."
+}

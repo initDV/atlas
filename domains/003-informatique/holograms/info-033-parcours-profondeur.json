@@ -1,0 +1,12 @@
+{
+  "id": "info-033-parcours-profondeur",
+  "title_fr": "INFO-033 — Parcours en profondeur",
+  "domain_id": "computer-science",
+  "description_fr": "Le parcours en profondeur suit une branche aussi loin que possible avant de revenir aux choix précédents.",
+  "triggers": [
+    "parcours profondeur graphe DFS"
+  ],
+  "svg": "holograms/info-033-parcours-profondeur.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le jeton descend le long d’une branche puis remonte vers un voisin non visité."
+}

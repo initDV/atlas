@@ -1,0 +1,12 @@
+{
+  "id": "info-049-compilateur-interprete",
+  "title_fr": "INFO-049 — Compilateur et interpréteur",
+  "domain_id": "computer-science",
+  "description_fr": "Un compilateur traduit un programme vers une représentation cible, tandis qu’un interpréteur exécute des opérations à partir d’une représentation source ou intermédiaire.",
+  "triggers": [
+    "compilateur interpréteur programme"
+  ],
+  "svg": "holograms/info-049-compilateur-interprete.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La voie compilée produit une cible; la voie interprétée exécute l’opération sélectionnée."
+}

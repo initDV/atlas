@@ -1,0 +1,12 @@
+{
+  "id": "info-080-contrat-api",
+  "title_fr": "INFO-080 — Contrat d’API",
+  "domain_id": "computer-science",
+  "description_fr": "Un contrat d’API décrit les opérations, formats d’entrée et sorties attendues entre composants logiciels.",
+  "triggers": [
+    "contrat API entrée sortie version"
+  ],
+  "svg": "holograms/info-080-contrat-api.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
+  "animation_description_fr": "Une requête conforme traverse le contrat et reçoit une réponse définie."
+}

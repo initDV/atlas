@@ -1,0 +1,12 @@
+{
+  "id": "info-002-representation-binaire-hex",
+  "title_fr": "INFO-002 — Binaire et hexadécimal",
+  "domain_id": "computer-science",
+  "description_fr": "Le système hexadécimal compacte la représentation binaire en groupant les bits par paquets de quatre.",
+  "triggers": [
+    "conversion binaire hexadécimal"
+  ],
+  "svg": "holograms/info-002-representation-binaire-hex.svg",
+  "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les groupes de quatre bits glissent vers leurs chiffres hexadécimaux correspondants."
+}
