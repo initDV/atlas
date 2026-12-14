@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "l’émetteur adapte sa charge en fonction des signaux de congestion; cela ne remplace pas le contrôle de flux.",
   "triggers": [
-    "reseau contr le de congestion tcp"
+    "controle de congestion tcp"
   ],
   "svg": "holograms/net-028-controle-de-congestion-tcp.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

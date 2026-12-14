@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "les types de fibre guident la lumière différemment et s’emploient avec des optiques compatibles.",
   "triggers": [
-    "reseau fibre optique monomode et multimode"
+    "fibre optique monomode et multimode"
   ],
   "svg": "holograms/net-009-fibre-optique-monomode-et-multimode.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",

@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "un déni de service distribué peut épuiser des ressources réseau ou applicatives; les mitigations dépendent de la couche visée.",
   "triggers": [
-    "reseau ddos et saturation de capacit"
+    "ddos et saturation"
   ],
   "svg": "holograms/net-045-ddos-et-saturation-de-capacite.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",

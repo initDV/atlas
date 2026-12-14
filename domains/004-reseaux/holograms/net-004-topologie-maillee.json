@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "des liaisons entre plusieurs nœuds offrent des chemins alternatifs, avec un coût et une complexité propres au maillage.",
   "triggers": [
-    "reseau topologie maill e"
+    "topologie maillee"
   ],
   "svg": "holograms/net-004-topologie-maillee.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",

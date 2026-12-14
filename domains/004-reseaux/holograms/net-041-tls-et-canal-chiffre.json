@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "TLS protège une connexion contre certaines menaces si la négociation, les certificats et les points d’extrémité sont correctement vérifiés.",
   "triggers": [
-    "reseau tls et canal chiffr"
+    "tls et canal chiffre"
   ],
   "svg": "holograms/net-041-tls-et-canal-chiffre.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",

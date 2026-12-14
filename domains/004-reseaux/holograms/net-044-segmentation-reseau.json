@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "séparer des zones limite certains chemins et réduit la portée d’un incident, sans remplacer l’authentification.",
   "triggers": [
-    "reseau segmentation r seau"
+    "segmentation reseau"
   ],
   "svg": "holograms/net-044-segmentation-reseau.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",

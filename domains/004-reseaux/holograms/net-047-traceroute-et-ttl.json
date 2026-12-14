@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "des réponses liées à l’expiration du TTL/Hop Limit révèlent une partie du chemin, parfois incomplète ou filtrée.",
   "triggers": [
-    "reseau traceroute et ttl"
+    "traceroute et ttl"
   ],
   "svg": "holograms/net-047-traceroute-et-ttl.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",

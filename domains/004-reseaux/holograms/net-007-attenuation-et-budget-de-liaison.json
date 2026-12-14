@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "la puissance reçue diminue sur un trajet; le budget dépend des émetteurs, pertes, connecteurs et récepteurs.",
   "triggers": [
-    "reseau att nuation et budget de liaison"
+    "attenuation et budget de liaison"
   ],
   "svg": "holograms/net-007-attenuation-et-budget-de-liaison.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",

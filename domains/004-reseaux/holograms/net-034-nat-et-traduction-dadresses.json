@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "un dispositif modifie des champs de paquets selon une table; NAT n’est pas, en soi, un pare-feu.",
   "triggers": [
-    "reseau nat et traduction d adresses"
+    "nat et traduction dadresses"
   ],
   "svg": "holograms/net-034-nat-et-traduction-dadresses.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",

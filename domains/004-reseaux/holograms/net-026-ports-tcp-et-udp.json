@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "les numéros de port distinguent des points de terminaison de transport dans un hôte, selon le protocole.",
   "triggers": [
-    "reseau ports tcp et udp"
+    "ports tcp et udp"
   ],
   "svg": "holograms/net-026-ports-tcp-et-udp.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

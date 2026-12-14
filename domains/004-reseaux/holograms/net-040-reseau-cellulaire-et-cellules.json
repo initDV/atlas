@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "les stations de base desservent des zones radio qui se chevauchent; couverture et capacité dépendent du déploiement.",
   "triggers": [
-    "reseau r seau cellulaire et cellules"
+    "reseau cellulaire et cellules"
   ],
   "svg": "holograms/net-040-reseau-cellulaire-et-cellules.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",

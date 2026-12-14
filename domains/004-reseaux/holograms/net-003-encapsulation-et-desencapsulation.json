@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "chaque couche ajoute ou retire des informations de contrôle autour des données selon le protocole.",
   "triggers": [
-    "reseau encapsulation et d sencapsulation"
+    "encapsulation et desencapsulation"
   ],
   "svg": "holograms/net-003-encapsulation-et-desencapsulation.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
