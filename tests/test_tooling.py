@@ -347,7 +347,11 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertTrue(any("Déclencheur en collision" in error for error in errors))
 
     def test_production_isometry_audit_rejects_only_unfinished_approved_reworks(self) -> None:
-        errors, records = validate_tree(ROOT / "domains")
+        # Keep this processor-only audit scoped to the processor domain; other
+        # published domains add their own production records and are validated
+        # separately by the all-domain CI check.
+        errors, all_records = validate_tree(ROOT / "domains")
+        records = [record for record in all_records if record["metadata"]["domain_id"] == "processor"]
         pending_ids = {
             Path(error.split(": ce sujet prioritaire", 1)[0]).stem
             for error in errors if ": ce sujet prioritaire doit déclarer et contrôler sa scène isométrique" in error
@@ -357,13 +361,15 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertEqual(len(errors), 0)
         self.assertEqual(len(records), 100)
         self.assertFalse(any("ce sujet prioritaire" in error for error in errors if Path(error.split(":", 1)[0]).stem not in AUDIT_PENDING_ISOMETRIC_IDS))
-        self.assertEqual(validate_tree(ROOT / "domains", allow_pending_isometric=True)[0], [])
+        all_errors, all_records = validate_tree(ROOT / "domains", allow_pending_isometric=True)
+        self.assertEqual(all_errors, [])
         output = self.root / "production-gallery"
-        self.assertEqual(build_gallery(ROOT / "domains", output, allow_pending_isometric=True), len(records))
+        self.assertEqual(build_gallery(ROOT / "domains", output, allow_pending_isometric=True), len(all_records))
         animated = sorted((output / "animated").glob("*.svg"))
         static = sorted((output / "static").glob("*.svg"))
-        self.assertEqual(len(animated), len(records))
-        self.assertEqual(len(static), len(records))
+        self.assertEqual(len(animated), len(all_records))
+        self.assertEqual(len(static), len(all_records))
+        self.assertIn("elec-080-dissipateur-chemin-thermique.svg", {path.name for path in animated})
         self.assertTrue(all(path.stat().st_size < MAX_SVG_BYTES for path in animated + static))
         self.assertIn("aspect-ratio: 16 / 10", (output / "index.html").read_text(encoding="utf-8"))
 
