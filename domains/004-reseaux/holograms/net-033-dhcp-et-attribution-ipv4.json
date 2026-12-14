@@ -1,0 +1,12 @@
+{
+  "id": "net-033-dhcp-et-attribution-ipv4",
+  "title_fr": "NET-033 — DHCP et attribution IPv4",
+  "domain_id": "networking",
+  "description_fr": "DHCP peut fournir adresse et paramètres réseau via un échange de messages avec durée de bail.",
+  "triggers": [
+    "reseau dhcp et attribution ipv4"
+  ],
+  "svg": "holograms/net-033-dhcp-et-attribution-ipv4.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le résolveur récursif interroge les serveurs jusqu’à la zone faisant autorité."
+}

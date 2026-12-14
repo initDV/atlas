@@ -1,0 +1,12 @@
+{
+  "id": "net-001-reseau-de-paquets",
+  "title_fr": "NET-001 — Réseau de paquets",
+  "domain_id": "networking",
+  "description_fr": "des données sont découpées en unités transmises entre hôtes à travers un réseau partagé.",
+  "triggers": [
+    "reseau r seau de paquets"
+  ],
+  "svg": "holograms/net-001-reseau-de-paquets.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les paquets traversent plusieurs routeurs vers un hôte de destination."
+}

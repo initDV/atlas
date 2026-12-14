@@ -1,0 +1,12 @@
+{
+  "id": "net-024-ospf-et-etat-de-liens",
+  "title_fr": "NET-024 — OSPF et état de liens",
+  "domain_id": "networking",
+  "description_fr": "OSPF diffuse des informations d’état de liens et calcule des chemins selon la topologie et les coûts configurés.",
+  "triggers": [
+    "reseau ospf et tat de liens"
+  ],
+  "svg": "holograms/net-024-ospf-et-etat-de-liens.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les routeurs partagent l’état des liens puis calculent une route dans la zone."
+}

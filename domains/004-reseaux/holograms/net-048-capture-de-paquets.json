@@ -1,0 +1,12 @@
+{
+  "id": "net-048-capture-de-paquets",
+  "title_fr": "NET-048 — Capture de paquets",
+  "domain_id": "networking",
+  "description_fr": "une capture observe les trames visibles à un point de collecte et peut manquer des segments chiffrés ou des interfaces non observées.",
+  "triggers": [
+    "reseau capture de paquets"
+  ],
+  "svg": "holograms/net-048-capture-de-paquets.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les paquets observés au point de capture apparaissent dans l’analyseur."
+}

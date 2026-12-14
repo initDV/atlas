@@ -1,0 +1,12 @@
+{
+  "id": "net-050-temps-de-convergence-reseau",
+  "title_fr": "NET-050 — Temps de convergence réseau",
+  "domain_id": "networking",
+  "description_fr": "après un changement ou une panne, les protocoles et équipements mettent un délai à stabiliser les chemins; ce délai varie selon la configuration.",
+  "triggers": [
+    "reseau temps de convergence r seau"
+  ],
+  "svg": "holograms/net-050-temps-de-convergence-reseau.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Après une panne, le chemin de secours devient actif au terme de la convergence."
+}

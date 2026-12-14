@@ -1,0 +1,12 @@
+{
+  "id": "net-029-udp-et-datagrammes",
+  "title_fr": "NET-029 — UDP et datagrammes",
+  "domain_id": "networking",
+  "description_fr": "UDP transporte des datagrammes sans établir les garanties d’ordre et de retransmission de TCP.",
+  "triggers": [
+    "reseau udp et datagrammes"
+  ],
+  "svg": "holograms/net-029-udp-et-datagrammes.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Des datagrammes UDP indépendants rejoignent l’application sans établissement préalable."
+}

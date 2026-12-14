@@ -1,0 +1,12 @@
+{
+  "id": "net-002-suite-tcp-ip",
+  "title_fr": "NET-002 — Suite TCP/IP",
+  "domain_id": "networking",
+  "description_fr": "les protocoles Internet sont souvent regroupés en couches liaison, Internet, transport et application.",
+  "triggers": [
+    "reseau suite tcp ip"
+  ],
+  "svg": "holograms/net-002-suite-tcp-ip.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les couches d’une suite TCP/IP s’illuminent de bas en haut."
+}

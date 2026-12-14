@@ -1,0 +1,12 @@
+{
+  "id": "net-035-http-et-echange-requete-reponse",
+  "title_fr": "NET-035 — HTTP et échange requête-réponse",
+  "domain_id": "networking",
+  "description_fr": "HTTP structure des requêtes et réponses applicatives; son transport sous-jacent dépend de la version.",
+  "triggers": [
+    "reseau http et change requ te r ponse"
+  ],
+  "svg": "holograms/net-035-http-et-echange-requete-reponse.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le client envoie une requête HTTP et le serveur renvoie une réponse structurée."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "net-046-ping-et-icmp-echo",
+  "title_fr": "NET-046 — Ping et ICMP Echo",
+  "domain_id": "networking",
+  "description_fr": "un échange ICMP Echo teste une réponse sur un chemin, mais ne prouve pas la disponibilité d’une application.",
+  "triggers": [
+    "reseau ping et icmp echo"
+  ],
+  "svg": "holograms/net-046-ping-et-icmp-echo.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Une requête Echo traverse le réseau et une réponse revient vers la source."
+}

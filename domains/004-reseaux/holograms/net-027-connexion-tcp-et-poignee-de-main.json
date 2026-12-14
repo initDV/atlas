@@ -1,0 +1,12 @@
+{
+  "id": "net-027-connexion-tcp-et-poignee-de-main",
+  "title_fr": "NET-027 — Connexion TCP et poignée de main",
+  "domain_id": "networking",
+  "description_fr": "l’établissement TCP synchronise des états et numéros de séquence; ce n’est pas une preuve d’identité applicative.",
+  "triggers": [
+    "reseau connexion tcp et poign e de main"
+  ],
+  "svg": "holograms/net-027-connexion-tcp-et-poignee-de-main.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les trois messages échangent des numéros de séquence pour établir TCP."
+}

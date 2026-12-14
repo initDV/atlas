@@ -1,0 +1,12 @@
+{
+  "id": "net-012-commutateur-et-apprentissage-mac",
+  "title_fr": "NET-012 — Commutateur et apprentissage MAC",
+  "domain_id": "networking",
+  "description_fr": "un commutateur apprend les adresses sources et transfère les trames selon sa table et le domaine de diffusion.",
+  "triggers": [
+    "reseau commutateur et apprentissage mac"
+  ],
+  "svg": "holograms/net-012-commutateur-et-apprentissage-mac.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le commutateur apprend la source puis transmet la trame vers le port appris."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "net-011-trame-ethernet",
+  "title_fr": "NET-011 — Trame Ethernet",
+  "domain_id": "networking",
+  "description_fr": "les adresses MAC, le type/longueur et les données structurent une trame locale avec contrôle d’intégrité.",
+  "triggers": [
+    "reseau trame ethernet"
+  ],
+  "svg": "holograms/net-011-trame-ethernet.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "La trame passe de l’adresse source au contrôle d’intégrité de fin."
+}

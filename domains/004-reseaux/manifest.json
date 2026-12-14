@@ -1,0 +1,207 @@
+{
+  "domain_id": "networking",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "holograms": [
+    {
+      "metadata": "holograms/net-001-reseau-de-paquets.json",
+      "svg": "holograms/net-001-reseau-de-paquets.svg"
+    },
+    {
+      "metadata": "holograms/net-002-suite-tcp-ip.json",
+      "svg": "holograms/net-002-suite-tcp-ip.svg"
+    },
+    {
+      "metadata": "holograms/net-003-encapsulation-et-desencapsulation.json",
+      "svg": "holograms/net-003-encapsulation-et-desencapsulation.svg"
+    },
+    {
+      "metadata": "holograms/net-004-topologie-maillee.json",
+      "svg": "holograms/net-004-topologie-maillee.svg"
+    },
+    {
+      "metadata": "holograms/net-005-debit-bande-passante-latence-et-gigue.json",
+      "svg": "holograms/net-005-debit-bande-passante-latence-et-gigue.svg"
+    },
+    {
+      "metadata": "holograms/net-006-debit-binaire-et-debit-symbole.json",
+      "svg": "holograms/net-006-debit-binaire-et-debit-symbole.svg"
+    },
+    {
+      "metadata": "holograms/net-007-attenuation-et-budget-de-liaison.json",
+      "svg": "holograms/net-007-attenuation-et-budget-de-liaison.svg"
+    },
+    {
+      "metadata": "holograms/net-008-paire-torsadee-ethernet.json",
+      "svg": "holograms/net-008-paire-torsadee-ethernet.svg"
+    },
+    {
+      "metadata": "holograms/net-009-fibre-optique-monomode-et-multimode.json",
+      "svg": "holograms/net-009-fibre-optique-monomode-et-multimode.svg"
+    },
+    {
+      "metadata": "holograms/net-010-emetteur-recepteur-optique.json",
+      "svg": "holograms/net-010-emetteur-recepteur-optique.svg"
+    },
+    {
+      "metadata": "holograms/net-011-trame-ethernet.json",
+      "svg": "holograms/net-011-trame-ethernet.svg"
+    },
+    {
+      "metadata": "holograms/net-012-commutateur-et-apprentissage-mac.json",
+      "svg": "holograms/net-012-commutateur-et-apprentissage-mac.svg"
+    },
+    {
+      "metadata": "holograms/net-013-vlan-802-1q.json",
+      "svg": "holograms/net-013-vlan-802-1q.svg"
+    },
+    {
+      "metadata": "holograms/net-014-spanning-tree.json",
+      "svg": "holograms/net-014-spanning-tree.svg"
+    },
+    {
+      "metadata": "holograms/net-015-agregation-de-liens.json",
+      "svg": "holograms/net-015-agregation-de-liens.svg"
+    },
+    {
+      "metadata": "holograms/net-016-prefixe-cidr.json",
+      "svg": "holograms/net-016-prefixe-cidr.svg"
+    },
+    {
+      "metadata": "holograms/net-017-sous-reseau-ipv4.json",
+      "svg": "holograms/net-017-sous-reseau-ipv4.svg"
+    },
+    {
+      "metadata": "holograms/net-018-passerelle-par-defaut.json",
+      "svg": "holograms/net-018-passerelle-par-defaut.svg"
+    },
+    {
+      "metadata": "holograms/net-019-paquet-ipv6.json",
+      "svg": "holograms/net-019-paquet-ipv6.svg"
+    },
+    {
+      "metadata": "holograms/net-020-neighbor-discovery.json",
+      "svg": "holograms/net-020-neighbor-discovery.svg"
+    },
+    {
+      "metadata": "holograms/net-021-table-de-routage.json",
+      "svg": "holograms/net-021-table-de-routage.svg"
+    },
+    {
+      "metadata": "holograms/net-022-plus-long-prefixe-correspondant.json",
+      "svg": "holograms/net-022-plus-long-prefixe-correspondant.svg"
+    },
+    {
+      "metadata": "holograms/net-023-route-statique-et-route-dynamique.json",
+      "svg": "holograms/net-023-route-statique-et-route-dynamique.svg"
+    },
+    {
+      "metadata": "holograms/net-024-ospf-et-etat-de-liens.json",
+      "svg": "holograms/net-024-ospf-et-etat-de-liens.svg"
+    },
+    {
+      "metadata": "holograms/net-025-bgp-et-systemes-autonomes.json",
+      "svg": "holograms/net-025-bgp-et-systemes-autonomes.svg"
+    },
+    {
+      "metadata": "holograms/net-026-ports-tcp-et-udp.json",
+      "svg": "holograms/net-026-ports-tcp-et-udp.svg"
+    },
+    {
+      "metadata": "holograms/net-027-connexion-tcp-et-poignee-de-main.json",
+      "svg": "holograms/net-027-connexion-tcp-et-poignee-de-main.svg"
+    },
+    {
+      "metadata": "holograms/net-028-controle-de-congestion-tcp.json",
+      "svg": "holograms/net-028-controle-de-congestion-tcp.svg"
+    },
+    {
+      "metadata": "holograms/net-029-udp-et-datagrammes.json",
+      "svg": "holograms/net-029-udp-et-datagrammes.svg"
+    },
+    {
+      "metadata": "holograms/net-030-quic-et-transport-sur-udp.json",
+      "svg": "holograms/net-030-quic-et-transport-sur-udp.svg"
+    },
+    {
+      "metadata": "holograms/net-031-dns-et-resolution-de-noms.json",
+      "svg": "holograms/net-031-dns-et-resolution-de-noms.svg"
+    },
+    {
+      "metadata": "holograms/net-032-resolveur-recursif-et-serveur-faisant-autorite.json",
+      "svg": "holograms/net-032-resolveur-recursif-et-serveur-faisant-autorite.svg"
+    },
+    {
+      "metadata": "holograms/net-033-dhcp-et-attribution-ipv4.json",
+      "svg": "holograms/net-033-dhcp-et-attribution-ipv4.svg"
+    },
+    {
+      "metadata": "holograms/net-034-nat-et-traduction-dadresses.json",
+      "svg": "holograms/net-034-nat-et-traduction-dadresses.svg"
+    },
+    {
+      "metadata": "holograms/net-035-http-et-echange-requete-reponse.json",
+      "svg": "holograms/net-035-http-et-echange-requete-reponse.svg"
+    },
+    {
+      "metadata": "holograms/net-036-cellule-wi-fi-et-point-dacces.json",
+      "svg": "holograms/net-036-cellule-wi-fi-et-point-dacces.svg"
+    },
+    {
+      "metadata": "holograms/net-037-canaux-et-largeur-de-canal-wi-fi.json",
+      "svg": "holograms/net-037-canaux-et-largeur-de-canal-wi-fi.svg"
+    },
+    {
+      "metadata": "holograms/net-038-csma-ca-et-acces-radio.json",
+      "svg": "holograms/net-038-csma-ca-et-acces-radio.svg"
+    },
+    {
+      "metadata": "holograms/net-039-itinerance-entre-points-dacces.json",
+      "svg": "holograms/net-039-itinerance-entre-points-dacces.svg"
+    },
+    {
+      "metadata": "holograms/net-040-reseau-cellulaire-et-cellules.json",
+      "svg": "holograms/net-040-reseau-cellulaire-et-cellules.svg"
+    },
+    {
+      "metadata": "holograms/net-041-tls-et-canal-chiffre.json",
+      "svg": "holograms/net-041-tls-et-canal-chiffre.svg"
+    },
+    {
+      "metadata": "holograms/net-042-certificat-et-chaine-de-confiance.json",
+      "svg": "holograms/net-042-certificat-et-chaine-de-confiance.svg"
+    },
+    {
+      "metadata": "holograms/net-043-pare-feu-a-etats.json",
+      "svg": "holograms/net-043-pare-feu-a-etats.svg"
+    },
+    {
+      "metadata": "holograms/net-044-segmentation-reseau.json",
+      "svg": "holograms/net-044-segmentation-reseau.svg"
+    },
+    {
+      "metadata": "holograms/net-045-ddos-et-saturation-de-capacite.json",
+      "svg": "holograms/net-045-ddos-et-saturation-de-capacite.svg"
+    },
+    {
+      "metadata": "holograms/net-046-ping-et-icmp-echo.json",
+      "svg": "holograms/net-046-ping-et-icmp-echo.svg"
+    },
+    {
+      "metadata": "holograms/net-047-traceroute-et-ttl.json",
+      "svg": "holograms/net-047-traceroute-et-ttl.svg"
+    },
+    {
+      "metadata": "holograms/net-048-capture-de-paquets.json",
+      "svg": "holograms/net-048-capture-de-paquets.svg"
+    },
+    {
+      "metadata": "holograms/net-049-debit-utile-et-overhead.json",
+      "svg": "holograms/net-049-debit-utile-et-overhead.svg"
+    },
+    {
+      "metadata": "holograms/net-050-temps-de-convergence-reseau.json",
+      "svg": "holograms/net-050-temps-de-convergence-reseau.svg"
+    }
+  ]
+}

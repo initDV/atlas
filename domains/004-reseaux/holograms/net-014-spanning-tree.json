@@ -1,0 +1,12 @@
+{
+  "id": "net-014-spanning-tree",
+  "title_fr": "NET-014 — Spanning Tree",
+  "domain_id": "networking",
+  "description_fr": "une famille de protocoles bloque certains chemins redondants pour obtenir une topologie logique sans boucle de couche 2.",
+  "triggers": [
+    "reseau spanning tree"
+  ],
+  "svg": "holograms/net-014-spanning-tree.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le protocole bloque un lien redondant pour supprimer la boucle de couche 2."
+}

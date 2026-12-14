@@ -1,0 +1,12 @@
+{
+  "id": "net-018-passerelle-par-defaut",
+  "title_fr": "NET-018 — Passerelle par défaut",
+  "domain_id": "networking",
+  "description_fr": "un hôte envoie à son routeur les paquets destinés à des réseaux qu’il ne connaît pas localement.",
+  "triggers": [
+    "reseau passerelle par d faut"
+  ],
+  "svg": "holograms/net-018-passerelle-par-defaut.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un paquet destiné au réseau extérieur traverse la passerelle par défaut."
+}
