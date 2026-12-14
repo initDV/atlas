@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "domain_id": "cybersecurity",
+  "holograms": [
+    {
+      "id": "cyb-001-confidentialite-integrite-et-disponibilite",
+      "title_fr": "Confidentialité, intégrité et disponibilité",
+      "thumb": "cyb-001-confidentialite-integrite-et-disponibilite.png"
+    },
+    {
+      "id": "cyb-002-inventaire-des-actifs",
+      "title_fr": "Inventaire des actifs",
+      "thumb": "cyb-002-inventaire-des-actifs.png"
+    },
+    {
+      "id": "cyb-003-classification-de-linformation",
+      "title_fr": "Classification de l’information",
+      "thumb": "cyb-003-classification-de-linformation.png"
+    },
+    {
+      "id": "cyb-004-menace-vulnerabilite-et-risque",
+      "title_fr": "Menace, vulnérabilité et risque",
+      "thumb": "cyb-004-menace-vulnerabilite-et-risque.png"
+    },
+    {
+      "id": "cyb-005-evaluation-et-traitement-du-risque",
+      "title_fr": "Évaluation et traitement du risque",
+      "thumb": "cyb-005-evaluation-et-traitement-du-risque.png"
+    },
+    {
+      "id": "cyb-006-modelisation-des-menaces",
+      "title_fr": "Modélisation des menaces",
+      "thumb": "cyb-006-modelisation-des-menaces.png"
+    },
+    {
+      "id": "cyb-007-surface-dattaque",
+      "title_fr": "Surface d’attaque",
+      "thumb": "cyb-007-surface-dattaque.png"
+    },
+    {
+      "id": "cyb-008-defense-en-profondeur",
+      "title_fr": "Défense en profondeur",
+      "thumb": "cyb-008-defense-en-profondeur.png"
+    },
+    {
+      "id": "cyb-009-securite-des-la-conception",
+      "title_fr": "Sécurité dès la conception",
+      "thumb": "cyb-009-securite-des-la-conception.png"
+    },
+    {
+      "id": "cyb-010-risque-lie-aux-fournisseurs",
+      "title_fr": "Risque lié aux fournisseurs",
+      "thumb": "cyb-010-risque-lie-aux-fournisseurs.png"
+    },
+    {
+      "id": "cyb-011-cycle-de-vie-des-identites",
+      "title_fr": "Cycle de vie des identités",
+      "thumb": "cyb-011-cycle-de-vie-des-identites.png"
+    },
+    {
+      "id": "cyb-012-authentification-multifacteur",
+      "title_fr": "Authentification multifacteur",
+      "thumb": "cyb-012-authentification-multifacteur.png"
+    },
+    {
+      "id": "cyb-013-authentificateur-resistant-a-lhameconnage",
+      "title_fr": "Authentificateur résistant à l’hameçonnage",
+      "thumb": "cyb-013-authentificateur-resistant-a-lhameconnage.png"
+    },
+    {
+      "id": "cyb-014-federation-didentites-et-sso",
+      "title_fr": "Fédération d’identités et SSO",
+      "thumb": "cyb-014-federation-didentites-et-sso.png"
+    },
+    {
+      "id": "cyb-015-modeles-de-controle-dacces",
+      "title_fr": "Modèles de contrôle d’accès",
+      "thumb": "cyb-015-modeles-de-controle-dacces.png"
+    },
+    {
+      "id": "cyb-016-gestion-des-acces-privilegies-pam",
+      "title_fr": "Gestion des accès privilégiés (PAM)",
+      "thumb": "cyb-016-gestion-des-acces-privilegies-pam.png"
+    },
+    {
+      "id": "cyb-017-acces-juste-a-temps",
+      "title_fr": "Accès juste-à-temps",
+      "thumb": "cyb-017-acces-juste-a-temps.png"
+    },
+    {
+      "id": "cyb-018-identites-de-service-et-de-charge-de-travail",
+      "title_fr": "Identités de service et de charge de travail",
+      "thumb": "cyb-018-identites-de-service-et-de-charge-de-travail.png"
+    },
+    {
+      "id": "cyb-019-gestion-centralisee-des-secrets",
+      "title_fr": "Gestion centralisée des secrets",
+      "thumb": "cyb-019-gestion-centralisee-des-secrets.png"
+    },
+    {
+      "id": "cyb-020-revue-periodique-des-acces",
+      "title_fr": "Revue périodique des accès",
+      "thumb": "cyb-020-revue-periodique-des-acces.png"
+    },
+    {
+      "id": "cyb-021-cycle-de-developpement-logiciel-securise",
+      "title_fr": "Cycle de développement logiciel sécurisé",
+      "thumb": "cyb-021-cycle-de-developpement-logiciel-securise.png"
+    },
+    {
+      "id": "cyb-022-exigences-de-securite-et-cas-dabus",
+      "title_fr": "Exigences de sécurité et cas d’abus",
+      "thumb": "cyb-022-exigences-de-securite-et-cas-dabus.png"
+    },
+    {
+      "id": "cyb-023-revue-de-code-orientee-securite",
+      "title_fr": "Revue de code orientée sécurité",
+      "thumb": "cyb-023-revue-de-code-orientee-securite.png"
+    },
+    {
+      "id": "cyb-024-analyse-statique-de-securite-sast",
+      "title_fr": "Analyse statique de sécurité (SAST)",
+      "thumb": "cyb-024-analyse-statique-de-securite-sast.png"
+    },
+    {
+      "id": "cyb-025-analyse-dynamique-de-securite-dast",
+      "title_fr": "Analyse dynamique de sécurité (DAST)",
+      "thumb": "cyb-025-analyse-dynamique-de-securite-dast.png"
+    },
+    {
+      "id": "cyb-026-analyse-des-dependances-logicielles",
+      "title_fr": "Analyse des dépendances logicielles",
+      "thumb": "cyb-026-analyse-des-dependances-logicielles.png"
+    },
+    {
+      "id": "cyb-027-nomenclature-des-composants-sbom",
+      "title_fr": "Nomenclature des composants (SBOM)",
+      "thumb": "cyb-027-nomenclature-des-composants-sbom.png"
+    },
+    {
+      "id": "cyb-028-protection-de-la-chaine-ci-cd",
+      "title_fr": "Protection de la chaîne CI/CD",
+      "thumb": "cyb-028-protection-de-la-chaine-ci-cd.png"
+    },
+    {
+      "id": "cyb-029-signature-et-provenance-des-artefacts",
+      "title_fr": "Signature et provenance des artefacts",
+      "thumb": "cyb-029-signature-et-provenance-des-artefacts.png"
+    },
+    {
+      "id": "cyb-030-divulgation-coordonnee-de-vulnerabilites",
+      "title_fr": "Divulgation coordonnée de vulnérabilités",
+      "thumb": "cyb-030-divulgation-coordonnee-de-vulnerabilites.png"
+    },
+    {
+      "id": "cyb-031-gestion-des-vulnerabilites-et-correctifs",
+      "title_fr": "Gestion des vulnérabilités et correctifs",
+      "thumb": "cyb-031-gestion-des-vulnerabilites-et-correctifs.png"
+    },
+    {
+      "id": "cyb-032-durcissement-dun-systeme-dexploitation",
+      "title_fr": "Durcissement d’un système d’exploitation",
+      "thumb": "cyb-032-durcissement-dun-systeme-dexploitation.png"
+    },
+    {
+      "id": "cyb-033-detection-et-reponse-sur-les-terminaux-edr",
+      "title_fr": "Détection et réponse sur les terminaux (EDR)",
+      "thumb": "cyb-033-detection-et-reponse-sur-les-terminaux-edr.png"
+    },
+    {
+      "id": "cyb-034-demarrage-securise-et-integrite-du-micrologiciel",
+      "title_fr": "Démarrage sécurisé et intégrité du micrologiciel",
+      "thumb": "cyb-034-demarrage-securise-et-integrite-du-micrologiciel.png"
+    },
+    {
+      "id": "cyb-035-gestion-de-configuration-et-derive",
+      "title_fr": "Gestion de configuration et dérive",
+      "thumb": "cyb-035-gestion-de-configuration-et-derive.png"
+    },
+    {
+      "id": "cyb-036-securite-des-conteneurs-et-de-lorchestration",
+      "title_fr": "Sécurité des conteneurs et de l’orchestration",
+      "thumb": "cyb-036-securite-des-conteneurs-et-de-lorchestration.png"
+    },
+    {
+      "id": "cyb-037-modele-de-responsabilite-partagee-du-cloud",
+      "title_fr": "Modèle de responsabilité partagée du cloud",
+      "thumb": "cyb-037-modele-de-responsabilite-partagee-du-cloud.png"
+    },
+    {
+      "id": "cyb-038-prevention-des-fuites-de-donnees",
+      "title_fr": "Prévention des fuites de données",
+      "thumb": "cyb-038-prevention-des-fuites-de-donnees.png"
+    },
+    {
+      "id": "cyb-039-gestion-du-cycle-de-vie-des-cles",
+      "title_fr": "Gestion du cycle de vie des clés",
+      "thumb": "cyb-039-gestion-du-cycle-de-vie-des-cles.png"
+    },
+    {
+      "id": "cyb-040-sauvegardes-isolees-et-immuables",
+      "title_fr": "Sauvegardes isolées et immuables",
+      "thumb": "cyb-040-sauvegardes-isolees-et-immuables.png"
+    },
+    {
+      "id": "cyb-041-journalisation-de-securite",
+      "title_fr": "Journalisation de sécurité",
+      "thumb": "cyb-041-journalisation-de-securite.png"
+    },
+    {
+      "id": "cyb-042-siem-et-correlation-devenements",
+      "title_fr": "SIEM et corrélation d’événements",
+      "thumb": "cyb-042-siem-et-correlation-devenements.png"
+    },
+    {
+      "id": "cyb-043-ingenierie-des-regles-de-detection",
+      "title_fr": "Ingénierie des règles de détection",
+      "thumb": "cyb-043-ingenierie-des-regles-de-detection.png"
+    },
+    {
+      "id": "cyb-044-renseignement-sur-les-menaces",
+      "title_fr": "Renseignement sur les menaces",
+      "thumb": "cyb-044-renseignement-sur-les-menaces.png"
+    },
+    {
+      "id": "cyb-045-recherche-proactive-de-menaces",
+      "title_fr": "Recherche proactive de menaces",
+      "thumb": "cyb-045-recherche-proactive-de-menaces.png"
+    },
+    {
+      "id": "cyb-046-hameconnage-et-ingenierie-sociale",
+      "title_fr": "Hameçonnage et ingénierie sociale",
+      "thumb": "cyb-046-hameconnage-et-ingenierie-sociale.png"
+    },
+    {
+      "id": "cyb-047-defense-contre-les-rancongiciels",
+      "title_fr": "Défense contre les rançongiciels",
+      "thumb": "cyb-047-defense-contre-les-rancongiciels.png"
+    },
+    {
+      "id": "cyb-048-cycle-de-reponse-aux-incidents",
+      "title_fr": "Cycle de réponse aux incidents",
+      "thumb": "cyb-048-cycle-de-reponse-aux-incidents.png"
+    },
+    {
+      "id": "cyb-049-investigation-numerique-et-chaine-de-conservation",
+      "title_fr": "Investigation numérique et chaîne de conservation",
+      "thumb": "cyb-049-investigation-numerique-et-chaine-de-conservation.png"
+    },
+    {
+      "id": "cyb-050-continuite-reprise-et-exercices",
+      "title_fr": "Continuité, reprise et exercices",
+      "thumb": "cyb-050-continuite-reprise-et-exercices.png"
+    }
+  ]
+}

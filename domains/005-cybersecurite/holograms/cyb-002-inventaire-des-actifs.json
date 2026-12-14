@@ -1,0 +1,12 @@
+{
+  "id": "cyb-002-inventaire-des-actifs",
+  "title_fr": "CYB-002 — Inventaire des actifs",
+  "domain_id": "cybersecurity",
+  "description_fr": "Un inventaire associe systèmes, données, responsables et dépendances pour savoir ce qui doit être protégé.",
+  "triggers": [
+    "inventaire des actifs"
+  ],
+  "svg": "holograms/cyb-002-inventaire-des-actifs.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Des actifs et données sont rangés par catégories; un responsable est relié au registre qu’il maintient."
+}

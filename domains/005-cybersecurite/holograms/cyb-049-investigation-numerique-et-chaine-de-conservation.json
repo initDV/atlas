@@ -1,0 +1,12 @@
+{
+  "id": "cyb-049-investigation-numerique-et-chaine-de-conservation",
+  "title_fr": "CYB-049 — Investigation numérique et chaîne de conservation",
+  "domain_id": "cybersecurity",
+  "description_fr": "La collecte préserve l’intégrité, la provenance et la traçabilité des éléments selon les exigences légales et opérationnelles applicables.",
+  "triggers": [
+    "investigation numerique et chaine de conservation"
+  ],
+  "svg": "holograms/cyb-049-investigation-numerique-et-chaine-de-conservation.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Une pièce est scellée puis transférée entre responsables avec une trace de garde."
+}

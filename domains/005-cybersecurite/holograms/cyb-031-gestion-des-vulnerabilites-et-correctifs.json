@@ -1,0 +1,12 @@
+{
+  "id": "cyb-031-gestion-des-vulnerabilites-et-correctifs",
+  "title_fr": "CYB-031 — Gestion des vulnérabilités et correctifs",
+  "domain_id": "cybersecurity",
+  "description_fr": "Le cycle comprend découverte, priorisation, correction ou mesure compensatoire, vérification et suivi des exceptions.",
+  "triggers": [
+    "gestion des vulnerabilites et correctifs"
+  ],
+  "svg": "holograms/cyb-031-gestion-des-vulnerabilites-et-correctifs.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un signal de vulnérabilité est trié, corrigé puis retesté dans une boucle de vérification."
+}

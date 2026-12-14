@@ -1,0 +1,12 @@
+{
+  "id": "cyb-017-acces-juste-a-temps",
+  "title_fr": "CYB-017 — Accès juste-à-temps",
+  "domain_id": "cybersecurity",
+  "description_fr": "Un privilège temporaire est accordé pour une tâche et une durée limitées, avec approbation et journalisation lorsque la politique l’exige.",
+  "triggers": [
+    "acces juste a temps"
+  ],
+  "svg": "holograms/cyb-017-acces-juste-a-temps.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "L’accès temporaire traverse un sablier et expire à la fin de sa fenêtre autorisée."
+}

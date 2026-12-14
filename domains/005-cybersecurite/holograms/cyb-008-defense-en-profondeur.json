@@ -1,0 +1,12 @@
+{
+  "id": "cyb-008-defense-en-profondeur",
+  "title_fr": "CYB-008 — Défense en profondeur",
+  "domain_id": "cybersecurity",
+  "description_fr": "Plusieurs contrôles complémentaires réduisent la dépendance à une unique barrière, sans garantir à eux seuls l’absence d’incident.",
+  "triggers": [
+    "defense en profondeur"
+  ],
+  "svg": "holograms/cyb-008-defense-en-profondeur.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Trois enceintes concentriques imposent plusieurs contrôles avant d’atteindre l’actif central."
+}

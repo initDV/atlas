@@ -1,0 +1,12 @@
+{
+  "id": "cyb-039-gestion-du-cycle-de-vie-des-cles",
+  "title_fr": "CYB-039 — Gestion du cycle de vie des clés",
+  "domain_id": "cybersecurity",
+  "description_fr": "Création, stockage, accès, rotation, sauvegarde, révocation et destruction des clés doivent être planifiés sur tout leur cycle de vie.",
+  "triggers": [
+    "gestion du cycle de vie des cles"
+  ],
+  "svg": "holograms/cyb-039-gestion-du-cycle-de-vie-des-cles.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Quatre étapes du cycle de vie de clé forment une boucle, jusqu’à sa révocation."
+}

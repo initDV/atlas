@@ -1,0 +1,12 @@
+{
+  "id": "cyb-045-recherche-proactive-de-menaces",
+  "title_fr": "CYB-045 — Recherche proactive de menaces",
+  "domain_id": "cybersecurity",
+  "description_fr": "Le threat hunting teste des hypothèses dans les données disponibles pour rechercher des activités non détectées par les alertes existantes.",
+  "triggers": [
+    "recherche proactive de menaces"
+  ],
+  "svg": "holograms/cyb-045-recherche-proactive-de-menaces.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Une loupe explore des traces dispersées pour tester une hypothèse de menace."
+}

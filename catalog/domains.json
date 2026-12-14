@@ -24,6 +24,14 @@
       "manifest": "../domains/004-reseaux/manifest.json",
       "version": "0.1.0",
       "hologram_count": 50
+    },
+    {
+      "domain_id": "cybersecurity",
+      "slug": "005-cybersecurite",
+      "title_fr": "Cybersécurité et protection des systèmes",
+      "manifest": "../domains/005-cybersecurite/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 50
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-043-ingenierie-des-regles-de-detection",
+  "title_fr": "CYB-043 — Ingénierie des règles de détection",
+  "domain_id": "cybersecurity",
+  "description_fr": "Une détection transforme une hypothèse de menace en signaux, seuils, contexte et procédure de triage mesurables.",
+  "triggers": [
+    "ingenierie des regles de detection"
+  ],
+  "svg": "holograms/cyb-043-ingenierie-des-regles-de-detection.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Plusieurs filtres réduisent les signaux avant de produire une alerte à examiner."
+}

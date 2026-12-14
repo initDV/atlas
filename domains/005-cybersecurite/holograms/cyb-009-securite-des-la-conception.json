@@ -1,0 +1,12 @@
+{
+  "id": "cyb-009-securite-des-la-conception",
+  "title_fr": "CYB-009 — Sécurité dès la conception",
+  "domain_id": "cybersecurity",
+  "description_fr": "Les exigences, contrôles et hypothèses de sécurité sont intégrés dès la conception puis réévalués au fil du cycle de vie.",
+  "triggers": [
+    "securite des la conception"
+  ],
+  "svg": "holograms/cyb-009-securite-des-la-conception.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Une roue de cycle de vie place un plan de sécurité au centre des étapes du système."
+}

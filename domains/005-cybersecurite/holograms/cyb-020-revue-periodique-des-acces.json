@@ -1,0 +1,12 @@
+{
+  "id": "cyb-020-revue-periodique-des-acces",
+  "title_fr": "CYB-020 — Revue périodique des accès",
+  "domain_id": "cybersecurity",
+  "description_fr": "Les responsables vérifient que les droits restent nécessaires et retirent les autorisations devenues excessives ou obsolètes.",
+  "triggers": [
+    "revue periodique des acces"
+  ],
+  "svg": "holograms/cyb-020-revue-periodique-des-acces.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Une revue d’accès coche les droits valides et met en évidence celui à retirer."
+}

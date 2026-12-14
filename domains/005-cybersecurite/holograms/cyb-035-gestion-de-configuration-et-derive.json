@@ -1,0 +1,12 @@
+{
+  "id": "cyb-035-gestion-de-configuration-et-derive",
+  "title_fr": "CYB-035 — Gestion de configuration et dérive",
+  "domain_id": "cybersecurity",
+  "description_fr": "La comparaison à une configuration approuvée révèle des changements inattendus, mais une base incorrecte peut automatiser un état non sûr.",
+  "triggers": [
+    "gestion de configuration et derive"
+  ],
+  "svg": "holograms/cyb-035-gestion-de-configuration-et-derive.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La comparaison côte à côte révèle un écart entre la configuration approuvée et l’état réel."
+}

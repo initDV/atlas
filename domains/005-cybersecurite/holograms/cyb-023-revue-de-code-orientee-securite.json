@@ -1,0 +1,12 @@
+{
+  "id": "cyb-023-revue-de-code-orientee-securite",
+  "title_fr": "CYB-023 — Revue de code orientée sécurité",
+  "domain_id": "cybersecurity",
+  "description_fr": "Une revue recherche les défauts exploitables et vérifie les hypothèses de confiance; elle complète, mais ne remplace pas, les tests.",
+  "triggers": [
+    "revue de code orientee securite"
+  ],
+  "svg": "holograms/cyb-023-revue-de-code-orientee-securite.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Un commentaire de pair est ancré sur une modification précise du code."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-013-authentificateur-resistant-a-lhameconnage",
+  "title_fr": "CYB-013 — Authentificateur résistant à l’hameçonnage",
+  "domain_id": "cybersecurity",
+  "description_fr": "Des mécanismes liés au contexte du site ou du service réduisent le risque de réutilisation d’un code volé, sans supprimer toutes les attaques.",
+  "triggers": [
+    "authentificateur resistant a lhameconnage"
+  ],
+  "svg": "holograms/cyb-013-authentificateur-resistant-a-lhameconnage.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un défi lié à l’origine est répondu par une clé d’authentification résistante à l’hameçonnage."
+}
