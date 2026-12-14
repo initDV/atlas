@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/net-032-resolveur-recursif-et-serveur-faisant-autorite.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les différents types DNS publient adresse IPv4, adresse IPv6 ou alias."
+  "animation_description_fr": "Le résolveur récursif consulte la hiérarchie DNS puis répond au client avec des données obtenues de la zone faisant autorité."
 }

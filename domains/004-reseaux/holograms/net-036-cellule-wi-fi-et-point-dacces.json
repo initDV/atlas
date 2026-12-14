@@ -2,7 +2,7 @@
   "id": "net-036-cellule-wi-fi-et-point-dacces",
   "title_fr": "NET-036 — Cellule Wi-Fi et point d’accès",
   "domain_id": "networking",
-  "description_fr": "un point d’accès coordonne des stations sur un réseau sans fil local selon le mode et la configuration.",
+  "description_fr": "un point d’accès relie des stations au réseau local en mode infrastructure; les échanges et fonctions dépendent du standard et de la configuration.",
   "triggers": [
     "cellule wi fi et point dacces"
   ],

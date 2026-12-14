@@ -30,6 +30,34 @@
       "price_label": ""
     },
     {
+      "domain_id": "electronics",
+      "slug": "002-electronique",
+      "title_fr": "Matériel électronique",
+      "version": "0.1.0",
+      "file": "002-electronique-v0.1.0.zip",
+      "url": "https://github.com/initDV/atlas/releases/latest/download/002-electronique-latest.zip",
+      "size_bytes": 268230,
+      "sha256": "efa19a86982f21cb2fedc9e88c7aa9afdeac165e3ed605cc221981f9fc310aaf",
+      "hologram_count": 100,
+      "icon": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/icon-002-electronique.svg",
+        "size_bytes": 530,
+        "sha256": "e400a768e9958280483280bae718c1b15699402cb32905704ddf62f72ac510c3"
+      },
+      "catalog": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/002-electronique-catalog.json",
+        "size_bytes": 16239,
+        "sha256": "a3a5009937924a4abc3ab8a50e15fb14d9ead2b2fbc4bb3231d4ae0bfd1537e7"
+      },
+      "miniatures": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-002-electronique.zip",
+        "size_bytes": 368552,
+        "sha256": "66de36f05dd2e1e0a195712589a6d026a38159eb055f8c1616b2901f304923e6"
+      },
+      "access": "free",
+      "price_label": ""
+    },
+    {
       "domain_id": "computer-science",
       "slug": "003-informatique",
       "title_fr": "Informatique",
@@ -61,11 +89,11 @@
       "domain_id": "networking",
       "slug": "004-reseaux",
       "title_fr": "Réseaux et télécommunications",
-      "version": "0.1.0",
-      "file": "004-reseaux-v0.1.0.zip",
+      "version": "0.2.0",
+      "file": "004-reseaux-v0.2.0.zip",
       "url": "https://github.com/initDV/atlas/releases/latest/download/004-reseaux-latest.zip",
-      "size_bytes": 121598,
-      "sha256": "c3f3609431fc941e98a29ee1fb9cb5b41d533c81eef340230decf74dce8139f4",
+      "size_bytes": 122068,
+      "sha256": "3d5c0c00301d0ce8c0c4a39c168336c9e14750dea9318a708a448c5c6ce9895c",
       "hologram_count": 50,
       "icon": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/icon-004-reseaux.svg",
@@ -79,8 +107,36 @@
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-004-reseaux.zip",
-        "size_bytes": 161230,
-        "sha256": "b402da77e3dfcfa9bccb451fc6cd9d284b2764c579f18440c40a5c4ea1f7d0e8"
+        "size_bytes": 162759,
+        "sha256": "c45d268ee844052b8a97e77e02679de026bd9beb92eba3bdc29cddcfb0336232"
+      },
+      "access": "free",
+      "price_label": ""
+    },
+    {
+      "domain_id": "cybersecurity",
+      "slug": "005-cybersecurite",
+      "title_fr": "Cybersécurité et protection des systèmes",
+      "version": "0.1.0",
+      "file": "005-cybersecurite-v0.1.0.zip",
+      "url": "https://github.com/initDV/atlas/releases/latest/download/005-cybersecurite-latest.zip",
+      "size_bytes": 100703,
+      "sha256": "41802c075816a8232c915b3720eb884c4414134eb023535b2dad7fe766da77d3",
+      "hologram_count": 50,
+      "icon": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/icon-005-cybersecurite.svg",
+        "size_bytes": 460,
+        "sha256": "455076e533c201af16e9ca641fe5ef88bcb3f166d00d53c2f29f254973d99595"
+      },
+      "catalog": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/005-cybersecurite-catalog.json",
+        "size_bytes": 9541,
+        "sha256": "fca71de83fcef72168c67b020d69c36f4586945e54dfcd102823ea908a0984b7"
+      },
+      "miniatures": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-005-cybersecurite.zip",
+        "size_bytes": 158116,
+        "sha256": "8c18fd2fe0cc46c3ecc66b21f4df1f5b4bc7734829a4509d30b8fa63d4ee012b"
       },
       "access": "free",
       "price_label": ""

@@ -10,6 +10,14 @@
       "hologram_count": 100
     },
     {
+      "domain_id": "electronics",
+      "slug": "002-electronique",
+      "title_fr": "Matériel électronique",
+      "manifest": "../domains/002-electronique/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 100
+    },
+    {
       "domain_id": "computer-science",
       "slug": "003-informatique",
       "title_fr": "Informatique",
@@ -22,7 +30,7 @@
       "slug": "004-reseaux",
       "title_fr": "Réseaux et télécommunications",
       "manifest": "../domains/004-reseaux/manifest.json",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "hologram_count": 50
     },
     {

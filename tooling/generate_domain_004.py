@@ -27,7 +27,7 @@ VISUALS = [
 ("Bits", "symboles", "Modulation", "Les bits se regroupent en symboles distincts sur la ligne de transmission."),
 ("Émission", "atténuation", "Réception", "Le signal décroît le long du support avant la marge du récepteur."),
 ("Cuivre", "torsades", "Paires", "Les paires torsadées conduisent le signal différentiel vers le port distant."),
-("Lumière", "fibre", "Optique", "Des impulsions lumineuses parcourent la fibre jusqu’au module optique distant."),
+("Monomode", "fibre optique", "Multimode", "La fibre monomode guide un mode spatial principal, tandis que la multimode autorise plusieurs modes."),
 ("Électrique", "transceiver", "Optique", "Le module convertit le signal électrique en lumière puis réalise la conversion inverse."),
 ("Trame", "MAC", "FCS", "La trame passe de l’adresse source au contrôle d’intégrité de fin."),
 ("Entrée", "table MAC", "Sortie", "Le commutateur apprend la source puis transmet la trame vers le port appris."),
@@ -37,7 +37,7 @@ VISUALS = [
 ("Préfixe", "CIDR", "Hôtes", "Le préfixe sépare les bits réseau des bits hôte dans le sous-réseau."),
 ("Sous-réseau", "IPv4", "Routeur", "Les hôtes locaux gardent leur trafic local et envoient le trafic distant à la passerelle."),
 ("LAN", "passerelle", "WAN", "Un paquet destiné au réseau extérieur traverse la passerelle par défaut."),
-("IPv6", "128 bits", "Voisin", "Le voisin IPv6 est découvert sur le lien avant l’envoi local."),
+("IPv6", "en-tête", "Extensions", "Un paquet IPv6 transporte des adresses de 128 bits et peut être suivi d’en-têtes d’extension."),
 ("Solicit.", "NDP", "Annonce", "Une sollicitation de voisin multicast reçoit une annonce IPv6 sur le lien local."),
 ("Préfixes", "routes", "Interface", "Le routeur consulte sa table puis transmet vers l’interface de sortie."),
 ("Route", "plus long", "Préfixe", "La route la plus spécifique correspondante est sélectionnée."),
@@ -50,9 +50,9 @@ VISUALS = [
 ("Datagramme", "UDP", "Application", "Des datagrammes UDP indépendants rejoignent l’application sans établissement préalable."),
 ("Flux 1", "QUIC", "Flux 2", "Plusieurs flux QUIC partagent une connexion chiffrée sans imposer un seul ordre global."),
 ("Client", "DNS", "Autorité", "Le résolveur suit la hiérarchie DNS jusqu’à une réponse autoritaire."),
-("A", "AAAA", "CNAME", "Les différents types DNS publient adresse IPv4, adresse IPv6 ou alias."),
-("Récursif", "résolution", "Autoritaire", "Le résolveur récursif interroge les serveurs jusqu’à la zone faisant autorité."),
-("Découverte", "DORA", "Bail", "Discover, Offer, Request et Acknowledge illustrent l’attribution DHCPv4 d’un bail."),
+("Client", "résolveur", "Autorité", "Le résolveur récursif consulte la hiérarchie DNS puis répond au client avec des données obtenues de la zone faisant autorité."),
+("Client", "DHCPv4", "Serveur", "Discover, Offer, Request et Acknowledge illustrent l’attribution initiale d’un bail DHCPv4."),
+("Privé", "NAT/PAT", "Public", "Un équipement traduit des adresses et éventuellement des ports selon son état de traduction."),
 ("Requête", "HTTP", "Réponse", "Le client envoie une requête HTTP et le serveur renvoie une réponse structurée."),
 ("Stations", "point d’accès", "Canal", "Les stations échangent avec le point d’accès sur un canal radio partagé."),
 ("Canal 1", "spectre", "Canal 6", "Les canaux occupent le spectre selon leur largeur et leur recouvrement."),
@@ -74,44 +74,124 @@ VISUALS = [
 # Public standards and technical references grouped by the five ten-item research batches.
 SOURCES = {
 1: [
-    ("IETF RFC 1122 — Requirements for Internet Hosts: Communication Layers", "https://www.rfc-editor.org/rfc/rfc1122"),
+    ("IETF RFC 1122 — Requirements for Internet Hosts", "https://www.rfc-editor.org/rfc/rfc1122"),
     ("IETF RFC 3439 — Some Internet Architectural Guidelines", "https://www.rfc-editor.org/rfc/rfc3439"),
-    ("Wireshark Wiki — Ethernet frame structure", "https://wiki.wireshark.org/Ethernet"),
+    ("IETF RFC 791 — Internet Protocol (IPv4)", "https://www.rfc-editor.org/rfc/rfc791"),
+    ("IETF RFC 7679 — A One-Way Delay Metric for IPPM", "https://www.rfc-editor.org/info/rfc7679/"),
+    ("IETF RFC 3393 — IP Packet Delay Variation Metric", "https://www.rfc-editor.org/info/rfc3393/"),
     ("IEEE 802.3 — Ethernet working group", "https://www.ieee802.org/3/"),
+    ("ITU-T G.652 — Characteristics of a single-mode optical fibre", "https://www.itu.int/rec/T-REC-G.652/en"),
 ],
 2: [
-    ("IETF RFC 791 — Internet Protocol", "https://www.rfc-editor.org/rfc/rfc791"),
+    ("IEEE 802.3 — Ethernet working group", "https://www.ieee802.org/3/"),
+    ("IEEE 802.1Q-2022 — active Bridges and Bridged Networks standard (amended through 2025)", "https://standards.ieee.org/ieee/802.1q/10323/"),
+    ("IEEE 802.1AX-2020 — active Link Aggregation standard (amendment 802.1AXdz-2025)", "https://standards.ieee.org/ieee/802.1AX/6768/"),
+    ("IETF RFC 4632 — Classless Inter-domain Routing (CIDR)", "https://www.rfc-editor.org/rfc/rfc4632"),
+    ("IETF RFC 791 — Internet Protocol (IPv4)", "https://www.rfc-editor.org/rfc/rfc791"),
     ("IETF RFC 8200 — Internet Protocol, Version 6", "https://www.rfc-editor.org/rfc/rfc8200"),
     ("IETF RFC 826 — Address Resolution Protocol", "https://www.rfc-editor.org/rfc/rfc826"),
     ("IETF RFC 4861 — Neighbor Discovery for IPv6", "https://www.rfc-editor.org/rfc/rfc4861"),
 ],
 3: [
-    ("Cisco — VLAN configuration and 802.1Q trunking", "https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html"),
-    ("Cisco — Inter-VLAN routing concepts", "https://www.cisco.com/c/en/us/support/docs/lan-switching/inter-vlan-routing/41260-189.html"),
-    ("Wireshark Wiki — VLAN tagging", "https://wiki.wireshark.org/VLAN"),
-    ("IEEE 802.1 — Bridging and network management", "https://1.ieee802.org/"),
-],
-4: [
+    ("IETF RFC 1812 — Requirements for IPv4 Routers", "https://www.rfc-editor.org/rfc/rfc1812"),
     ("IETF RFC 2328 — OSPF Version 2", "https://www.rfc-editor.org/rfc/rfc2328"),
     ("IETF RFC 4271 — Border Gateway Protocol 4", "https://www.rfc-editor.org/rfc/rfc4271"),
+    ("IETF RFC 6335 — Service Name and Transport Protocol Port Number Registry", "https://www.rfc-editor.org/rfc/rfc6335"),
     ("IETF RFC 9293 — Transmission Control Protocol", "https://www.rfc-editor.org/rfc/rfc9293"),
+    ("IETF RFC 5681 — TCP Congestion Control", "https://www.rfc-editor.org/rfc/rfc5681"),
+    ("IETF RFC 9438 — CUBIC for Fast and Long-Distance Networks (updates RFC 5681)", "https://www.rfc-editor.org/info/rfc9438/"),
     ("IETF RFC 768 — User Datagram Protocol", "https://www.rfc-editor.org/rfc/rfc768"),
+    ("IETF RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport", "https://www.rfc-editor.org/rfc/rfc9000"),
+],
+4: [
+    ("IETF RFC 1034 — Domain Names: Concepts and Facilities", "https://www.rfc-editor.org/rfc/rfc1034"),
+    ("IETF RFC 1035 — Domain Names: Implementation and Specification", "https://www.rfc-editor.org/rfc/rfc1035"),
+    ("IETF RFC 7766 — DNS Transport over TCP", "https://www.rfc-editor.org/rfc/rfc7766"),
+    ("IETF RFC 9210 — DNS Transport over TCP: Operational Requirements", "https://www.rfc-editor.org/rfc/rfc9210"),
+    ("IETF RFC 2131 — Dynamic Host Configuration Protocol", "https://www.rfc-editor.org/rfc/rfc2131"),
+    ("IETF RFC 3022 — Traditional IP Network Address Translator", "https://www.rfc-editor.org/rfc/rfc3022"),
+    ("IETF RFC 9110 — HTTP Semantics", "https://www.rfc-editor.org/rfc/rfc9110"),
+    ("IETF RFC 9112 — HTTP/1.1", "https://www.rfc-editor.org/rfc/rfc9112"),
+    ("IETF RFC 9113 — HTTP/2", "https://www.rfc-editor.org/rfc/rfc9113"),
+    ("IETF RFC 9114 — HTTP/3", "https://www.rfc-editor.org/rfc/rfc9114"),
+    ("IEEE 802.11-2024 — active Wireless LAN MAC/PHY standard", "https://standards.ieee.org/ieee/802.11/10548/"),
+    ("3GPP — Specifications and technical reports", "https://www.3gpp.org/specifications-technologies/specifications-by-series"),
 ],
 5: [
-    ("IETF RFC 9000 — QUIC: A UDP-Based Multiplexed and Secure Transport", "https://www.rfc-editor.org/rfc/rfc9000"),
-    ("IETF RFC 1034 — Domain Names: Concepts and Facilities", "https://www.rfc-editor.org/rfc/rfc1034"),
-    ("IETF RFC 2131 — Dynamic Host Configuration Protocol", "https://www.rfc-editor.org/rfc/rfc2131"),
-    ("IETF RFC 8446 — TLS 1.3", "https://www.rfc-editor.org/rfc/rfc8446"),
+    ("IETF RFC 9846 — The Transport Layer Security (TLS) Protocol Version 1.3", "https://www.rfc-editor.org/info/rfc9846/"),
+    ("IETF RFC 5280 — Internet X.509 PKI Certificate and CRL Profile", "https://www.rfc-editor.org/info/rfc5280/"),
+    ("IETF RFC 9525 — Service Identity in TLS", "https://www.rfc-editor.org/info/rfc9525/"),
+    ("IETF RFC 2979 — Behavior of and Requirements for Internet Firewalls", "https://www.rfc-editor.org/rfc/rfc2979"),
+    ("IETF RFC 4732 — Internet Denial-of-Service Considerations", "https://www.rfc-editor.org/info/rfc4732/"),
+    ("IETF RFC 792 — Internet Control Message Protocol", "https://www.rfc-editor.org/rfc/rfc792"),
+    ("IETF RFC 4443 — ICMPv6", "https://www.rfc-editor.org/rfc/rfc4443"),
     ("Wireshark — Packet capture FAQ and visibility limits", "https://www.wireshark.org/faq"),
 ],
 }
 
-GROUP_NOTES = {
-1: "Les couches et topologies sont des modèles explicatifs; les architectures réelles peuvent combiner ou séparer ces fonctions différemment. Les mesures de performance doivent nommer leur méthode et leur point de mesure.",
-2: "Les propriétés électriques et optiques varient selon les catégories de câble, transceivers, longueurs d’onde, connecteurs, normes et conditions d’installation. Aucun dessin ne garantit une portée ou un débit universel.",
-3: "Les formats et comportements représentés dépendent des versions de normes et de configuration des équipements. VLAN et redondance de couche 2 n’impliquent pas à eux seuls un contrôle de sécurité complet.",
-4: "L’adressage et le routage sont illustrés avec des exemples pédagogiques. Les routes effectivement retenues dépendent des tables disponibles, politiques, métriques et états locaux.",
-5: "Les services et mécanismes ne promettent pas à eux seuls sécurité, disponibilité ou performances. DNS, DHCP, WLAN et outils d’observation dépendent du réseau et de la configuration.",
+
+BATCH_STATUS = {
+    1: "Les propriétés matérielles dépendent des caractéristiques de l’édition et du profil appliqués; la référence ITU-T G.652 est une recommandation pour fibre monomode, pas pour tous les supports optiques.",
+    2: "État IEEE vérifié sur les pages IEEE SA : IEEE 802.1Q-2022 est actif avec amendements jusqu’à 802.1Qdy-2025; IEEE 802.1AX-2020 est actif et répertorie l’amendement 802.1AXdz-2025.",
+    3: "Pour le contrôle de congestion, RFC 9438 (CUBIC) est un standard qui met à jour RFC 5681; les algorithmes effectivement utilisés dépendent de l’implémentation.",
+    4: "État IEEE vérifié sur la page IEEE SA : la base active WLAN est IEEE 802.11-2024, avec amendements publiés jusqu’en 2025. Les spécifications 3GPP sont organisées en séries et releases; préciser une release pour toute affirmation propre à une génération mobile.",
+    5: "Mise à jour normative majeure : RFC 9846 (juillet 2026) spécifie TLS 1.3 et obsolète RFC 8446. RFC 9525 traite la vérification d’identité de service; une négociation TLS seule ne remplace pas cette vérification.",
+}
+
+REFERENCE_LINKS = {'rfc791': ('RFC 791 — Internet Protocol (IPv4)', 'https://www.rfc-editor.org/rfc/rfc791'), 'rfc1122': ('RFC 1122 — Requirements for Internet Hosts', 'https://www.rfc-editor.org/rfc/rfc1122'), 'rfc3439': ('RFC 3439 — Internet Architectural Guidelines', 'https://www.rfc-editor.org/rfc/rfc3439'), 'rfc7679': ('RFC 7679 — One-Way Delay Metric', 'https://www.rfc-editor.org/info/rfc7679/'), 'rfc3393': ('RFC 3393 — IP Packet Delay Variation Metric', 'https://www.rfc-editor.org/info/rfc3393/'), 'ieee8023': ('IEEE 802.3 — Ethernet working group', 'https://www.ieee802.org/3/'), 'itu652': ('ITU-T G.652 — Single-mode optical fibre', 'https://www.itu.int/rec/T-REC-G.652/en'), 'ieee8021q': ('IEEE 802.1Q-2022 — active Bridges and Bridged Networks standard', 'https://standards.ieee.org/ieee/802.1q/10323/'), 'ieee8021ax': ('IEEE 802.1AX-2020 — active Link Aggregation standard', 'https://standards.ieee.org/ieee/802.1AX/6768/'), 'rfc4632': ('RFC 4632 — Classless Inter-domain Routing', 'https://www.rfc-editor.org/rfc/rfc4632'), 'rfc8200': ('RFC 8200 — Internet Protocol, Version 6', 'https://www.rfc-editor.org/rfc/rfc8200'), 'rfc826': ('RFC 826 — Address Resolution Protocol', 'https://www.rfc-editor.org/rfc/rfc826'), 'rfc4861': ('RFC 4861 — Neighbor Discovery for IPv6', 'https://www.rfc-editor.org/rfc/rfc4861'), 'rfc1812': ('RFC 1812 — Requirements for IPv4 Routers', 'https://www.rfc-editor.org/rfc/rfc1812'), 'rfc2328': ('RFC 2328 — OSPF Version 2', 'https://www.rfc-editor.org/rfc/rfc2328'), 'rfc4271': ('RFC 4271 — Border Gateway Protocol 4', 'https://www.rfc-editor.org/rfc/rfc4271'), 'rfc6335': ('RFC 6335 — Transport Protocol Port Number Registry', 'https://www.rfc-editor.org/rfc/rfc6335'), 'rfc9293': ('RFC 9293 — Transmission Control Protocol', 'https://www.rfc-editor.org/rfc/rfc9293'), 'rfc5681': ('RFC 5681 — TCP Congestion Control', 'https://www.rfc-editor.org/rfc/rfc5681'), 'rfc9438': ('RFC 9438 — CUBIC (updates RFC 5681)', 'https://www.rfc-editor.org/info/rfc9438/'), 'rfc768': ('RFC 768 — User Datagram Protocol', 'https://www.rfc-editor.org/rfc/rfc768'), 'rfc9000': ('RFC 9000 — QUIC', 'https://www.rfc-editor.org/rfc/rfc9000'), 'rfc1034': ('RFC 1034 — DNS Concepts and Facilities', 'https://www.rfc-editor.org/rfc/rfc1034'), 'rfc1035': ('RFC 1035 — DNS Implementation and Specification', 'https://www.rfc-editor.org/rfc/rfc1035'), 'rfc2131': ('RFC 2131 — Dynamic Host Configuration Protocol', 'https://www.rfc-editor.org/rfc/rfc2131'), 'rfc3022': ('RFC 3022 — Traditional IP Network Address Translator', 'https://www.rfc-editor.org/rfc/rfc3022'), 'rfc9110': ('RFC 9110 — HTTP Semantics', 'https://www.rfc-editor.org/rfc/rfc9110'), 'rfc9112': ('RFC 9112 — HTTP/1.1', 'https://www.rfc-editor.org/rfc/rfc9112'), 'rfc9113': ('RFC 9113 — HTTP/2', 'https://www.rfc-editor.org/rfc/rfc9113'), 'rfc9114': ('RFC 9114 — HTTP/3', 'https://www.rfc-editor.org/rfc/rfc9114'), 'ieee80211': ('IEEE 802.11-2024 — active Wireless LAN MAC/PHY standard', 'https://standards.ieee.org/ieee/802.11/10548/'), '3gpp': ('3GPP — specifications by series', 'https://www.3gpp.org/specifications-technologies/specifications-by-series'), 'rfc9846': ('RFC 9846 — TLS 1.3 (obsoletes RFC 8446)', 'https://www.rfc-editor.org/info/rfc9846/'), 'rfc5280': ('RFC 5280 — Internet X.509 PKI Certificate Profile', 'https://www.rfc-editor.org/info/rfc5280/'), 'rfc9525': ('RFC 9525 — Service Identity in TLS', 'https://www.rfc-editor.org/info/rfc9525/'), 'rfc2979': ('RFC 2979 — Internet Firewall Behavior', 'https://www.rfc-editor.org/rfc/rfc2979'), 'rfc4732': ('RFC 4732 — Internet DoS Considerations', 'https://www.rfc-editor.org/info/rfc4732/'), 'rfc792': ('RFC 792 — Internet Control Message Protocol', 'https://www.rfc-editor.org/rfc/rfc792'), 'rfc4443': ('RFC 4443 — ICMPv6', 'https://www.rfc-editor.org/rfc/rfc4443'), 'wireshark': ('Wireshark — Packet capture FAQ', 'https://www.wireshark.org/faq')}
+SUBJECT_REFERENCES = {1: ['rfc791', 'rfc1122'], 2: ['rfc1122'], 3: ['rfc1122'], 4: ['rfc3439'], 5: ['rfc3439'], 6: ['ieee8023'], 7: ['itu652'], 8: ['ieee8023'], 9: ['itu652', 'ieee8023'], 10: ['ieee8023'], 11: ['ieee8023'], 12: ['ieee8021q'], 13: ['ieee8021q'], 14: ['ieee8021q'], 15: ['ieee8021ax'], 16: ['rfc4632'], 17: ['rfc791'], 18: ['rfc1122', 'rfc1812'], 19: ['rfc8200'], 20: ['rfc4861'], 21: ['rfc1812'], 22: ['rfc1812'], 23: ['rfc1812'], 24: ['rfc2328'], 25: ['rfc4271'], 26: ['rfc9293', 'rfc768', 'rfc6335'], 27: ['rfc9293'], 28: ['rfc5681', 'rfc9438'], 29: ['rfc768'], 30: ['rfc9000'], 31: ['rfc1034', 'rfc1035'], 32: ['rfc1034', 'rfc1035'], 33: ['rfc2131'], 34: ['rfc3022'], 35: ['rfc9110', 'rfc9112', 'rfc9113', 'rfc9114'], 36: ['ieee80211'], 37: ['ieee80211'], 38: ['ieee80211'], 39: ['ieee80211'], 40: ['3gpp'], 41: ['rfc9846'], 42: ['rfc5280', 'rfc9525'], 43: ['rfc2979'], 44: ['ieee8021q'], 45: ['rfc4732'], 46: ['rfc792', 'rfc4443'], 47: ['rfc792', 'rfc4443'], 48: ['wireshark'], 49: ['ieee8023', 'rfc9293'], 50: ['rfc1812', 'rfc2328', 'rfc4271']}
+
+SUBJECT_NOTES = {
+    1: 'Le schéma de paquets décrit un modèle de transfert; les mécanismes précis de segmentation, routage et traitement dépendent des protocoles utilisés.',
+    2: 'Les quatre couches TCP/IP sont un modèle pédagogique, pas une correspondance universelle et stricte avec chaque fonction des modèles OSI.',
+    3: 'L’encapsulation varie selon les couches et protocoles traversés; toutes les couches n’ajoutent pas nécessairement un en-tête à chaque paquet.',
+    4: 'Un maillage offre des chemins alternatifs, mais la détection de panne, la sélection de route et le basculement ne sont pas automatiques sans mécanisme adapté.',
+    5: 'Toute mesure de débit, latence ou gigue doit préciser les points de mesure, la période, le protocole et les conditions de charge.',
+    6: 'Le débit symbole ne détermine pas seul le débit utile en bits/s; modulation, codage, synchronisation et overhead entrent aussi en jeu.',
+    7: 'Le budget optique/radio doit prendre en compte les pertes d’insertion, connecteurs, épissures, longueur d’onde et marges propres au lien.',
+    8: 'Les performances du cuivre dépendent de la catégorie, de la longueur, de l’installation et des limites normatives de la liaison complète.',
+    9: 'Monomode et multimode ne sont pas interchangeables sans optiques compatibles; la portée dépend notamment de la fibre, longueur d’onde et transceiver.',
+    10: 'Un transceiver doit correspondre aux interfaces, débits, longueurs d’onde, connecteurs et limites thermiques/électriques du matériel et du lien.',
+    11: 'Les formats de trame Ethernet dépendent de l’encapsulation (Ethernet II ou IEEE 802.3); le FCS n’est pas toujours visible au point de capture.',
+    12: 'L’apprentissage MAC se fait dans un domaine de pont/VLAN; les destinations inconnues et diffusions peuvent être inondées selon la configuration.',
+    13: 'Une étiquette 802.1Q apparaît selon le type de port et la configuration; un VLAN sépare des domaines de couche 2 mais n’est pas à lui seul une barrière de sécurité.',
+    14: 'STP désigne une famille (notamment STP/RSTP/MSTP); le port bloqué et le temps de convergence varient selon la variante et la topologie. Référence IEEE de base : 802.1Q-2022, active avec amendements publiés jusqu’en 2025.',
+    15: 'Un groupe LAG ne garantit pas qu’un flux unique utilise la somme des débits; la distribution par flux et les conditions de compatibilité sont déterminantes. IEEE 802.1AX-2020 reste actif avec amendement 802.1AXdz-2025.',
+    16: 'CIDR exprime une longueur de préfixe; l’interprétation réseau/hôte dépend du contexte et ne rétablit pas les classes IPv4 historiques.',
+    17: 'Le nombre d’adresses IPv4 utilisables varie selon le préfixe et les règles; /31 et /32 ont des usages particuliers.',
+    18: 'La passerelle par défaut est utilisée pour les destinations jugées hors lien; la décision dépend du masque/préfixe et des routes locales.',
+    19: 'RFC 8200 définit des adresses IPv6 de 128 bits et un en-tête de base; les en-têtes d’extension éventuels suivent celui-ci. Le schéma a été corrigé pour montrer un paquet, et non NDP.',
+    20: 'Neighbor Discovery utilise ICMPv6 pour résoudre les voisins et découvrir des routeurs/préfixes; il remplace plusieurs fonctions IPv4, pas seulement ARP.',
+    21: 'Une table de routage contient des routes candidates; la décision de transfert dépend aussi des politiques, de la sélection de route et de l’état de l’interface.',
+    22: 'Le plus long préfixe choisit la route la plus spécifique parmi les routes applicables dans la table de transfert considérée; la politique peut réduire les candidates.',
+    23: 'Une route apprise dynamiquement n’est pas nécessairement préférée à une route statique; préférence administrative, métriques et politique dépendent du système.',
+    24: 'RFC 2328 spécifie OSPFv2; les LSAs sont propagées dans une portée définie, et les coûts/aires influencent le calcul. Les versions d’OSPF ne sont pas interchangeables.',
+    25: 'BGP-4 échange des annonces de préfixes entre pairs et la sélection est fortement pilotée par la politique; le chemin retenu n’est pas une distance géographique minimale.',
+    26: 'Les ports identifient des points d’accès de transport et sont interprétés avec le protocole (TCP ou UDP); ils ne constituent pas à eux seuls l’identité complète d’une application.',
+    27: 'La poignée de main TCP en trois temps établit l’état TCP et synchronise les numéros initiaux; elle n’authentifie pas l’utilisateur ni le service applicatif.',
+    28: 'Contrôle de congestion (charge injectée dans le réseau) et contrôle de flux (capacité du récepteur) sont deux mécanismes distincts.',
+    29: 'UDP n’assure pas ordre, retransmission ni livraison; une application peut toutefois ajouter elle-même des garanties au-dessus d’UDP.',
+    30: 'QUIC transporte des flux ordonnés indépendants dans une connexion sécurisée intégrant TLS; l’ordre est par flux, pas global entre tous les flux.',
+    31: 'DNS publie différents types de données dans des zones; les réponses peuvent venir du cache et leur durée dépend des TTL, pas seulement d’une résolution nom-vers-IP.',
+    32: 'Un résolveur récursif agit pour le client, tandis qu’un serveur autoritaire répond pour ses zones; récursivité et autorité sont des rôles distincts.',
+    33: 'DORA décrit l’échange DHCPv4 initial fréquent; renouvellement, relais et états existants modifient le parcours, et DHCP n’authentifie pas à lui seul le client.',
+    34: 'NAT peut traduire adresses et, dans NAPT, ports; cela ne constitue pas une politique de filtrage et ne doit pas être présenté comme un pare-feu.',
+    35: 'RFC 9110 décrit la sémantique HTTP, pas toutes les couches de transport et formats: HTTP/1.1, HTTP/2 et HTTP/3 ont des spécifications complémentaires.',
+    36: 'Un point d’accès relie des stations Wi-Fi à un réseau en mode infrastructure; le partage du médium est distribué et dépend du mode et de la configuration.',
+    37: 'Canaux et largeurs disponibles dépendent de la bande, du domaine réglementaire et de la génération Wi-Fi; le recouvrement représenté n’est pas universel. La référence de base actuelle est IEEE 802.11-2024, active avec amendements publiés jusqu’en 2025.',
+    38: 'L’écoute et le backoff réduisent les collisions en Wi-Fi, sans les éliminer; nœuds cachés, bruit et retransmissions restent possibles.',
+    39: 'Le client joue généralement un rôle central dans le choix de l’AP; les mécanismes d’assistance à l’itinérance et leur disponibilité varient.',
+    40: 'Les réseaux cellulaires diffèrent selon génération et déploiement; la portée/capacité d’une cellule et les fonctions du cœur ne sont pas constantes.',
+    41: 'TLS 1.3 est désormais spécifié par RFC 9846, qui obsolète RFC 8446; la protection dépend aussi de la validation correcte des certificats et de l’identité du pair.',
+    42: 'Une chaîne PKIX valide ne suffit pas toujours: le client doit aussi vérifier l’identité de service attendue et appliquer ses règles de confiance, validité et révocation.',
+    43: 'Un pare-feu à états suit des informations de flux mais le résultat dépend des règles, du point d’application et du type de trafic; ce n’est pas une garantie absolue.',
+    44: 'La segmentation limite des chemins uniquement si les frontières et politiques sont effectivement appliquées; elle ne remplace ni authentification ni autorisation.',
+    45: 'Un DDoS peut viser bande passante, état réseau ou ressources applicatives; aucune mesure unique n’atténue tous les types et échelles d’attaque.',
+    46: 'ICMP Echo peut être filtré ou limité; une réponse établit un résultat pour ce test réseau, pas le bon fonctionnement du service applicatif.',
+    47: 'Traceroute exploite l’expiration du TTL IPv4 ou Hop Limit IPv6 et des réponses ICMP; filtrage, équilibrage et chemins asymétriques peuvent masquer ou varier les sauts.',
+    48: 'Une capture ne voit que le trafic accessible au point de collecte; chiffrement, pertes, offload, filtres et interfaces non observées limitent l’interprétation.',
+    49: 'Le débit utile dépend de la couche mesurée et inclut les effets des en-têtes, ACK, retransmissions et contention; il n’est pas directement le débit nominal PHY/lien.',
+    50: 'La convergence n’a pas de durée universelle: détection, protocole, timers, calcul et installation dans le plan de transfert déterminent le délai mesuré.',
 }
 
 
@@ -187,11 +267,13 @@ def draw(s,n):
                 x=118+j*43;y=184+(j%2)*12
                 link((x,y),(x+27,y-25),b,3.0);link((x,y-15),(x+27,y+10),c,3.0)
             arrow([(116,152),(379,152)],a)
-        elif variant==3: # fiber core and light pulses inside a long ferrule
+        elif variant==3: # compare single-mode straight propagation with multimode paths
             dev(59,227,a,n,39,40,17);dev(381,227,c,n+1,39,40,17)
-            s.polygon([(104,170),(374,170),(397,182),(374,194),(104,194),(83,182)],"#102e48",b,2)
-            for j in range(4):s.circle(133+j*64,182,4,b,WHITE,1)
-            arrow([(112,154),(376,154)],b)
+            s.polygon([(105,151),(374,151),(397,162),(374,173),(105,173),(83,162)],"#102e48",b,2)
+            s.polygon([(105,194),(374,194),(397,205),(374,216),(105,216),(83,205)],"#102e48",c,2)
+            s.line((106,162),(382,162),b,2.4)
+            s.path([(106,205),(141,198),(176,212),(211,198),(246,212),(281,198),(316,212),(351,198),(382,205)],a,1.7)
+            for x in (145,205,265,325):s.circle(x,162,3.5,WHITE,b,1)
         else: # conversion between electrical and optical transceiver modules
             dev(83,224,a,n,70,50,23);dev(301,224,c,n+1,70,50,23)
             s.polygon([(179,177),(270,160),(289,172),(198,190)],"#14394d",b,2)
@@ -247,12 +329,12 @@ def draw(s,n):
             dev(69,225,a,n);dev(206,217,b,n+1,66,48,24);dev(355,225,c,n+2)
             for j in range(3):packet(142+j*73,171,(a,b,c)[j%3],n+j)
             arrow([(119,164),(205,151),(354,164)],c)
-        elif variant==3: # IPv6 neighbor solicitation and advertisement
-            dev(82,228,a,n);dev(347,228,c,n+1)
-            s.circle(236,165,24,"#102f44",b,2)
-            arrow([(129,160),(207,160)],a);arrow([(263,180),(348,180)],c)
-            s.path([(224,130),(236,118),(248,130)],b,2)
-            s.path([(224,197),(236,209),(248,197)],c,2)
+        elif variant==3: # IPv6 base header and extension header before payload
+            dev(64,225,a,n,52,43,20);dev(364,225,c,n+1,52,43,20)
+            s.box(132,202,69,32,14,a,n+2,mirror=False)
+            s.box(204,202,79,32,14,b,n+3,mirror=False)
+            s.box(286,202,78,32,14,c,n+4,mirror=False)
+            arrow([(117,165),(198,165),(280,165),(365,165)],b)
         else: # IPv6 neighbor solicitation multicast and link-local advertisement
             dev(64,225,a,n,52,43,20);dev(364,225,c,n+1,52,43,20)
             s.polygon([(204,148),(239,130),(274,148),(274,181),(239,199),(204,181)],"#113449",b,2)
@@ -324,20 +406,23 @@ def draw(s,n):
             node(205,145,b,n);node(92,207,a,n+1);node(319,207,c,n+2)
             link((223,132),(110,190));link((241,132),(337,190));arrow([(110,190),(223,132),(337,190)],b)
             s.circle(223,116,11,"#102f44",WHITE,1)
-        elif variant==1: # A, AAAA and CNAME resource-record outlets
-            dev(185,225,b,n,88,49,26)
-            for j,(x,y,col) in enumerate(((68,152,a),(195,136,b),(331,152,c))):
-                packet(x,y,col,n+j);arrow([(228,163),(x+12,y-12)],col)
-        elif variant==2: # iterative resolver walk through authority hierarchy
-            for j,(x,y) in enumerate(((66,206),(157,157),(248,121),(345,157))):node(x,y,(a,b,c)[j%3],n+j)
-            for x in (101,192,283):arrow([(x,174),(x+52,142)],b)
-            arrow([(397,181),(321,213),(233,188),(142,235),(103,235)],c)
-        elif variant==3: # DHCP DORA in four stepped exchanges
+        elif variant==1: # recursive resolver between client and authority
+            dev(60,222,a,n,48,39,18);dev(194,218,b,n+1,78,49,24);dev(361,222,c,n+2,48,39,18)
+            arrow([(108,156),(194,156)],a);arrow([(272,170),(361,170)],b)
+            arrow([(361,194),(272,194),(194,194),(108,194)],c)
+        elif variant==2: # DHCPv4 DORA exchanges between client and server
             dev(76,225,a,n);dev(345,225,c,n+1)
             for j,y in enumerate((135,158,181,204)):
                 x0=123 if j%2==0 else 349;x1=349 if j%2==0 else 123
                 arrow([(x0,y),(x1,y)],(a,b,c,WHITE)[j])
                 s.circle((x0+x1)/2,y,4,WHITE,(a,b,c,WHITE)[j],.8)
+        elif variant==3: # address and optional port translation through NAT
+            dev(60,223,a,n,50,40,18);dev(207,215,b,n+1,75,51,25);dev(362,223,c,n+2,50,40,18)
+            packet(125,153,a,n+3);packet(311,153,c,n+4)
+            arrow([(110,166),(207,166),(362,166)],b)
+            arrow([(362,193),(282,193),(207,193),(110,193)],a)
+            s.box(190,113,109,25,12,b,n+5,mirror=False,front="#153d53")
+            s.line((197,124),(291,124),WHITE,1.2)
         else: # HTTP request and response cross a service boundary
             dev(61,226,a,n,62,48,23);dev(357,226,c,n+1,62,48,23)
             s.box(178,207,104,52,24,b,n+2,mirror=False)
@@ -487,10 +572,11 @@ def main():
         rows_batch=rows[(batch-1)*10:batch*10]
         lines=[f"# Domaine 004 — Réseaux et télécommunications : recherche du lot {batch:02d}","",f"**NET-{(batch-1)*10+1:03d} à NET-{batch*10:03d}.** Les scènes sont originales et redessinées en perspective à partir des concepts ci-dessous; aucune image de référence n’est incorporée.","","## Références consultées",""]
         lines += [f"- [{name}]({url}) — source technique consultée pour les mécanismes et limites du lot." for name,url in SOURCES[batch]]
-        lines += ["","## Notes sujet par sujet",""]
+        lines += ["",f"**Actualité / portée normative :** {BATCH_STATUS[batch]}","","## Notes sujet par sujet",""]
         for row in rows_batch:
             n=row["number"];left,cue,right,motion=VISUALS[n-1]
-            lines += [f"### NET-{n:03d} — {row['title']}",f"- **Concept retenu :** {row['description']}",f"- **Précaution :** {GROUP_NOTES[batch]}",f"- **Choix visuel original :** {motion} Repère rendu : `{left} → {cue} → {right}`. La composition en perspective est une interprétation graphique indépendante, pas la reproduction d’un schéma tiers.",""]
+            subject_sources=", ".join(f"[{REFERENCE_LINKS[key][0]}]({REFERENCE_LINKS[key][1]})" for key in SUBJECT_REFERENCES[n])
+            lines += [f"### NET-{n:03d} — {row['title']}",f"- **Concept retenu :** {row['description']}",f"- **Référence(s) directe(s) :** {subject_sources}",f"- **Vérification et limite :** {SUBJECT_NOTES[n]}",f"- **Choix visuel original :** {motion} Repère rendu : `{left} → {cue} → {right}`. La composition en perspective est une interprétation graphique indépendante, pas la reproduction d’un schéma tiers.",""]
         lines += ["## Revue visuelle et contrôles", "", f"Les dix fichiers SVG du lot ont été rendus séparément en vignettes 240 × 150 et examinés individuellement. Les scènes comportent des objets isométriques originaux; aucune image externe n’est incorporée. La validation Atlas complète couvre 350 hologrammes dans 4 domaines, et l’audit 390 px de contraste et de relief passe pour les 50 SVG de ce domaine.", ""]
         (REPORTS/f"DOMAIN-4-RESEARCH-BATCH-{batch:02d}.md").write_text("\n".join(lines),encoding="utf-8")
     print(f"Généré : 50 sujets, 50 paires SVG/JSON, 5 rapports de recherche.")

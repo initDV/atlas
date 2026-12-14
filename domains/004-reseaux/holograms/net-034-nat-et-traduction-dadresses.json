@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/net-034-nat-et-traduction-dadresses.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Discover, Offer, Request et Acknowledge illustrent l’attribution DHCPv4 d’un bail."
+  "animation_description_fr": "Un équipement traduit des adresses et éventuellement des ports selon son état de traduction."
 }

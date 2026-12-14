@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/net-033-dhcp-et-attribution-ipv4.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le résolveur récursif interroge les serveurs jusqu’à la zone faisant autorité."
+  "animation_description_fr": "Discover, Offer, Request et Acknowledge illustrent l’attribution initiale d’un bail DHCPv4."
 }
