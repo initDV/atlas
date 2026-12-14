@@ -1,0 +1,12 @@
+{
+  "id": "elec-066-conditionnement-capteur",
+  "title_fr": "ELEC-066 — Conditionnement capteur faible niveau",
+  "domain_id": "electronics",
+  "description_fr": "Amplification différentielle, référence et filtrage adaptent le signal capteur avant l’ADC; saturation et bruit restent à vérifier.",
+  "triggers": [
+    "Conditionnement capteur faible niveau capteur signal analogique ADC électronique"
+  ],
+  "svg": "holograms/elec-066-conditionnement-capteur.svg",
+  "animation_description_fr": "Le signal circule dans la chaîne conditionnement capteur faible niveau.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-037-filtre-actif-aop",
+  "title_fr": "ELEC-037 — Filtre actif à amplificateur opérationnel",
+  "domain_id": "electronics",
+  "description_fr": "Un réseau RC associé à un AOP met en forme la réponse fréquentielle et peut apporter du gain; stabilité, bande passante et slew-rate de l’AOP limitent le filtre réel.",
+  "triggers": [
+    "filtre actif RC AOP réponse fréquence gain rétroaction"
+  ],
+  "svg": "holograms/elec-037-filtre-actif-aop.svg",
+  "animation_description_fr": "Le réseau de rétroaction sélectionne la bande transmise par l’étage amplificateur.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-003-mlcc-multicouche",
+  "title_fr": "ELEC-003 — MLCC — condensateur céramique multicouche",
+  "domain_id": "electronics",
+  "description_fr": "Les électrodes internes alternées et les couches céramiques forment une capacité compacte entre deux terminaisons; la valeur effective dépend de la famille et du point de fonctionnement.",
+  "triggers": [
+    "MLCC condensateur céramique multicouche céramique CMS"
+  ],
+  "svg": "holograms/elec-003-mlcc-multicouche.svg",
+  "animation_description_fr": "Une impulsion se propage entre les électrodes alternées du condensateur multicouche.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+}

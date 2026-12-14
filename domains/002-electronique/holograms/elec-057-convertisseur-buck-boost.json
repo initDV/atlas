@@ -1,0 +1,12 @@
+{
+  "id": "elec-057-convertisseur-buck-boost",
+  "title_fr": "ELEC-057 — Buck-boost inverseur",
+  "domain_id": "electronics",
+  "description_fr": "La topologie buck-boost inverseuse classique stocke puis transfère l’énergie avec polarité de sortie opposée; d’autres architectures buck-boost diffèrent.",
+  "triggers": [
+    "Buck-boost inverseur électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-057-convertisseur-buck-boost.svg",
+  "animation_description_fr": "Le schéma représente une variante inverseuse et non toutes les architectures buck-boost.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

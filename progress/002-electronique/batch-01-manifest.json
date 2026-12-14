@@ -1,0 +1,327 @@
+{
+  "domain_id": "electronics",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "holograms": [
+    {
+      "metadata": "holograms/elec-001-resistance-dissipation.json",
+      "svg": "holograms/elec-001-resistance-dissipation.svg"
+    },
+    {
+      "metadata": "holograms/elec-002-condensateur-champ.json",
+      "svg": "holograms/elec-002-condensateur-champ.svg"
+    },
+    {
+      "metadata": "holograms/elec-003-mlcc-multicouche.json",
+      "svg": "holograms/elec-003-mlcc-multicouche.svg"
+    },
+    {
+      "metadata": "holograms/elec-004-electrolytique-polarite.json",
+      "svg": "holograms/elec-004-electrolytique-polarite.svg"
+    },
+    {
+      "metadata": "holograms/elec-005-inductance-noyau.json",
+      "svg": "holograms/elec-005-inductance-noyau.svg"
+    },
+    {
+      "metadata": "holograms/elec-006-potentiometre-curseur.json",
+      "svg": "holograms/elec-006-potentiometre-curseur.svg"
+    },
+    {
+      "metadata": "holograms/elec-007-transformateur-couplage.json",
+      "svg": "holograms/elec-007-transformateur-couplage.svg"
+    },
+    {
+      "metadata": "holograms/elec-008-fusible-coupure.json",
+      "svg": "holograms/elec-008-fusible-coupure.svg"
+    },
+    {
+      "metadata": "holograms/elec-009-relais-electromecanique.json",
+      "svg": "holograms/elec-009-relais-electromecanique.svg"
+    },
+    {
+      "metadata": "holograms/elec-010-interrupteur-rebond.json",
+      "svg": "holograms/elec-010-interrupteur-rebond.svg"
+    },
+    {
+      "metadata": "holograms/elec-011-dopage-pn-porteurs.json",
+      "svg": "holograms/elec-011-dopage-pn-porteurs.svg"
+    },
+    {
+      "metadata": "holograms/elec-012-jonction-pn-equilibre.json",
+      "svg": "holograms/elec-012-jonction-pn-equilibre.svg"
+    },
+    {
+      "metadata": "holograms/elec-013-diode-redressement.json",
+      "svg": "holograms/elec-013-diode-redressement.svg"
+    },
+    {
+      "metadata": "holograms/elec-014-diode-schottky.json",
+      "svg": "holograms/elec-014-diode-schottky.svg"
+    },
+    {
+      "metadata": "holograms/elec-015-diode-zener-regulation.json",
+      "svg": "holograms/elec-015-diode-zener-regulation.svg"
+    },
+    {
+      "metadata": "holograms/elec-016-tvs-protection-transitoire.json",
+      "svg": "holograms/elec-016-tvs-protection-transitoire.svg"
+    },
+    {
+      "metadata": "holograms/elec-017-led-emission-lumiere.json",
+      "svg": "holograms/elec-017-led-emission-lumiere.svg"
+    },
+    {
+      "metadata": "holograms/elec-018-photodiode-courant-photo.json",
+      "svg": "holograms/elec-018-photodiode-courant-photo.svg"
+    },
+    {
+      "metadata": "holograms/elec-019-transistor-bipolaire-npn-pnp.json",
+      "svg": "holograms/elec-019-transistor-bipolaire-npn-pnp.svg"
+    },
+    {
+      "metadata": "holograms/elec-020-mosfet-enrichissement-vgs.json",
+      "svg": "holograms/elec-020-mosfet-enrichissement-vgs.svg"
+    },
+    {
+      "metadata": "holograms/elec-021-bjt-interrupteur-sature.json",
+      "svg": "holograms/elec-021-bjt-interrupteur-sature.svg"
+    },
+    {
+      "metadata": "holograms/elec-022-bjt-emetteur-commun.json",
+      "svg": "holograms/elec-022-bjt-emetteur-commun.svg"
+    },
+    {
+      "metadata": "holograms/elec-023-mosfet-n-cote-bas.json",
+      "svg": "holograms/elec-023-mosfet-n-cote-bas.svg"
+    },
+    {
+      "metadata": "holograms/elec-024-mosfet-p-cote-haut.json",
+      "svg": "holograms/elec-024-mosfet-p-cote-haut.svg"
+    },
+    {
+      "metadata": "holograms/elec-025-mosfet-puissance-pertes-thermiques.json",
+      "svg": "holograms/elec-025-mosfet-puissance-pertes-thermiques.svg"
+    },
+    {
+      "metadata": "holograms/elec-026-driver-charge-grille-mosfet.json",
+      "svg": "holograms/elec-026-driver-charge-grille-mosfet.svg"
+    },
+    {
+      "metadata": "holograms/elec-027-igbt-grille-mos-conduction-bipolaire.json",
+      "svg": "holograms/elec-027-igbt-grille-mos-conduction-bipolaire.svg"
+    },
+    {
+      "metadata": "holograms/elec-028-thyristor-scr-verrouillage.json",
+      "svg": "holograms/elec-028-thyristor-scr-verrouillage.svg"
+    },
+    {
+      "metadata": "holograms/elec-029-triac-commutation-alternatif.json",
+      "svg": "holograms/elec-029-triac-commutation-alternatif.svg"
+    },
+    {
+      "metadata": "holograms/elec-030-optocoupleur-barriere-optique.json",
+      "svg": "holograms/elec-030-optocoupleur-barriere-optique.svg"
+    },
+    {
+      "metadata": "holograms/elec-031-aop-entrees-retroaction.json",
+      "svg": "holograms/elec-031-aop-entrees-retroaction.svg"
+    },
+    {
+      "metadata": "holograms/elec-032-comparateur-hysteresis-schmitt.json",
+      "svg": "holograms/elec-032-comparateur-hysteresis-schmitt.svg"
+    },
+    {
+      "metadata": "holograms/elec-033-amplificateur-differentiel.json",
+      "svg": "holograms/elec-033-amplificateur-differentiel.svg"
+    },
+    {
+      "metadata": "holograms/elec-034-amplificateur-instrumentation.json",
+      "svg": "holograms/elec-034-amplificateur-instrumentation.svg"
+    },
+    {
+      "metadata": "holograms/elec-035-filtre-rc-passe-bas.json",
+      "svg": "holograms/elec-035-filtre-rc-passe-bas.svg"
+    },
+    {
+      "metadata": "holograms/elec-036-filtre-rc-passe-haut.json",
+      "svg": "holograms/elec-036-filtre-rc-passe-haut.svg"
+    },
+    {
+      "metadata": "holograms/elec-037-filtre-actif-aop.json",
+      "svg": "holograms/elec-037-filtre-actif-aop.svg"
+    },
+    {
+      "metadata": "holograms/elec-038-oscillateur-quartz.json",
+      "svg": "holograms/elec-038-oscillateur-quartz.svg"
+    },
+    {
+      "metadata": "holograms/elec-039-oscillateur-rc-boucle.json",
+      "svg": "holograms/elec-039-oscillateur-rc-boucle.svg"
+    },
+    {
+      "metadata": "holograms/elec-040-reference-tension.json",
+      "svg": "holograms/elec-040-reference-tension.svg"
+    },
+    {
+      "metadata": "holograms/elec-041-inverseur-cmos.json",
+      "svg": "holograms/elec-041-inverseur-cmos.svg"
+    },
+    {
+      "metadata": "holograms/elec-042-porte-nand-cmos.json",
+      "svg": "holograms/elec-042-porte-nand-cmos.svg"
+    },
+    {
+      "metadata": "holograms/elec-043-porte-nor-cmos.json",
+      "svg": "holograms/elec-043-porte-nor-cmos.svg"
+    },
+    {
+      "metadata": "holograms/elec-044-trigger-schmitt.json",
+      "svg": "holograms/elec-044-trigger-schmitt.svg"
+    },
+    {
+      "metadata": "holograms/elec-045-latch-sr.json",
+      "svg": "holograms/elec-045-latch-sr.svg"
+    },
+    {
+      "metadata": "holograms/elec-046-bascule-d-front.json",
+      "svg": "holograms/elec-046-bascule-d-front.svg"
+    },
+    {
+      "metadata": "holograms/elec-047-compteur-binaire.json",
+      "svg": "holograms/elec-047-compteur-binaire.svg"
+    },
+    {
+      "metadata": "holograms/elec-048-multiplexeur-numerique.json",
+      "svg": "holograms/elec-048-multiplexeur-numerique.svg"
+    },
+    {
+      "metadata": "holograms/elec-049-ne555-astable.json",
+      "svg": "holograms/elec-049-ne555-astable.svg"
+    },
+    {
+      "metadata": "holograms/elec-050-niveaux-logiques-marges-bruit.json",
+      "svg": "holograms/elec-050-niveaux-logiques-marges-bruit.svg"
+    },
+    {
+      "metadata": "holograms/elec-051-pont-redresseur.json",
+      "svg": "holograms/elec-051-pont-redresseur.svg"
+    },
+    {
+      "metadata": "holograms/elec-052-condensateur-filtrage.json",
+      "svg": "holograms/elec-052-condensateur-filtrage.svg"
+    },
+    {
+      "metadata": "holograms/elec-053-regulateur-lineaire.json",
+      "svg": "holograms/elec-053-regulateur-lineaire.svg"
+    },
+    {
+      "metadata": "holograms/elec-054-regulateur-ldo.json",
+      "svg": "holograms/elec-054-regulateur-ldo.svg"
+    },
+    {
+      "metadata": "holograms/elec-055-convertisseur-buck.json",
+      "svg": "holograms/elec-055-convertisseur-buck.svg"
+    },
+    {
+      "metadata": "holograms/elec-056-convertisseur-boost.json",
+      "svg": "holograms/elec-056-convertisseur-boost.svg"
+    },
+    {
+      "metadata": "holograms/elec-057-convertisseur-buck-boost.json",
+      "svg": "holograms/elec-057-convertisseur-buck-boost.svg"
+    },
+    {
+      "metadata": "holograms/elec-058-convertisseur-flyback.json",
+      "svg": "holograms/elec-058-convertisseur-flyback.svg"
+    },
+    {
+      "metadata": "holograms/elec-059-charge-pump.json",
+      "svg": "holograms/elec-059-charge-pump.svg"
+    },
+    {
+      "metadata": "holograms/elec-060-batterie-gestion-charge.json",
+      "svg": "holograms/elec-060-batterie-gestion-charge.svg"
+    },
+    {
+      "metadata": "holograms/elec-061-ntc-diviseur.json",
+      "svg": "holograms/elec-061-ntc-diviseur.svg"
+    },
+    {
+      "metadata": "holograms/elec-062-rtd-mesure.json",
+      "svg": "holograms/elec-062-rtd-mesure.svg"
+    },
+    {
+      "metadata": "holograms/elec-063-pont-wheatstone-jauge.json",
+      "svg": "holograms/elec-063-pont-wheatstone-jauge.svg"
+    },
+    {
+      "metadata": "holograms/elec-064-capteur-hall.json",
+      "svg": "holograms/elec-064-capteur-hall.svg"
+    },
+    {
+      "metadata": "holograms/elec-065-phototransistor.json",
+      "svg": "holograms/elec-065-phototransistor.svg"
+    },
+    {
+      "metadata": "holograms/elec-066-conditionnement-capteur.json",
+      "svg": "holograms/elec-066-conditionnement-capteur.svg"
+    },
+    {
+      "metadata": "holograms/elec-067-echantillonneur-bloqueur.json",
+      "svg": "holograms/elec-067-echantillonneur-bloqueur.svg"
+    },
+    {
+      "metadata": "holograms/elec-068-adc-sar.json",
+      "svg": "holograms/elec-068-adc-sar.svg"
+    },
+    {
+      "metadata": "holograms/elec-069-dac-r2r.json",
+      "svg": "holograms/elec-069-dac-r2r.svg"
+    },
+    {
+      "metadata": "holograms/elec-070-quantification-bruit-adc.json",
+      "svg": "holograms/elec-070-quantification-bruit-adc.svg"
+    },
+    {
+      "metadata": "holograms/elec-071-pcb-multicouche.json",
+      "svg": "holograms/elec-071-pcb-multicouche.svg"
+    },
+    {
+      "metadata": "holograms/elec-072-piste-cuivre-thermique.json",
+      "svg": "holograms/elec-072-piste-cuivre-thermique.svg"
+    },
+    {
+      "metadata": "holograms/elec-073-vias-pcb.json",
+      "svg": "holograms/elec-073-vias-pcb.svg"
+    },
+    {
+      "metadata": "holograms/elec-074-plan-masse-retour.json",
+      "svg": "holograms/elec-074-plan-masse-retour.svg"
+    },
+    {
+      "metadata": "holograms/elec-075-condensateur-decouplage-pcb.json",
+      "svg": "holograms/elec-075-condensateur-decouplage-pcb.svg"
+    },
+    {
+      "metadata": "holograms/elec-076-paire-differentielle-pcb.json",
+      "svg": "holograms/elec-076-paire-differentielle-pcb.svg"
+    },
+    {
+      "metadata": "holograms/elec-077-boitiers-tht-smd.json",
+      "svg": "holograms/elec-077-boitiers-tht-smd.svg"
+    },
+    {
+      "metadata": "holograms/elec-078-joint-soudure.json",
+      "svg": "holograms/elec-078-joint-soudure.svg"
+    },
+    {
+      "metadata": "holograms/elec-079-empreinte-pinout.json",
+      "svg": "holograms/elec-079-empreinte-pinout.svg"
+    },
+    {
+      "metadata": "holograms/elec-080-dissipateur-chemin-thermique.json",
+      "svg": "holograms/elec-080-dissipateur-chemin-thermique.svg"
+    }
+  ]
+}

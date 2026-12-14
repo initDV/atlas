@@ -52,7 +52,7 @@ def main() -> None:
                 print("Chromium: commandes individuelle et globale vérifiées", flush=True)
 
                 results = []
-                svg_paths = sorted((ROOT / "domains/001-processeur/holograms").glob("*.svg"))
+                svg_paths = sorted(ROOT.glob("domains/*/holograms/*.svg"))
                 check(len(svg_paths) == count, f"expected {count} SVGs, found {len(svg_paths)}")
                 for svg_path in svg_paths:
                     print(f"Chromium: contrôle {svg_path.name}", flush=True)

@@ -9,7 +9,7 @@ Les phases restent séquentielles. Les validations reçues autorisent la phase 3
 | 2 | Écrire et tester les scripts sur 2 ou 3 SVG temporaires | Terminée; cinq tests locaux et GitHub Actions réussis; rapport remis |
 | 3 | Réaliser un pilote de 10 hologrammes et 6 variantes de projection après revue des 100 sujets | Terminé; 16 visuels publiés dans la galerie Pages; revue et mesures rapportées |
 | 4 | Terminer le domaine processeur en lots validés, puis produire pack et index | Terminée; pack v0.7.0, index et Release de test v0.7.0-rc.1 — voir le rapport final |
-| 5 | Traiter les autres domaines un par un, avec recherches, listes, pilotes et lots validés | À faire |
+| 5 | Traiter les autres domaines un par un, avec recherches, listes, pilotes et lots validés | Autorisée : 3 domaines supplémentaires — 002 Matériel électronique, 003 Informatique, 004 Réseaux et télécommunications. Domaine 002 en cours : lot 01 (ELEC-001 à ELEC-010) produit, contrôlé et clos en espace de travail; lot 02 non commencé. La liste des 100 sujets reste à relire avant verrouillage; rien n’est publié au catalogue et aucune intégration à Lectura n’est en cours. |
 | 6 | Intégrer à Lectura sur ordre explicite, Android d'abord puis Linux et Windows | Hors périmètre actuel |
 
 ## Règles de livraison

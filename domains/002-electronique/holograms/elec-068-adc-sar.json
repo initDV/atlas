@@ -1,0 +1,12 @@
+{
+  "id": "elec-068-adc-sar",
+  "title_fr": "ELEC-068 — ADC à approximation successive",
+  "domain_id": "electronics",
+  "description_fr": "Le SAR essaie les bits du MSB au LSB avec comparateur et DAC interne pour converger vers un code numérique.",
+  "triggers": [
+    "ADC à approximation successive capteur signal analogique ADC électronique"
+  ],
+  "svg": "holograms/elec-068-adc-sar.svg",
+  "animation_description_fr": "Le signal circule dans la chaîne adc à approximation successive.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+}

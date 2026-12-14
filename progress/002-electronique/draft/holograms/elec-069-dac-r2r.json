@@ -1,0 +1,12 @@
+{
+  "id": "elec-069-dac-r2r",
+  "title_fr": "ELEC-069 — DAC en échelle R-2R",
+  "domain_id": "electronics",
+  "description_fr": "Le réseau R-2R combine des bits pondérés pour produire une sortie analogique; tolérance, charge et référence affectent l’exactitude.",
+  "triggers": [
+    "DAC en échelle R-2R capteur signal analogique ADC électronique"
+  ],
+  "svg": "holograms/elec-069-dac-r2r.svg",
+  "animation_description_fr": "Le signal circule dans la chaîne dac en échelle r-2r.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+}

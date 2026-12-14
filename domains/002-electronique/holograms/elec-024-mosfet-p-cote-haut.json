@@ -1,0 +1,12 @@
+{
+  "id": "elec-024-mosfet-p-cote-haut",
+  "title_fr": "ELEC-024 — MOSFET canal P côté haut",
+  "domain_id": "electronics",
+  "description_fr": "Un MOSFET canal P placé entre le rail positif et la charge se commande par VGS par rapport à sa source; la référence de grille et les limites doivent être vérifiées pour le composant choisi.",
+  "triggers": [
+    "MOSFET P PMOS high side côté haut VGS source rail positif charge"
+  ],
+  "svg": "holograms/elec-024-mosfet-p-cote-haut.svg",
+  "animation_description_fr": "La commande de grille référencée à la source ferme le chemin d’alimentation côté haut.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-060-batterie-gestion-charge",
+  "title_fr": "ELEC-060 — Batterie et gestion de charge",
+  "domain_id": "electronics",
+  "description_fr": "Une cellule et un pack, leurs protections et le chargeur sont distincts; le profil de charge dépend strictement de la chimie et du fabricant.",
+  "triggers": [
+    "Batterie et gestion de charge électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-060-batterie-gestion-charge.svg",
+  "animation_description_fr": "La surveillance du pack ne remplace pas les limites de charge de la cellule.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

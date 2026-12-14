@@ -1,0 +1,12 @@
+{
+  "id": "elec-005-inductance-noyau",
+  "title_fr": "ELEC-005 — Inductance — bobinage et saturation",
+  "domain_id": "electronics",
+  "description_fr": "Le courant du bobinage crée un flux magnétique; l'inductance s'oppose aux variations de courant et un noyau réel peut saturer.",
+  "triggers": [
+    "inductance bobine noyau saturation magnétique"
+  ],
+  "svg": "holograms/elec-005-inductance-noyau.svg",
+  "animation_description_fr": "Le flux magnétique se renforce pendant que le courant de la bobine augmente.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+}

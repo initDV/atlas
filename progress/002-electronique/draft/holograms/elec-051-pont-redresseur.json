@@ -1,0 +1,12 @@
+{
+  "id": "elec-051-pont-redresseur",
+  "title_fr": "ELEC-051 — Pont redresseur",
+  "domain_id": "electronics",
+  "description_fr": "Un pont quatre diodes redresse les deux alternances; le courant dans la charge garde le même sens, mais la sortie reste pulsée.",
+  "triggers": [
+    "Pont redresseur électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-051-pont-redresseur.svg",
+  "animation_description_fr": "Deux paires diagonales conduisent lors des alternances opposées.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

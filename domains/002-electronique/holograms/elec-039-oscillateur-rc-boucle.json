@@ -1,0 +1,12 @@
+{
+  "id": "elec-039-oscillateur-rc-boucle",
+  "title_fr": "ELEC-039 — Générateur RC et oscillation",
+  "domain_id": "electronics",
+  "description_fr": "Un oscillateur RC nécessite un étage actif et une rétroaction avec gain et phase suffisants; le réseau RC seul ne maintient pas l’énergie de l’oscillation.",
+  "triggers": [
+    "oscillateur RC boucle amplificateur retour positif réseau phase fréquence"
+  ],
+  "svg": "holograms/elec-039-oscillateur-rc-boucle.svg",
+  "animation_description_fr": "Une boucle active réinjecte une partie du signal afin d’entretenir une oscillation.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+}

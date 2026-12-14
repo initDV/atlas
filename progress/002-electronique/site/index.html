@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07131c">
+<title>Suivi Atlas · Matériel électronique</title>
+<style>
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:#07131c;color:#eaf6f7;--panel:#0d202a;--line:#25515c;--muted:#aec4ca;--cyan:#72e5e5;--amber:#ffc36b;--green:#8be0b1;--pink:#f39abb}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#12313c 0,#07131c 42rem);min-height:100vh}
+header{padding:clamp(1.2rem,4vw,3rem) clamp(1rem,5vw,4rem) 1.4rem;border-bottom:1px solid var(--line);background:linear-gradient(100deg,#0a1b24eF,#102932c7)}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:var(--cyan);font-weight:750}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.04;margin:.45rem 0 .65rem}header p{max-width:70rem;color:var(--muted);line-height:1.6;margin:0}
+main{max-width:1250px;margin:0 auto;padding:1.25rem clamp(1rem,4vw,2.5rem) 4rem}.topline{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin:.6rem 0 1rem}.pill{border:1px solid #45818b;border-radius:100px;padding:.35rem .8rem;color:var(--cyan);font-size:.88rem}.updated{color:var(--muted);font-size:.88rem;margin-left:auto}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.85rem}.metric,.panel{border:1px solid var(--line);border-radius:1rem;background:linear-gradient(145deg,#102630f2,#0a1921f2);box-shadow:0 10px 32px #0002}.metric{padding:1rem}.metric strong{display:block;font-size:1.8rem;color:var(--cyan);font-variant-numeric:tabular-nums}.metric span{font-size:.84rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(19rem,.88fr);gap:1rem;margin-top:1rem}.panel{padding:1.15rem}.panel h2{font-size:1.15rem;margin:.05rem 0 .85rem}.panel h3{font-size:1rem;margin:0 0 .4rem}.subtle{color:var(--muted);font-size:.91rem;line-height:1.55}
+.bar{height:.65rem;border-radius:1rem;background:#203b45;overflow:hidden;margin:.65rem 0 1rem}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#42b8c6,#7ce0cf);border-radius:inherit;transition:width .35s}.counts{display:flex;gap:.45rem;flex-wrap:wrap}.count{padding:.28rem .6rem;border-radius:.5rem;background:#102c35;color:#cbe7e9;font-size:.82rem;border:1px solid #234752}
+.steps{display:grid;gap:.6rem}.step{display:grid;grid-template-columns:1.2rem 1fr auto;align-items:center;gap:.65rem;padding:.7rem .75rem;border-radius:.7rem;background:#0b1c24;border:1px solid #1d3c46}.dot{width:.65rem;height:.65rem;border-radius:50%;background:#667b81}.done .dot{background:var(--green);box-shadow:0 0 12px #8be0b180}.active .dot{background:var(--amber);box-shadow:0 0 12px #ffc36b85}.step small{color:var(--muted)}
+.subjects{display:grid;gap:.7rem}.subject{padding:.85rem;border:1px solid #1f414b;border-radius:.75rem;background:#091a22}.subject summary{cursor:pointer;list-style:none;display:flex;gap:.65rem;align-items:baseline;font-weight:680}.subject summary::-webkit-details-marker{display:none}.id{color:var(--cyan);font:700 .78rem ui-monospace,monospace;white-space:nowrap}.subject p{color:#c2d7dc;line-height:1.55;font-size:.9rem;margin:.65rem 0}.subject a,.report a{color:#8fe8e6;text-decoration-thickness:1px;text-underline-offset:3px}.subject a:hover,.report a:hover{color:#ffe0aa}.state{font-size:.73rem;padding:.2rem .48rem;border-radius:99px;border:1px solid #3b8462;color:var(--green);margin-left:auto;white-space:nowrap}.phase-list{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}.phase{font-size:.75rem;padding:.22rem .5rem;border-radius:99px;border:1px solid #566970;color:#b4c6ca}.phase.complete{border-color:#3b8462;color:var(--green);background:#123326}.phase.pending{border-color:#856c40;color:var(--amber)}
+.corrections{padding-left:1.15rem;color:#c2d7dc;line-height:1.65}.notice{border-left:3px solid var(--amber);background:#241f16;padding:.8rem .9rem;border-radius:.3rem .7rem .7rem .3rem;color:#e9d7af;line-height:1.55;margin-top:.85rem}.report{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem}.footer{margin-top:1.2rem;color:#93aeb5;font-size:.8rem;line-height:1.5}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}@media(max-width:460px){.cards{grid-template-columns:1fr 1fr}.step{grid-template-columns:1rem 1fr}.step small{grid-column:2}.updated{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Atlas · progression par lots contrôlés</div>
+  <h1>Matériel électronique</h1>
+  <p>Un sujet est recherché avant son dessin. Chaque lot de 10 passe par la production, la validation automatique, la revue Chromium et les corrections avant que le lot suivant ne commence. Cette page actualise son état automatiquement.</p>
+</header>
+<main>
+  <div class="topline"><span class="pill" id="state">Chargement du suivi…</span><span class="updated" id="updated">—</span></div>
+  <section class="cards" aria-label="Avancement du domaine">
+    <div class="metric"><strong id="researched">0 / 100</strong><span>Sujets documentés avant dessin</span></div>
+    <div class="metric"><strong id="drawn">0 / 100</strong><span>SVG et JSON produits</span></div>
+    <div class="metric"><strong id="validated">0 / 100</strong><span>Passés dans le validateur</span></div>
+    <div class="metric"><strong id="closed">0 / 10</strong><span>Lots clos après correction</span></div>
+  </section>
+  <div class="grid">
+    <section class="panel">
+      <h2>Lot <span id="lot-number">2</span> · <span id="lot-range">ELEC-011 à ELEC-020</span></h2>
+      <p class="subtle">Un lot n’est clôturé que lorsque les dix éléments ont été revus et que les erreurs relevées ont été corrigées puis revalidées.</p>
+      <div class="bar" aria-label="Sujets dessinés"><i id="bar"></i></div>
+      <div class="counts" id="counts"></div>
+      <h3 style="margin-top:1.2rem">Étapes de contrôle</h3>
+      <div class="steps" id="steps"></div>
+      <div class="notice" id="note">—</div>
+      <div class="report"><a href="/catalogue">Voir les dessins dans le catalogue d’aperçu ↗</a><a id="report-link" href="/report">Dossier de recherche du lot courant</a><a id="subjects-link" href="/topics">Plan des 100 sujets proposés</a></div>
+    </section>
+    <section class="panel">
+      <h2>Recherche sujet par sujet</h2>
+      <p class="subtle">Ouvre chaque fiche pour voir les faits utiles au dessin et le repère de source consulté.</p>
+      <div class="subjects" id="subjects"></div>
+    </section>
+  </div>
+  <section class="panel" style="margin-top:1rem">
+    <h2>Corrections intégrées avant clôture</h2>
+    <ul class="corrections" id="corrections"></ul>
+    <p class="footer">Le suivi est alimenté par <code>progress/002-electronique/site/status.json</code> et rechargé toutes les 4 secondes. Les sujets restant à traiter n’apparaîtront comme faits que lorsque leur étape correspondante sera vraiment terminée.</p>
+  </section>
+</main>
+<script>
+(() => {
+ const $=id=>document.getElementById(id);
+ async function refresh(){
+  try{
+   const response=await fetch('status.json?t='+Date.now(),{cache:'no-store'});
+   if(!response.ok)throw new Error('HTTP '+response.status);
+   const d=await response.json(),o=d.overall,total=o.planned;
+   $('state').textContent=d.state;
+   $('updated').textContent='Mise à jour du fichier : '+new Date(d.updatedAt).toLocaleString('fr-FR',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'})+' UTC · actualisation auto 4 s';
+   $('researched').textContent=`${o.researched} / ${total}`;
+   $('drawn').textContent=`${o.drawn} / ${total}`;
+   $('validated').textContent=`${o.validated} / ${total}`;
+   $('closed').textContent=`${o.closedLots} / ${Math.ceil(total/10)}`;
+   $('lot-number').textContent=d.currentLot;
+   $('lot-range').textContent=d.currentBatch?.range || 'ELEC-001 à ELEC-010';
+   $('note').textContent=d.closureNote || 'Le lot demeure ouvert jusqu’à la revue visuelle et à la nouvelle validation de chaque correction.';
+   const b=d.currentBatch || {researched:0,drawn:0,validated:0,corrected:0};
+   $('bar').style.width=(b.drawn/10*100)+'%';
+   $('counts').innerHTML=[`Recherche ${b.researched}/10`,`Dessins ${b.drawn}/10`,`Validés ${b.validated}/10`,`Corrigés ${b.corrected}/10`].map(x=>`<span class="count">${x}</span>`).join('');
+   $('steps').innerHTML=d.process.map(x=>`<div class="step ${x.state.startsWith('terminé')?'done':'active'}"><span class="dot"></span><span>${x.name}</span><small>${x.state}</small></div>`).join('');
+   const phases=[['researched','Recherché'],['drawn','Dessiné'],['validated','Vérifié'],['corrected','Corrigé']];
+   $('subjects').innerHTML=d.subjects.map(s=>`<details class="subject"><summary><span class="id">${s.id}</span><span>${s.title}</span><span class="state">${phases.filter(([key])=>s.progress?.[key]).length}/4 étapes</span></summary><div class="phase-list">${phases.map(([key,label])=>`<span class="phase ${s.progress?.[key]?'complete':'pending'}">${label} ${s.progress?.[key]?'✓':'·'}</span>`).join('')}</div><p>${s.research}</p><p><b>Repère :</b> ${s.source}</p><p><a href="${s.url}" target="_blank" rel="noopener">Ouvrir la source consultée ↗</a></p></details>`).join('');
+   $('corrections').innerHTML=d.corrections.map(x=>`<li>${x}</li>`).join('');
+   $('report-link').href=d.report;
+   $('subjects-link').href=d.subjectPlan;
+  }catch(e){$('state').textContent='Suivi momentanément indisponible';$('updated').textContent=e.message}
+ }
+ refresh();setInterval(refresh,4000);
+})();
+</script>
+</body>
+</html>

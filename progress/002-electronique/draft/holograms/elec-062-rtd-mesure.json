@@ -1,0 +1,12 @@
+{
+  "id": "elec-062-rtd-mesure",
+  "title_fr": "ELEC-062 — Mesure RTD",
+  "domain_id": "electronics",
+  "description_fr": "Une RTD convertit la température en résistance métallique; fils, courant d’excitation et auto-échauffement affectent la mesure.",
+  "triggers": [
+    "Mesure RTD capteur signal analogique ADC électronique"
+  ],
+  "svg": "holograms/elec-062-rtd-mesure.svg",
+  "animation_description_fr": "Le signal circule dans la chaîne mesure rtd.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-016-tvs-protection-transitoire",
+  "title_fr": "ELEC-016 — Diode TVS de protection transitoire",
+  "domain_id": "electronics",
+  "description_fr": "La TVS se monte en dérivation et détourne une impulsion vers le retour lorsqu’elle entre en conduction; la tension de clamp et l’énergie admissible sont propres à la référence et au circuit.",
+  "triggers": [
+    "TVS transitoire surtension dérivation ligne retour protection clamp"
+  ],
+  "svg": "holograms/elec-016-tvs-protection-transitoire.svg",
+  "animation_description_fr": "Une pointe transitoire est déviée par la TVS vers le retour au lieu de poursuivre vers la charge.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+}

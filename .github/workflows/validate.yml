@@ -53,6 +53,19 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les domaines de production
         run: python3 tooling/validate_atlas.py --allow-pending-isometric
+      - name: Mesurer le coût de rendu Chromium des hologrammes animés
+        env:
+          NODE_PATH: ${{ runner.temp }}/atlas-thumbnail-deps/node_modules
+          ATLAS_RENDER_SAMPLES: 10
+        run: node tooling/benchmark_render_cost.cjs "$RUNNER_TEMP/atlas-render-benchmark"
+      - name: Publier les classements de coût de rendu
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-render-cost-${{ github.run_id }}
+          path: ${{ runner.temp }}/atlas-render-benchmark/
+          if-no-files-found: ignore
+          retention-days: 30
       - name: Mesurer relief, contraste et zone occupée à 390 px pour les SVG modifiés
         if: github.event_name == 'pull_request'
         env:

@@ -1,0 +1,12 @@
+{
+  "id": "elec-059-charge-pump",
+  "title_fr": "ELEC-059 — Charge pump capacitive",
+  "domain_id": "electronics",
+  "description_fr": "Des interrupteurs cadencés reconfigurent des condensateurs pour transférer la charge; courant et ondulation dépendent de la topologie et de la charge.",
+  "triggers": [
+    "Charge pump capacitive électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-059-charge-pump.svg",
+  "animation_description_fr": "Les condensateurs volants basculent de phase pour déplacer la charge vers la sortie.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

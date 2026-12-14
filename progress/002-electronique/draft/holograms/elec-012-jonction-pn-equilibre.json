@@ -1,0 +1,12 @@
+{
+  "id": "elec-012-jonction-pn-equilibre",
+  "title_fr": "ELEC-012 — Jonction PN à l’équilibre",
+  "domain_id": "electronics",
+  "description_fr": "Près de la jonction, diffusion et recombinaison laissent une zone appauvrie en porteurs mobiles; les dopants ionisés fixes créent un champ interne opposé à la diffusion nette.",
+  "triggers": [
+    "jonction PN équilibre déplétion zone charge espace champ interne diffusion recombinaison"
+  ],
+  "svg": "holograms/elec-012-jonction-pn-equilibre.svg",
+  "animation_description_fr": "Le champ interne s’oppose au déplacement diffusif des porteurs à la jonction.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+}

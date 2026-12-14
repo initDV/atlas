@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
+<title>ELEC-018 — Photodiode et photocourant</title><desc>La lumière absorbée dans une photodiode génère des paires électron-trou que le champ de jonction sépare; le photocourant est mesuré en mode photovoltaïque ou sous polarisation inverse photoconductive.</desc>
+<defs>
+ <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#83d3d5"/><stop offset=".48" stop-color="#246171"/><stop offset="1" stop-color="#102d3b"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bd"/><stop offset=".5" stop-color="#d6a655"/><stop offset="1" stop-color="#85552f"/></linearGradient>
+</defs>
+<style>@keyframes drift{to{stroke-dashoffset:-26}}.atlas-motion{animation:drift 1.9s linear infinite}.atlas-motion-off .atlas-motion{animation:none!important}</style>
+<g transform="translate(-52.8 -35.2) scale(1.22)" data-safe-bounds="41 95 390 136"><g stroke-linejoin="round" stroke-linecap="round"><polygon points="158,145 270,145 294,131 182,131" fill="#4c828d" stroke="#c1edef" stroke-width="1.7"/><polygon points="158,145 270,145 270,190 158,190" fill="#173d4a" stroke="#80d1d7" stroke-width="1.7"/><polygon points="270,145 294,131 294,176 270,190" fill="#0f2e3b" stroke="#6fb8c3" stroke-width="1.5"/><rect x="211" y="140" width="18" height="55" fill="#b96c9d" fill-opacity=".65" stroke="#efb7dc" stroke-width="1.2"/><circle cx="218" cy="158" r="4.5" fill="#68a9ff"/><circle cx="224" cy="178" r="4.5" fill="#ffc36b"/><polygon points="93,123 139,144 132,151 86,130" fill="#ffc36b" fill-opacity=".75"/><polygon points="91,154 144,154 140,163 87,163" fill="#f2a86d" fill-opacity=".75"/><polygon points="95,184 139,169 142,178 98,193" fill="#68a9ff" fill-opacity=".65"/><polyline points="270,168 345,168 345,198 387,198" fill="none" stroke="#9db8bf" stroke-width="2.6"/><polyline points="282,168 321,168" fill="none" stroke="#8be0b1" stroke-width="2.5" stroke-dasharray="6 6" class="atlas-motion"/><polygon points="327,168 316,162 316,174" fill="#8be0b1"/><circle cx="345" cy="168" r="4" fill="#72e5e5"/><polyline points="345,198 345,213 321,213" fill="none" stroke="#819ea5" stroke-width="2"/></g></g>
+<text x="240" y="43" text-anchor="middle" fill="#eafaff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Photodiode et photocourant</text>
+<text x="240" y="72" text-anchor="middle" fill="#8be0b1" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">ELEC-018 · Lot 02 · Semiconducteurs</text>
+<text x="105" y="260" text-anchor="middle" fill="#69a7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Rayons</text>
+<text x="240" y="260" text-anchor="middle" fill="#ffc36b" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Jonction</text>
+<text x="375" y="260" text-anchor="middle" fill="#88efbd" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Photocourant</text>
+</svg>

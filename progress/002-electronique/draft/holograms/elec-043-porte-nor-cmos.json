@@ -1,0 +1,12 @@
+{
+  "id": "elec-043-porte-nor-cmos",
+  "title_fr": "ELEC-043 — Porte NOR CMOS",
+  "domain_id": "electronics",
+  "description_fr": "La NOR réalise Y = non(A ou B); son pull-down NMOS est parallèle et son pull-up PMOS en série pour deux entrées.",
+  "triggers": [
+    "Porte NOR CMOS électronique logique numérique composant matériel"
+  ],
+  "svg": "holograms/elec-043-porte-nor-cmos.svg",
+  "animation_description_fr": "Les transistors parallèles tirent la sortie vers le retour dès qu’une entrée est haute.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+}

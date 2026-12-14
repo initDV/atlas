@@ -1,0 +1,12 @@
+{
+  "id": "elec-061-ntc-diviseur",
+  "title_fr": "ELEC-061 — Thermistance NTC",
+  "domain_id": "electronics",
+  "description_fr": "Une NTC voit sa résistance généralement décroître quand la température monte; un diviseur produit une tension lue par l’ADC.",
+  "triggers": [
+    "Thermistance NTC capteur signal analogique ADC électronique"
+  ],
+  "svg": "holograms/elec-061-ntc-diviseur.svg",
+  "animation_description_fr": "Le signal circule dans la chaîne thermistance ntc.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+}

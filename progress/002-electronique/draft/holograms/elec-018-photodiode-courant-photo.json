@@ -1,0 +1,12 @@
+{
+  "id": "elec-018-photodiode-courant-photo",
+  "title_fr": "ELEC-018 — Photodiode et photocourant",
+  "domain_id": "electronics",
+  "description_fr": "La lumière absorbée dans une photodiode génère des paires électron-trou que le champ de jonction sépare; le photocourant est mesuré en mode photovoltaïque ou sous polarisation inverse photoconductive.",
+  "triggers": [
+    "photodiode photocourant photodétecteur mode photovoltaïque photoconductif photons"
+  ],
+  "svg": "holograms/elec-018-photodiode-courant-photo.svg",
+  "animation_description_fr": "La lumière incidente produit des charges séparées qui deviennent un photocourant mesurable.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+}

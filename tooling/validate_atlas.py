@@ -21,6 +21,11 @@ MAX_SVG_LABELS = 8
 LABEL_CLEARANCE = 1.5
 VIEWBOX = (0.0, 0.0, 480.0, 300.0)
 SAFE_MARGIN_PERCENT = 8.0
+MAX_SVG_FILTERS = 2
+MAX_SVG_GAUSSIAN_BLURS = 2
+MAX_GAUSSIAN_BLUR_SIGMA = 2.4
+MAX_SVG_GRADIENTS = 32
+MAX_SVG_ANIMATED_ELEMENTS = 14
 SVG_NS = "http://www.w3.org/2000/svg"
 SVG_TAG = f"{{{SVG_NS}}}svg"
 FORBIDDEN_TAGS = {"script", "foreignObject", "image", "feImage", "audio", "video", "iframe", "textPath", "use"}
@@ -327,6 +332,54 @@ def _isometric_face_errors(root: ET.Element, svg_path: Path) -> list[str]:
     return errors
 
 
+def _render_complexity_errors(root: ET.Element, svg_path: Path) -> list[str]:
+    errors: list[str] = []
+    filters = [element for element in root.iter() if _local_name(element.tag) == "filter"]
+    blurs = [element for element in root.iter() if _local_name(element.tag) == "feGaussianBlur"]
+    gradients = [element for element in root.iter() if _local_name(element.tag) in {"linearGradient", "radialGradient"}]
+    animated = [element for element in root.iter() if "atlas-motion" in element.attrib.get("class", "").split()]
+    if len(filters) > MAX_SVG_FILTERS:
+        errors.append(f"{svg_path}: {len(filters)} filtres; maximum de complexité {MAX_SVG_FILTERS}")
+    if len(blurs) > MAX_SVG_GAUSSIAN_BLURS:
+        errors.append(f"{svg_path}: {len(blurs)} flous gaussiens; maximum {MAX_SVG_GAUSSIAN_BLURS}")
+    for blur in blurs:
+        values = blur.attrib.get("stdDeviation", "0").replace(",", " ").split()
+        try:
+            sigmas = [_number(value, str(svg_path)) for value in values]
+        except ValidationError as exc:
+            errors.append(str(exc))
+            continue
+        if not sigmas or any(sigma < 0 for sigma in sigmas):
+            errors.append(f"{svg_path}: stdDeviation de flou doit être positif ou nul")
+        elif max(sigmas) > MAX_GAUSSIAN_BLUR_SIGMA:
+            errors.append(f"{svg_path}: rayon de flou {max(sigmas):g}; maximum {MAX_GAUSSIAN_BLUR_SIGMA:g}")
+    for filter_element in filters:
+        if filter_element.attrib.get("filterUnits", "objectBoundingBox") != "objectBoundingBox":
+            errors.append(f"{svg_path}: les filtres doivent rester bornés à l'objet (filterUnits='objectBoundingBox')")
+            continue
+        region: list[float] = []
+        defaults = ("-10%", "-10%", "120%", "120%")
+        for name, default in zip(("x", "y", "width", "height"), defaults):
+            value = filter_element.attrib.get(name, default)
+            match = re.fullmatch(r"\s*([-+]?(?:\d*\.\d+|\d+\.?\d*))%\s*", value)
+            if not match:
+                errors.append(f"{svg_path}: zone de filtre {name} doit être une borne en pourcentage de l'objet")
+                region = []
+                break
+            region.append(float(match.group(1)))
+        if region:
+            x, y, width, height = region
+            if (width <= 0 or height <= 0 or x < -50 or y < -50
+                    or x + width > 160 or y + height > 160
+                    or width > 210 or height > 210):
+                errors.append(f"{svg_path}: zone de filtre trop large; elle doit rester localisée à l'objet visé")
+    if len(gradients) > MAX_SVG_GRADIENTS:
+        errors.append(f"{svg_path}: {len(gradients)} dégradés; maximum de complexité {MAX_SVG_GRADIENTS}")
+    if len(animated) > MAX_SVG_ANIMATED_ELEMENTS:
+        errors.append(f"{svg_path}: {len(animated)} éléments animés; maximum de complexité {MAX_SVG_ANIMATED_ELEMENTS}")
+    return errors
+
+
 def validate_svg(svg_path: Path) -> list[str]:
     errors: list[str] = []
     try:
@@ -346,6 +399,7 @@ def validate_svg(svg_path: Path) -> list[str]:
         errors.append(f"{svg_path}: la racine doit être un SVG dans l'espace de noms SVG")
         return errors
     errors.extend(_isometric_face_errors(root, svg_path))
+    errors.extend(_render_complexity_errors(root, svg_path))
     if any(name.lower() in {"width", "height"} for name in root.attrib):
         errors.append(f"{svg_path}: ne pas fixer width/height sur la racine; le conteneur fournit la taille")
     root_style = root.attrib.get("style", "")

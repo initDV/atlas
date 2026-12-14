@@ -1,0 +1,12 @@
+{
+  "id": "elec-049-ne555-astable",
+  "title_fr": "ELEC-049 — NE555 en astable",
+  "domain_id": "electronics",
+  "description_fr": "Le timer commute périodiquement pendant la charge et décharge d’un condensateur; fréquence et rapport cyclique dépendent du schéma, des composants et de leurs tolérances.",
+  "triggers": [
+    "NE555 en astable électronique logique numérique composant matériel"
+  ],
+  "svg": "holograms/elec-049-ne555-astable.svg",
+  "animation_description_fr": "Le condensateur se charge et se décharge entre seuils internes.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+}

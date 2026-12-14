@@ -1,0 +1,12 @@
+{
+  "id": "elec-017-led-emission-lumiere",
+  "title_fr": "ELEC-017 — DEL — émission de lumière",
+  "domain_id": "electronics",
+  "description_fr": "En polarisation directe, une LED injecte des porteurs qui peuvent se recombiner radiativement; le matériau fixe la bande d’émission et le circuit externe doit limiter le courant.",
+  "triggers": [
+    "LED DEL diode électroluminescente recombinaison radiative photons résistance série"
+  ],
+  "svg": "holograms/elec-017-led-emission-lumiere.svg",
+  "animation_description_fr": "Des photons sont émis depuis la jonction active de la LED lors de la recombinaison radiative.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+}

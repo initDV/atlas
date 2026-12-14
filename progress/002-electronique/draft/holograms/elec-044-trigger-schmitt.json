@@ -1,0 +1,12 @@
+{
+  "id": "elec-044-trigger-schmitt",
+  "title_fr": "ELEC-044 — Trigger de Schmitt logique",
+  "domain_id": "electronics",
+  "description_fr": "L’hystérésis crée des seuils distincts pour fronts montants et descendants, améliorant l’immunité au bruit; seuils et polarité dépendent de la référence.",
+  "triggers": [
+    "Trigger de Schmitt logique électronique logique numérique composant matériel"
+  ],
+  "svg": "holograms/elec-044-trigger-schmitt.svg",
+  "animation_description_fr": "La rétroaction positive définit les deux seuils de commutation.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-047-compteur-binaire",
+  "title_fr": "ELEC-047 — Compteur binaire",
+  "domain_id": "electronics",
+  "description_fr": "Les bascules produisent une séquence d’états binaires; un compteur ripple propage les transitions étage par étage, contrairement à une architecture synchrone.",
+  "triggers": [
+    "Compteur binaire électronique logique numérique composant matériel"
+  ],
+  "svg": "holograms/elec-047-compteur-binaire.svg",
+  "animation_description_fr": "Les étages représentent des poids binaires et changent après les fronts d’horloge.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+}

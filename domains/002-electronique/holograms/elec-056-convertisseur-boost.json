@@ -1,0 +1,12 @@
+{
+  "id": "elec-056-convertisseur-boost",
+  "title_fr": "ELEC-056 — Convertisseur élévateur boost",
+  "domain_id": "electronics",
+  "description_fr": "L’inductance stocke l’énergie lorsque l’interrupteur conduit; à l’ouverture, elle transfère l’énergie vers la sortie via le redressement.",
+  "triggers": [
+    "Convertisseur élévateur boost électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-056-convertisseur-boost.svg",
+  "animation_description_fr": "Les phases de stockage et de transfert alternent au nœud de commutation.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-079-empreinte-pinout",
+  "title_fr": "ELEC-079 — Empreinte PCB et pin 1",
+  "domain_id": "electronics",
+  "description_fr": "L’empreinte relie pads numérotés et orientation mécanique au pinout exact de la fiche technique.",
+  "triggers": [
+    "Empreinte PCB et pin 1 PCB circuit imprimé fabrication cuivre"
+  ],
+  "svg": "holograms/elec-079-empreinte-pinout.svg",
+  "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour empreinte pcb et pin 1.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+}

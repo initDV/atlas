@@ -179,6 +179,49 @@ class AtlasToolingTests(unittest.TestCase):
         svg_path.write_text(original.replace("@keyframes flow", "@media (prefers-reduced-motion: reduce) { .atlas-motion { animation: none; } } @keyframes flow"), encoding="utf-8")
         self.assertTrue(any("préférence système" in error for error in validate_svg(svg_path)))
 
+    def test_render_complexity_budget_caps_blurs_gradients_animation_and_filter_region(self) -> None:
+        svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
+        original = svg_path.read_text(encoding="utf-8")
+        within_budget = original.replace(
+            "</svg>",
+            '<defs><filter id="local" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.4"/></filter></defs></svg>',
+            1,
+        )
+        svg_path.write_text(within_budget, encoding="utf-8")
+        self.assertEqual(validate_svg(svg_path), [])
+
+        excessive_filters = within_budget.replace(
+            "</defs>", '<filter id="second"/><filter id="third"/></defs>', 1
+        )
+        svg_path.write_text(excessive_filters, encoding="utf-8")
+        self.assertTrue(any("3 filtres; maximum de complexité 2" in error for error in validate_svg(svg_path)))
+
+        excessive_blurs = within_budget.replace(
+            "</filter>", '<feGaussianBlur stdDeviation="2.5"/><feGaussianBlur stdDeviation="1"/></filter>', 1
+        )
+        svg_path.write_text(excessive_blurs, encoding="utf-8")
+        errors = validate_svg(svg_path)
+        self.assertTrue(any("flous gaussiens; maximum 2" in error for error in errors))
+        self.assertTrue(any("rayon de flou 2.5" in error for error in errors))
+
+        broad_filter = within_budget.replace('x="-20%"', 'x="-80%"', 1)
+        svg_path.write_text(broad_filter, encoding="utf-8")
+        self.assertTrue(any("zone de filtre trop large" in error for error in validate_svg(svg_path)))
+        user_space_filter = within_budget.replace('<filter id="local"', '<filter filterUnits="userSpaceOnUse" id="local"', 1)
+        svg_path.write_text(user_space_filter, encoding="utf-8")
+        self.assertTrue(any("bornés à l'objet" in error for error in validate_svg(svg_path)))
+
+        too_many_gradients = original.replace(
+            "</svg>", "<defs>" + "".join(f'<linearGradient id="g{i}"/>' for i in range(33)) + "</defs></svg>", 1
+        )
+        svg_path.write_text(too_many_gradients, encoding="utf-8")
+        self.assertTrue(any("33 dégradés; maximum de complexité 32" in error for error in validate_svg(svg_path)))
+        too_many_animated = original.replace(
+            "</svg>", "".join('<path class="atlas-motion" d="M 90 80 L 100 80"/>' for _ in range(14)) + "</svg>", 1
+        )
+        svg_path.write_text(too_many_animated, encoding="utf-8")
+        self.assertTrue(any("15 éléments animés; maximum de complexité 14" in error for error in validate_svg(svg_path)))
+
     def test_requires_16_10_viewbox_and_eight_percent_per_edge(self) -> None:
         svg_path = self.domain / "holograms" / f"{self.ids[0]}.svg"
         original = svg_path.read_text(encoding="utf-8")
@@ -304,7 +347,11 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertTrue(any("Déclencheur en collision" in error for error in errors))
 
     def test_production_isometry_audit_rejects_only_unfinished_approved_reworks(self) -> None:
-        errors, records = validate_tree(ROOT / "domains")
+        # Keep this processor-only audit scoped to the processor domain; other
+        # published domains add their own production records and are validated
+        # separately by the all-domain CI check.
+        errors, all_records = validate_tree(ROOT / "domains")
+        records = [record for record in all_records if record["metadata"]["domain_id"] == "processor"]
         pending_ids = {
             Path(error.split(": ce sujet prioritaire", 1)[0]).stem
             for error in errors if ": ce sujet prioritaire doit déclarer et contrôler sa scène isométrique" in error
@@ -314,13 +361,15 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertEqual(len(errors), 0)
         self.assertEqual(len(records), 100)
         self.assertFalse(any("ce sujet prioritaire" in error for error in errors if Path(error.split(":", 1)[0]).stem not in AUDIT_PENDING_ISOMETRIC_IDS))
-        self.assertEqual(validate_tree(ROOT / "domains", allow_pending_isometric=True)[0], [])
+        all_errors, all_records = validate_tree(ROOT / "domains", allow_pending_isometric=True)
+        self.assertEqual(all_errors, [])
         output = self.root / "production-gallery"
-        self.assertEqual(build_gallery(ROOT / "domains", output, allow_pending_isometric=True), len(records))
+        self.assertEqual(build_gallery(ROOT / "domains", output, allow_pending_isometric=True), len(all_records))
         animated = sorted((output / "animated").glob("*.svg"))
         static = sorted((output / "static").glob("*.svg"))
-        self.assertEqual(len(animated), len(records))
-        self.assertEqual(len(static), len(records))
+        self.assertEqual(len(animated), len(all_records))
+        self.assertEqual(len(static), len(all_records))
+        self.assertIn("elec-080-dissipateur-chemin-thermique.svg", {path.name for path in animated})
         self.assertTrue(all(path.stat().st_size < MAX_SVG_BYTES for path in animated + static))
         self.assertIn("aspect-ratio: 16 / 10", (output / "index.html").read_text(encoding="utf-8"))
 

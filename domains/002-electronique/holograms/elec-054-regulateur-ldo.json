@@ -1,0 +1,12 @@
+{
+  "id": "elec-054-regulateur-ldo",
+  "title_fr": "ELEC-054 — Régulateur LDO",
+  "domain_id": "electronics",
+  "description_fr": "Un LDO vise une faible marge entrée-sortie dans des conditions spécifiées; dropout et stabilité varient avec courant, température et composants externes.",
+  "triggers": [
+    "Régulateur LDO électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-054-regulateur-ldo.svg",
+  "animation_description_fr": "La petite marge de régulation est à vérifier dans la fiche technique du composant.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

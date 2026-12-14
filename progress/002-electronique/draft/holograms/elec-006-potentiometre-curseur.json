@@ -1,0 +1,12 @@
+{
+  "id": "elec-006-potentiometre-curseur",
+  "title_fr": "ELEC-006 — Potentiomètre — piste et curseur",
+  "domain_id": "electronics",
+  "description_fr": "Une piste résistive et un curseur mobile donnent un diviseur à trois bornes ou une résistance variable à deux bornes; la charge influe sur la sortie.",
+  "triggers": [
+    "potentiomètre curseur résistance variable diviseur rhéostat"
+  ],
+  "svg": "holograms/elec-006-potentiometre-curseur.svg",
+  "animation_description_fr": "Le curseur glisse sur la piste et fait varier le rapport de tension en sortie.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+}
