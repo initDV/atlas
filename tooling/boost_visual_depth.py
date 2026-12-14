@@ -106,6 +106,39 @@ def get_art_bbox(elements: list[ET.Element], svg_path: Path) -> tuple[float, flo
     return min(b[0] for b in bounds), min(b[1] for b in bounds), max(b[2] for b in bounds), max(b[3] for b in bounds)
 
 
+def transformed_shape_bounds(element: ET.Element, parents: dict[ET.Element, ET.Element], svg_path: Path) -> tuple[float, float, float, float] | None:
+    """Return a shape AABB after every nested SVG group transform."""
+    bounds = _shape_bounds(element, str(svg_path))
+    if not bounds:
+        return None
+    x0, y0, x1, y1 = bounds
+    points = [(x0,y0),(x1,y0),(x1,y1),(x0,y1)]
+    chain: list[ET.Element] = []
+    current: ET.Element | None = element
+    while current is not None:
+        chain.append(current)
+        current = parents.get(current)
+    for ancestor in chain:
+        operations = re.findall(r"([A-Za-z]+)\s*\(([^)]*)\)", ancestor.get("transform", ""))
+        for kind, raw in reversed(operations):
+            values = [float(value) for value in re.findall(r"[-+]?(?:\d*\.\d+|\d+\.?\d*)(?:[eE][-+]?\d+)?", raw)]
+            updated=[]
+            for x,y in points:
+                if kind == "translate":
+                    tx=values[0];ty=values[1] if len(values)>1 else 0.0;x,y=x+tx,y+ty
+                elif kind == "scale":
+                    sx=values[0];sy=values[1] if len(values)>1 else sx;x,y=x*sx,y*sy
+                elif kind == "matrix" and len(values)==6:
+                    a,b,c,d,e,f=values;x,y=a*x+c*y+e,b*x+d*y+f
+                elif kind == "rotate":
+                    angle=math.radians(values[0]);cx=values[1] if len(values)>2 else 0.0;cy=values[2] if len(values)>2 else 0.0
+                    x0r,y0r=x-cx,y-cy;x,y=cx+x0r*math.cos(angle)-y0r*math.sin(angle),cy+x0r*math.sin(angle)+y0r*math.cos(angle)
+                updated.append((x,y))
+            points=updated
+    xs=[point[0] for point in points];ys=[point[1] for point in points]
+    return min(xs),min(ys),max(xs),max(ys)
+
+
 def _gradient_for(element: ET.Element, ident: str, index: int, defs: ET.Element) -> bool:
     name = local_name(element.tag)
     fill = element.get("fill", "black")
@@ -132,7 +165,7 @@ def _gradient_for(element: ET.Element, ident: str, index: int, defs: ET.Element)
     return True
 
 
-def enhance_svg(svg_path: Path, scale_cap: float = 1.18) -> dict[str, float | int]:
+def enhance_svg(svg_path: Path, scale_cap: float = 1.35) -> dict[str, float | int]:
     tree = ET.parse(svg_path)
     root = tree.getroot()
     if root.get("data-depth-pass") == "1":
@@ -147,14 +180,25 @@ def enhance_svg(svg_path: Path, scale_cap: float = 1.18) -> dict[str, float | in
     if defs is None:
         defs = ET.Element(f"{NS}defs")
         root.insert(0, defs)
+    # Existing material gradients are valid volumetric faces too; make their
+    # three-stop construction explicit for the visual-quality audit.
+    for gradient in defs:
+        if local_name(gradient.tag) in {"linearGradient", "radialGradient"}:
+            stops = [child for child in gradient if local_name(child.tag) == "stop"]
+            if len(stops) >= 3:
+                gradient.set("data-volume-tone-count", "3")
+                first_color = stops[0].get("stop-color", "")
+                if color_rgb(first_color) and contrast_ratio(color_rgb(first_color)) < 3.0:
+                    stops[0].set("stop-color", ensure_edge_contrast(first_color, 3.2))
 
     # Reuse a flattened, low-opacity ellipse already designed as a ground shadow;
     # otherwise place a restrained new shadow just under the actual device footprint.
+    parents = {child: parent for parent in root.iter() for child in parent}
     geometry: list[tuple[ET.Element, tuple[float, float, float, float]]] = []
     for node in visual_children:
         for element in node.iter():
             if local_name(element.tag) in SHAPES:
-                box = _shape_bounds(element, str(svg_path))
+                box = transformed_shape_bounds(element, parents, svg_path)
                 if box:
                     geometry.append((element, box))
     non_ellipses = [box for element, box in geometry if local_name(element.tag) != "ellipse"]
@@ -162,6 +206,7 @@ def enhance_svg(svg_path: Path, scale_cap: float = 1.18) -> dict[str, float | in
     floor_candidates = [
         (element, box) for element, box in geometry
         if local_name(element.tag) == "ellipse"
+        and parents.get(element) is root
         and box[2]-box[0] >= 100 and box[3]-box[1] <= 18
         and box[1] >= base_bottom-15
     ]
@@ -301,24 +346,29 @@ def enhance_svg(svg_path: Path, scale_cap: float = 1.18) -> dict[str, float | in
                     element.set("class", (element.get("class", "") + " depth-emphasis").strip())
                     edge_count += 1
 
-    bbox = get_art_bbox(visual_children, svg_path)
+    bbox = (min(b[0] for b in art_boxes), min(b[1] for b in art_boxes), max(b[2] for b in art_boxes), max(b[3] for b in art_boxes))
     if shadow is not None:
-        shadow_box = _shape_bounds(shadow, str(svg_path))
+        shadow_box = next((box for element, box in geometry if element is ground_shadow), None)
         if shadow_box:
             bbox = (min(bbox[0], shadow_box[0]), min(bbox[1], shadow_box[1]), max(bbox[2], shadow_box[2]), max(bbox[3], shadow_box[3]))
     width, height = bbox[2] - bbox[0], bbox[3] - bbox[1]
     if width <= 0 or height <= 0:
         raise ValueError(f"{svg_path}: zone de dessin vide")
+    # Reserve genuine vertical clearance between the enlarged scene and header/footer labels.
+    header_bottom = max((_label_bounds(label, str(svg_path))[3] for label in labels if float(label.get("y", "0")) <= 100), default=SAFE[1])
+    footer_top = min((_label_bounds(label, str(svg_path))[1] for label in labels if float(label.get("y", "0")) >= 200), default=SAFE[3])
+    safe_top = max(SAFE[1], header_bottom + 8.0)
+    safe_bottom = min(SAFE[3], footer_top - 8.0)
+    if safe_bottom <= safe_top:
+        raise ValueError(f"{svg_path}: aucun espace sûr entre titre et légendes")
+    available_width = SAFE[2]-SAFE[0]
+    available_height = safe_bottom-safe_top
+    scale = min(scale_cap, available_width/width, available_height/height)
+    scale = max(.82, scale)
     cx, cy = (bbox[0]+bbox[2])/2, (bbox[1]+bbox[3])/2
-    # Fit around the artwork's own center (not the viewport center) so asymmetric
-    # illustrations remain aligned with their labels and never leak out of the safe zone.
-    max_width = 2 * min(cx - SAFE[0], SAFE[2] - cx)
-    max_height = 2 * min(cy - SAFE[1], SAFE[3] - cy)
-    scale = min(scale_cap, max_width/width, max_height/height)
-    # Avoid any accidental shrinking; the unscaled sources already pass the safe area.
-    scale = max(1.0, scale)
-    dx, dy = cx*(1-scale), cy*(1-scale)
-    transformed = (cx-width*scale/2, cy-height*scale/2, cx+width*scale/2, cy+height*scale/2)
+    target_cx, target_cy = (SAFE[0]+SAFE[2])/2, (safe_top+safe_bottom)/2
+    dx, dy = target_cx-cx*scale, target_cy-cy*scale
+    transformed = (target_cx-width*scale/2, target_cy-height*scale/2, target_cx+width*scale/2, target_cy+height*scale/2)
     wrapper = ET.Element(f"{NS}g", {
         "class": "depth-scene", "data-safe-bounds": f"{transformed[0]:.3f} {transformed[1]:.3f} {transformed[2]-transformed[0]:.3f} {transformed[3]-transformed[1]:.3f}",
         "transform": f"translate({dx:.4f} {dy:.4f}) scale({scale:.4f})",
