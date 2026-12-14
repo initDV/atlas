@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
+<title>Fusible — surintensité et coupure</title><desc>L'élément fusible s'échauffe et s'ouvre sous une surintensité prolongée; le temps et le pouvoir de coupure dépendent du type choisi.</desc>
+<defs>
+ <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#72cbd1" /><stop offset=".45" stop-color="#246171" /><stop offset="1" stop-color="#102d3b" /></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bd" /><stop offset=".5" stop-color="#d6a655" /><stop offset="1" stop-color="#85552f" /></linearGradient>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6e9eb1" /><stop offset=".55" stop-color="#2e586d" /><stop offset="1" stop-color="#173647" /></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9ee6e5" stop-opacity=".5" /><stop offset=".5" stop-color="#27717d" stop-opacity=".34" /><stop offset="1" stop-color="#a7ece5" stop-opacity=".53" /></linearGradient>
+ <linearGradient id="dielectric" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#19505d" /><stop offset=".5" stop-color="#2f8790" /><stop offset="1" stop-color="#153b49" /></linearGradient>
+</defs>
+<style>
+@keyframes current-flow{to{stroke-dashoffset:-28}} .atlas-motion{animation:current-flow 1.8s linear infinite}
+.atlas-motion-off .atlas-motion { animation: none !important; }
+</style>
+<g stroke-linecap="round" stroke-linejoin="round"><rect x="112" y="132" width="256" height="48" rx="24" fill="url(#glass)" stroke="#b2e7ea" stroke-width="2" /><ellipse cx="126" cy="156" rx="15" ry="23" fill="#b98756" stroke="#ffe0a1" stroke-width="2" /><ellipse cx="354" cy="156" rx="15" ry="23" fill="#b98756" stroke="#ffe0a1" stroke-width="2" /><polyline fill="none" stroke="#ffc36b" stroke-width="4" points="126.00,156.00 216.00,156.00 229.00,148.00" /><polyline fill="none" stroke="#ffc36b" stroke-width="4" points="247.00,164.00 260.00,156.00 328.00,156.00" /><polyline stroke="#a4bcc2" stroke-width="4" points="78.00,156.00 115.00,156.00" /><polyline stroke="#a4bcc2" stroke-width="4" points="366.00,156.00 404.00,156.00" /><polyline class="atlas-motion" fill="none" stroke="#8be0b1" stroke-width="2.5" stroke-dasharray="7 6" points="80.00,156.00 158.00,156.00" /><circle cx="238" cy="150" r="4" fill="#ff9c70" /><polyline stroke="#ff9c70" stroke-width="2" points="228.00,142.00 222.00,134.00" /><polyline stroke="#ff9c70" stroke-width="2" points="244.00,142.00 250.00,134.00" /><polyline stroke="#ff9c70" stroke-width="2" points="233.00,162.00 226.00,169.00" /><polyline stroke="#ff9c70" stroke-width="2" points="246.00,162.00 253.00,169.00" /><polyline stroke="#74949c" stroke-width="1.5" stroke-dasharray="5 5" points="149.00,198.00 219.00,198.00" /><polyline stroke="#74949c" stroke-width="1.5" stroke-dasharray="5 5" points="257.00,198.00 327.00,198.00" /><polyline stroke="#f39abb" stroke-width="2.5" points="226.00,190.00 250.00,206.00" /><polyline stroke="#f39abb" stroke-width="2.5" points="250.00,190.00 226.00,206.00" /></g>
+<text x="240" y="49" text-anchor="middle" fill="#e8fcff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Fusible</text>
+<text x="240" y="78" text-anchor="middle" fill="#88efbd" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Lot 01 · Matériel électronique</text>
+<text x="102" y="260" text-anchor="middle" fill="#69a7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Lien fusible</text>
+<text x="240" y="260" text-anchor="middle" fill="#ffc36b" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Courant</text>
+<text x="378" y="260" text-anchor="middle" fill="#88efbd" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Coupure</text>
+</svg>

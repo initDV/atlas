@@ -1,0 +1,12 @@
+{
+  "id": "elec-077-boitiers-tht-smd",
+  "title_fr": "ELEC-077 — Traversant et montage SMD",
+  "domain_id": "electronics",
+  "description_fr": "Le boîtier traversant traverse le PCB; le composant SMD se soude sur pads de surface. Montage ne préjuge pas de fiabilité.",
+  "triggers": [
+    "Traversant et montage SMD PCB circuit imprimé fabrication cuivre"
+  ],
+  "svg": "holograms/elec-077-boitiers-tht-smd.svg",
+  "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour traversant et montage smd.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+}

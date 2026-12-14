@@ -1,0 +1,12 @@
+{
+  "id": "cpu-080-dvfs-cstates",
+  "title_fr": "CPU-080 — DVFS, veille et performance par watt",
+  "domain_id": "processor",
+  "description_fr": "Le processeur adapte fréquence et tension à la demande, puis réduit l’activité lors des périodes d’inactivité.",
+  "triggers": [
+    "DVFS états veille fréquence tension performance par watt P states C states"
+  ],
+  "svg": "holograms/cpu-080-dvfs-cstates.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-05.md",
+  "animation_description_fr": "Les points de fonctionnement s’ajustent entre forte activité et veille en faisant varier puissance et performance."
+}

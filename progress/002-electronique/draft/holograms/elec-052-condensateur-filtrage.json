@@ -1,0 +1,12 @@
+{
+  "id": "elec-052-condensateur-filtrage",
+  "title_fr": "ELEC-052 — Filtrage par condensateur",
+  "domain_id": "electronics",
+  "description_fr": "Le condensateur se recharge près des crêtes et fournit du courant entre elles; charge, capacité et fréquence influencent l’ondulation résiduelle.",
+  "triggers": [
+    "Filtrage par condensateur électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-052-condensateur-filtrage.svg",
+  "animation_description_fr": "Le condensateur réservoir lisse la tension redressée sans supprimer toute ondulation.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-023-mosfet-n-cote-bas",
+  "title_fr": "ELEC-023 — MOSFET canal N côté bas",
+  "domain_id": "electronics",
+  "description_fr": "Le MOSFET canal N commute le retour de charge; la commande dépend de VGS mesurée entre grille et source. La diode de corps reste distincte du canal commandé.",
+  "triggers": [
+    "MOSFET N low side côté bas commande VGS charge drain source diode corps"
+  ],
+  "svg": "holograms/elec-023-mosfet-n-cote-bas.svg",
+  "animation_description_fr": "La commande référencée à la source ouvre le canal et établit le trajet de courant côté bas.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+}

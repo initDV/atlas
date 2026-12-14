@@ -1,0 +1,12 @@
+{
+  "id": "cpu-076-benchmark-reproducible",
+  "title_fr": "CPU-076 — Benchmark juste et reproductible",
+  "domain_id": "processor",
+  "description_fr": "Comparer une même charge, une configuration documentée et plusieurs mesures plutôt qu’un score isolé.",
+  "triggers": [
+    "benchmark test reproductible performance comparaison score mesures"
+  ],
+  "svg": "holograms/cpu-076-benchmark-reproducible.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
+  "animation_description_fr": "La même charge traverse une configuration notée puis trois répétitions donnent une comparaison plus fiable."
+}

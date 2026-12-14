@@ -1,0 +1,12 @@
+{
+  "id": "elec-080-dissipateur-chemin-thermique",
+  "title_fr": "ELEC-080 — Dissipateur et chemin thermique",
+  "domain_id": "electronics",
+  "description_fr": "La chaleur suit jonction, boîtier, interface, dissipateur puis air; dimensionnement exige puissance et conditions réelles.",
+  "triggers": [
+    "Dissipateur et chemin thermique PCB circuit imprimé fabrication cuivre"
+  ],
+  "svg": "holograms/elec-080-dissipateur-chemin-thermique.svg",
+  "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour dissipateur et chemin thermique.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+}

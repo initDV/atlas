@@ -1,0 +1,12 @@
+{
+  "id": "elec-008-fusible-coupure",
+  "title_fr": "ELEC-008 — Fusible — surintensité et coupure",
+  "domain_id": "electronics",
+  "description_fr": "L'élément fusible s'échauffe et s'ouvre sous une surintensité prolongée; le temps et le pouvoir de coupure dépendent du type choisi.",
+  "triggers": [
+    "fusible surintensité coupure élément fusible ampérage"
+  ],
+  "svg": "holograms/elec-008-fusible-coupure.svg",
+  "animation_description_fr": "Le courant traverse l'élément fusible puis s'arrête lorsque le lien est rompu.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-001-resistance-dissipation",
+  "title_fr": "ELEC-001 — Résistance — valeur et dissipation",
+  "domain_id": "electronics",
+  "description_fr": "Une résistance transforme une partie de l'énergie électrique en chaleur; sa valeur, sa tolérance et sa puissance admissible sont des caractéristiques distinctes.",
+  "triggers": [
+    "résistance ohm résistance électrique resistor dissipation ohms"
+  ],
+  "svg": "holograms/elec-001-resistance-dissipation.svg",
+  "animation_description_fr": "Le courant traverse la piste résistive tandis que la chaleur se diffuse vers l’air.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+}

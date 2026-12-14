@@ -1,0 +1,12 @@
+{
+  "id": "elec-021-bjt-interrupteur-sature",
+  "title_fr": "ELEC-021 — BJT en interrupteur saturé",
+  "domain_id": "electronics",
+  "description_fr": "Un BJT passe du blocage à la conduction puis à la saturation; la relation IC≈β·IB ne dimensionne pas la région saturée et la commande de base doit être adaptée.",
+  "triggers": [
+    "BJT transistor NPN interrupteur blocage saturation résistance base charge collecteur"
+  ],
+  "svg": "holograms/elec-021-bjt-interrupteur-sature.svg",
+  "animation_description_fr": "Le courant de base commande le passage du transistor entre blocage et conduction saturée.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+}

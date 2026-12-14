@@ -1,0 +1,12 @@
+{
+  "id": "elec-009-relais-electromecanique",
+  "title_fr": "ELEC-009 — Relais électromécanique — bobine et contacts",
+  "domain_id": "electronics",
+  "description_fr": "Une bobine devient un électroaimant et déplace une armature qui commute des contacts; commande et circuit de charge restent isolés mécaniquement.",
+  "triggers": [
+    "relais bobine armature contacts normalement ouvert fermé"
+  ],
+  "svg": "holograms/elec-009-relais-electromecanique.svg",
+  "animation_description_fr": "La bobine attire l'armature et rapproche le contact mobile du contact normalement ouvert.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+}

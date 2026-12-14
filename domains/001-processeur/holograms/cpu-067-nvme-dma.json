@@ -1,0 +1,12 @@
+{
+  "id": "cpu-067-nvme-dma",
+  "title_fr": "CPU-067 — CPU, SSD NVMe et DMA",
+  "domain_id": "processor",
+  "description_fr": "Le processeur soumet une commande; le contrôleur NVMe transfère les données vers la mémoire par DMA.",
+  "triggers": [
+    "NVMe SSD DMA transfert direct mémoire commande lecture écriture"
+  ],
+  "svg": "holograms/cpu-067-nvme-dma.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-03.md",
+  "animation_description_fr": "La commande part du cœur puis des impulsions de données vont du SSD NVMe vers la mémoire sans copie octet par octet par le CPU."
+}

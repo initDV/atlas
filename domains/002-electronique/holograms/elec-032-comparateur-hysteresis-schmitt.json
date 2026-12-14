@@ -1,0 +1,12 @@
+{
+  "id": "elec-032-comparateur-hysteresis-schmitt",
+  "title_fr": "ELEC-032 — Comparateur et hystérésis de Schmitt",
+  "domain_id": "electronics",
+  "description_fr": "Un comparateur bascule selon ses entrées; une rétroaction positive crée des seuils de commutation différents à la montée et à la descente du signal.",
+  "triggers": [
+    "comparateur Schmitt trigger hystérésis seuil haut bas rétroaction positive"
+  ],
+  "svg": "holograms/elec-032-comparateur-hysteresis-schmitt.svg",
+  "animation_description_fr": "La sortie bascule au seuil haut à la montée puis au seuil bas à la descente.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+}

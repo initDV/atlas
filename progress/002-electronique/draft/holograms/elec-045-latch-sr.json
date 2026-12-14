@@ -1,0 +1,12 @@
+{
+  "id": "elec-045-latch-sr",
+  "title_fr": "ELEC-045 — Latch SR",
+  "domain_id": "electronics",
+  "description_fr": "Deux portes croisées mémorisent un état; la combinaison interdite dépend des portes choisies et de leurs entrées actives-hautes ou actives-basses.",
+  "triggers": [
+    "Latch SR électronique logique numérique composant matériel"
+  ],
+  "svg": "holograms/elec-045-latch-sr.svg",
+  "animation_description_fr": "Les boucles de rétroaction conservent Q et Q barre.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+}

@@ -1,0 +1,1322 @@
+{
+  "domain": "002 — Matériel électronique",
+  "state": "Lot 08 clos — lot 09 recherché; dessins à produire",
+  "overall": {
+    "planned": 100,
+    "researched": 90,
+    "drawn": 80,
+    "validated": 80,
+    "corrected": 80,
+    "closedLots": 8,
+    "visualReviewed": 80
+  },
+  "currentLot": 9,
+  "updatedAt": "2026-12-11T12:45:00Z",
+  "closureNote": "Lots 01–08 clos jusqu’à ELEC-080. Les dix sujets du lot 09 sont recherchés; dessins et validation restent à faire. Domaine toujours non publié.",
+  "process": [
+    {
+      "name": "Recherche de chaque sujet",
+      "state": "terminée — 10 fiches ELEC-081–090"
+    },
+    {
+      "name": "Production des 10 SVG et JSON en perspective",
+      "state": "à faire — lot 09"
+    },
+    {
+      "name": "Validation automatique des 10",
+      "state": "à faire"
+    },
+    {
+      "name": "Revue des rendus Chromium",
+      "state": "à faire"
+    },
+    {
+      "name": "Corrections puis nouvelle validation",
+      "state": "à faire"
+    },
+    {
+      "name": "Clôture du lot avant ouverture du suivant",
+      "state": "en attente dessins/revue — lots 01–08 clos"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "ELEC-001",
+      "title": "Résistance : valeur, tolérance et dissipation",
+      "research": "Résistance, loi V–I, puissance et échauffement; pas de puissance universelle liée à la taille.",
+      "source": "Lessons in Electric Circuits, vol. I, §§2.3–2.5, p.42–51",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-002",
+      "title": "Condensateur : charge et champ électrique",
+      "research": "Armatures/diélectrique, C=Q/V, énergie ½CV² et i=C·dV/dt; les électrons ne traversent pas le diélectrique.",
+      "source": "Lessons in Electric Circuits, vol. I, ch.13 et §16.2",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-003",
+      "title": "Condensateur céramique multicouche (MLCC)",
+      "research": "Électrodes alternées et couches céramiques; effet du biais DC et des limites dépend du diélectrique et de la référence.",
+      "source": "Théorie du condensateur: vol. I §§13.1–13.3; courbes Murata SimSurfing (dépôt secondaire CDFER, 2025), sans valeur reprise.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-004",
+      "title": "Condensateur électrolytique polarisé",
+      "research": "Couche d’oxyde et polarité selon la famille; limites d’ondulation, température et durée de vie dépendent du fabricant.",
+      "source": "Principe et polarité: vol. I ch.13; aucune fiche fabricant récente mobilisée, donc diagramme qualitatif et aucun rating générique.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-005",
+      "title": "Inductance et noyau magnétique",
+      "research": "Flux créé par le courant, v=L·di/dt, énergie ½LI²; pertes et saturation distinguent le composant réel.",
+      "source": "Lessons in Electric Circuits, vol. I, ch.15; vol. II, §§3.2–3.5",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-006",
+      "title": "Potentiomètre et résistance variable",
+      "research": "Piste et curseur; diviseur à trois bornes ou rhéostat à deux; la charge affecte la sortie.",
+      "source": "Vol. I, §2.5 et §6.1; réseaux série/parallèle",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-007",
+      "title": "Transformateur basse fréquence",
+      "research": "Deux enroulements couplés par un flux variable; rapport de spires et tension idéalement liés; pas de transfert idéal de puissance gratuit.",
+      "source": "Lessons in Electric Circuits, vol. II, ch.9, p.218–281",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/2-alternating-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-008",
+      "title": "Fusible et coupure sur surintensité",
+      "research": "Échauffement puis ouverture; courant et durée déterminent la coupure; calibre nominal n’est pas un seuil instantané.",
+      "source": "Lessons in Electric Circuits, vol. I, §12.4, p.419 et ch.3 sécurité",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-009",
+      "title": "Relais électromécanique",
+      "research": "Bobine/électroaimant actionne une armature et des contacts NO/NC; commande et charge sont représentées séparément.",
+      "source": "Lessons in Electric Circuits, vol. I, ch.14, p.466–467",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-010",
+      "title": "Interrupteur et commutation mécanique",
+      "research": "Contact ouvert/fermé; transitions et rebond sont distincts de l’état logique stable; capacités électriques dépendent du modèle.",
+      "source": "Lessons in Electric Circuits, vol. I, §§1.3–1.6 et §2.7; forme d’onde vol. II, §1.2",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-011",
+      "title": "Dopage P/N et porteurs",
+      "research": "Donneurs → électrons majoritaires en N; accepteurs → trous majoritaires en P. Distinguer porteurs libres des dopants ionisés fixes.",
+      "source": "Lessons in Electric Circuits, vol. III, §2.6, p.55",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-012",
+      "title": "Jonction PN à l’équilibre",
+      "research": "Diffusion/recombinaison crée une région appauvrie; ions fixes donnent un champ N→P qui contrebalance la diffusion nette.",
+      "source": "Lessons in Electric Circuits, vol. III, §2.6, p.55",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-013",
+      "title": "Diode de redressement",
+      "research": "Jonction PN: conduction directe, fuite inverse puis rupture selon la référence; loi I–V non linéaire.",
+      "source": "Lessons in Electric Circuits, vol. III, §§2.7 et 3.2–3.4, p.58, 97–109",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-014",
+      "title": "Diode Schottky",
+      "research": "Jonction métal–semiconducteur et transport par porteurs majoritaires; fuite et tenue inverse dépendent du modèle.",
+      "source": "Lessons in Electric Circuits, vol. III, chap.3 — modèles et limites de diodes",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-015",
+      "title": "Diode Zener en régulation",
+      "research": "Utilisée en polarisation inverse dans la zone de rupture avec résistance de limitation; tension dépend du courant et de la température.",
+      "source": "Lessons in Electric Circuits, vol. III, §3.11, p.142 et §3.3",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-016",
+      "title": "Diode TVS de protection transitoire",
+      "research": "Montage en dérivation pour détourner un transitoire; clamp et énergie admissible dépendent de l’impulsion, du circuit et du composant.",
+      "source": "Principe diode/ratings: Lessons in Electric Circuits, vol. III, §§3.2–3.4; dessin limité au concept, pas au rating.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-017",
+      "title": "DEL — émission de lumière",
+      "research": "Injection de porteurs et recombinaison radiative/non radiative; couleur dépend du matériau; le courant d’application doit être limité.",
+      "source": "Virtual Labs IIITH, theory.md « LED Operation »; vol. III, §2.7",
+      "url": "https://github.com/virtual-labs/exp-optoelectronics-photodiodes-iiith/blob/main/experiment/theory.md",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-018",
+      "title": "Photodiode et photocourant",
+      "research": "Photons génèrent des paires électron-trou, séparées par le champ de jonction; modes photovoltaïque ou photoconductif selon le circuit.",
+      "source": "Virtual Labs IIITH, theory.md; références du dépôt vers Neamen et Sze/Ng non consultées directement.",
+      "url": "https://github.com/virtual-labs/exp-optoelectronics-photodiodes-iiith/blob/main/experiment/theory.md",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-019",
+      "title": "Transistor bipolaire NPN et PNP",
+      "research": "Émetteur, base mince, collecteur; région active différente de la saturation; β dépend du composant et du point de fonctionnement.",
+      "source": "Lessons in Electric Circuits, vol. III, §2.8, p.62 et chap.4, p.178–282",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-020",
+      "title": "MOSFET d’enrichissement — commande VGS",
+      "research": "VGS commande le canal sous l’oxyde isolant; VGS(th) est défini à faible courant et ne garantit pas un faible RDS(on); diode de corps selon structure.",
+      "source": "Lessons in Electric Circuits, vol. III, §2.10, p.70–75",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "visualReviewed": true,
+        "corrected": true
+      }
+    },
+    {
+      "id": "ELEC-041",
+      "title": "Inverseur CMOS",
+      "research": "Une paire PMOS/NMOS complémentaire relie la sortie au rail haut ou au retour selon l’entrée; les pertes réelles dépendent de la charge et des transitions.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-042",
+      "title": "Porte NAND CMOS",
+      "research": "La NAND à deux entrées utilise des NMOS en série pour le tirage bas et des PMOS en parallèle pour le tirage haut; Y = non(A et B).",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-043",
+      "title": "Porte NOR CMOS",
+      "research": "La NOR réalise Y = non(A ou B); son pull-down NMOS est parallèle et son pull-up PMOS en série pour deux entrées.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-044",
+      "title": "Trigger de Schmitt logique",
+      "research": "L’hystérésis crée des seuils distincts pour fronts montants et descendants, améliorant l’immunité au bruit; seuils et polarité dépendent de la référence.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-045",
+      "title": "Latch SR",
+      "research": "Deux portes croisées mémorisent un état; la combinaison interdite dépend des portes choisies et de leurs entrées actives-hautes ou actives-basses.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-046",
+      "title": "Bascule D sur front",
+      "research": "La bascule capture D au front actif d’horloge puis conserve Q; les exigences de setup, hold et propagation sont propres au composant.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-047",
+      "title": "Compteur binaire",
+      "research": "Les bascules produisent une séquence d’états binaires; un compteur ripple propage les transitions étage par étage, contrairement à une architecture synchrone.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-048",
+      "title": "Multiplexeur numérique",
+      "research": "Un multiplexeur dirige un signal parmi plusieurs entrées vers une sortie selon ses lignes de sélection; il ne doit pas être confondu avec un démultiplexeur.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-049",
+      "title": "NE555 en astable",
+      "research": "Le timer commute périodiquement pendant la charge et décharge d’un condensateur; fréquence et rapport cyclique dépendent du schéma, des composants et de leurs tolérances.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-050",
+      "title": "Niveaux logiques et marges de bruit",
+      "research": "Les plages garanties VIL/VIH et VOL/VOH définissent l’interfaçage; les marges de bruit et la compatibilité dépendent des familles, alimentations et charges.",
+      "source": "Lessons in Electric Circuits, vol. IV, chapitres 3, 9–12; synthèse individuelle dans le rapport du lot 05.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-051",
+      "title": "Pont redresseur",
+      "research": "Un pont quatre diodes redresse les deux alternances; le courant dans la charge garde le même sens, mais la sortie reste pulsée.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-052",
+      "title": "Filtrage par condensateur",
+      "research": "Le condensateur se recharge près des crêtes et fournit du courant entre elles; charge, capacité et fréquence influencent l’ondulation résiduelle.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-053",
+      "title": "Régulateur linéaire",
+      "research": "Un élément série contrôle la sortie en régime linéaire; la puissance dissipée devient chaleur et les limites thermiques dépendent du composant.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-054",
+      "title": "Régulateur LDO",
+      "research": "Un LDO vise une faible marge entrée-sortie dans des conditions spécifiées; dropout et stabilité varient avec courant, température et composants externes.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-055",
+      "title": "Convertisseur abaisseur buck",
+      "research": "L’interrupteur hache l’entrée; inductance et chemin de roue libre transfèrent l’énergie vers le condensateur et la charge.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-056",
+      "title": "Convertisseur élévateur boost",
+      "research": "L’inductance stocke l’énergie lorsque l’interrupteur conduit; à l’ouverture, elle transfère l’énergie vers la sortie via le redressement.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-057",
+      "title": "Buck-boost inverseur",
+      "research": "La topologie buck-boost inverseuse classique stocke puis transfère l’énergie avec polarité de sortie opposée; d’autres architectures buck-boost diffèrent.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-058",
+      "title": "Convertisseur flyback isolé",
+      "research": "L’énergie est stockée côté primaire pendant la conduction et transférée au secondaire après commutation; isolement fonctionnel ne signifie pas certification de sécurité.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-059",
+      "title": "Charge pump capacitive",
+      "research": "Des interrupteurs cadencés reconfigurent des condensateurs pour transférer la charge; courant et ondulation dépendent de la topologie et de la charge.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-060",
+      "title": "Batterie et gestion de charge",
+      "research": "Une cellule et un pack, leurs protections et le chargeur sont distincts; le profil de charge dépend strictement de la chimie et du fabricant.",
+      "source": "Lessons in Electric Circuits, vols. I–III; notes sujet par sujet dans le rapport du lot 06.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-061",
+      "title": "Thermistance NTC et diviseur de mesure",
+      "research": "Résistance NTC généralement décroissante avec température; diviseur vers ADC, relation non linéaire et auto-échauffement à considérer.",
+      "source": "Infineon PSoC 6 low-power SAR ADC thermistor/ALS example",
+      "url": "https://github.com/cypresssemiconductorco/mtb-example-psoc6-low-power-sar-adc-thermistor-als",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-062",
+      "title": "RTD et mesure résistive de température",
+      "research": "Élément métallique résistif; fils, excitation et auto-échauffement influencent la lecture. Compensation selon câblage 2/3/4 fils.",
+      "source": "Lessons in Electric Circuits, vol. I §9.6; limitations et source décrites au rapport 07",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-063",
+      "title": "Pont de Wheatstone et jauge de contrainte",
+      "research": "Quatre bras, déséquilibre différentiel suite à une petite variation résistive; dérive thermique et fils à gérer.",
+      "source": "Lessons in Electric Circuits, vol. I §§9.6–9.7",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-064",
+      "title": "Capteur Hall",
+      "research": "Champ magnétique converti en tension analogique ou état commuté selon la variante et le composant.",
+      "source": "XinaBox SE01 Hall sensor library; non généralisé à tous les capteurs Hall",
+      "url": "https://github.com/xinabox/arduino-SE01",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-065",
+      "title": "Phototransistor et détection optique",
+      "research": "Lumière commande un courant photo, converti en tension par la charge; responsivité et vitesse dépendent du composant.",
+      "source": "Infineon sensor-light library (TEMT6000, niveau relatif)",
+      "url": "https://github.com/Infineon/sensor-light",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-066",
+      "title": "Conditionnement d’un capteur faible niveau",
+      "research": "Chaîne possible excitation, amplification différentielle, filtrage et référence avant l’ADC; les limites réelles se cumulent.",
+      "source": "Lessons in Electric Circuits, vol. I §9.7 et vol. IV §13.10",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-067",
+      "title": "Échantillonneur-bloqueur",
+      "research": "Interrupteur capture une tension, condensateur la conserve pendant conversion; droop, fuite et temps d’acquisition sont propres au montage.",
+      "source": "Projet pédagogique ADC-TEAM2020/avsdadc_3v3, architecture illustrative et non optimisée",
+      "url": "https://github.com/ADC-TEAM2020/avsdadc_3v3",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-068",
+      "title": "Convertisseur analogique-numérique SAR",
+      "research": "Registre essaie successivement les bits du MSB au LSB avec DAC et comparateur.",
+      "source": "Lessons in Electric Circuits, vol. IV §13.6",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-069",
+      "title": "Convertisseur numérique-analogique R-2R",
+      "research": "Réseau d’échelle à rapports R et 2R produit une somme pondérée de bits vers une sortie analogique.",
+      "source": "Lessons in Electric Circuits, vol. IV §13.3",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-070",
+      "title": "Quantification, résolution et bruit d’un ADC",
+      "research": "Codes discrets définis sur une plage; pas nominal, précision, bruit et cadence sont des notions différentes.",
+      "source": "Lessons in Electric Circuits, vol. IV §13.10",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-021",
+      "title": "BJT en interrupteur saturé",
+      "research": "Un BJT passe du blocage à la conduction puis à la saturation; la relation IC≈β·IB ne dimensionne pas la région saturée et la commande de base doit être adaptée.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-022",
+      "title": "BJT amplificateur à émetteur commun",
+      "research": "Autour d’un point de repos en région active, l’étage à émetteur commun fournit une sortie inversée; son gain dépend du transistor, de la polarisation, des résistances et de la charge.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-023",
+      "title": "MOSFET canal N côté bas",
+      "research": "Le MOSFET canal N commute le retour de charge; la commande dépend de VGS mesurée entre grille et source. La diode de corps reste distincte du canal commandé.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-024",
+      "title": "MOSFET canal P côté haut",
+      "research": "Un MOSFET canal P placé entre le rail positif et la charge se commande par VGS par rapport à sa source; la référence de grille et les limites doivent être vérifiées pour le composant choisi.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-025",
+      "title": "MOSFET de puissance — pertes et chaleur",
+      "research": "Les pertes de conduction sont approximées par ID²RDS(on) dans le régime résistif; commutation, température, boîtier et évacuation thermique modifient les pertes réelles.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-026",
+      "title": "Charge de grille et driver MOSFET",
+      "research": "La grille MOSFET isolée demande un courant transitoire pour déplacer sa charge; le driver doit charger et décharger la grille dans les conditions du composant et de la vitesse visée.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-027",
+      "title": "IGBT — grille MOS et conduction bipolaire",
+      "research": "L’IGBT combine une grille isolée de commande MOS et une conduction bipolaire de puissance; ses pertes et sa commutation diffèrent d’un MOSFET.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-028",
+      "title": "Thyristor SCR et verrouillage",
+      "research": "Le SCR est une structure PNPN déclenchée par une impulsion de gâchette; il reste conducteur jusqu’à ce que le courant principal retombe sous le courant de maintien du dispositif.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-029",
+      "title": "TRIAC pour charge alternative",
+      "research": "Le TRIAC conduit dans les deux directions de courant après déclenchement de gâchette; l’extinction dépend du courant et peut être délicate avec une charge inductive.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-030",
+      "title": "Optocoupleur et barrière d’isolation",
+      "research": "Une LED transmet un signal lumineux à un photodétecteur de l’autre côté d’une barrière sans liaison conductrice directe; isolation réglementaire et CTR dépendent de la référence.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 03; vol. III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-031",
+      "title": "Amplificateur opérationnel et rétroaction",
+      "research": "L’AOP amplifie la différence de ses entrées; la contre-réaction négative fixe le comportement tant que mode commun, sortie et stabilité restent dans leurs limites.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-032",
+      "title": "Comparateur et hystérésis de Schmitt",
+      "research": "Un comparateur bascule selon ses entrées; une rétroaction positive crée des seuils de commutation différents à la montée et à la descente du signal.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-033",
+      "title": "Amplificateur différentiel",
+      "research": "Un étage différentiel amplifie la différence des signaux et rejette une partie de leur mode commun; l’appariement des résistances et les limites réelles contrôlent ce rejet.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-034",
+      "title": "Amplificateur d’instrumentation",
+      "research": "Une architecture d’instrumentation offre une entrée différentielle de forte impédance et un réglage de gain; offset, bruit, mode commun et sortie restent bornés par le circuit intégré.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-035",
+      "title": "Filtre RC passe-bas",
+      "research": "Une résistance en série et un condensateur au retour forment un passe-bas; atténuation et fréquence caractéristique dépendent de R, C et de la charge.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-036",
+      "title": "Filtre RC passe-haut",
+      "research": "Un condensateur en série et une résistance au retour transmettent davantage les variations rapides que le continu; le comportement dépend de la source et de la charge.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-037",
+      "title": "Filtre actif à amplificateur opérationnel",
+      "research": "Un réseau RC associé à un AOP met en forme la réponse fréquentielle et peut apporter du gain; stabilité, bande passante et slew-rate de l’AOP limitent le filtre réel.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-038",
+      "title": "Oscillateur à quartz",
+      "research": "Le quartz est un résonateur passif; un amplificateur et son réseau de charge entretiennent l’oscillation près d’un mode propre. Les conditions de démarrage et la fréquence dépendent du circuit et du quartz.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-039",
+      "title": "Générateur RC et oscillation",
+      "research": "Un oscillateur RC nécessite un étage actif et une rétroaction avec gain et phase suffisants; le réseau RC seul ne maintient pas l’énergie de l’oscillation.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-040",
+      "title": "Référence de tension",
+      "research": "Une référence fournit un point de tension d’appui stable sous conditions spécifiées; elle n’est pas nécessairement un rail de puissance et sa dérive, son bruit et son courant dépendent de la référence.",
+      "source": "Notes individuelles enregistrées dans les rapports du lot 04; vols. II–III Kuphaldt.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/3-semiconductors.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-071",
+      "title": "Carte électronique multicouche",
+      "research": "Empilement de couches cuivre et diélectriques avec masque, sérigraphie et vias; construction dépend du fabricant.",
+      "source": "hemalchevli/Tips-and-tricks",
+      "url": "https://github.com/hemalchevli/Tips-and-tricks",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-072",
+      "title": "Piste cuivre, largeur et échauffement",
+      "research": "Résistance et échauffement dépendent de largeur, épaisseur, longueur, cuivre et environnement; capacité courant non universelle.",
+      "source": "jnoss/pcb-checklist; aucun ampérage générique repris",
+      "url": "https://github.com/jnoss/pcb-checklist",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-073",
+      "title": "Via traversant, borgne et enterré",
+      "research": "Connexions verticales de profondeur différente; procédé, stub et capacité dépendent du stackup et de la fab.",
+      "source": "hemalchevli/Tips-and-tricks",
+      "url": "https://github.com/hemalchevli/Tips-and-tricks",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-074",
+      "title": "Plan de masse et retour du courant",
+      "research": "Retour suit chemins disponibles proches; fente ou référence rompue peut agrandir boucle et modifier comportement.",
+      "source": "hemalchevli/Tips-and-tricks; nuances et limites au rapport du lot 08",
+      "url": "https://github.com/hemalchevli/Tips-and-tricks",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-075",
+      "title": "Découplage près des pins",
+      "research": "Condensateur de bypass forme une boucle de courant locale; choix du composant dépend du circuit/fréquence/datasheet.",
+      "source": "jnoss/pcb-checklist",
+      "url": "https://github.com/jnoss/pcb-checklist",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-076",
+      "title": "Paire différentielle sur PCB",
+      "research": "Deux traces couplées avec impédance et retour liées au stackup; dimensions sont protocole et fab-dépendantes.",
+      "source": "scientist444/usb-2-0-pcb-routing-guide; exemple USB non généralisé",
+      "url": "https://github.com/scientist444/usb-2-0-pcb-routing-guide",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-077",
+      "title": "Traversant et montage en surface",
+      "research": "Broches traversantes et pads SMD diffèrent de géométrie et d’assemblage; pas de hiérarchie de fiabilité universelle.",
+      "source": "jnoss/pcb-checklist; limites de fabrication et empreintes",
+      "url": "https://github.com/jnoss/pcb-checklist",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-078",
+      "title": "Soudure et joint fiable",
+      "research": "Mouillage, pont et manque de brasure sont défauts différents; inspection visuelle seule ne révèle pas tous les défauts.",
+      "source": "jnoss/pcb-checklist, checklist générale non normative",
+      "url": "https://github.com/jnoss/pcb-checklist",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-079",
+      "title": "Empreinte PCB et brochage",
+      "research": "Pads numérotés, orientation et pin-1 associent footprint au brochage de la datasheet exacte.",
+      "source": "jnoss/pcb-checklist; vérifier la datasheet et échelle 1:1",
+      "url": "https://github.com/jnoss/pcb-checklist",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-080",
+      "title": "Dissipateur et chemin thermique",
+      "research": "Chemin jonction-boîtier-interface-dissipateur-air; calcul dépend de puissance, surface, ambiance et composants.",
+      "source": "jnoss/pcb-checklist; documentation composants et fab à consulter",
+      "url": "https://github.com/jnoss/pcb-checklist",
+      "progress": {
+        "researched": true,
+        "drawn": true,
+        "validated": true,
+        "corrected": true,
+        "visualReviewed": true
+      }
+    },
+    {
+      "id": "ELEC-081",
+      "title": "Mesure de tension au multimètre",
+      "research": "Le voltmètre se branche en parallèle; impédance d’entrée et gamme influencent la mesure.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-082",
+      "title": "Mesure de courant au multimètre",
+      "research": "L’ampèremètre s’insère en série; branchement parallèle sur une source peut court-circuiter.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-083",
+      "title": "Résistance et test diode hors tension",
+      "research": "L’ohmmètre injecte son propre stimulus; vérifier absence d’énergie et condensateurs déchargés selon procédure adaptée.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-084",
+      "title": "Sonde oscilloscope x1 et x10",
+      "research": "Le ratio et la capacité d’entrée de la sonde influencent atténuation et charge du circuit; réglages instrument et sonde doivent correspondre.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/florentbr/OWON-VDS1022",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-085",
+      "title": "Sonde différentielle et masse",
+      "research": "Une sonde différentielle mesure deux potentiels; masse commune de scope peut relier à la terre et court-circuiter un nœud non prévu.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/florentbr/OWON-VDS1022",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-086",
+      "title": "Analyseur logique et seuils",
+      "research": "Les seuils et paramètres d’échantillonnage conditionnent la capture numérique et son décodage.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/4-digital.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-087",
+      "title": "Alimentation de laboratoire CC/CV",
+      "research": "Tension constante et limitation de courant produisent des modes distincts; interprétation dépend du modèle et du réglage.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-088",
+      "title": "Décharge de condensateur",
+      "research": "Un condensateur peut conserver une tension après coupure; procédure et vérification adaptées sont nécessaires avant intervention.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/suddenven/all-about-circuits-textbook/blob/master/1-direct-current.pdf",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-089",
+      "title": "Protection contre ESD",
+      "research": "Zone, tapis, bracelet et emballage ESD réduisent les risques pour composants sensibles; ESD ne protège pas contre choc électrique.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://gist.github.com/nup002/912383615b12dc1ec44ae9004c40b11f",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    },
+    {
+      "id": "ELEC-090",
+      "title": "Isolation galvanique et distances",
+      "research": "Isolation fonctionnelle, de base ou renforcée dépend de la norme, tension et environnement; aucun espacement universel.",
+      "source": "DOMAIN-2-RESEARCH-BATCH-09.md; limites instrument et sécurité explicitées, aucune valeur normative universelle transposée.",
+      "url": "https://github.com/nup002/912383615b12dc1ec44ae9004c40b11f",
+      "progress": {
+        "researched": true,
+        "drawn": false,
+        "validated": false,
+        "corrected": false,
+        "visualReviewed": false
+      }
+    }
+  ],
+  "corrections": [
+    "Lot 01 : terminaisons MLCC alternées; polarités du condensateur électrolytique montrées; courbe B–H qualitative; fusible représenté ouvert.",
+    "Lot 02 : dessin en perspective/coupe 3D; marques de dopant fixe distinguées des porteurs mobiles; labels resserrés dans la marge sûre.",
+    "À confirmer pendant la revue du lot 02 : direction N→P du champ à l’équilibre; sens anode→cathode; TVS en dérivation; distinction photodiode/DEL; diode de corps MOSFET.",
+    "Toujours éviter des seuils universels, ratings ou spécifications de pièce sans fiche de référence actuelle.",
+    "Pour les lots suivants : ne pas présenter β BJT comme constant, VGS(th) comme pleinement passant, ni l’AOP comme comparateur idéal."
+  ],
+  "report": "/report/09",
+  "subjectPlan": "/topics",
+  "currentBatch": {
+    "range": "ELEC-081 à ELEC-090",
+    "researched": 10,
+    "drawn": 0,
+    "validated": 0,
+    "visualReviewed": 0,
+    "corrected": 0,
+    "closed": false
+  }
+}

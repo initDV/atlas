@@ -1,0 +1,12 @@
+{
+  "id": "cpu-074-ipc",
+  "title_fr": "CPU-074 — IPC",
+  "domain_id": "processor",
+  "description_fr": "L’IPC moyen varie selon le travail exécuté, ses dépendances et les attentes de données.",
+  "triggers": [
+    "IPC instruction par cycle moyenne processeur travail charge"
+  ],
+  "svg": "holograms/cpu-074-ipc.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
+  "animation_description_fr": "Les cases d’instructions se retirent à des rythmes différents selon les cycles et la moyenne se stabilise."
+}

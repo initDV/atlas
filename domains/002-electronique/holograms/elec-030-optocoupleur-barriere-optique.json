@@ -1,0 +1,12 @@
+{
+  "id": "elec-030-optocoupleur-barriere-optique",
+  "title_fr": "ELEC-030 — Optocoupleur et barrière d’isolation",
+  "domain_id": "electronics",
+  "description_fr": "Une LED transmet un signal lumineux à un photodétecteur de l’autre côté d’une barrière sans liaison conductrice directe; isolation réglementaire et CTR dépendent de la référence.",
+  "triggers": [
+    "optocoupleur optoisolateur LED phototransistor barrière optique isolation galvanique CTR"
+  ],
+  "svg": "holograms/elec-030-optocoupleur-barriere-optique.svg",
+  "animation_description_fr": "La lumière transmet l’information entre la LED d’entrée et le photodétecteur isolé.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+}

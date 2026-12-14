@@ -1,0 +1,12 @@
+{
+  "id": "elec-007-transformateur-couplage",
+  "title_fr": "ELEC-007 — Transformateur — couplage magnétique",
+  "domain_id": "electronics",
+  "description_fr": "Deux enroulements séparés transfèrent l'énergie par un flux variable dans un noyau; le rapport de spires décrit le modèle idéal, pas une création de puissance.",
+  "triggers": [
+    "transformateur primaire secondaire spires flux isolation"
+  ],
+  "svg": "holograms/elec-007-transformateur-couplage.svg",
+  "animation_description_fr": "Le flux alternatif du primaire traverse le noyau et induit une tension au secondaire.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+}

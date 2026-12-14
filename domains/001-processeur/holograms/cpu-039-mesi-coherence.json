@@ -1,0 +1,12 @@
+{
+  "id": "cpu-039-mesi-coherence",
+  "title_fr": "CPU-039 — Cohérence MESI entre caches",
+  "domain_id": "processor",
+  "description_fr": "Les états M, E, S et I appartiennent à des lignes de cache; les messages gardent les copies cohérentes.",
+  "triggers": [
+    "MESI Modified Exclusive Shared Invalid"
+  ],
+  "svg": "holograms/cpu-039-mesi-coherence.svg",
+  "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "animation_description_fr": "Les états MESI des copies changent quand une requête de cohérence traverse les cœurs."
+}

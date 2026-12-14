@@ -1,0 +1,12 @@
+{
+  "id": "elec-053-regulateur-lineaire",
+  "title_fr": "ELEC-053 — Régulateur linéaire",
+  "domain_id": "electronics",
+  "description_fr": "Un élément série contrôle la sortie en régime linéaire; la puissance dissipée devient chaleur et les limites thermiques dépendent du composant.",
+  "triggers": [
+    "Régulateur linéaire électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-053-regulateur-lineaire.svg",
+  "animation_description_fr": "La boucle de mesure ajuste l’élément pass et évacue les pertes thermiques.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

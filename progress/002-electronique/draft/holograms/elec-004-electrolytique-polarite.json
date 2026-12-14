@@ -1,0 +1,12 @@
+{
+  "id": "elec-004-electrolytique-polarite",
+  "title_fr": "ELEC-004 — Électrolytique — polarité et ondulation",
+  "domain_id": "electronics",
+  "description_fr": "Le condensateur électrolytique aluminium classique est polarisé; sa tension, son courant d'ondulation et sa température admissibles dépendent de sa référence.",
+  "triggers": [
+    "condensateur électrolytique polarité aluminium ondulation"
+  ],
+  "svg": "holograms/elec-004-electrolytique-polarite.svg",
+  "animation_description_fr": "Le condensateur se recharge à chaque crête et l'ondulation restante diminue sur la charge.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+}

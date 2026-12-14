@@ -1,0 +1,414 @@
+{
+  "domain_id": "processor",
+  "version": "0.7.2",
+  "redesign_research": "../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
+  "holograms": [
+    {
+      "metadata": "holograms/cpu-001-system-overview.json",
+      "svg": "holograms/cpu-001-system-overview.svg"
+    },
+    {
+      "metadata": "holograms/cpu-013-alu-addition.json",
+      "svg": "holograms/cpu-013-alu-addition.svg"
+    },
+    {
+      "metadata": "holograms/cpu-019-simd-lanes.json",
+      "svg": "holograms/cpu-019-simd-lanes.svg"
+    },
+    {
+      "metadata": "holograms/cpu-029-branch-prediction.json",
+      "svg": "holograms/cpu-029-branch-prediction.svg"
+    },
+    {
+      "metadata": "holograms/cpu-032-l1-data-cache.json",
+      "svg": "holograms/cpu-032-l1-data-cache.svg"
+    },
+    {
+      "metadata": "holograms/cpu-039-mesi-coherence.json",
+      "svg": "holograms/cpu-039-mesi-coherence.svg"
+    },
+    {
+      "metadata": "holograms/cpu-042-smt-threads.json",
+      "svg": "holograms/cpu-042-smt-threads.svg"
+    },
+    {
+      "metadata": "holograms/cpu-064-memory-channels.json",
+      "svg": "holograms/cpu-064-memory-channels.svg"
+    },
+    {
+      "metadata": "holograms/cpu-073-turbo-boost.json",
+      "svg": "holograms/cpu-073-turbo-boost.svg"
+    },
+    {
+      "metadata": "holograms/cpu-087-thermal-throttling.json",
+      "svg": "holograms/cpu-087-thermal-throttling.svg"
+    },
+    {
+      "metadata": "holograms/cpu-002-package-isometrique.json",
+      "svg": "holograms/cpu-002-package-isometrique.svg"
+    },
+    {
+      "metadata": "holograms/cpu-025-pipeline-isometrique.json",
+      "svg": "holograms/cpu-025-pipeline-isometrique.svg"
+    },
+    {
+      "metadata": "holograms/cpu-035-cache-miss-isometrique.json",
+      "svg": "holograms/cpu-035-cache-miss-isometrique.svg"
+    },
+    {
+      "metadata": "holograms/cpu-003-substrat-interposeur.json",
+      "svg": "holograms/cpu-003-substrat-interposeur.svg"
+    },
+    {
+      "metadata": "holograms/cpu-004-monolithique-chiplets.json",
+      "svg": "holograms/cpu-004-monolithique-chiplets.svg"
+    },
+    {
+      "metadata": "holograms/cpu-005-contacts-pga-lga.json",
+      "svg": "holograms/cpu-005-contacts-pga-lga.svg"
+    },
+    {
+      "metadata": "holograms/cpu-006-socket-detrompeur.json",
+      "svg": "holograms/cpu-006-socket-detrompeur.svg"
+    },
+    {
+      "metadata": "holograms/cpu-007-wafer-dies-rendement.json",
+      "svg": "holograms/cpu-007-wafer-dies-rendement.svg"
+    },
+    {
+      "metadata": "holograms/cpu-008-noeud-procede.json",
+      "svg": "holograms/cpu-008-noeud-procede.svg"
+    },
+    {
+      "metadata": "holograms/cpu-009-binning.json",
+      "svg": "holograms/cpu-009-binning.svg"
+    },
+    {
+      "metadata": "holograms/cpu-010-histoire-moore.json",
+      "svg": "holograms/cpu-010-histoire-moore.svg"
+    },
+    {
+      "metadata": "holograms/cpu-011-cmos-porte-logique.json",
+      "svg": "holograms/cpu-011-cmos-porte-logique.svg"
+    },
+    {
+      "metadata": "holograms/cpu-012-topologie-package-coeurs.json",
+      "svg": "holograms/cpu-012-topologie-package-coeurs.svg"
+    },
+    {
+      "metadata": "holograms/cpu-014-unite-controle.json",
+      "svg": "holograms/cpu-014-unite-controle.svg"
+    },
+    {
+      "metadata": "holograms/cpu-015-registres-generaux.json",
+      "svg": "holograms/cpu-015-registres-generaux.svg"
+    },
+    {
+      "metadata": "holograms/cpu-016-registre-etat-drapeaux.json",
+      "svg": "holograms/cpu-016-registre-etat-drapeaux.svg"
+    },
+    {
+      "metadata": "holograms/cpu-017-compteur-programme.json",
+      "svg": "holograms/cpu-017-compteur-programme.svg"
+    },
+    {
+      "metadata": "holograms/cpu-018-unite-flottante.json",
+      "svg": "holograms/cpu-018-unite-flottante.svg"
+    },
+    {
+      "metadata": "holograms/cpu-020-unite-load-store.json",
+      "svg": "holograms/cpu-020-unite-load-store.svg"
+    },
+    {
+      "metadata": "holograms/cpu-021-recuperation-instruction.json",
+      "svg": "holograms/cpu-021-recuperation-instruction.svg"
+    },
+    {
+      "metadata": "holograms/cpu-022-decodage-microcode.json",
+      "svg": "holograms/cpu-022-decodage-microcode.svg"
+    },
+    {
+      "metadata": "holograms/cpu-023-format-instruction-binaire.json",
+      "svg": "holograms/cpu-023-format-instruction-binaire.svg"
+    },
+    {
+      "metadata": "holograms/cpu-024-cycle-instruction.json",
+      "svg": "holograms/cpu-024-cycle-instruction.svg"
+    },
+    {
+      "metadata": "holograms/cpu-026-conflit-structurel.json",
+      "svg": "holograms/cpu-026-conflit-structurel.svg"
+    },
+    {
+      "metadata": "holograms/cpu-027-dependances-donnees.json",
+      "svg": "holograms/cpu-027-dependances-donnees.svg"
+    },
+    {
+      "metadata": "holograms/cpu-028-forwarding-bulle.json",
+      "svg": "holograms/cpu-028-forwarding-bulle.svg"
+    },
+    {
+      "metadata": "holograms/cpu-030-speculation-retour-arriere.json",
+      "svg": "holograms/cpu-030-speculation-retour-arriere.svg"
+    },
+    {
+      "metadata": "holograms/cpu-031-cache-l1-instructions.json",
+      "svg": "holograms/cpu-031-cache-l1-instructions.svg"
+    },
+    {
+      "metadata": "holograms/cpu-033-cache-l2.json",
+      "svg": "holograms/cpu-033-cache-l2.svg"
+    },
+    {
+      "metadata": "holograms/cpu-034-cache-l3-llc-partage.json",
+      "svg": "holograms/cpu-034-cache-l3-llc-partage.svg"
+    },
+    {
+      "metadata": "holograms/cpu-036-ligne-cache-localite.json",
+      "svg": "holograms/cpu-036-ligne-cache-localite.svg"
+    },
+    {
+      "metadata": "holograms/cpu-037-ensembles-voies-tags.json",
+      "svg": "holograms/cpu-037-ensembles-voies-tags.svg"
+    },
+    {
+      "metadata": "holograms/cpu-038-succes-defaut-latence.json",
+      "svg": "holograms/cpu-038-succes-defaut-latence.svg"
+    },
+    {
+      "metadata": "holograms/cpu-040-tlb-traduction-adresse.json",
+      "svg": "holograms/cpu-040-tlb-traduction-adresse.svg"
+    },
+    {
+      "metadata": "holograms/cpu-041-travail-parallele-coeurs.json",
+      "svg": "holograms/cpu-041-travail-parallele-coeurs.svg"
+    },
+    {
+      "metadata": "holograms/cpu-043-coeurs-performance-efficacite.json",
+      "svg": "holograms/cpu-043-coeurs-performance-efficacite.svg"
+    },
+    {
+      "metadata": "holograms/cpu-044-topologie-coeurs-clusters.json",
+      "svg": "holograms/cpu-044-topologie-coeurs-clusters.svg"
+    },
+    {
+      "metadata": "holograms/cpu-045-ordonnanceur-migration-thread.json",
+      "svg": "holograms/cpu-045-ordonnanceur-migration-thread.svg"
+    },
+    {
+      "metadata": "holograms/cpu-046-affinite-cpu-cpuset.json",
+      "svg": "holograms/cpu-046-affinite-cpu-cpuset.svg"
+    },
+    {
+      "metadata": "holograms/cpu-047-changement-contexte.json",
+      "svg": "holograms/cpu-047-changement-contexte.svg"
+    },
+    {
+      "metadata": "holograms/cpu-048-interruptions-exceptions-traps.json",
+      "svg": "holograms/cpu-048-interruptions-exceptions-traps.svg"
+    },
+    {
+      "metadata": "holograms/cpu-049-atomiques-barrieres-memoire.json",
+      "svg": "holograms/cpu-049-atomiques-barrieres-memoire.svg"
+    },
+    {
+      "metadata": "holograms/cpu-050-numa-sockets-memoire.json",
+      "svg": "holograms/cpu-050-numa-sockets-memoire.svg"
+    },
+    {
+      "metadata": "holograms/cpu-051-isa-microarchitecture.json",
+      "svg": "holograms/cpu-051-isa-microarchitecture.svg"
+    },
+    {
+      "metadata": "holograms/cpu-052-modes-x86.json",
+      "svg": "holograms/cpu-052-modes-x86.svg"
+    },
+    {
+      "metadata": "holograms/cpu-053-arm-aarch64.json",
+      "svg": "holograms/cpu-053-arm-aarch64.svg"
+    },
+    {
+      "metadata": "holograms/cpu-054-riscv-base-extensions.json",
+      "svg": "holograms/cpu-054-riscv-base-extensions.svg"
+    },
+    {
+      "metadata": "holograms/cpu-055-risc-cisc.json",
+      "svg": "holograms/cpu-055-risc-cisc.svg"
+    },
+    {
+      "metadata": "holograms/cpu-056-extensions-vectorielles.json",
+      "svg": "holograms/cpu-056-extensions-vectorielles.svg"
+    },
+    {
+      "metadata": "holograms/cpu-057-intel-core-amd-ryzen.json",
+      "svg": "holograms/cpu-057-intel-core-amd-ryzen.svg"
+    },
+    {
+      "metadata": "holograms/cpu-058-apple-silicon-soc.json",
+      "svg": "holograms/cpu-058-apple-silicon-soc.svg"
+    },
+    {
+      "metadata": "holograms/cpu-059-snapdragon-soc-mobile.json",
+      "svg": "holograms/cpu-059-snapdragon-soc-mobile.svg"
+    },
+    {
+      "metadata": "holograms/cpu-060-extensions-virtualisation.json",
+      "svg": "holograms/cpu-060-extensions-virtualisation.svg"
+    },
+    {
+      "metadata": "holograms/cpu-061-bus-address-data-control.json",
+      "svg": "holograms/cpu-061-bus-address-data-control.svg"
+    },
+    {
+      "metadata": "holograms/cpu-062-ring-mesh-fabric.json",
+      "svg": "holograms/cpu-062-ring-mesh-fabric.svg"
+    },
+    {
+      "metadata": "holograms/cpu-063-pcie-cpu-lanes.json",
+      "svg": "holograms/cpu-063-pcie-cpu-lanes.svg"
+    },
+    {
+      "metadata": "holograms/cpu-065-cpu-chipset-link.json",
+      "svg": "holograms/cpu-065-cpu-chipset-link.svg"
+    },
+    {
+      "metadata": "holograms/cpu-066-integrated-discrete-gpu.json",
+      "svg": "holograms/cpu-066-integrated-discrete-gpu.svg"
+    },
+    {
+      "metadata": "holograms/cpu-067-nvme-dma.json",
+      "svg": "holograms/cpu-067-nvme-dma.svg"
+    },
+    {
+      "metadata": "holograms/cpu-068-socket-chipset-bios.json",
+      "svg": "holograms/cpu-068-socket-chipset-bios.svg"
+    },
+    {
+      "metadata": "holograms/cpu-069-vrm-eps-power.json",
+      "svg": "holograms/cpu-069-vrm-eps-power.svg"
+    },
+    {
+      "metadata": "holograms/cpu-070-reset-vector-post.json",
+      "svg": "holograms/cpu-070-reset-vector-post.svg"
+    },
+    {
+      "metadata": "holograms/cpu-071-quartz-clock-pll.json",
+      "svg": "holograms/cpu-071-quartz-clock-pll.svg"
+    },
+    {
+      "metadata": "holograms/cpu-072-frequency-ghz.json",
+      "svg": "holograms/cpu-072-frequency-ghz.svg"
+    },
+    {
+      "metadata": "holograms/cpu-074-ipc.json",
+      "svg": "holograms/cpu-074-ipc.svg"
+    },
+    {
+      "metadata": "holograms/cpu-075-latency-throughput.json",
+      "svg": "holograms/cpu-075-latency-throughput.svg"
+    },
+    {
+      "metadata": "holograms/cpu-076-benchmark-reproducible.json",
+      "svg": "holograms/cpu-076-benchmark-reproducible.svg"
+    },
+    {
+      "metadata": "holograms/cpu-077-amdahl-parallel-speedup.json",
+      "svg": "holograms/cpu-077-amdahl-parallel-speedup.svg"
+    },
+    {
+      "metadata": "holograms/cpu-078-resource-bottleneck.json",
+      "svg": "holograms/cpu-078-resource-bottleneck.svg"
+    },
+    {
+      "metadata": "holograms/cpu-079-tdp-package-power.json",
+      "svg": "holograms/cpu-079-tdp-package-power.svg"
+    },
+    {
+      "metadata": "holograms/cpu-080-dvfs-cstates.json",
+      "svg": "holograms/cpu-080-dvfs-cstates.svg"
+    },
+    {
+      "metadata": "holograms/cpu-081-die-ihs-heatsink-path.json",
+      "svg": "holograms/cpu-081-die-ihs-heatsink-path.svg"
+    },
+    {
+      "metadata": "holograms/cpu-082-thermal-paste-contact.json",
+      "svg": "holograms/cpu-082-thermal-paste-contact.svg"
+    },
+    {
+      "metadata": "holograms/cpu-083-heatpipes-heatsink.json",
+      "svg": "holograms/cpu-083-heatpipes-heatsink.svg"
+    },
+    {
+      "metadata": "holograms/cpu-084-case-airflow-noise.json",
+      "svg": "holograms/cpu-084-case-airflow-noise.svg"
+    },
+    {
+      "metadata": "holograms/cpu-085-aio-liquid-loop.json",
+      "svg": "holograms/cpu-085-aio-liquid-loop.svg"
+    },
+    {
+      "metadata": "holograms/cpu-086-thermal-sensor-limit.json",
+      "svg": "holograms/cpu-086-thermal-sensor-limit.svg"
+    },
+    {
+      "metadata": "holograms/cpu-088-overclock-stability.json",
+      "svg": "holograms/cpu-088-overclock-stability.svg"
+    },
+    {
+      "metadata": "holograms/cpu-089-undervolting-stability.json",
+      "svg": "holograms/cpu-089-undervolting-stability.svg"
+    },
+    {
+      "metadata": "holograms/cpu-090-install-remove-socket.json",
+      "svg": "holograms/cpu-090-install-remove-socket.svg"
+    },
+    {
+      "metadata": "holograms/cpu-091-read-cpu-name-specs.json",
+      "svg": "holograms/cpu-091-read-cpu-name-specs.svg"
+    },
+    {
+      "metadata": "holograms/cpu-092-choose-by-workload.json",
+      "svg": "holograms/cpu-092-choose-by-workload.svg"
+    },
+    {
+      "metadata": "holograms/cpu-093-identify-linux-cpu.json",
+      "svg": "holograms/cpu-093-identify-linux-cpu.svg"
+    },
+    {
+      "metadata": "holograms/cpu-094-linux-monitoring.json",
+      "svg": "holograms/cpu-094-linux-monitoring.svg"
+    },
+    {
+      "metadata": "holograms/cpu-095-cpu-100-percent.json",
+      "svg": "holograms/cpu-095-cpu-100-percent.svg"
+    },
+    {
+      "metadata": "holograms/cpu-096-no-post-diagnostic.json",
+      "svg": "holograms/cpu-096-no-post-diagnostic.svg"
+    },
+    {
+      "metadata": "holograms/cpu-097-bent-pins-socket-damage.json",
+      "svg": "holograms/cpu-097-bent-pins-socket-damage.svg"
+    },
+    {
+      "metadata": "holograms/cpu-098-spectre-speculative-execution.json",
+      "svg": "holograms/cpu-098-spectre-speculative-execution.svg"
+    },
+    {
+      "metadata": "holograms/cpu-099-meltdown-privilege-check.json",
+      "svg": "holograms/cpu-099-meltdown-privilege-check.svg"
+    },
+    {
+      "metadata": "holograms/cpu-100-classical-quantum-processor.json",
+      "svg": "holograms/cpu-100-classical-quantum-processor.svg"
+    }
+  ],
+  "research_batches": [
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
+    "../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md"
+  ]
+}

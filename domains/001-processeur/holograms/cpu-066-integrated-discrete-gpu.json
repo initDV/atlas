@@ -1,0 +1,12 @@
+{
+  "id": "cpu-066-integrated-discrete-gpu",
+  "title_fr": "CPU-066 — GPU intégré ou carte graphique séparée",
+  "domain_id": "processor",
+  "description_fr": "Le GPU intégré partage généralement la mémoire système; une carte séparée possède sa mémoire dédiée.",
+  "triggers": [
+    "GPU intégré carte graphique mémoire partagée VRAM"
+  ],
+  "svg": "holograms/cpu-066-integrated-discrete-gpu.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-02.md",
+  "animation_description_fr": "Les données graphiques s’échangent entre le GPU intégré et la RAM partagée, ou entre la carte et sa VRAM."
+}

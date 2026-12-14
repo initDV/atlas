@@ -1,0 +1,12 @@
+{
+  "id": "elec-055-convertisseur-buck",
+  "title_fr": "ELEC-055 — Convertisseur abaisseur buck",
+  "domain_id": "electronics",
+  "description_fr": "L’interrupteur hache l’entrée; inductance et chemin de roue libre transfèrent l’énergie vers le condensateur et la charge.",
+  "triggers": [
+    "Convertisseur abaisseur buck électronique alimentation conversion énergie"
+  ],
+  "svg": "holograms/elec-055-convertisseur-buck.svg",
+  "animation_description_fr": "Le nœud commuté alimente l’inductance pendant des phases alternées.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+}

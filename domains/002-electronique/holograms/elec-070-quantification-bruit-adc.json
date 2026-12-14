@@ -1,0 +1,12 @@
+{
+  "id": "elec-070-quantification-bruit-adc",
+  "title_fr": "ELEC-070 — Quantification et bruit ADC",
+  "domain_id": "electronics",
+  "description_fr": "Les codes discrets dépendent de la plage et du nombre de codes; bruit, précision et cadence ne se résument pas à la résolution nominale.",
+  "triggers": [
+    "Quantification et bruit ADC capteur signal analogique ADC électronique"
+  ],
+  "svg": "holograms/elec-070-quantification-bruit-adc.svg",
+  "animation_description_fr": "Le signal circule dans la chaîne quantification et bruit adc.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+}

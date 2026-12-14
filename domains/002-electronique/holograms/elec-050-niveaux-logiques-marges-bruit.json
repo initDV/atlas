@@ -1,0 +1,12 @@
+{
+  "id": "elec-050-niveaux-logiques-marges-bruit",
+  "title_fr": "ELEC-050 — Niveaux logiques et marges de bruit",
+  "domain_id": "electronics",
+  "description_fr": "Les plages garanties VIL/VIH et VOL/VOH définissent l’interfaçage; les marges de bruit et la compatibilité dépendent des familles, alimentations et charges.",
+  "triggers": [
+    "Niveaux logiques et marges de bruit électronique logique numérique composant matériel"
+  ],
+  "svg": "holograms/elec-050-niveaux-logiques-marges-bruit.svg",
+  "animation_description_fr": "La fenêtre de sortie d’un circuit doit rester dans la fenêtre garantie du récepteur.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+}

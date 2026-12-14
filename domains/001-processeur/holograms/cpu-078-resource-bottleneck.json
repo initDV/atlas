@@ -1,0 +1,12 @@
+{
+  "id": "cpu-078-resource-bottleneck",
+  "title_fr": "CPU-078 — Goulot CPU, GPU, RAM ou SSD",
+  "domain_id": "processor",
+  "description_fr": "Le ralentissement vient de la ressource qui retarde réellement cette phase de travail, pas d’un indicateur isolé.",
+  "triggers": [
+    "goulot étranglement CPU GPU RAM SSD diagnostic performances utilisation ressource"
+  ],
+  "svg": "holograms/cpu-078-resource-bottleneck.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-05.md",
+  "animation_description_fr": "Les jauges de ressources évoluent séparément pour montrer que le composant limitant dépend de la charge observée."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-031-aop-entrees-retroaction",
+  "title_fr": "ELEC-031 — Amplificateur opérationnel et rétroaction",
+  "domain_id": "electronics",
+  "description_fr": "L’AOP amplifie la différence de ses entrées; la contre-réaction négative fixe le comportement tant que mode commun, sortie et stabilité restent dans leurs limites.",
+  "triggers": [
+    "AOP amplificateur opérationnel entrées inverseuse non-inverseuse rétroaction feedback"
+  ],
+  "svg": "holograms/elec-031-aop-entrees-retroaction.svg",
+  "animation_description_fr": "La rétroaction ramène une partie de la sortie vers l’entrée inverseuse.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+}

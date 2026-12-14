@@ -1,0 +1,14 @@
+{
+  "id": "cpu-016-registre-etat-drapeaux",
+  "title_fr": "CPU-016 — Drapeaux x86",
+  "domain_id": "processor",
+  "description_fr": "CF, ZF, SF et OF changent selon le résultat et l'instruction exécutée.",
+  "triggers": [
+    "drapeaux x86",
+    "indicateurs du processeur",
+    "résultat signé"
+  ],
+  "svg": "holograms/cpu-016-registre-etat-drapeaux.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les quatre voyants CF, ZF, SF et OF s'actualisent après le résultat de l'opération."
+}

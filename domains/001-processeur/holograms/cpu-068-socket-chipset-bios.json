@@ -1,0 +1,12 @@
+{
+  "id": "cpu-068-socket-chipset-bios",
+  "title_fr": "CPU-068 — Socket, chipset et BIOS compatibles",
+  "domain_id": "processor",
+  "description_fr": "Avant un remplacement, confirmer le socket, la liste du chipset et le BIOS minimal de la carte mère.",
+  "triggers": [
+    "compatibilité processeur carte mère socket chipset BIOS support CPU"
+  ],
+  "svg": "holograms/cpu-068-socket-chipset-bios.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-03.md",
+  "animation_description_fr": "Les voyants parcourent le socket, la famille de chipset puis le BIOS minimal à vérifier avant un remplacement."
+}

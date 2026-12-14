@@ -1,0 +1,12 @@
+{
+  "id": "cpu-083-heatpipes-heatsink",
+  "title_fr": "CPU-083 — Caloducs et dissipateur à ailettes",
+  "domain_id": "processor",
+  "description_fr": "Le dissipateur étend la surface d’échange; les caloducs transportent la chaleur de la base vers les ailettes.",
+  "triggers": [
+    "dissipateur caloducs ailettes conduction convection heat pipe heatsink refroidissement CPU"
+  ],
+  "svg": "holograms/cpu-083-heatpipes-heatsink.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-06.md",
+  "animation_description_fr": "Les impulsions de chaleur voyagent dans les caloducs et se dispersent le long des ailettes balayées par l’air."
+}

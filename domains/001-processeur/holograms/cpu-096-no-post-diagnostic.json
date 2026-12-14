@@ -1,0 +1,12 @@
+{
+  "id": "cpu-096-no-post-diagnostic",
+  "title_fr": "CPU-096 — Diagnostiquer un PC sans POST",
+  "domain_id": "processor",
+  "description_fr": "Un démarrage bloqué peut venir de l’alimentation, la RAM, le firmware ou la carte; un code est un indice à vérifier.",
+  "triggers": [
+    "ordinateur PC sans POST ne démarre diagnostic alimentation RAM CPU carte mère BIOS codes erreur"
+  ],
+  "svg": "holograms/cpu-096-no-post-diagnostic.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-08.md",
+  "animation_description_fr": "Le diagnostic passe des contrôles d’alimentation aux indices POST, puis à la vérification RAM et carte."
+}

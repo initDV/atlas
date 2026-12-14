@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "packs": [
+    {
+      "domain_id": "processor",
+      "slug": "001-processeur",
+      "title_fr": "Processeur",
+      "version": "0.7.2",
+      "file": "001-processeur-v0.7.2.zip",
+      "url": "https://github.com/initDV/atlas/releases/latest/download/001-processeur-latest.zip",
+      "size_bytes": 304970,
+      "sha256": "0e325c5ea63b3c9aa2dc884702db0cd4abddcd6c7890adc44dce114ddc7cf11d",
+      "hologram_count": 100,
+      "icon": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/icon-001-processeur.svg",
+        "size_bytes": 525,
+        "sha256": "d8e59b332c33a2384aee4ab72e9c480f97506c2a6e9fbc81b573884b40ca660b"
+      },
+      "catalog": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/001-processeur-catalog.json",
+        "size_bytes": 15491,
+        "sha256": "edddcf2e985f5d8eef4ce375caaaacff5cd7260822bcfe9d06c708d65feea764"
+      },
+      "miniatures": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-001-processeur.zip",
+        "size_bytes": 519380,
+        "sha256": "ebd2e51f274bb206ab0bf6afb011f6343653118fae424ceb4a5fbc7299c50b2c"
+      },
+      "access": "free",
+      "price_label": ""
+    }
+  ]
+}

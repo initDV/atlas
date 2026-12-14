@@ -1,0 +1,46 @@
+name: Publier la galerie GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'domains/**'
+      - 'catalog/**'
+      - 'tooling/build_gallery.py'
+      - 'tooling/validate_atlas.py'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer les fichiers
+        uses: actions/checkout@v6
+      - name: Installer Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Générer la galerie statique et les images fixes
+        run: python3 tooling/build_gallery.py --output _site --allow-pending-isometric
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Préparer la galerie
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Publier la galerie
+        id: deployment
+        uses: actions/deploy-pages@v4

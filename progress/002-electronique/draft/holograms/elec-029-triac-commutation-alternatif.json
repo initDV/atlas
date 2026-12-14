@@ -1,0 +1,12 @@
+{
+  "id": "elec-029-triac-commutation-alternatif",
+  "title_fr": "ELEC-029 — TRIAC pour charge alternative",
+  "domain_id": "electronics",
+  "description_fr": "Le TRIAC conduit dans les deux directions de courant après déclenchement de gâchette; l’extinction dépend du courant et peut être délicate avec une charge inductive.",
+  "triggers": [
+    "TRIAC courant bidirectionnel alternance charge AC gâchette commutation inductive"
+  ],
+  "svg": "holograms/elec-029-triac-commutation-alternatif.svg",
+  "animation_description_fr": "Le courant alternatif conduit alternativement dans les deux directions lorsque le TRIAC est amorcé.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+}

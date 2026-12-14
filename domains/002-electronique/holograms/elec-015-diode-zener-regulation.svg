@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%">
+<title>ELEC-015 — Diode Zener en régulation</title><desc>En polarisation inverse, une diode Zener peut fonctionner dans sa zone de rupture; une résistance série ou un autre élément doit limiter le courant et dissiper la puissance.</desc>
+<defs>
+ <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#83d3d5"/><stop offset=".48" stop-color="#246171"/><stop offset="1" stop-color="#102d3b"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bd"/><stop offset=".5" stop-color="#d6a655"/><stop offset="1" stop-color="#85552f"/></linearGradient>
+</defs>
+<style>@keyframes drift{to{stroke-dashoffset:-26}}.atlas-motion{animation:drift 1.9s linear infinite}.atlas-motion-off .atlas-motion{animation:none!important}</style>
+<g transform="translate(-52.8 -35.2) scale(1.22)" data-safe-bounds="41 95 390 136"><g stroke-linejoin="round" stroke-linecap="round"><polyline points="92,148 143,148 143,171 169,171" fill="none" stroke="#9db8bf" stroke-width="3"/><polygon points="167,146 203,146 212,137 176,137" fill="#76aeb1" stroke="#d6f1e9" stroke-width="1.2"/><polygon points="167,146 203,146 203,166 167,166" fill="#286070" stroke="#85d6da" stroke-width="1.4"/><polygon points="203,146 212,137 212,157 203,166" fill="#143a48" stroke="#6cbac5" stroke-width="1.2"/><polyline points="212,156 272,156 272,119 330,119 330,160 386,160" fill="none" stroke="#9db8bf" stroke-width="3"/><polyline points="272,156 272,194 330,194 330,160" fill="none" stroke="#9db8bf" stroke-width="2.4"/><polygon points="284,174 284,207 312,191" fill="#e9f6f7"/><polyline points="315,172 306,179 315,186 306,193 315,200" fill="none" stroke="#ffc36b" stroke-width="2.5"/><polyline points="309,171 321,171" stroke="#ffc36b" stroke-width="3"/><polyline points="272,111 272,149" fill="none" stroke="#8be0b1" stroke-width="2.5" stroke-dasharray="6 6" class="atlas-motion"/><polygon points="272,155 266,144 278,144" fill="#8be0b1"/><circle cx="330" cy="119" r="4" fill="#72e5e5"/><circle cx="330" cy="194" r="4" fill="#72e5e5"/></g></g>
+<text x="240" y="43" text-anchor="middle" fill="#eafaff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Diode Zener en régulation</text>
+<text x="240" y="72" text-anchor="middle" fill="#8be0b1" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">ELEC-015 · Lot 02 · Semiconducteurs</text>
+<text x="105" y="260" text-anchor="middle" fill="#69a7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">R série</text>
+<text x="240" y="260" text-anchor="middle" fill="#ffc36b" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Zener inverse</text>
+<text x="375" y="260" text-anchor="middle" fill="#88efbd" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Sortie régulée</text>
+</svg>

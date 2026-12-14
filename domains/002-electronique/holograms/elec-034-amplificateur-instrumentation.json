@@ -1,0 +1,12 @@
+{
+  "id": "elec-034-amplificateur-instrumentation",
+  "title_fr": "ELEC-034 — Amplificateur d’instrumentation",
+  "domain_id": "electronics",
+  "description_fr": "Une architecture d’instrumentation offre une entrée différentielle de forte impédance et un réglage de gain; offset, bruit, mode commun et sortie restent bornés par le circuit intégré.",
+  "triggers": [
+    "amplificateur instrumentation trois AOP forte impédance résistance gain CMRR"
+  ],
+  "svg": "holograms/elec-034-amplificateur-instrumentation.svg",
+  "animation_description_fr": "Un petit signal différentiel capteur est amplifié tandis que l’entrée commune est rejetée en partie.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+}

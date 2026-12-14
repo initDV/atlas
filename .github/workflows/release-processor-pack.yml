@@ -1,0 +1,189 @@
+name: Build and attach published Atlas packs
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Existing release tag that receives every published domain asset
+        required: true
+        type: string
+        default: v0.7.1
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atlas-pack-release-${{ inputs.release_tag }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-attach:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Require main so the stable Release and public index stay in sync
+        run: |
+          [[ "$GITHUB_REF" == 'refs/heads/main' ]] || {
+            echo 'Run this publisher manually on main, after the PR and hosted CI pass.' >&2
+            exit 1
+          }
+      - name: Check out the source selected for this manual run
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Set up Node for pinned Chromium thumbnail rendering
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.22.3'
+      - name: Install deterministic asset tooling
+        run: |
+          python3 -m pip install Pillow==13.0.0
+          npm install --prefix "$RUNNER_TEMP/atlas-thumbnail-deps" --no-save --no-audit --no-fund \
+            @sparticuz/chromium@158.0.1 puppeteer-core@26.0.0 @fontsource/open-sans@5.3.1
+      - name: Validate source and build all Lectura assets
+        env:
+          NODE_PATH: ${{ runner.temp }}/atlas-thumbnail-deps/node_modules
+        run: |
+          python3 tooling/validate_atlas.py
+          python3 tooling/build_domain_catalogs.py --check
+          python3 tooling/build_packs.py --output dist/packs
+          node tooling/render_thumbnails.cjs dist/thumbnails
+          python3 tooling/optimize_thumbnails.py dist/thumbnails
+          python3 tooling/build_domain_assets.py --output dist/packs --thumbnails dist/thumbnails --sync-index
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path('dist/packs')
+          generated = (root / 'packs-index.json').read_bytes()
+          assert generated == Path('catalog/packs-index.json').read_bytes(), 'generated index was not synchronized'
+          index = json.loads(generated)
+          domains = json.loads(Path('catalog/domains.json').read_text())['domains']
+          assert len(index['packs']) == len(domains) and index['packs']
+          assert {pack['slug'] for pack in index['packs']} == {domain['slug'] for domain in domains}
+          for pack in index['packs']:
+              assert pack['access'] == 'free' and pack['price_label'] == ''
+              assert pack['version'] == next(domain['version'] for domain in domains if domain['slug'] == pack['slug'])
+              for key, filename in (
+                  ('icon', f"icon-{pack['slug']}.svg"),
+                  ('catalog', f"{pack['slug']}-catalog.json"),
+                  ('miniatures', f"miniatures-{pack['slug']}.zip"),
+              ):
+                  asset = root / filename
+                  info = pack[key]
+                  assert asset.is_file() and asset.stat().st_size == info['size_bytes'], (pack['slug'], key)
+              print(f"{pack['slug']} · {pack['hologram_count']} hologrammes · Lectura assets vérifiés")
+          print(f"Index complet : {len(index['packs'])} domaine(s), schema_version={index['schema_version']}")
+          PY
+      - name: Commit freshly rendered asset hashes to main before publishing the Release index
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git diff --quiet -- catalog/packs-index.json; then
+            echo 'The main index already matches this build.'
+          else
+            git add catalog/packs-index.json
+            git commit -m 'Update generated Lectura asset checksums'
+            git push origin HEAD:main
+          fi
+      - name: Attach every pack, catalogue, icon, miniature archive, and stable alias
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          release_json=$(gh release view "$RELEASE_TAG" --json isDraft,isPrerelease)
+          is_draft=$(python3 -c 'import json,sys; print(str(json.load(sys.stdin)["isDraft"]).lower())' <<< "$release_json")
+          is_prerelease=$(python3 -c 'import json,sys; print(str(json.load(sys.stdin)["isPrerelease"]).lower())' <<< "$release_json")
+          [[ "$is_draft" == false ]] || { echo "Target release is still a draft" >&2; exit 1; }
+          [[ "$is_prerelease" == false ]] || { echo "Lectura stable assets must be uploaded to a stable release" >&2; exit 1; }
+          latest_tag=$(gh release view --json tagName --jq .tagName)
+          [[ "$latest_tag" == "$RELEASE_TAG" ]] || { echo "Target tag $RELEASE_TAG is not current latest ($latest_tag)" >&2; exit 1; }
+
+          assets=(dist/packs/packs-index.json)
+          patterns=(--pattern 'packs-index.json')
+          while IFS=$'\t' read -r slug filename; do
+            assets+=("dist/packs/$filename")
+            patterns+=(--pattern "$filename")
+            assets+=("dist/packs/icon-$slug.svg")
+            patterns+=(--pattern "icon-$slug.svg")
+            assets+=("dist/packs/$slug-catalog.json")
+            patterns+=(--pattern "$slug-catalog.json")
+            assets+=("dist/packs/miniatures-$slug.zip")
+            patterns+=(--pattern "miniatures-$slug.zip")
+            if [[ "$is_prerelease" == false ]]; then
+              cp "dist/packs/$filename" "dist/packs/$slug-latest.zip"
+              assets+=("dist/packs/$slug-latest.zip")
+              patterns+=(--pattern "$slug-latest.zip")
+            fi
+          done < <(python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for pack in json.loads(Path('dist/packs/packs-index.json').read_text())['packs']:
+              print(f"{pack['slug']}\t{pack['file']}")
+          PY
+          )
+
+          gh release upload "$RELEASE_TAG" "${assets[@]}" --clobber
+          mkdir -p /tmp/release-verify
+          gh release download "$RELEASE_TAG" "${patterns[@]}" --dir /tmp/release-verify
+          for asset in "${assets[@]}"; do
+            name=${asset##*/}
+            cmp "$asset" "/tmp/release-verify/$name"
+          done
+      - name: Verify asset presence, hashes, and stable index fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, subprocess
+          from pathlib import Path
+
+          tag = os.environ['RELEASE_TAG']
+          repository = os.environ['GITHUB_REPOSITORY']
+          release = json.loads(subprocess.check_output([
+              'gh', 'api', f'repos/{repository}/releases/tags/{tag}'
+          ], text=True))
+          assets = {asset['name']: asset for asset in release['assets']}
+          index = json.loads(Path('dist/packs/packs-index.json').read_text())
+          assert release['draft'] is False
+          stable = not release['prerelease']
+          expected = {'packs-index.json'}
+          for pack in index['packs']:
+              expected.update({pack['file'], f"icon-{pack['slug']}.svg", f"{pack['slug']}-catalog.json", f"miniatures-{pack['slug']}.zip"})
+              if stable:
+                  expected.add(f"{pack['slug']}-latest.zip")
+          assert expected <= assets.keys(), (expected, assets.keys())
+
+          for pack in index['packs']:
+              assets_to_check = [
+                  (pack['file'], pack['size_bytes'], pack['sha256']),
+                  (f"icon-{pack['slug']}.svg", pack['icon']['size_bytes'], pack['icon']['sha256']),
+                  (f"{pack['slug']}-catalog.json", pack['catalog']['size_bytes'], pack['catalog']['sha256']),
+                  (f"miniatures-{pack['slug']}.zip", pack['miniatures']['size_bytes'], pack['miniatures']['sha256']),
+              ]
+              if stable:
+                  assets_to_check.append((f"{pack['slug']}-latest.zip", pack['size_bytes'], pack['sha256']))
+              for name, size, digest in assets_to_check:
+                  asset = assets[name]
+                  assert asset['state'] == 'uploaded' and asset['size'] == size, (name, asset)
+                  if asset.get('digest'):
+                      assert asset['digest'] == f"sha256:{digest}", (name, asset['digest'], digest)
+              assert pack['icon']['url'] == f"https://github.com/{repository}/releases/latest/download/icon-{pack['slug']}.svg"
+              assert pack['catalog']['url'] == f"https://github.com/{repository}/releases/latest/download/{pack['slug']}-catalog.json"
+              assert pack['miniatures']['url'] == f"https://github.com/{repository}/releases/latest/download/miniatures-{pack['slug']}.zip"
+              print(f"{pack['slug']}: ZIP={pack['sha256']} · icône/catalogue/miniatures vérifiés")
+          index_asset = assets['packs-index.json']
+          index_path = Path('dist/packs/packs-index.json')
+          index_digest = hashlib.sha256(index_path.read_bytes()).hexdigest()
+          assert index_asset['state'] == 'uploaded' and index_asset['size'] == index_path.stat().st_size
+          if index_asset.get('digest'):
+              assert index_asset['digest'] == f"sha256:{index_digest}", (index_asset['digest'], index_digest)
+          print('Index SHA-256:', index_digest)
+          print('Published stable domains:', len(index['packs']))
+          PY
+      - name: Verify public latest links and equality with main
+        run: python3 tooling/verify_lectura_public_release.py --local-index catalog/packs-index.json

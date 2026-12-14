@@ -1,0 +1,12 @@
+{
+  "id": "elec-067-echantillonneur-bloqueur",
+  "title_fr": "ELEC-067 — Échantillonneur-bloqueur",
+  "domain_id": "electronics",
+  "description_fr": "Un interrupteur échantillonne la tension; un condensateur la maintient pendant la conversion, avec fuite et temps d’acquisition réels.",
+  "triggers": [
+    "Échantillonneur-bloqueur capteur signal analogique ADC électronique"
+  ],
+  "svg": "holograms/elec-067-echantillonneur-bloqueur.svg",
+  "animation_description_fr": "Le signal circule dans la chaîne échantillonneur-bloqueur.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cpu-026-conflit-structurel",
+  "title_fr": "CPU-026 — Conflit structurel",
+  "domain_id": "processor",
+  "description_fr": "Deux opérations réclament la même ressource au même instant; l'arbitre fait attendre une requête.",
+  "triggers": [
+    "ressource processeur occupée",
+    "deux requêtes simultanées",
+    "attente du pipeline"
+  ],
+  "svg": "holograms/cpu-026-conflit-structurel.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Une requête attend dans la file puis avance quand l'arbitre libère l'unique port."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-025-mosfet-puissance-pertes-thermiques",
+  "title_fr": "ELEC-025 — MOSFET de puissance — pertes et chaleur",
+  "domain_id": "electronics",
+  "description_fr": "Les pertes de conduction sont approximées par ID²RDS(on) dans le régime résistif; commutation, température, boîtier et évacuation thermique modifient les pertes réelles.",
+  "triggers": [
+    "MOSFET puissance RDSon pertes conduction échauffement thermique jonction radiateur"
+  ],
+  "svg": "holograms/elec-025-mosfet-puissance-pertes-thermiques.svg",
+  "animation_description_fr": "La chaleur produite dans la puce se propage vers le boîtier puis le dissipateur.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+}

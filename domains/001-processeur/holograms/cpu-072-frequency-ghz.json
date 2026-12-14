@@ -1,0 +1,12 @@
+{
+  "id": "cpu-072-frequency-ghz",
+  "title_fr": "CPU-072 — Fréquence de base et GHz",
+  "domain_id": "processor",
+  "description_fr": "Le GHz compte des cycles par seconde, pas des instructions accomplies automatiquement à chaque cycle.",
+  "triggers": [
+    "frequence processeur base GHz cycles par seconde horloge instructions"
+  ],
+  "svg": "holograms/cpu-072-frequency-ghz.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
+  "animation_description_fr": "L’aiguille suit la cadence des cycles et des impulsions montrent que le travail par cycle peut différer."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cpu-085-aio-liquid-loop",
+  "title_fr": "CPU-085 — Boucle liquide AIO",
+  "domain_id": "processor",
+  "description_fr": "La pompe fait circuler le liquide entre le bloc froid du processeur et le radiateur ventilé.",
+  "triggers": [
+    "refroidissement liquide AIO water cooling pompe bloc radiateur boucle liquide CPU"
+  ],
+  "svg": "holograms/cpu-085-aio-liquid-loop.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-06.md",
+  "animation_description_fr": "Le liquide circule dans la boucle fermée entre le bloc, la pompe et le radiateur où les ventilateurs dissipent la chaleur."
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "id": "ELEC-001",
+    "title": "Résistance — valeur et dissipation",
+    "description": "Une résistance transforme une partie de l'énergie électrique en chaleur; sa valeur, sa tolérance et sa puissance admissible sont des caractéristiques distinctes.",
+    "svg": "/assets/elec-001-resistance-dissipation.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-002",
+    "title": "Condensateur — charge et champ",
+    "description": "Deux armatures séparées par un diélectrique stockent de l'énergie dans un champ électrique; les charges ne traversent pas le diélectrique.",
+    "svg": "/assets/elec-002-condensateur-champ.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-003",
+    "title": "MLCC — condensateur céramique multicouche",
+    "description": "Les électrodes internes alternées et les couches céramiques forment une capacité compacte entre deux terminaisons; la valeur effective dépend de la famille et du point de fonctionnement.",
+    "svg": "/assets/elec-003-mlcc-multicouche.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-004",
+    "title": "Électrolytique — polarité et ondulation",
+    "description": "Le condensateur électrolytique aluminium classique est polarisé; sa tension, son courant d'ondulation et sa température admissibles dépendent de sa référence.",
+    "svg": "/assets/elec-004-electrolytique-polarite.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-005",
+    "title": "Inductance — bobinage et saturation",
+    "description": "Le courant du bobinage crée un flux magnétique; l'inductance s'oppose aux variations de courant et un noyau réel peut saturer.",
+    "svg": "/assets/elec-005-inductance-noyau.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-006",
+    "title": "Potentiomètre — piste et curseur",
+    "description": "Une piste résistive et un curseur mobile donnent un diviseur à trois bornes ou une résistance variable à deux bornes; la charge influe sur la sortie.",
+    "svg": "/assets/elec-006-potentiometre-curseur.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-007",
+    "title": "Transformateur — couplage magnétique",
+    "description": "Deux enroulements séparés transfèrent l'énergie par un flux variable dans un noyau; le rapport de spires décrit le modèle idéal, pas une création de puissance.",
+    "svg": "/assets/elec-007-transformateur-couplage.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-008",
+    "title": "Fusible — surintensité et coupure",
+    "description": "L'élément fusible s'échauffe et s'ouvre sous une surintensité prolongée; le temps et le pouvoir de coupure dépendent du type choisi.",
+    "svg": "/assets/elec-008-fusible-coupure.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-009",
+    "title": "Relais électromécanique — bobine et contacts",
+    "description": "Une bobine devient un électroaimant et déplace une armature qui commute des contacts; commande et circuit de charge restent isolés mécaniquement.",
+    "svg": "/assets/elec-009-relais-electromecanique.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-010",
+    "title": "Interrupteur — contact et rebond",
+    "description": "Les contacts mécaniques basculent entre circuit ouvert et fermé; lors d'une transition, le rebond peut produire plusieurs fronts avant stabilisation.",
+    "svg": "/assets/elec-010-interrupteur-rebond.svg",
+    "lot": "Lot 01 · en cours"
+  },
+  {
+    "id": "ELEC-011",
+    "title": "Dopage P/N et porteurs",
+    "description": "Le dopage donneur fournit des électrons majoritaires dans la région N; le dopage accepteur rend les trous majoritaires dans la région P, tandis que les ions dopants restent fixés dans le réseau.",
+    "svg": "/assets/elec-011-dopage-pn-porteurs.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-012",
+    "title": "Jonction PN à l’équilibre",
+    "description": "Près de la jonction, diffusion et recombinaison laissent une zone appauvrie en porteurs mobiles; les dopants ionisés fixes créent un champ interne opposé à la diffusion nette.",
+    "svg": "/assets/elec-012-jonction-pn-equilibre.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-013",
+    "title": "Diode de redressement",
+    "description": "Une diode PN conduit principalement en polarisation directe et bloque en inverse jusqu’à ses limites; sa caractéristique courant-tension est non linéaire et dépend du composant.",
+    "svg": "/assets/elec-013-diode-redressement.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-014",
+    "title": "Diode Schottky",
+    "description": "La jonction redresseuse métal-semiconducteur diffère d’une jonction PN; les compromis de tension directe, fuite et tenue inverse dépendent de la technologie et de la référence.",
+    "svg": "/assets/elec-014-diode-schottky.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-015",
+    "title": "Diode Zener en régulation",
+    "description": "En polarisation inverse, une diode Zener peut fonctionner dans sa zone de rupture; une résistance série ou un autre élément doit limiter le courant et dissiper la puissance.",
+    "svg": "/assets/elec-015-diode-zener-regulation.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-016",
+    "title": "Diode TVS de protection transitoire",
+    "description": "La TVS se monte en dérivation et détourne une impulsion vers le retour lorsqu’elle entre en conduction; la tension de clamp et l’énergie admissible sont propres à la référence et au circuit.",
+    "svg": "/assets/elec-016-tvs-protection-transitoire.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-017",
+    "title": "DEL — émission de lumière",
+    "description": "En polarisation directe, une LED injecte des porteurs qui peuvent se recombiner radiativement; le matériau fixe la bande d’émission et le circuit externe doit limiter le courant.",
+    "svg": "/assets/elec-017-led-emission-lumiere.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-018",
+    "title": "Photodiode et photocourant",
+    "description": "La lumière absorbée dans une photodiode génère des paires électron-trou que le champ de jonction sépare; le photocourant est mesuré en mode photovoltaïque ou sous polarisation inverse photoconductive.",
+    "svg": "/assets/elec-018-photodiode-courant-photo.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-019",
+    "title": "Transistor bipolaire NPN et PNP",
+    "description": "Un BJT comprend émetteur, base mince et collecteur; sa région active diffère de la saturation et le gain en courant varie selon le composant et son point de fonctionnement.",
+    "svg": "/assets/elec-019-transistor-bipolaire-npn-pnp.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-020",
+    "title": "MOSFET d’enrichissement — commande VGS",
+    "description": "La tension grille-source commande un canal sous l’oxyde isolant; la tension de seuil est spécifiée à faible courant et ne garantit pas un faible RDS(on). Un MOSFET discret possède souvent une diode de corps.",
+    "svg": "/assets/elec-020-mosfet-enrichissement-vgs.svg",
+    "lot": "Lot 02 · en cours"
+  },
+  {
+    "id": "ELEC-021",
+    "title": "BJT en interrupteur saturé",
+    "description": "Un BJT passe du blocage à la conduction puis à la saturation; la relation IC≈β·IB ne dimensionne pas la région saturée et la commande de base doit être adaptée.",
+    "svg": "/assets/elec-021-bjt-interrupteur-sature.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-022",
+    "title": "BJT amplificateur à émetteur commun",
+    "description": "Autour d’un point de repos en région active, l’étage à émetteur commun fournit une sortie inversée; son gain dépend du transistor, de la polarisation, des résistances et de la charge.",
+    "svg": "/assets/elec-022-bjt-emetteur-commun.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-023",
+    "title": "MOSFET canal N côté bas",
+    "description": "Le MOSFET canal N commute le retour de charge; la commande dépend de VGS mesurée entre grille et source. La diode de corps reste distincte du canal commandé.",
+    "svg": "/assets/elec-023-mosfet-n-cote-bas.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-024",
+    "title": "MOSFET canal P côté haut",
+    "description": "Un MOSFET canal P placé entre le rail positif et la charge se commande par VGS par rapport à sa source; la référence de grille et les limites doivent être vérifiées pour le composant choisi.",
+    "svg": "/assets/elec-024-mosfet-p-cote-haut.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-025",
+    "title": "MOSFET de puissance — pertes et chaleur",
+    "description": "Les pertes de conduction sont approximées par ID²RDS(on) dans le régime résistif; commutation, température, boîtier et évacuation thermique modifient les pertes réelles.",
+    "svg": "/assets/elec-025-mosfet-puissance-pertes-thermiques.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-026",
+    "title": "Charge de grille et driver MOSFET",
+    "description": "La grille MOSFET isolée demande un courant transitoire pour déplacer sa charge; le driver doit charger et décharger la grille dans les conditions du composant et de la vitesse visée.",
+    "svg": "/assets/elec-026-driver-charge-grille-mosfet.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-027",
+    "title": "IGBT — grille MOS et conduction bipolaire",
+    "description": "L’IGBT combine une grille isolée de commande MOS et une conduction bipolaire de puissance; ses pertes et sa commutation diffèrent d’un MOSFET.",
+    "svg": "/assets/elec-027-igbt-grille-mos-conduction-bipolaire.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-028",
+    "title": "Thyristor SCR et verrouillage",
+    "description": "Le SCR est une structure PNPN déclenchée par une impulsion de gâchette; il reste conducteur jusqu’à ce que le courant principal retombe sous le courant de maintien du dispositif.",
+    "svg": "/assets/elec-028-thyristor-scr-verrouillage.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-029",
+    "title": "TRIAC pour charge alternative",
+    "description": "Le TRIAC conduit dans les deux directions de courant après déclenchement de gâchette; l’extinction dépend du courant et peut être délicate avec une charge inductive.",
+    "svg": "/assets/elec-029-triac-commutation-alternatif.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-030",
+    "title": "Optocoupleur et barrière d’isolation",
+    "description": "Une LED transmet un signal lumineux à un photodétecteur de l’autre côté d’une barrière sans liaison conductrice directe; isolation réglementaire et CTR dépendent de la référence.",
+    "svg": "/assets/elec-030-optocoupleur-barriere-optique.svg",
+    "lot": "Lot 03 · en cours"
+  },
+  {
+    "id": "ELEC-031",
+    "title": "Amplificateur opérationnel et rétroaction",
+    "description": "L’AOP amplifie la différence de ses entrées; la contre-réaction négative fixe le comportement tant que mode commun, sortie et stabilité restent dans leurs limites.",
+    "svg": "/assets/elec-031-aop-entrees-retroaction.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-032",
+    "title": "Comparateur et hystérésis de Schmitt",
+    "description": "Un comparateur bascule selon ses entrées; une rétroaction positive crée des seuils de commutation différents à la montée et à la descente du signal.",
+    "svg": "/assets/elec-032-comparateur-hysteresis-schmitt.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-033",
+    "title": "Amplificateur différentiel",
+    "description": "Un étage différentiel amplifie la différence des signaux et rejette une partie de leur mode commun; l’appariement des résistances et les limites réelles contrôlent ce rejet.",
+    "svg": "/assets/elec-033-amplificateur-differentiel.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-034",
+    "title": "Amplificateur d’instrumentation",
+    "description": "Une architecture d’instrumentation offre une entrée différentielle de forte impédance et un réglage de gain; offset, bruit, mode commun et sortie restent bornés par le circuit intégré.",
+    "svg": "/assets/elec-034-amplificateur-instrumentation.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-035",
+    "title": "Filtre RC passe-bas",
+    "description": "Une résistance en série et un condensateur au retour forment un passe-bas; atténuation et fréquence caractéristique dépendent de R, C et de la charge.",
+    "svg": "/assets/elec-035-filtre-rc-passe-bas.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-036",
+    "title": "Filtre RC passe-haut",
+    "description": "Un condensateur en série et une résistance au retour transmettent davantage les variations rapides que le continu; le comportement dépend de la source et de la charge.",
+    "svg": "/assets/elec-036-filtre-rc-passe-haut.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-037",
+    "title": "Filtre actif à amplificateur opérationnel",
+    "description": "Un réseau RC associé à un AOP met en forme la réponse fréquentielle et peut apporter du gain; stabilité, bande passante et slew-rate de l’AOP limitent le filtre réel.",
+    "svg": "/assets/elec-037-filtre-actif-aop.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-038",
+    "title": "Oscillateur à quartz",
+    "description": "Le quartz est un résonateur passif; un amplificateur et son réseau de charge entretiennent l’oscillation près d’un mode propre. Les conditions de démarrage et la fréquence dépendent du circuit et du quartz.",
+    "svg": "/assets/elec-038-oscillateur-quartz.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-039",
+    "title": "Générateur RC et oscillation",
+    "description": "Un oscillateur RC nécessite un étage actif et une rétroaction avec gain et phase suffisants; le réseau RC seul ne maintient pas l’énergie de l’oscillation.",
+    "svg": "/assets/elec-039-oscillateur-rc-boucle.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-040",
+    "title": "Référence de tension",
+    "description": "Une référence fournit un point de tension d’appui stable sous conditions spécifiées; elle n’est pas nécessairement un rail de puissance et sa dérive, son bruit et son courant dépendent de la référence.",
+    "svg": "/assets/elec-040-reference-tension.svg",
+    "lot": "Lot 04 · en cours"
+  },
+  {
+    "id": "ELEC-041",
+    "title": "Inverseur CMOS",
+    "description": "Une paire PMOS/NMOS complémentaire relie la sortie au rail haut ou au retour selon l’entrée; les pertes réelles dépendent de la charge et des transitions.",
+    "svg": "/assets/elec-041-inverseur-cmos.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-042",
+    "title": "Porte NAND CMOS",
+    "description": "La NAND à deux entrées utilise des NMOS en série pour le tirage bas et des PMOS en parallèle pour le tirage haut; Y = non(A et B).",
+    "svg": "/assets/elec-042-porte-nand-cmos.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-043",
+    "title": "Porte NOR CMOS",
+    "description": "La NOR réalise Y = non(A ou B); son pull-down NMOS est parallèle et son pull-up PMOS en série pour deux entrées.",
+    "svg": "/assets/elec-043-porte-nor-cmos.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-044",
+    "title": "Trigger de Schmitt logique",
+    "description": "L’hystérésis crée des seuils distincts pour fronts montants et descendants, améliorant l’immunité au bruit; seuils et polarité dépendent de la référence.",
+    "svg": "/assets/elec-044-trigger-schmitt.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-045",
+    "title": "Latch SR",
+    "description": "Deux portes croisées mémorisent un état; la combinaison interdite dépend des portes choisies et de leurs entrées actives-hautes ou actives-basses.",
+    "svg": "/assets/elec-045-latch-sr.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-046",
+    "title": "Bascule D sur front",
+    "description": "La bascule capture D au front actif d’horloge puis conserve Q; les exigences de setup, hold et propagation sont propres au composant.",
+    "svg": "/assets/elec-046-bascule-d-front.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-047",
+    "title": "Compteur binaire",
+    "description": "Les bascules produisent une séquence d’états binaires; un compteur ripple propage les transitions étage par étage, contrairement à une architecture synchrone.",
+    "svg": "/assets/elec-047-compteur-binaire.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-048",
+    "title": "Multiplexeur numérique",
+    "description": "Un multiplexeur dirige un signal parmi plusieurs entrées vers une sortie selon ses lignes de sélection; il ne doit pas être confondu avec un démultiplexeur.",
+    "svg": "/assets/elec-048-multiplexeur-numerique.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-049",
+    "title": "NE555 en astable",
+    "description": "Le timer commute périodiquement pendant la charge et décharge d’un condensateur; fréquence et rapport cyclique dépendent du schéma, des composants et de leurs tolérances.",
+    "svg": "/assets/elec-049-ne555-astable.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-050",
+    "title": "Niveaux logiques et marges de bruit",
+    "description": "Les plages garanties VIL/VIH et VOL/VOH définissent l’interfaçage; les marges de bruit et la compatibilité dépendent des familles, alimentations et charges.",
+    "svg": "/assets/elec-050-niveaux-logiques-marges-bruit.svg",
+    "lot": "Lot 05 · clôturé"
+  },
+  {
+    "id": "ELEC-051",
+    "title": "Pont redresseur",
+    "description": "Un pont quatre diodes redresse les deux alternances; le courant dans la charge garde le même sens, mais la sortie reste pulsée.",
+    "svg": "/assets/elec-051-pont-redresseur.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-052",
+    "title": "Filtrage par condensateur",
+    "description": "Le condensateur se recharge près des crêtes et fournit du courant entre elles; charge, capacité et fréquence influencent l’ondulation résiduelle.",
+    "svg": "/assets/elec-052-condensateur-filtrage.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-053",
+    "title": "Régulateur linéaire",
+    "description": "Un élément série contrôle la sortie en régime linéaire; la puissance dissipée devient chaleur et les limites thermiques dépendent du composant.",
+    "svg": "/assets/elec-053-regulateur-lineaire.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-054",
+    "title": "Régulateur LDO",
+    "description": "Un LDO vise une faible marge entrée-sortie dans des conditions spécifiées; dropout et stabilité varient avec courant, température et composants externes.",
+    "svg": "/assets/elec-054-regulateur-ldo.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-055",
+    "title": "Convertisseur abaisseur buck",
+    "description": "L’interrupteur hache l’entrée; inductance et chemin de roue libre transfèrent l’énergie vers le condensateur et la charge.",
+    "svg": "/assets/elec-055-convertisseur-buck.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-056",
+    "title": "Convertisseur élévateur boost",
+    "description": "L’inductance stocke l’énergie lorsque l’interrupteur conduit; à l’ouverture, elle transfère l’énergie vers la sortie via le redressement.",
+    "svg": "/assets/elec-056-convertisseur-boost.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-057",
+    "title": "Buck-boost inverseur",
+    "description": "La topologie buck-boost inverseuse classique stocke puis transfère l’énergie avec polarité de sortie opposée; d’autres architectures buck-boost diffèrent.",
+    "svg": "/assets/elec-057-convertisseur-buck-boost.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-058",
+    "title": "Convertisseur flyback isolé",
+    "description": "L’énergie est stockée côté primaire pendant la conduction et transférée au secondaire après commutation; isolement fonctionnel ne signifie pas certification de sécurité.",
+    "svg": "/assets/elec-058-convertisseur-flyback.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-059",
+    "title": "Charge pump capacitive",
+    "description": "Des interrupteurs cadencés reconfigurent des condensateurs pour transférer la charge; courant et ondulation dépendent de la topologie et de la charge.",
+    "svg": "/assets/elec-059-charge-pump.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-060",
+    "title": "Batterie et gestion de charge",
+    "description": "Une cellule et un pack, leurs protections et le chargeur sont distincts; le profil de charge dépend strictement de la chimie et du fabricant.",
+    "svg": "/assets/elec-060-batterie-gestion-charge.svg",
+    "lot": "Lot 06 · clôturé"
+  },
+  {
+    "id": "ELEC-061",
+    "title": "Thermistance NTC",
+    "description": "Une NTC voit sa résistance généralement décroître quand la température monte; un diviseur produit une tension lue par l’ADC.",
+    "svg": "/assets/elec-061-ntc-diviseur.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-062",
+    "title": "Mesure RTD",
+    "description": "Une RTD convertit la température en résistance métallique; fils, courant d’excitation et auto-échauffement affectent la mesure.",
+    "svg": "/assets/elec-062-rtd-mesure.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-063",
+    "title": "Pont de Wheatstone et jauge",
+    "description": "Une variation résistive déséquilibre le pont et crée un faible signal différentiel; le montage mécanique et la température comptent.",
+    "svg": "/assets/elec-063-pont-wheatstone-jauge.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-064",
+    "title": "Capteur à effet Hall",
+    "description": "Un capteur Hall détecte un champ magnétique; la sortie peut être analogique ou à seuil selon la variante.",
+    "svg": "/assets/elec-064-capteur-hall.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-065",
+    "title": "Phototransistor",
+    "description": "La lumière incident augmente le courant photo; une charge convertit ce courant en tension vers l’ADC.",
+    "svg": "/assets/elec-065-phototransistor.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-066",
+    "title": "Conditionnement capteur faible niveau",
+    "description": "Amplification différentielle, référence et filtrage adaptent le signal capteur avant l’ADC; saturation et bruit restent à vérifier.",
+    "svg": "/assets/elec-066-conditionnement-capteur.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-067",
+    "title": "Échantillonneur-bloqueur",
+    "description": "Un interrupteur échantillonne la tension; un condensateur la maintient pendant la conversion, avec fuite et temps d’acquisition réels.",
+    "svg": "/assets/elec-067-echantillonneur-bloqueur.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-068",
+    "title": "ADC à approximation successive",
+    "description": "Le SAR essaie les bits du MSB au LSB avec comparateur et DAC interne pour converger vers un code numérique.",
+    "svg": "/assets/elec-068-adc-sar.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-069",
+    "title": "DAC en échelle R-2R",
+    "description": "Le réseau R-2R combine des bits pondérés pour produire une sortie analogique; tolérance, charge et référence affectent l’exactitude.",
+    "svg": "/assets/elec-069-dac-r2r.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-070",
+    "title": "Quantification et bruit ADC",
+    "description": "Les codes discrets dépendent de la plage et du nombre de codes; bruit, précision et cadence ne se résument pas à la résolution nominale.",
+    "svg": "/assets/elec-070-quantification-bruit-adc.svg",
+    "lot": "Lot 07 · clôturé"
+  },
+  {
+    "id": "ELEC-071",
+    "title": "Carte PCB multicouche",
+    "description": "Les couches cuivre sont séparées par diélectriques; masque, sérigraphie et vias remplissent des fonctions différentes.",
+    "svg": "/assets/elec-071-pcb-multicouche.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-072",
+    "title": "Piste cuivre et échauffement",
+    "description": "La résistance de piste et l’échauffement dépendent de sa géométrie, du cuivre et de l’environnement; aucun ampérage universel.",
+    "svg": "/assets/elec-072-piste-cuivre-thermique.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-073",
+    "title": "Vias traversant, borgne, enterré",
+    "description": "Les vias traversant, borgne et enterré joignent des couches différentes; fabrication et géométrie dépendent du stackup.",
+    "svg": "/assets/elec-073-vias-pcb.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-074",
+    "title": "Plan de masse et retour",
+    "description": "Le retour suit le chemin d’impédance disponible; une fente de référence peut détourner le courant et agrandir sa boucle.",
+    "svg": "/assets/elec-074-plan-masse-retour.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-075",
+    "title": "Découplage au plus près",
+    "description": "Un condensateur local forme une boucle de courant transitoire compacte entre alimentation, broches et retour.",
+    "svg": "/assets/elec-075-condensateur-decouplage-pcb.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-076",
+    "title": "Paire différentielle PCB",
+    "description": "Deux traces forment une paire couplée; impédance, espacement et continuité du plan dépendent du protocole et du stackup.",
+    "svg": "/assets/elec-076-paire-differentielle-pcb.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-077",
+    "title": "Traversant et montage SMD",
+    "description": "Le boîtier traversant traverse le PCB; le composant SMD se soude sur pads de surface. Montage ne préjuge pas de fiabilité.",
+    "svg": "/assets/elec-077-boitiers-tht-smd.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-078",
+    "title": "Joint de soudure",
+    "description": "Mouillage correct, pont et manque de brasure sont des défauts distincts; inspection visuelle ne révèle pas tous les défauts cachés.",
+    "svg": "/assets/elec-078-joint-soudure.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-079",
+    "title": "Empreinte PCB et pin 1",
+    "description": "L’empreinte relie pads numérotés et orientation mécanique au pinout exact de la fiche technique.",
+    "svg": "/assets/elec-079-empreinte-pinout.svg",
+    "lot": "Lot 08 · clôturé"
+  },
+  {
+    "id": "ELEC-080",
+    "title": "Dissipateur et chemin thermique",
+    "description": "La chaleur suit jonction, boîtier, interface, dissipateur puis air; dimensionnement exige puissance et conditions réelles.",
+    "svg": "/assets/elec-080-dissipateur-chemin-thermique.svg",
+    "lot": "Lot 08 · clôturé"
+  }
+]

@@ -1,0 +1,8 @@
+# Generated packs and static Pages site
+dist/
+_site/
+.drafts/
+
+# Python cache files
+__pycache__/
+*.py[cod]

@@ -1,0 +1,12 @@
+{
+  "id": "elec-011-dopage-pn-porteurs",
+  "title_fr": "ELEC-011 — Dopage P/N et porteurs",
+  "domain_id": "electronics",
+  "description_fr": "Le dopage donneur fournit des électrons majoritaires dans la région N; le dopage accepteur rend les trous majoritaires dans la région P, tandis que les ions dopants restent fixés dans le réseau.",
+  "triggers": [
+    "semi-conducteur dopage donneur accepteur région P N trous électrons porteurs"
+  ],
+  "svg": "holograms/elec-011-dopage-pn-porteurs.svg",
+  "animation_description_fr": "Les porteurs libres se déplacent dans les régions dopées tandis que les ions du réseau restent fixes.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+}

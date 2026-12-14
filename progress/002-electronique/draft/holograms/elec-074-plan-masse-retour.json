@@ -1,0 +1,12 @@
+{
+  "id": "elec-074-plan-masse-retour",
+  "title_fr": "ELEC-074 — Plan de masse et retour",
+  "domain_id": "electronics",
+  "description_fr": "Le retour suit le chemin d’impédance disponible; une fente de référence peut détourner le courant et agrandir sa boucle.",
+  "triggers": [
+    "Plan de masse et retour PCB circuit imprimé fabrication cuivre"
+  ],
+  "svg": "holograms/elec-074-plan-masse-retour.svg",
+  "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour plan de masse et retour.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+}

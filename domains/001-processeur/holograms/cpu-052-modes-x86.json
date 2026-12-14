@@ -1,0 +1,14 @@
+{
+  "id": "cpu-052-modes-x86",
+  "title_fr": "CPU-052 — Modes x86",
+  "domain_id": "processor",
+  "description_fr": "Legacy, compatibilité et mode 64 bits sont des contextes d'exécution différents; les adresses utiles ne sont pas toutes de 64 bits.",
+  "triggers": [
+    "mode x86 64 bits",
+    "compatibilité 32 bits",
+    "mode legacy"
+  ],
+  "svg": "holograms/cpu-052-modes-x86.svg",
+  "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le sélecteur pivote entre les modes x86 et met en évidence un seul contexte à la fois."
+}

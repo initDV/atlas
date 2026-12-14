@@ -1,0 +1,12 @@
+{
+  "id": "elec-035-filtre-rc-passe-bas",
+  "title_fr": "ELEC-035 — Filtre RC passe-bas",
+  "domain_id": "electronics",
+  "description_fr": "Une résistance en série et un condensateur au retour forment un passe-bas; atténuation et fréquence caractéristique dépendent de R, C et de la charge.",
+  "triggers": [
+    "filtre RC passe-bas résistance série condensateur shunt fréquence coupure"
+  ],
+  "svg": "holograms/elec-035-filtre-rc-passe-bas.svg",
+  "animation_description_fr": "Les variations rapides sont atténuées par le réseau RC passe-bas.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+}

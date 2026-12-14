@@ -1,0 +1,12 @@
+{
+  "id": "elec-026-driver-charge-grille-mosfet",
+  "title_fr": "ELEC-026 — Charge de grille et driver MOSFET",
+  "domain_id": "electronics",
+  "description_fr": "La grille MOSFET isolée demande un courant transitoire pour déplacer sa charge; le driver doit charger et décharger la grille dans les conditions du composant et de la vitesse visée.",
+  "triggers": [
+    "driver MOSFET charge grille gate charge courant source sink résistance commutation"
+  ],
+  "svg": "holograms/elec-026-driver-charge-grille-mosfet.svg",
+  "animation_description_fr": "Le driver déplace une impulsion de charge vers la grille puis la retire à l’extinction.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+}
