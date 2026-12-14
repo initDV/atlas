@@ -19,6 +19,7 @@ from build_domain_catalogs import build_catalogs  # noqa: E402
 from build_gallery import build_gallery  # noqa: E402
 from build_split_galleries import DOMAINS, build_split_galleries  # noqa: E402
 from build_packs import build_packs  # noqa: E402
+import generate_domain_003 as generate_info_domain  # noqa: E402
 from check_versioned_pack_svgs import assert_version_bump_changes_svgs  # noqa: E402
 from optimize_thumbnails import optimize_directory  # noqa: E402
 from validate_atlas import AUDIT_PENDING_ISOMETRIC_IDS, MAX_SVG_BYTES, find_similar_compositions, validate_svg, validate_tree  # noqa: E402
@@ -151,6 +152,20 @@ class AtlasToolingTests(unittest.TestCase):
             "thumb": "cpu-001-system-overview.png",
         })
         self.assertTrue(all(set(item) == {"id", "title_fr", "thumb"} for item in catalog["holograms"]))
+
+    def test_informatique_visual_cues_are_topic_specific_and_visible(self) -> None:
+        self.assertEqual(len(generate_info_domain.VISUAL_EXAMPLES), 100)
+        self.assertEqual(len(generate_info_domain.VISUAL_CUES), 100)
+        self.assertEqual(len(set(generate_info_domain.VISUAL_CUES)), 100)
+        manifest = json.loads((ROOT / "domains/003-informatique/manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(manifest["holograms"]), 100)
+        for index, item in enumerate(manifest["holograms"]):
+            svg_path = ROOT / "domains/003-informatique" / item["svg"]
+            svg_root = ET.parse(svg_path).getroot()
+            visible_labels = [node.text or "" for node in svg_root.iter() if node.tag.endswith("}text")]
+            self.assertIn(generate_info_domain.VISUAL_CUES[index], visible_labels, svg_path.name)
+            report = ROOT / "docs/reports" / f"DOMAIN-3-RESEARCH-BATCH-{index // 10 + 1:02d}.md"
+            self.assertIn(generate_info_domain.VISUAL_EXAMPLES[index], report.read_text(encoding="utf-8"), svg_path.name)
 
     def test_published_domain_icons_are_small_single_color_strokes(self) -> None:
         catalog = json.loads((ROOT / "catalog" / "domains.json").read_text(encoding="utf-8"))

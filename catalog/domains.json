@@ -14,7 +14,7 @@
       "slug": "003-informatique",
       "title_fr": "Informatique",
       "manifest": "../domains/003-informatique/manifest.json",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "hologram_count": 100
     }
   ]
