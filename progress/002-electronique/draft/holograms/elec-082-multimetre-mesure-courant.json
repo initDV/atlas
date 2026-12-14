@@ -1,0 +1,12 @@
+{
+  "id": "elec-082-multimetre-mesure-courant",
+  "title_fr": "ELEC-082 — Mesure de courant au multimètre",
+  "domain_id": "electronics",
+  "description_fr": "L’ampèremètre s’insère en série; un branchement parallèle sur une source peut court-circuiter.",
+  "triggers": [
+    "Mesure de courant au multimètre électronique mesure sécurité multimètre"
+  ],
+  "svg": "holograms/elec-082-multimetre-mesure-courant.svg",
+  "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour mesure de courant au multimètre.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+}

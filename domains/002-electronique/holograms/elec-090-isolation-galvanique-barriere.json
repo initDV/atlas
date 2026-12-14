@@ -1,0 +1,12 @@
+{
+  "id": "elec-090-isolation-galvanique-barriere",
+  "title_fr": "ELEC-090 — Isolation galvanique et barrière",
+  "domain_id": "electronics",
+  "description_fr": "Les exigences d’isolation et de distances dépendent de la tension, de l’environnement et de la norme produit; aucun espacement universel.",
+  "triggers": [
+    "Isolation galvanique et barrière électronique mesure sécurité multimètre"
+  ],
+  "svg": "holograms/elec-090-isolation-galvanique-barriere.svg",
+  "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour isolation galvanique et barrière.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+}

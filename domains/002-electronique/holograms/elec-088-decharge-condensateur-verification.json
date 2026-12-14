@@ -1,0 +1,12 @@
+{
+  "id": "elec-088-decharge-condensateur-verification",
+  "title_fr": "ELEC-088 — Décharge d’un condensateur",
+  "domain_id": "electronics",
+  "description_fr": "Un condensateur peut conserver une tension après coupure; procédure et vérification adaptées précèdent toute intervention.",
+  "triggers": [
+    "Décharge d’un condensateur électronique mesure sécurité multimètre"
+  ],
+  "svg": "holograms/elec-088-decharge-condensateur-verification.svg",
+  "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour décharge d’un condensateur.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+}

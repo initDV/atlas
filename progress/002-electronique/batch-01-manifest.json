@@ -322,6 +322,86 @@
     {
       "metadata": "holograms/elec-080-dissipateur-chemin-thermique.json",
       "svg": "holograms/elec-080-dissipateur-chemin-thermique.svg"
+    },
+    {
+      "metadata": "holograms/elec-081-multimetre-mesure-tension.json",
+      "svg": "holograms/elec-081-multimetre-mesure-tension.svg"
+    },
+    {
+      "metadata": "holograms/elec-082-multimetre-mesure-courant.json",
+      "svg": "holograms/elec-082-multimetre-mesure-courant.svg"
+    },
+    {
+      "metadata": "holograms/elec-083-test-resistance-diode-hors-tension.json",
+      "svg": "holograms/elec-083-test-resistance-diode-hors-tension.svg"
+    },
+    {
+      "metadata": "holograms/elec-084-oscilloscope-sonde-x1-x10.json",
+      "svg": "holograms/elec-084-oscilloscope-sonde-x1-x10.svg"
+    },
+    {
+      "metadata": "holograms/elec-085-sonde-differentielle-masse.json",
+      "svg": "holograms/elec-085-sonde-differentielle-masse.svg"
+    },
+    {
+      "metadata": "holograms/elec-086-analyseur-logique-echantillonnage.json",
+      "svg": "holograms/elec-086-analyseur-logique-echantillonnage.svg"
+    },
+    {
+      "metadata": "holograms/elec-087-alimentation-laboratoire-cc-cv.json",
+      "svg": "holograms/elec-087-alimentation-laboratoire-cc-cv.svg"
+    },
+    {
+      "metadata": "holograms/elec-088-decharge-condensateur-verification.json",
+      "svg": "holograms/elec-088-decharge-condensateur-verification.svg"
+    },
+    {
+      "metadata": "holograms/elec-089-protection-esd-plan-bracelet.json",
+      "svg": "holograms/elec-089-protection-esd-plan-bracelet.svg"
+    },
+    {
+      "metadata": "holograms/elec-090-isolation-galvanique-barriere.json",
+      "svg": "holograms/elec-090-isolation-galvanique-barriere.svg"
+    },
+    {
+      "metadata": "holograms/elec-091-tirage-pullup-pulldown.json",
+      "svg": "holograms/elec-091-tirage-pullup-pulldown.svg"
+    },
+    {
+      "metadata": "holograms/elec-092-open-drain-push-pull.json",
+      "svg": "holograms/elec-092-open-drain-push-pull.svg"
+    },
+    {
+      "metadata": "holograms/elec-093-adaptation-niveau-logique.json",
+      "svg": "holograms/elec-093-adaptation-niveau-logique.svg"
+    },
+    {
+      "metadata": "holograms/elec-094-protection-tvs-entree-carte.json",
+      "svg": "holograms/elec-094-protection-tvs-entree-carte.svg"
+    },
+    {
+      "metadata": "holograms/elec-095-pont-en-h-pilote-moteur.json",
+      "svg": "holograms/elec-095-pont-en-h-pilote-moteur.svg"
+    },
+    {
+      "metadata": "holograms/elec-096-driver-moteur-pas-a-pas.json",
+      "svg": "holograms/elec-096-driver-moteur-pas-a-pas.svg"
+    },
+    {
+      "metadata": "holograms/elec-097-commande-pwm-charge.json",
+      "svg": "holograms/elec-097-commande-pwm-charge.svg"
+    },
+    {
+      "metadata": "holograms/elec-098-snubber-rc-commutation.json",
+      "svg": "holograms/elec-098-snubber-rc-commutation.svg"
+    },
+    {
+      "metadata": "holograms/elec-099-compatibilite-electromagnetique-carte.json",
+      "svg": "holograms/elec-099-compatibilite-electromagnetique-carte.svg"
+    },
+    {
+      "metadata": "holograms/elec-100-diagnostic-carte-hors-service.json",
+      "svg": "holograms/elec-100-diagnostic-carte-hors-service.svg"
     }
   ]
 }

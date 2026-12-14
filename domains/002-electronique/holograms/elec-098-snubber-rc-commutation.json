@@ -1,0 +1,12 @@
+{
+  "id": "elec-098-snubber-rc-commutation",
+  "title_fr": "ELEC-098 — Snubber RC et surtension de commutation",
+  "domain_id": "electronics",
+  "description_fr": "Un snubber peut amortir une résonance; sa topologie et son dimensionnement exigent des formes d’onde réelles et composants adaptés.",
+  "triggers": [
+    "Snubber RC et surtension de commutation électronique interface protection actionneur"
+  ],
+  "svg": "holograms/elec-098-snubber-rc-commutation.svg",
+  "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour snubber rc et surtension de commutation.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+}

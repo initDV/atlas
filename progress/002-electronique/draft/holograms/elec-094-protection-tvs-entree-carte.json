@@ -1,0 +1,12 @@
+{
+  "id": "elec-094-protection-tvs-entree-carte",
+  "title_fr": "ELEC-094 — Protection TVS à l’entrée d’une carte",
+  "domain_id": "electronics",
+  "description_fr": "Une protection proche du connecteur raccourcit le trajet de décharge; choix et implantation dépendent de l’interface et du transitoire.",
+  "triggers": [
+    "Protection TVS à l’entrée d’une carte électronique interface protection actionneur"
+  ],
+  "svg": "holograms/elec-094-protection-tvs-entree-carte.svg",
+  "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour protection tvs à l’entrée d’une carte.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+}

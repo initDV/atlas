@@ -1,0 +1,12 @@
+{
+  "id": "elec-100-diagnostic-carte-hors-service",
+  "title_fr": "ELEC-100 — Diagnostic d’une carte électronique",
+  "domain_id": "electronics",
+  "description_fr": "Un diagnostic progresse de l’inspection aux vérifications d’alimentation et mesures adaptées; énergie résiduelle et procédures priment.",
+  "triggers": [
+    "Diagnostic d’une carte électronique électronique interface protection actionneur"
+  ],
+  "svg": "holograms/elec-100-diagnostic-carte-hors-service.svg",
+  "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour diagnostic d’une carte électronique.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-096-driver-moteur-pas-a-pas",
+  "title_fr": "ELEC-096 — Driver de moteur pas à pas",
+  "domain_id": "electronics",
+  "description_fr": "Le pilote commute deux phases et peut réguler le courant; séquence, micro-pas et dissipation dépendent du moteur et du circuit intégré.",
+  "triggers": [
+    "Driver de moteur pas à pas électronique interface protection actionneur"
+  ],
+  "svg": "holograms/elec-096-driver-moteur-pas-a-pas.svg",
+  "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour driver de moteur pas à pas.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+}

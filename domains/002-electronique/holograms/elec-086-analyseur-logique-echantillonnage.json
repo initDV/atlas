@@ -1,0 +1,12 @@
+{
+  "id": "elec-086-analyseur-logique-echantillonnage",
+  "title_fr": "ELEC-086 — Analyseur logique et seuils",
+  "domain_id": "electronics",
+  "description_fr": "Seuils d’entrée et paramètres d’échantillonnage conditionnent la capture numérique et son décodage.",
+  "triggers": [
+    "Analyseur logique et seuils électronique mesure sécurité multimètre"
+  ],
+  "svg": "holograms/elec-086-analyseur-logique-echantillonnage.svg",
+  "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour analyseur logique et seuils.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "elec-083-test-resistance-diode-hors-tension",
+  "title_fr": "ELEC-083 — Résistance et diode hors tension",
+  "domain_id": "electronics",
+  "description_fr": "L’ohmmètre injecte son propre stimulus; isoler le circuit et vérifier l’absence d’énergie selon une procédure adaptée.",
+  "triggers": [
+    "Résistance et diode hors tension électronique mesure sécurité multimètre"
+  ],
+  "svg": "holograms/elec-083-test-resistance-diode-hors-tension.svg",
+  "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour résistance et diode hors tension.",
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+}
