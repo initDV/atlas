@@ -387,31 +387,95 @@ def draw_family(s,row,n):
             s.box(86,211,214,20,24,a,i)
             for bit in range(8):s.box(72+bit*36,187,25,24,13,(a,b,c)[bit%3],bit,mirror=bool(bit%2))
             s.route([(96,153),(190,153),(292,153)],b)
-        elif i==1: # base converter
-            s.chip(86,206,91,55,23,a,i)
-            s.route([(180,175),(234,175)],b);s.chip(239,202,81,49,19,c,i+1)
-        elif i==2: # signed line
-            s.box(109,205,62,46,18,a,i);s.box(265,205,63,46,18,c,i+2)
-            s.line((96,171),(377,171),"#b8cdd1",2.2)
-            s.route([(173,151),(266,151)],b)
-        elif i==3: # float fields
-            for j,(x,w,co) in enumerate(((84,60,a),(171,78,b),(279,81,c))): s.box(x,208,w,51,18,co,i+j)
-            s.route([(145,168),(178,168)],b);s.route([(255,168),(286,168)],c)
-        elif i==4: # Unicode and UTF
-            s.box(88,208,56,56,20,a,i);s.chip(185,204,83,46,20,b,i+1);cells(s,290,187,4,c,False,i)
-            s.route([(145,165),(182,165)],b);s.route([(269,165),(298,165)],c)
-        elif i in (5,6): # Boolean and truth table
-            s.box(75,208,50,35,17,a,i);s.box(143,208,50,35,17,b,i+1);s.chip(220,204,60,48,18,c,i)
-            s.box(318,208,52,35,17,a,i+2);s.route([(126,174),(216,174)],b);s.route([(282,174),(317,174)],c)
-        elif i==7: # compression
-            cells(s,75,198,6,a,False,i);s.box(219,207,48,44,17,b,i);cells(s,303,192,3,c,False,i+1)
-            s.route([(187,165),(218,165)],b);s.route([(267,165),(302,165)],c)
-        elif i==8: # checksum
-            for j in range(4):s.box(69+j*43,207,32,34,12,a,i+j)
-            s.chip(265,201,77,47,17,c,i);s.route([(222,166),(263,166)],b)
-        else: # serialization
-            s.chip(80,206,77,53,22,a,i);s.box(203,202,54,43,15,b,i);cells(s,300,189,4,c,False,i+1)
-            s.route([(159,166),(202,166)],b);s.route([(257,166),(300,166)],c)
+        elif i==1: # four-bit nibbles resolve to one hexadecimal digit
+            for j in range(4):
+                s.box(82+j*26,205,20,24,11,(a,b,c)[j%3],j,mirror=bool(j%2))
+            s.path([(83,167),(182,167)],b,1.8,"4 3",True)
+            s.polygon([(238,181),(260,168),(282,181),(282,207),(260,220),(238,207)],"#163949",c,1.8)
+            s.box(303,205,44,39,17,c,i+1)
+        elif i==2: # number line with opposite signed representations
+            s.line((76,183),(404,183),"#b8cdd1",2.2)
+            for tick in range(9):
+                x=92+tick*36
+                s.line((x,176),(x,190),"#b8cdd1",1.3)
+            s.circle(164,183,8,a,b,1.4);s.circle(308,183,8,c,a,1.4)
+            s.box(96,219,90,27,12,a,i);s.box(282,219,91,27,12,c,i+2)
+            s.route([(181,155),(214,155),(245,155),(280,155)],b)
+            for j in range(8):
+                color=b if j in (0,2,3,4,5,6,7) else "#587987"
+                s.box(167+j*17,137,13,16,7,color,j)
+        elif i==3: # field-width strip: sign, exponent, fraction
+            s.box(74,207,43,42,17,a,i)
+            s.box(129,207,98,42,17,b,i+1)
+            s.box(239,207,145,42,17,c,i+2)
+            for x in (120,231):s.line((x,161),(x,207),WHITE,1.4,"3 3")
+            for j in range(1):s.line((95,187),(105,187),WHITE,2)
+            for j in range(5):s.line((145+j*15,188),(153+j*15,188),WHITE,1.6)
+            for j in range(8):s.line((253+j*14,188),(260+j*14,188),WHITE,1.6)
+            s.route([(119,151),(128,151)],a);s.route([(228,151),(238,151)],c)
+        elif i==4: # glyph, scalar value, UTF-8 byte sequence
+            # A hand-drawn lowercase e with acute accent, then a scalar tile and two bytes.
+            s.path([(91,185),(118,185),(135,177),(132,165),(119,158),(98,161),(91,174),(99,186),(120,190),(137,183)],a,3.1)
+            s.line((102,148),(120,139),c,2.2)
+            s.route([(150,170),(177,170)],b)
+            s.box(184,202,78,46,19,b,i+1)
+            s.route([(270,170),(294,170)],c)
+            for j,byte in enumerate((0xC3,0xA9)):
+                x=299+j*48;s.box(x,204,39,45,16,c,j)
+                for bit in range(8):
+                    if byte & (1 << (7-bit)):
+                        bx=x+5+(bit%4)*8; by=194-(bit//4)*9
+                        s.circle(bx,by,1.7,WHITE,c,.5)
+        elif i==5: # two-state switch
+            s.box(92,211,86,54,20,a,i)
+            s.circle(119,178,15,"#0d2936",a,2.1);s.circle(119,178,5,a,WHITE,1)
+            s.path([(205,176),(205,148),(263,148),(263,176)],b,2.1)
+            s.circle(205,176,7,b,WHITE,1);s.circle(263,176,7,c,WHITE,1)
+            s.line((212,172),(253,153),WHITE,3)
+            s.box(294,208,73,48,18,c,i+2)
+            s.route([(179,180),(201,180)],b);s.route([(269,180),(292,180)],c)
+        elif i==6: # truth table as four input rows flowing through an AND gate
+            s.box(72,207,103,68,18,a,i)
+            for r in range(4):
+                y=187-r*16
+                for col in range(2):s.circle(88+col*20,y,3.3,(a,b)[col],WHITE,.7)
+                s.circle(145,y,3.3,c,WHITE,.7)
+                s.line((99,y),(133,y),"#b8cdd1",1)
+            # D-shaped AND gate silhouette and two incoming wires.
+            s.path([(223,154),(245,154),(266,161),(274,174),(266,187),(245,194),(223,194),(223,154)],c,2.4)
+            s.line((175,163),(223,163),a,1.7);s.line((175,184),(223,184),b,1.7)
+            s.route([(274,174),(322,174)],c);s.box(322,204,43,35,14,c,i+1);s.circle(342,174,9,c,WHITE,1)
+        elif i==7: # run-length encoding: repeated symbols collapse to count + symbol
+            for j in range(6):
+                color=(a,b,c)[j%3]
+                s.circle(82+j*20,176,7,color,WHITE,.8)
+                s.circle(82+j*20,176,2,WHITE,color,.5)
+            s.route([(202,176),(228,176)],b)
+            s.box(231,207,74,48,18,b,i)
+            for j in range(5):s.line((246+j*10,178),(251+j*10,178),WHITE,2)
+            s.box(323,205,58,42,17,c,i+2)
+            for j in range(4):s.circle(332+j*11,176,5,c,WHITE,.8)
+            s.route([(307,176),(319,176)],c)
+        elif i==8: # checksum: source-bit matrix, calculation core, digest strip
+            s.box(72,210,105,71,20,a,i)
+            for r in range(3):
+                for col in range(4):
+                    fill=(a,b,c)[(r*4+col+i)%3]
+                    s.box(82+col*21,188-r*17,16,14,7,fill,r+col)
+            s.chip(201,205,70,54,20,b,i+1)
+            s.route([(178,161),(199,161)],b)
+            s.path([(301,150),(321,150),(321,161),(339,161),(339,172),(357,172),(357,183),(378,183)],c,2.0,"3 3",True)
+            for j in range(4):s.box(294+j*23,207,18,24,9,c,j)
+        else: # nested object structure serializes to a delimited stream
+            s.box(74,208,85,60,22,a,i)
+            s.box(88,191,28,18,9,WHITE,i+1);s.box(125,187,22,16,8,c,i+2)
+            s.line((116,180),(125,180),a,1.7)
+            s.route([(163,168),(193,168)],b)
+            s.chip(198,204,67,50,18,b,i+3)
+            s.path([(291,154),(278,154),(278,194),(291,194)],c,2.4)
+            s.path([(353,154),(366,154),(366,194),(353,194)],c,2.4)
+            for j in range(3):s.box(299+j*17,201,12,19,7,a if j%2 else c,j)
+            s.route([(267,168),(291,168)],c)
     elif n<=20:
         # Control flow and algorithmic decomposition.
         if i in (1,2): # decision/loop
