@@ -1,0 +1,12 @@
+{
+  "id": "cyb-001-confidentialite-integrite-et-disponibilite",
+  "title_fr": "CYB-001 — Confidentialité, intégrité et disponibilité",
+  "domain_id": "cybersecurity",
+  "description_fr": "Le modèle CIA présente trois objectifs de sécurité qui peuvent entrer en tension selon les besoins du système.",
+  "triggers": [
+    "confidentialite integrite et disponibilite"
+  ],
+  "svg": "holograms/cyb-001-confidentialite-integrite-et-disponibilite.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les objectifs de confidentialité, d’intégrité et de disponibilité sont représentés comme trois protections complémentaires."
+}

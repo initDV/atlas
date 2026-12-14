@@ -1,0 +1,12 @@
+{
+  "id": "cyb-022-exigences-de-securite-et-cas-dabus",
+  "title_fr": "CYB-022 — Exigences de sécurité et cas d’abus",
+  "domain_id": "cybersecurity",
+  "description_fr": "Les exigences décrivent les comportements sûrs attendus et les scénarios d’utilisation malveillante à prévenir ou détecter.",
+  "triggers": [
+    "exigences de securite et cas dabus"
+  ],
+  "svg": "holograms/cyb-022-exigences-de-securite-et-cas-dabus.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les exigences et cas d’abus sont reliés à des mesures et tests."
+}

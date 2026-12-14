@@ -1,0 +1,12 @@
+{
+  "id": "cyb-021-cycle-de-developpement-logiciel-securise",
+  "title_fr": "CYB-021 — Cycle de développement logiciel sécurisé",
+  "domain_id": "cybersecurity",
+  "description_fr": "Des activités de sécurité sont planifiées à la conception, au développement, aux tests, à la livraison et à la maintenance.",
+  "triggers": [
+    "cycle de developpement logiciel securise"
+  ],
+  "svg": "holograms/cyb-021-cycle-de-developpement-logiciel-securise.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les activités de sécurité jalonnent toutes les étapes du développement."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-014-federation-didentites-et-sso",
+  "title_fr": "CYB-014 — Fédération d’identités et SSO",
+  "domain_id": "cybersecurity",
+  "description_fr": "La fédération permet à un service de s’appuyer sur une identité fournie par un autre domaine selon des règles de confiance explicites.",
+  "triggers": [
+    "federation didentites et sso"
+  ],
+  "svg": "holograms/cyb-014-federation-didentites-et-sso.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un fournisseur d’identité remet une assertion à un service selon une relation de confiance."
+}

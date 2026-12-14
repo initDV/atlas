@@ -1,0 +1,12 @@
+{
+  "id": "cyb-041-journalisation-de-securite",
+  "title_fr": "CYB-041 — Journalisation de sécurité",
+  "domain_id": "cybersecurity",
+  "description_fr": "Les journaux utiles à l’investigation nécessitent des événements pertinents, horodatage cohérent, protection contre l’altération et règles de conservation.",
+  "triggers": [
+    "journalisation de securite"
+  ],
+  "svg": "holograms/cyb-041-journalisation-de-securite.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les événements utiles sont horodatés, protégés et conservés selon une politique définie."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-026-analyse-des-dependances-logicielles",
+  "title_fr": "CYB-026 — Analyse des dépendances logicielles",
+  "domain_id": "cybersecurity",
+  "description_fr": "L’analyse de composition identifie des composants connus et leurs vulnérabilités, mais ne prouve ni l’exploitabilité ni l’absence de défauts.",
+  "triggers": [
+    "analyse des dependances logicielles"
+  ],
+  "svg": "holograms/cyb-026-analyse-des-dependances-logicielles.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les composants connus sont rapprochés des vulnérabilités publiées."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-016-gestion-des-acces-privilegies-pam",
+  "title_fr": "CYB-016 — Gestion des accès privilégiés (PAM)",
+  "domain_id": "cybersecurity",
+  "description_fr": "Les comptes à privilèges sont isolés, surveillés et administrés avec des contrôles renforcés et des sessions traçables.",
+  "triggers": [
+    "gestion des acces privilegies pam"
+  ],
+  "svg": "holograms/cyb-016-gestion-des-acces-privilegies-pam.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Une session privilégiée passe par un contrôle dédié et une trace d’audit."
+}

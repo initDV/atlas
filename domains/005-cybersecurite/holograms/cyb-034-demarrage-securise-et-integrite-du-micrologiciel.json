@@ -1,0 +1,12 @@
+{
+  "id": "cyb-034-demarrage-securise-et-integrite-du-micrologiciel",
+  "title_fr": "CYB-034 — Démarrage sécurisé et intégrité du micrologiciel",
+  "domain_id": "cybersecurity",
+  "description_fr": "Une chaîne de démarrage vérifie des éléments selon des clés et politiques de confiance; elle ne protège pas de toutes les compromissions après le démarrage.",
+  "triggers": [
+    "demarrage securise et integrite du micrologiciel"
+  ],
+  "svg": "holograms/cyb-034-demarrage-securise-et-integrite-du-micrologiciel.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Les étapes de démarrage vérifient des éléments selon une chaîne de confiance."
+}

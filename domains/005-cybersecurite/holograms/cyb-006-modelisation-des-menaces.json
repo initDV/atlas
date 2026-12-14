@@ -1,0 +1,12 @@
+{
+  "id": "cyb-006-modelisation-des-menaces",
+  "title_fr": "CYB-006 — Modélisation des menaces",
+  "domain_id": "cybersecurity",
+  "description_fr": "Une équipe décrit les actifs, frontières de confiance, adversaires et scénarios d’abus afin de prioriser les mesures de sécurité.",
+  "triggers": [
+    "modelisation des menaces"
+  ],
+  "svg": "holograms/cyb-006-modelisation-des-menaces.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les frontières de confiance rendent visibles les chemins d’abus à analyser."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-024-analyse-statique-de-securite-sast",
+  "title_fr": "CYB-024 — Analyse statique de sécurité (SAST)",
+  "domain_id": "cybersecurity",
+  "description_fr": "L’analyse statique examine le code ou le bytecode sans exécuter le programme et peut produire des faux positifs ou manquer des défauts.",
+  "triggers": [
+    "analyse statique de securite sast"
+  ],
+  "svg": "holograms/cyb-024-analyse-statique-de-securite-sast.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "L’analyse statique inspecte le code sans lancer l’application."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-028-protection-de-la-chaine-ci-cd",
+  "title_fr": "CYB-028 — Protection de la chaîne CI/CD",
+  "domain_id": "cybersecurity",
+  "description_fr": "Les identités, permissions, secrets et agents de construction sont protégés car une chaîne compromise peut produire des artefacts malveillants.",
+  "triggers": [
+    "protection de la chaine ci cd"
+  ],
+  "svg": "holograms/cyb-028-protection-de-la-chaine-ci-cd.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les identités, agents et secrets du pipeline sont protégés de bout en bout."
+}

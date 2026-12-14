@@ -1,0 +1,12 @@
+{
+  "id": "cyb-047-defense-contre-les-rancongiciels",
+  "title_fr": "CYB-047 — Défense contre les rançongiciels",
+  "domain_id": "cybersecurity",
+  "description_fr": "La réduction du risque combine prévention, limitation des privilèges, détection, sauvegardes testées et procédures de reprise.",
+  "triggers": [
+    "defense contre les rancongiciels"
+  ],
+  "svg": "holograms/cyb-047-defense-contre-les-rancongiciels.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La prévention, l’isolement et la restauration sont montrés comme des étapes complémentaires."
+}

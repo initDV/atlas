@@ -1,0 +1,12 @@
+{
+  "id": "cyb-036-securite-des-conteneurs-et-de-lorchestration",
+  "title_fr": "CYB-036 — Sécurité des conteneurs et de l’orchestration",
+  "domain_id": "cybersecurity",
+  "description_fr": "Images, privilèges, secrets, isolation et plan de contrôle demandent des mesures distinctes selon l’environnement.",
+  "triggers": [
+    "securite des conteneurs et de lorchestration"
+  ],
+  "svg": "holograms/cyb-036-securite-des-conteneurs-et-de-lorchestration.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "L’image, le moteur et le plan d’orchestration forment plusieurs surfaces à protéger."
+}

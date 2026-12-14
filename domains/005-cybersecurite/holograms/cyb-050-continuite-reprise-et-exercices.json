@@ -1,0 +1,12 @@
+{
+  "id": "cyb-050-continuite-reprise-et-exercices",
+  "title_fr": "CYB-050 — Continuité, reprise et exercices",
+  "domain_id": "cybersecurity",
+  "description_fr": "Des objectifs de reprise et des exercices vérifient que les personnes, procédures et systèmes peuvent maintenir ou restaurer les activités essentielles.",
+  "triggers": [
+    "continuite reprise et exercices"
+  ],
+  "svg": "holograms/cyb-050-continuite-reprise-et-exercices.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un exercice vérifie les objectifs, les rôles et la restauration des activités essentielles."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-037-modele-de-responsabilite-partagee-du-cloud",
+  "title_fr": "CYB-037 — Modèle de responsabilité partagée du cloud",
+  "domain_id": "cybersecurity",
+  "description_fr": "Le fournisseur et le client se répartissent des responsabilités qui varient selon le service, le contrat et la configuration.",
+  "triggers": [
+    "modele de responsabilite partagee du cloud"
+  ],
+  "svg": "holograms/cyb-037-modele-de-responsabilite-partagee-du-cloud.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Les tâches de sécurité sont réparties selon le modèle de service et les responsabilités partagées."
+}

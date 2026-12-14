@@ -1,0 +1,12 @@
+{
+  "id": "cyb-030-divulgation-coordonnee-de-vulnerabilites",
+  "title_fr": "CYB-030 — Divulgation coordonnée de vulnérabilités",
+  "domain_id": "cybersecurity",
+  "description_fr": "Un processus de divulgation facilite le signalement, la coordination avec les mainteneurs et la publication d’informations exploitables au bon moment.",
+  "triggers": [
+    "divulgation coordonnee de vulnerabilites"
+  ],
+  "svg": "holograms/cyb-030-divulgation-coordonnee-de-vulnerabilites.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le signalement coordonné laisse le temps de corriger avant une publication détaillée."
+}

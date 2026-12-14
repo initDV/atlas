@@ -1,0 +1,12 @@
+{
+  "id": "cyb-007-surface-dattaque",
+  "title_fr": "CYB-007 — Surface d’attaque",
+  "domain_id": "cybersecurity",
+  "description_fr": "La surface d’attaque regroupe les interfaces, privilèges et dépendances qu’un adversaire pourrait tenter d’exploiter.",
+  "triggers": [
+    "surface dattaque"
+  ],
+  "svg": "holograms/cyb-007-surface-dattaque.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les interfaces et dépendances exposées sont repérées autour d’un actif."
+}

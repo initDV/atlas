@@ -1,0 +1,12 @@
+{
+  "id": "cyb-015-modeles-de-controle-dacces",
+  "title_fr": "CYB-015 — Modèles de contrôle d’accès",
+  "domain_id": "cybersecurity",
+  "description_fr": "RBAC associe des permissions à des rôles et ABAC évalue des attributs; leur adéquation dépend de la politique et de son administration.",
+  "triggers": [
+    "modeles de controle dacces"
+  ],
+  "svg": "holograms/cyb-015-modeles-de-controle-dacces.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Des rôles ou attributs alimentent une décision d’accès à une ressource."
+}

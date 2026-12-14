@@ -1,0 +1,12 @@
+{
+  "id": "cyb-011-cycle-de-vie-des-identites",
+  "title_fr": "CYB-011 — Cycle de vie des identités",
+  "domain_id": "cybersecurity",
+  "description_fr": "La création, modification, suspension et suppression des identités doivent suivre les événements de travail et les responsabilités réelles.",
+  "triggers": [
+    "cycle de vie des identites"
+  ],
+  "svg": "holograms/cyb-011-cycle-de-vie-des-identites.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les droits suivent les événements d’arrivée, de changement de rôle et de départ."
+}

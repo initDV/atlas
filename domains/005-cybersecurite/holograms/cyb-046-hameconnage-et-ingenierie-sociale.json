@@ -1,0 +1,12 @@
+{
+  "id": "cyb-046-hameconnage-et-ingenierie-sociale",
+  "title_fr": "CYB-046 — Hameçonnage et ingénierie sociale",
+  "domain_id": "cybersecurity",
+  "description_fr": "La prévention combine vérification des demandes, signalement simple et contrôles techniques; la sensibilisation seule ne suffit pas.",
+  "triggers": [
+    "hameconnage et ingenierie sociale"
+  ],
+  "svg": "holograms/cyb-046-hameconnage-et-ingenierie-sociale.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un message suspect est vérifié puis signalé par un canal prévu."
+}

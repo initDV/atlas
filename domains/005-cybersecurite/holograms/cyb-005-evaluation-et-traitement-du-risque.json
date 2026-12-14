@@ -1,0 +1,12 @@
+{
+  "id": "cyb-005-evaluation-et-traitement-du-risque",
+  "title_fr": "CYB-005 — Évaluation et traitement du risque",
+  "domain_id": "cybersecurity",
+  "description_fr": "L’évaluation estime les scénarios et leurs impacts, puis aide à choisir réduction, transfert, acceptation ou évitement du risque.",
+  "triggers": [
+    "evaluation et traitement du risque"
+  ],
+  "svg": "holograms/cyb-005-evaluation-et-traitement-du-risque.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les scénarios évalués alimentent une décision de traitement du risque."
+}

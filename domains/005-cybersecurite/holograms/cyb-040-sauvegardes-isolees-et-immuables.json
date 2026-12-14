@@ -1,0 +1,12 @@
+{
+  "id": "cyb-040-sauvegardes-isolees-et-immuables",
+  "title_fr": "CYB-040 — Sauvegardes isolées et immuables",
+  "domain_id": "cybersecurity",
+  "description_fr": "Des copies séparées et protégées contre la modification facilitent la reprise, à condition que restauration et intégrité soient testées.",
+  "triggers": [
+    "sauvegardes isolees et immuables"
+  ],
+  "svg": "holograms/cyb-040-sauvegardes-isolees-et-immuables.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Une copie isolée est préservée puis utilisée lors d’un test de restauration."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-042-siem-et-correlation-devenements",
+  "title_fr": "CYB-042 — SIEM et corrélation d’événements",
+  "domain_id": "cybersecurity",
+  "description_fr": "Un SIEM centralise et corrèle des événements pour aider à détecter des scénarios, sans garantir leur détection automatique.",
+  "triggers": [
+    "siem et correlation devenements"
+  ],
+  "svg": "holograms/cyb-042-siem-et-correlation-devenements.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Des événements centralisés sont corrélés pour fournir du contexte à l’analyste."
+}

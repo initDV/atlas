@@ -1,0 +1,12 @@
+{
+  "id": "cyb-027-nomenclature-des-composants-sbom",
+  "title_fr": "CYB-027 — Nomenclature des composants (SBOM)",
+  "domain_id": "cybersecurity",
+  "description_fr": "Une SBOM décrit des composants logiciels déclarés et leurs relations; sa fraîcheur et son exhaustivité dépendent du processus de génération.",
+  "triggers": [
+    "nomenclature des composants sbom"
+  ],
+  "svg": "holograms/cyb-027-nomenclature-des-composants-sbom.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Une nomenclature relie des composants logiciels à leurs versions déclarées."
+}

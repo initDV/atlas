@@ -1,0 +1,207 @@
+{
+  "domain_id": "cybersecurity",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "holograms": [
+    {
+      "metadata": "holograms/cyb-001-confidentialite-integrite-et-disponibilite.json",
+      "svg": "holograms/cyb-001-confidentialite-integrite-et-disponibilite.svg"
+    },
+    {
+      "metadata": "holograms/cyb-002-inventaire-des-actifs.json",
+      "svg": "holograms/cyb-002-inventaire-des-actifs.svg"
+    },
+    {
+      "metadata": "holograms/cyb-003-classification-de-linformation.json",
+      "svg": "holograms/cyb-003-classification-de-linformation.svg"
+    },
+    {
+      "metadata": "holograms/cyb-004-menace-vulnerabilite-et-risque.json",
+      "svg": "holograms/cyb-004-menace-vulnerabilite-et-risque.svg"
+    },
+    {
+      "metadata": "holograms/cyb-005-evaluation-et-traitement-du-risque.json",
+      "svg": "holograms/cyb-005-evaluation-et-traitement-du-risque.svg"
+    },
+    {
+      "metadata": "holograms/cyb-006-modelisation-des-menaces.json",
+      "svg": "holograms/cyb-006-modelisation-des-menaces.svg"
+    },
+    {
+      "metadata": "holograms/cyb-007-surface-dattaque.json",
+      "svg": "holograms/cyb-007-surface-dattaque.svg"
+    },
+    {
+      "metadata": "holograms/cyb-008-defense-en-profondeur.json",
+      "svg": "holograms/cyb-008-defense-en-profondeur.svg"
+    },
+    {
+      "metadata": "holograms/cyb-009-securite-des-la-conception.json",
+      "svg": "holograms/cyb-009-securite-des-la-conception.svg"
+    },
+    {
+      "metadata": "holograms/cyb-010-risque-lie-aux-fournisseurs.json",
+      "svg": "holograms/cyb-010-risque-lie-aux-fournisseurs.svg"
+    },
+    {
+      "metadata": "holograms/cyb-011-cycle-de-vie-des-identites.json",
+      "svg": "holograms/cyb-011-cycle-de-vie-des-identites.svg"
+    },
+    {
+      "metadata": "holograms/cyb-012-authentification-multifacteur.json",
+      "svg": "holograms/cyb-012-authentification-multifacteur.svg"
+    },
+    {
+      "metadata": "holograms/cyb-013-authentificateur-resistant-a-lhameconnage.json",
+      "svg": "holograms/cyb-013-authentificateur-resistant-a-lhameconnage.svg"
+    },
+    {
+      "metadata": "holograms/cyb-014-federation-didentites-et-sso.json",
+      "svg": "holograms/cyb-014-federation-didentites-et-sso.svg"
+    },
+    {
+      "metadata": "holograms/cyb-015-modeles-de-controle-dacces.json",
+      "svg": "holograms/cyb-015-modeles-de-controle-dacces.svg"
+    },
+    {
+      "metadata": "holograms/cyb-016-gestion-des-acces-privilegies-pam.json",
+      "svg": "holograms/cyb-016-gestion-des-acces-privilegies-pam.svg"
+    },
+    {
+      "metadata": "holograms/cyb-017-acces-juste-a-temps.json",
+      "svg": "holograms/cyb-017-acces-juste-a-temps.svg"
+    },
+    {
+      "metadata": "holograms/cyb-018-identites-de-service-et-de-charge-de-travail.json",
+      "svg": "holograms/cyb-018-identites-de-service-et-de-charge-de-travail.svg"
+    },
+    {
+      "metadata": "holograms/cyb-019-gestion-centralisee-des-secrets.json",
+      "svg": "holograms/cyb-019-gestion-centralisee-des-secrets.svg"
+    },
+    {
+      "metadata": "holograms/cyb-020-revue-periodique-des-acces.json",
+      "svg": "holograms/cyb-020-revue-periodique-des-acces.svg"
+    },
+    {
+      "metadata": "holograms/cyb-021-cycle-de-developpement-logiciel-securise.json",
+      "svg": "holograms/cyb-021-cycle-de-developpement-logiciel-securise.svg"
+    },
+    {
+      "metadata": "holograms/cyb-022-exigences-de-securite-et-cas-dabus.json",
+      "svg": "holograms/cyb-022-exigences-de-securite-et-cas-dabus.svg"
+    },
+    {
+      "metadata": "holograms/cyb-023-revue-de-code-orientee-securite.json",
+      "svg": "holograms/cyb-023-revue-de-code-orientee-securite.svg"
+    },
+    {
+      "metadata": "holograms/cyb-024-analyse-statique-de-securite-sast.json",
+      "svg": "holograms/cyb-024-analyse-statique-de-securite-sast.svg"
+    },
+    {
+      "metadata": "holograms/cyb-025-analyse-dynamique-de-securite-dast.json",
+      "svg": "holograms/cyb-025-analyse-dynamique-de-securite-dast.svg"
+    },
+    {
+      "metadata": "holograms/cyb-026-analyse-des-dependances-logicielles.json",
+      "svg": "holograms/cyb-026-analyse-des-dependances-logicielles.svg"
+    },
+    {
+      "metadata": "holograms/cyb-027-nomenclature-des-composants-sbom.json",
+      "svg": "holograms/cyb-027-nomenclature-des-composants-sbom.svg"
+    },
+    {
+      "metadata": "holograms/cyb-028-protection-de-la-chaine-ci-cd.json",
+      "svg": "holograms/cyb-028-protection-de-la-chaine-ci-cd.svg"
+    },
+    {
+      "metadata": "holograms/cyb-029-signature-et-provenance-des-artefacts.json",
+      "svg": "holograms/cyb-029-signature-et-provenance-des-artefacts.svg"
+    },
+    {
+      "metadata": "holograms/cyb-030-divulgation-coordonnee-de-vulnerabilites.json",
+      "svg": "holograms/cyb-030-divulgation-coordonnee-de-vulnerabilites.svg"
+    },
+    {
+      "metadata": "holograms/cyb-031-gestion-des-vulnerabilites-et-correctifs.json",
+      "svg": "holograms/cyb-031-gestion-des-vulnerabilites-et-correctifs.svg"
+    },
+    {
+      "metadata": "holograms/cyb-032-durcissement-dun-systeme-dexploitation.json",
+      "svg": "holograms/cyb-032-durcissement-dun-systeme-dexploitation.svg"
+    },
+    {
+      "metadata": "holograms/cyb-033-detection-et-reponse-sur-les-terminaux-edr.json",
+      "svg": "holograms/cyb-033-detection-et-reponse-sur-les-terminaux-edr.svg"
+    },
+    {
+      "metadata": "holograms/cyb-034-demarrage-securise-et-integrite-du-micrologiciel.json",
+      "svg": "holograms/cyb-034-demarrage-securise-et-integrite-du-micrologiciel.svg"
+    },
+    {
+      "metadata": "holograms/cyb-035-gestion-de-configuration-et-derive.json",
+      "svg": "holograms/cyb-035-gestion-de-configuration-et-derive.svg"
+    },
+    {
+      "metadata": "holograms/cyb-036-securite-des-conteneurs-et-de-lorchestration.json",
+      "svg": "holograms/cyb-036-securite-des-conteneurs-et-de-lorchestration.svg"
+    },
+    {
+      "metadata": "holograms/cyb-037-modele-de-responsabilite-partagee-du-cloud.json",
+      "svg": "holograms/cyb-037-modele-de-responsabilite-partagee-du-cloud.svg"
+    },
+    {
+      "metadata": "holograms/cyb-038-prevention-des-fuites-de-donnees.json",
+      "svg": "holograms/cyb-038-prevention-des-fuites-de-donnees.svg"
+    },
+    {
+      "metadata": "holograms/cyb-039-gestion-du-cycle-de-vie-des-cles.json",
+      "svg": "holograms/cyb-039-gestion-du-cycle-de-vie-des-cles.svg"
+    },
+    {
+      "metadata": "holograms/cyb-040-sauvegardes-isolees-et-immuables.json",
+      "svg": "holograms/cyb-040-sauvegardes-isolees-et-immuables.svg"
+    },
+    {
+      "metadata": "holograms/cyb-041-journalisation-de-securite.json",
+      "svg": "holograms/cyb-041-journalisation-de-securite.svg"
+    },
+    {
+      "metadata": "holograms/cyb-042-siem-et-correlation-devenements.json",
+      "svg": "holograms/cyb-042-siem-et-correlation-devenements.svg"
+    },
+    {
+      "metadata": "holograms/cyb-043-ingenierie-des-regles-de-detection.json",
+      "svg": "holograms/cyb-043-ingenierie-des-regles-de-detection.svg"
+    },
+    {
+      "metadata": "holograms/cyb-044-renseignement-sur-les-menaces.json",
+      "svg": "holograms/cyb-044-renseignement-sur-les-menaces.svg"
+    },
+    {
+      "metadata": "holograms/cyb-045-recherche-proactive-de-menaces.json",
+      "svg": "holograms/cyb-045-recherche-proactive-de-menaces.svg"
+    },
+    {
+      "metadata": "holograms/cyb-046-hameconnage-et-ingenierie-sociale.json",
+      "svg": "holograms/cyb-046-hameconnage-et-ingenierie-sociale.svg"
+    },
+    {
+      "metadata": "holograms/cyb-047-defense-contre-les-rancongiciels.json",
+      "svg": "holograms/cyb-047-defense-contre-les-rancongiciels.svg"
+    },
+    {
+      "metadata": "holograms/cyb-048-cycle-de-reponse-aux-incidents.json",
+      "svg": "holograms/cyb-048-cycle-de-reponse-aux-incidents.svg"
+    },
+    {
+      "metadata": "holograms/cyb-049-investigation-numerique-et-chaine-de-conservation.json",
+      "svg": "holograms/cyb-049-investigation-numerique-et-chaine-de-conservation.svg"
+    },
+    {
+      "metadata": "holograms/cyb-050-continuite-reprise-et-exercices.json",
+      "svg": "holograms/cyb-050-continuite-reprise-et-exercices.svg"
+    }
+  ]
+}

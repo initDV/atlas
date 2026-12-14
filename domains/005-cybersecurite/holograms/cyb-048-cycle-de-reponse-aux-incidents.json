@@ -1,0 +1,12 @@
+{
+  "id": "cyb-048-cycle-de-reponse-aux-incidents",
+  "title_fr": "CYB-048 — Cycle de réponse aux incidents",
+  "domain_id": "cybersecurity",
+  "description_fr": "La préparation, détection, analyse, confinement, éradication et rétablissement sont coordonnés selon le plan et le contexte de l’organisation.",
+  "triggers": [
+    "cycle de reponse aux incidents"
+  ],
+  "svg": "holograms/cyb-048-cycle-de-reponse-aux-incidents.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "L’équipe suit le cycle de réponse jusqu’au rétablissement et aux leçons apprises."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cyb-004-menace-vulnerabilite-et-risque",
+  "title_fr": "CYB-004 — Menace, vulnérabilité et risque",
+  "domain_id": "cybersecurity",
+  "description_fr": "Une menace peut exploiter une vulnérabilité; le risque exprime les conséquences possibles dans un contexte donné.",
+  "triggers": [
+    "menace vulnerabilite et risque"
+  ],
+  "svg": "holograms/cyb-004-menace-vulnerabilite-et-risque.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un scénario relie une menace, une faiblesse et des conséquences possibles."
+}

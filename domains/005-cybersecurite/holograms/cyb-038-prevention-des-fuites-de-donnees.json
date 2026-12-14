@@ -1,0 +1,12 @@
+{
+  "id": "cyb-038-prevention-des-fuites-de-donnees",
+  "title_fr": "CYB-038 — Prévention des fuites de données",
+  "domain_id": "cybersecurity",
+  "description_fr": "Des règles peuvent détecter ou limiter des transferts sensibles, avec un risque de faux positifs et des enjeux de confidentialité.",
+  "triggers": [
+    "prevention des fuites de donnees"
+  ],
+  "svg": "holograms/cyb-038-prevention-des-fuites-de-donnees.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Une règle de prévention des fuites examine un transfert selon une politique de données."
+}

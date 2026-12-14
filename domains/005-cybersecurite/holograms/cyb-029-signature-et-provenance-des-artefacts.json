@@ -1,0 +1,12 @@
+{
+  "id": "cyb-029-signature-et-provenance-des-artefacts",
+  "title_fr": "CYB-029 — Signature et provenance des artefacts",
+  "domain_id": "cybersecurity",
+  "description_fr": "Les signatures et attestations peuvent aider à vérifier l’origine et l’intégrité d’un artefact si les clés et la chaîne de confiance sont gérées correctement.",
+  "triggers": [
+    "signature et provenance des artefacts"
+  ],
+  "svg": "holograms/cyb-029-signature-et-provenance-des-artefacts.svg",
+  "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Une signature et une attestation relient un artefact à son origine déclarée."
+}
