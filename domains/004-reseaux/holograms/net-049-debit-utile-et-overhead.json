@@ -1,0 +1,12 @@
+{
+  "id": "net-049-debit-utile-et-overhead",
+  "title_fr": "NET-049 — Débit utile et overhead",
+  "domain_id": "networking",
+  "description_fr": "en-têtes, acquittements et retransmissions réduisent le débit applicatif par rapport au débit brut du lien.",
+  "triggers": [
+    "reseau d bit utile et overhead"
+  ],
+  "svg": "holograms/net-049-debit-utile-et-overhead.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les en-têtes et acquittements occupent une partie du débit du lien."
+}

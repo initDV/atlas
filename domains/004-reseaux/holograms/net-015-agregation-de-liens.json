@@ -1,0 +1,12 @@
+{
+  "id": "net-015-agregation-de-liens",
+  "title_fr": "NET-015 — Agrégation de liens",
+  "domain_id": "networking",
+  "description_fr": "plusieurs liens physiques peuvent être regroupés logiquement; répartition et résilience dépendent du protocole et du hachage.",
+  "triggers": [
+    "reseau agr gation de liens"
+  ],
+  "svg": "holograms/net-015-agregation-de-liens.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Plusieurs liaisons physiques forment un groupe logique redondant."
+}

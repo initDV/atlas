@@ -1,0 +1,12 @@
+{
+  "id": "net-038-csma-ca-et-acces-radio",
+  "title_fr": "NET-038 — CSMA/CA et accès radio",
+  "domain_id": "networking",
+  "description_fr": "Wi-Fi coordonne l’accès au médium partagé par écoute et évitement de collisions, sans garantir l’absence de collisions.",
+  "triggers": [
+    "reseau csma ca et acc s radio"
+  ],
+  "svg": "holograms/net-038-csma-ca-et-acces-radio.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Une station écoute le médium et attend un délai aléatoire avant de transmettre."
+}

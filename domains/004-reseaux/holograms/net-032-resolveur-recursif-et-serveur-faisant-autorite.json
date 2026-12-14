@@ -1,0 +1,12 @@
+{
+  "id": "net-032-resolveur-recursif-et-serveur-faisant-autorite",
+  "title_fr": "NET-032 — Résolveur récursif et serveur faisant autorité",
+  "domain_id": "networking",
+  "description_fr": "le résolveur recherche une réponse pour un client; le serveur autoritaire publie les données d’une zone.",
+  "triggers": [
+    "reseau r solveur r cursif et serveur faisant autorit"
+  ],
+  "svg": "holograms/net-032-resolveur-recursif-et-serveur-faisant-autorite.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Les différents types DNS publient adresse IPv4, adresse IPv6 ou alias."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "net-043-pare-feu-a-etats",
+  "title_fr": "NET-043 — Pare-feu à états",
+  "domain_id": "networking",
+  "description_fr": "un pare-feu applique des règles et peut suivre l’état de connexions; sa couverture dépend du placement et de la politique.",
+  "triggers": [
+    "reseau pare feu tats"
+  ],
+  "svg": "holograms/net-043-pare-feu-a-etats.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le filtre laisse passer le flux conforme à la règle et bloque l’autre."
+}

@@ -36,8 +36,8 @@
       "version": "0.2.0",
       "file": "003-informatique-v0.2.0.zip",
       "url": "https://github.com/initDV/atlas/releases/latest/download/003-informatique-latest.zip",
-      "size_bytes": 253965,
-      "sha256": "a63d3cc051445ce26ff28e9aaf779f189c4fd55c11198b39ba80a4944da0ff7f",
+      "size_bytes": 255479,
+      "sha256": "2809488474e989934223dee9abd7c98f7769367840d921587cee3810ccaff155",
       "hologram_count": 100,
       "icon": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/icon-003-informatique.svg",
@@ -51,8 +51,36 @@
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-003-informatique.zip",
-        "size_bytes": 368652,
-        "sha256": "7c5e27a22fbf9bab873340d0d53f7aa9bb0b2a81be77a71fc4ba5d3ed4783bf4"
+        "size_bytes": 370077,
+        "sha256": "9fd3818040dfca5ae904b067b87e134ec239b4b46eff69b237b4b1059906b1a5"
+      },
+      "access": "free",
+      "price_label": ""
+    },
+    {
+      "domain_id": "networking",
+      "slug": "004-reseaux",
+      "title_fr": "Réseaux et télécommunications",
+      "version": "0.1.0",
+      "file": "004-reseaux-v0.1.0.zip",
+      "url": "https://github.com/initDV/atlas/releases/latest/download/004-reseaux-latest.zip",
+      "size_bytes": 121752,
+      "sha256": "d5debf1ee828694c9f1a3936db0baca4e18742d05c12ca54631f697577e59859",
+      "hologram_count": 50,
+      "icon": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/icon-004-reseaux.svg",
+        "size_bytes": 570,
+        "sha256": "2c16661347c03975e5ef06742762591f91b339899f339239ccb15bca8482d410"
+      },
+      "catalog": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/004-reseaux-catalog.json",
+        "size_bytes": 8137,
+        "sha256": "a4131760ca940e2c8e1d29d87881597b92042bb034927ea6a61e1a5100e9283d"
+      },
+      "miniatures": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-004-reseaux.zip",
+        "size_bytes": 161230,
+        "sha256": "b402da77e3dfcfa9bccb451fc6cd9d284b2764c579f18440c40a5c4ea1f7d0e8"
       },
       "access": "free",
       "price_label": ""

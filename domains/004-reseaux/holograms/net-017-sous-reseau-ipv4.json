@@ -1,0 +1,12 @@
+{
+  "id": "net-017-sous-reseau-ipv4",
+  "title_fr": "NET-017 — Sous-réseau IPv4",
+  "domain_id": "networking",
+  "description_fr": "un préfixe découpe un espace d’adresses en sous-réseaux; capacité et adresses réservées dépendent du contexte.",
+  "triggers": [
+    "reseau sous r seau ipv4"
+  ],
+  "svg": "holograms/net-017-sous-reseau-ipv4.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les hôtes locaux gardent leur trafic local et envoient le trafic distant à la passerelle."
+}

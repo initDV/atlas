@@ -16,6 +16,14 @@
       "manifest": "../domains/003-informatique/manifest.json",
       "version": "0.2.0",
       "hologram_count": 100
+    },
+    {
+      "domain_id": "networking",
+      "slug": "004-reseaux",
+      "title_fr": "Réseaux et télécommunications",
+      "manifest": "../domains/004-reseaux/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 50
     }
   ]
 }

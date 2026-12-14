@@ -1,0 +1,12 @@
+{
+  "id": "net-031-dns-et-resolution-de-noms",
+  "title_fr": "NET-031 — DNS et résolution de noms",
+  "domain_id": "networking",
+  "description_fr": "le DNS associe des noms à des données publiées dans une hiérarchie distribuée, avec cache et durée de vie.",
+  "triggers": [
+    "reseau dns et r solution de noms"
+  ],
+  "svg": "holograms/net-031-dns-et-resolution-de-noms.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le résolveur suit la hiérarchie DNS jusqu’à une réponse autoritaire."
+}

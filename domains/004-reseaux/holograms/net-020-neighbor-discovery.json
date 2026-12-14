@@ -1,0 +1,12 @@
+{
+  "id": "net-020-neighbor-discovery",
+  "title_fr": "NET-020 — Neighbor Discovery",
+  "domain_id": "networking",
+  "description_fr": "IPv6 utilise ICMPv6 Neighbor Discovery pour découvrir des voisins et certaines fonctions de configuration de lien.",
+  "triggers": [
+    "reseau neighbor discovery"
+  ],
+  "svg": "holograms/net-020-neighbor-discovery.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Une sollicitation de voisin multicast reçoit une annonce IPv6 sur le lien local."
+}

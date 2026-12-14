@@ -1,0 +1,12 @@
+{
+  "id": "net-044-segmentation-reseau",
+  "title_fr": "NET-044 — Segmentation réseau",
+  "domain_id": "networking",
+  "description_fr": "séparer des zones limite certains chemins et réduit la portée d’un incident, sans remplacer l’authentification.",
+  "triggers": [
+    "reseau segmentation r seau"
+  ],
+  "svg": "holograms/net-044-segmentation-reseau.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le trafic entre zones ne passe que par le point de contrôle prévu."
+}

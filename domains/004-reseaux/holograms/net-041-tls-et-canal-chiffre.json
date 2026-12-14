@@ -1,0 +1,12 @@
+{
+  "id": "net-041-tls-et-canal-chiffre",
+  "title_fr": "NET-041 — TLS et canal chiffré",
+  "domain_id": "networking",
+  "description_fr": "TLS protège une connexion contre certaines menaces si la négociation, les certificats et les points d’extrémité sont correctement vérifiés.",
+  "triggers": [
+    "reseau tls et canal chiffr"
+  ],
+  "svg": "holograms/net-041-tls-et-canal-chiffre.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le tunnel protège les données applicatives après l’établissement TLS."
+}

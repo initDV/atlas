@@ -1,0 +1,12 @@
+{
+  "id": "net-042-certificat-et-chaine-de-confiance",
+  "title_fr": "NET-042 — Certificat et chaîne de confiance",
+  "domain_id": "networking",
+  "description_fr": "les certificats lient une clé publique à des identités selon des règles de validation et des autorités de confiance.",
+  "triggers": [
+    "reseau certificat et cha ne de confiance"
+  ],
+  "svg": "holograms/net-042-certificat-et-chaine-de-confiance.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La validation remonte le certificat présenté vers une autorité approuvée."
+}

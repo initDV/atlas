@@ -1,0 +1,12 @@
+{
+  "id": "net-047-traceroute-et-ttl",
+  "title_fr": "NET-047 — Traceroute et TTL",
+  "domain_id": "networking",
+  "description_fr": "des réponses liées à l’expiration du TTL/Hop Limit révèlent une partie du chemin, parfois incomplète ou filtrée.",
+  "triggers": [
+    "reseau traceroute et ttl"
+  ],
+  "svg": "holograms/net-047-traceroute-et-ttl.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Chaque sonde révèle une réponse intermédiaire quand le TTL expire."
+}

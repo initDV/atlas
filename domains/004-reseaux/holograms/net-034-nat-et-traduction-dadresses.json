@@ -1,0 +1,12 @@
+{
+  "id": "net-034-nat-et-traduction-dadresses",
+  "title_fr": "NET-034 — NAT et traduction d’adresses",
+  "domain_id": "networking",
+  "description_fr": "un dispositif modifie des champs de paquets selon une table; NAT n’est pas, en soi, un pare-feu.",
+  "triggers": [
+    "reseau nat et traduction d adresses"
+  ],
+  "svg": "holograms/net-034-nat-et-traduction-dadresses.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Discover, Offer, Request et Acknowledge illustrent l’attribution DHCPv4 d’un bail."
+}

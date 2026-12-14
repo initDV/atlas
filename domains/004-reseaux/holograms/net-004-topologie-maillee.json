@@ -1,0 +1,12 @@
+{
+  "id": "net-004-topologie-maillee",
+  "title_fr": "NET-004 — Topologie maillée",
+  "domain_id": "networking",
+  "description_fr": "des liaisons entre plusieurs nœuds offrent des chemins alternatifs, avec un coût et une complexité propres au maillage.",
+  "triggers": [
+    "reseau topologie maill e"
+  ],
+  "svg": "holograms/net-004-topologie-maillee.svg",
+  "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un chemin de secours s’allume entre des nœuds interconnectés."
+}
