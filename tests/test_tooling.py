@@ -17,6 +17,7 @@ sys.path.insert(0, str(ROOT / "tooling"))
 
 from build_domain_catalogs import build_catalogs  # noqa: E402
 from build_gallery import build_gallery  # noqa: E402
+from build_split_galleries import DOMAINS, build_split_galleries  # noqa: E402
 from build_packs import build_packs  # noqa: E402
 from check_versioned_pack_svgs import assert_version_bump_changes_svgs  # noqa: E402
 from optimize_thumbnails import optimize_directory  # noqa: E402
@@ -372,6 +373,26 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertIn("elec-080-dissipateur-chemin-thermique.svg", {path.name for path in animated})
         self.assertTrue(all(path.stat().st_size < MAX_SVG_BYTES for path in animated + static))
         self.assertIn("aspect-ratio: 16 / 10", (output / "index.html").read_text(encoding="utf-8"))
+
+    def test_builds_independent_domain_galleries_for_pages(self) -> None:
+        output = self.root / "split-pages"
+        counts = build_split_galleries(ROOT, output, allow_pending_isometric=True)
+        expected = {}
+        for slug, _title, _description in DOMAINS:
+            domain = ROOT / "domains" / slug
+            manifest = json.loads((domain / "manifest.json").read_text(encoding="utf-8"))
+            expected[slug] = len(manifest["holograms"])
+            expected_ids = {
+                json.loads((domain / entry["metadata"]).read_text(encoding="utf-8"))["id"]
+                for entry in manifest["holograms"]
+            }
+            gallery_ids = {path.stem for path in (output / slug / "animated").glob("*.svg")}
+            self.assertEqual(gallery_ids, expected_ids)
+            self.assertIn('href="../"', (output / slug / "index.html").read_text(encoding="utf-8"))
+        self.assertEqual(counts, expected)
+        selector = (output / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="001-processeur/"', selector)
+        self.assertIn('href="002-electronique/"', selector)
 
     def test_builds_repeatable_offline_pack_and_hash_index(self) -> None:
         output = self.root / "packs"
