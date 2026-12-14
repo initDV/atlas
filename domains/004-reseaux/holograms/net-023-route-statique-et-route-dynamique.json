@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "une route peut être configurée manuellement ou apprise par un protocole, avec des compromis opérationnels.",
   "triggers": [
-    "reseau route statique et route dynamique"
+    "route statique et route dynamique"
   ],
   "svg": "holograms/net-023-route-statique-et-route-dynamique.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

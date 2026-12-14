@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "DHCP peut fournir adresse et paramètres réseau via un échange de messages avec durée de bail.",
   "triggers": [
-    "reseau dhcp et attribution ipv4"
+    "dhcp et attribution ipv4"
   ],
   "svg": "holograms/net-033-dhcp-et-attribution-ipv4.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",

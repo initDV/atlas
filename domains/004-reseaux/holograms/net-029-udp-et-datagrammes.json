@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "UDP transporte des datagrammes sans établir les garanties d’ordre et de retransmission de TCP.",
   "triggers": [
-    "reseau udp et datagrammes"
+    "udp et datagrammes"
   ],
   "svg": "holograms/net-029-udp-et-datagrammes.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

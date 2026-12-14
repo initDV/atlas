@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "ces mesures décrivent des propriétés différentes et ne doivent pas être confondues.",
   "triggers": [
-    "reseau d bit bande passante latence et gigue"
+    "debit bande passante latence et gigue"
   ],
   "svg": "holograms/net-005-debit-bande-passante-latence-et-gigue.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",

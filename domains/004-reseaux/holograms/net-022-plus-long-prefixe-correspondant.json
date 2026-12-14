@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "un routeur choisit généralement la route correspondante la plus spécifique parmi les routes disponibles.",
   "triggers": [
-    "reseau plus long pr fixe correspondant"
+    "plus long prefixe correspondant"
   ],
   "svg": "holograms/net-022-plus-long-prefixe-correspondant.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

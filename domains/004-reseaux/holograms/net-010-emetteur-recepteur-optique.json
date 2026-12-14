@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "un module convertit des signaux électriques et optiques selon une interface et des caractéristiques spécifiées.",
   "triggers": [
-    "reseau metteur r cepteur optique"
+    "emetteur recepteur optique"
   ],
   "svg": "holograms/net-010-emetteur-recepteur-optique.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",

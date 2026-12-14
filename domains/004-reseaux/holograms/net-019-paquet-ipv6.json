@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "IPv6 utilise des adresses de 128 bits et un en-tête de base avec des extensions définies séparément.",
   "triggers": [
-    "reseau paquet ipv6"
+    "paquet ipv6"
   ],
   "svg": "holograms/net-019-paquet-ipv6.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",

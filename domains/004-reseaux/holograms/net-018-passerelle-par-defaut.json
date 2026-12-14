@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "un hôte envoie à son routeur les paquets destinés à des réseaux qu’il ne connaît pas localement.",
   "triggers": [
-    "reseau passerelle par d faut"
+    "passerelle par defaut"
   ],
   "svg": "holograms/net-018-passerelle-par-defaut.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",

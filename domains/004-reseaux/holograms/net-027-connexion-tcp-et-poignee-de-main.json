@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "l’établissement TCP synchronise des états et numéros de séquence; ce n’est pas une preuve d’identité applicative.",
   "triggers": [
-    "reseau connexion tcp et poign e de main"
+    "connexion tcp et poignee de main"
   ],
   "svg": "holograms/net-027-connexion-tcp-et-poignee-de-main.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

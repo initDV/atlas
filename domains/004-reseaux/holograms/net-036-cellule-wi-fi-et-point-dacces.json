@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "un point d’accès coordonne des stations sur un réseau sans fil local selon le mode et la configuration.",
   "triggers": [
-    "reseau cellule wi fi et point d acc s"
+    "cellule wi fi et point dacces"
   ],
   "svg": "holograms/net-036-cellule-wi-fi-et-point-dacces.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",

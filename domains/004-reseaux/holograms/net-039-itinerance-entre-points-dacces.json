@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "un client peut changer de point d’accès; le moment et la fluidité dépendent du client, du réseau et des mécanismes utilisés.",
   "triggers": [
-    "reseau itin rance entre points d acc s"
+    "itinerance entre points dacces"
   ],
   "svg": "holograms/net-039-itinerance-entre-points-dacces.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",

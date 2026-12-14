@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "QUIC fournit des flux fiables et un établissement sécurisé au-dessus d’UDP, avec comportement défini par ses versions.",
   "triggers": [
-    "reseau quic et transport sur udp"
+    "quic et transport sur udp"
   ],
   "svg": "holograms/net-030-quic-et-transport-sur-udp.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

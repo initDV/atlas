@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "le résolveur recherche une réponse pour un client; le serveur autoritaire publie les données d’une zone.",
   "triggers": [
-    "reseau r solveur r cursif et serveur faisant autorit"
+    "resolveur recursif et serveur faisant autorite"
   ],
   "svg": "holograms/net-032-resolveur-recursif-et-serveur-faisant-autorite.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",

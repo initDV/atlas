@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "des données sont découpées en unités transmises entre hôtes à travers un réseau partagé.",
   "triggers": [
-    "reseau r seau de paquets"
+    "reseau de paquets"
   ],
   "svg": "holograms/net-001-reseau-de-paquets.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",

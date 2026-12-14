@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "un préfixe découpe un espace d’adresses en sous-réseaux; capacité et adresses réservées dépendent du contexte.",
   "triggers": [
-    "reseau sous r seau ipv4"
+    "sous reseau ipv4"
   ],
   "svg": "holograms/net-017-sous-reseau-ipv4.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",

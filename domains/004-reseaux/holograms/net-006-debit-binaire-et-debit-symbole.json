@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "les bits par seconde et symboles par seconde diffèrent selon le nombre de bits représentés par symbole.",
   "triggers": [
-    "reseau d bit binaire et d bit symbole"
+    "debit binaire et debit symbole"
   ],
   "svg": "holograms/net-006-debit-binaire-et-debit-symbole.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",

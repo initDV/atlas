@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "BGP échange des routes entre systèmes autonomes selon des politiques; il ne choisit pas nécessairement le chemin géographiquement le plus court.",
   "triggers": [
-    "reseau bgp et syst mes autonomes"
+    "bgp et systemes autonomes"
   ],
   "svg": "holograms/net-025-bgp-et-systemes-autonomes.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

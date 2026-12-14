@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "OSPF diffuse des informations d’état de liens et calcule des chemins selon la topologie et les coûts configurés.",
   "triggers": [
-    "reseau ospf et tat de liens"
+    "ospf et etat de liens"
   ],
   "svg": "holograms/net-024-ospf-et-etat-de-liens.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",

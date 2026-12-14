@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "des conducteurs torsadés transportent des signaux différentiels; catégorie, longueur et environnement influencent les performances.",
   "triggers": [
-    "reseau paire torsad e ethernet"
+    "paire torsadee ethernet"
   ],
   "svg": "holograms/net-008-paire-torsadee-ethernet.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",

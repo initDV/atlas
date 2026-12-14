@@ -473,7 +473,11 @@ def main():
         ident=f"net-{n:03d}-{slug}"
         json_rel=f"holograms/{ident}.json";svg_rel=f"holograms/{ident}.svg"
         left,cue,right,motion=VISUALS[n-1]
-        trigger="reseau " + re.sub(r"[^a-z0-9]+"," ",row["title"].lower()).strip()
+        trigger_text=unicodedata.normalize("NFKD",row["title"].lower()).encode("ascii","ignore").decode("ascii")
+        trigger_words=re.findall(r"[a-z0-9]+",trigger_text)
+        blocked={"capacite","exemple","placement","isometrique","hologramme","asset","batch","gabarit","template","projet"}
+        trigger=" ".join(word for word in trigger_words if word not in blocked).strip()
+        trigger=re.sub(r"(?:^| )(?:de|du|des|et|a|au|aux|en|le|la|les)$","",trigger)
         meta={"id":ident,"title_fr":f"NET-{n:03d} — {row['title']}","domain_id":"networking","description_fr":row["description"],"triggers":[trigger],"svg":svg_rel,"research_report":f"../../docs/reports/DOMAIN-4-RESEARCH-BATCH-{batch:02d}.md","animation_description_fr":motion}
         (DOMAIN/json_rel).write_text(json.dumps(meta,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         (DOMAIN/svg_rel).write_text(make_svg(row,n),encoding="utf-8")

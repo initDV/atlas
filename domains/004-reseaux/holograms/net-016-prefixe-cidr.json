@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "la longueur de préfixe distingue les bits réseau des bits hôte sans dépendre de classes historiques.",
   "triggers": [
-    "reseau pr fixe cidr"
+    "prefixe cidr"
   ],
   "svg": "holograms/net-016-prefixe-cidr.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",

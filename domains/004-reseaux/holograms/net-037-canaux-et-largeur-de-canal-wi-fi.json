@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "les canaux occupent des bandes qui se chevauchent ou non selon la région, la bande et la norme.",
   "triggers": [
-    "reseau canaux et largeur de canal wi fi"
+    "canaux et largeur de canal wi fi"
   ],
   "svg": "holograms/net-037-canaux-et-largeur-de-canal-wi-fi.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",

@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "les certificats lient une clé publique à des identités selon des règles de validation et des autorités de confiance.",
   "triggers": [
-    "reseau certificat et cha ne de confiance"
+    "certificat et chaine de confiance"
   ],
   "svg": "holograms/net-042-certificat-et-chaine-de-confiance.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",

@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "une étiquette associe une trame à un VLAN sur les liens configurés pour transporter plusieurs VLAN.",
   "triggers": [
-    "reseau vlan 802 1q"
+    "vlan 802 1q"
   ],
   "svg": "holograms/net-013-vlan-802-1q.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",

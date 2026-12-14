@@ -4,7 +4,7 @@
   "domain_id": "networking",
   "description_fr": "après un changement ou une panne, les protocoles et équipements mettent un délai à stabiliser les chemins; ce délai varie selon la configuration.",
   "triggers": [
-    "reseau temps de convergence r seau"
+    "temps de convergence reseau"
   ],
   "svg": "holograms/net-050-temps-de-convergence-reseau.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
