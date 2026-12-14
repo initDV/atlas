@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-018-identites-de-service-et-de-charge-de-travail.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Des identités non humaines dédiées remplacent les comptes partagés."
+  "animation_description_fr": "Chaque charge de travail reçoit une identité et un jeton propres, sans compte humain partagé."
 }

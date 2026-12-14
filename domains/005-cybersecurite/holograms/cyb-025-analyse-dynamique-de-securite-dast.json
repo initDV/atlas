@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-025-analyse-dynamique-de-securite-dast.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Des requêtes de test observent le comportement d’une application active."
+  "animation_description_fr": "Des requêtes de test entrent dans une application en fonctionnement et produisent des réponses observables."
 }

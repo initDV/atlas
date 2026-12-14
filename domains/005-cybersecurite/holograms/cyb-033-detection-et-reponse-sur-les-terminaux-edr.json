@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-033-detection-et-reponse-sur-les-terminaux-edr.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les signaux d’un terminal sont collectés et reliés à une alerte à examiner."
+  "animation_description_fr": "Un signal d’activité sur un terminal déclenche son isolement du réseau."
 }

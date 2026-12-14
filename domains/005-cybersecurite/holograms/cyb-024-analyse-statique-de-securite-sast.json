@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-024-analyse-statique-de-securite-sast.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "L’analyse statique inspecte le code sans lancer l’application."
+  "animation_description_fr": "Un faisceau de scan parcourt le texte source sans exécuter l’application."
 }

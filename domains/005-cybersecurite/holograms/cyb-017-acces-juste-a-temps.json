@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-017-acces-juste-a-temps.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un privilège temporaire est accordé pour une tâche puis expire."
+  "animation_description_fr": "L’accès temporaire traverse un sablier et expire à la fin de sa fenêtre autorisée."
 }

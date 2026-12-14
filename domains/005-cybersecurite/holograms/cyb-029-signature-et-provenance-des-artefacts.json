@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-029-signature-et-provenance-des-artefacts.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Une signature et une attestation relient un artefact à son origine déclarée."
+  "animation_description_fr": "Un artefact scellé est relié à sa provenance et à une vérification de signature."
 }

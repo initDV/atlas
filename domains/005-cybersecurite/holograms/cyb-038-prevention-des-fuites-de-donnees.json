@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-038-prevention-des-fuites-de-donnees.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Une règle de prévention des fuites examine un transfert selon une politique de données."
+  "animation_description_fr": "Un flux sensible est inspecté puis bloqué lorsqu’il tente de franchir le périmètre."
 }

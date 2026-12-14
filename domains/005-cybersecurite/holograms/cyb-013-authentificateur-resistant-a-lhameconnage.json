@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-013-authentificateur-resistant-a-lhameconnage.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un authentificateur résistant à l’hameçonnage lie le défi au service attendu."
+  "animation_description_fr": "Un défi lié à l’origine est répondu par une clé d’authentification résistante à l’hameçonnage."
 }

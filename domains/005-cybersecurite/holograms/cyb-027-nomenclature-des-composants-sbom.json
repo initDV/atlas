@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-027-nomenclature-des-composants-sbom.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Une nomenclature relie des composants logiciels à leurs versions déclarées."
+  "animation_description_fr": "Une nomenclature relie les composants et leurs versions dans un document, sans attester leur sûreté."
 }

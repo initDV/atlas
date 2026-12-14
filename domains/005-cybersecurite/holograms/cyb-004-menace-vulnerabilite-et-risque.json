@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-004-menace-vulnerabilite-et-risque.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un scénario relie une menace, une faiblesse et des conséquences possibles."
+  "animation_description_fr": "Un scénario de menace traverse une matrice probabilité-impact et aboutit à une zone de risque élevée."
 }

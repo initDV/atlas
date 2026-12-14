@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-031-gestion-des-vulnerabilites-et-correctifs.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les vulnérabilités sont triées, corrigées ou compensées, puis la correction est vérifiée."
+  "animation_description_fr": "Un signal de vulnérabilité est trié, corrigé puis retesté dans une boucle de vérification."
 }

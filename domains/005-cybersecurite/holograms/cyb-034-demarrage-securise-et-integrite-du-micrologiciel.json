@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-034-demarrage-securise-et-integrite-du-micrologiciel.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les étapes de démarrage vérifient des éléments selon une chaîne de confiance."
+  "animation_description_fr": "Chaque étape du démarrage transmet la confiance à la suivante jusqu’au contrôle final."
 }

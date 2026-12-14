@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-044-renseignement-sur-les-menaces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Les renseignements sur une menace sont évalués avant de déclencher une action."
+  "animation_description_fr": "Des renseignements de sources différentes passent par un filtre de confiance avant l’action."
 }

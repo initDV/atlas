@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-043-ingenierie-des-regles-de-detection.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une règle de détection relie un signal à une procédure de vérification et de triage."
+  "animation_description_fr": "Plusieurs filtres réduisent les signaux avant de produire une alerte à examiner."
 }

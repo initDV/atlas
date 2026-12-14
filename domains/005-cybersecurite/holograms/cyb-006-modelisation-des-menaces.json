@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-006-modelisation-des-menaces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les frontières de confiance rendent visibles les chemins d’abus à analyser."
+  "animation_description_fr": "La frontière de confiance encadre un service tandis qu’un adversaire reste à l’extérieur."
 }

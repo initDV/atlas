@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-023-revue-de-code-orientee-securite.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Une revue humaine suit un défaut potentiel jusqu’à sa correction."
+  "animation_description_fr": "Un commentaire de pair est ancré sur une modification précise du code."
 }

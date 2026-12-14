@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-005-evaluation-et-traitement-du-risque.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les scénarios évalués alimentent une décision de traitement du risque."
+  "animation_description_fr": "Une évaluation se ramifie vers quatre options de traitement, plutôt qu’un score isolé."
 }

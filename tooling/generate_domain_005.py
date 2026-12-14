@@ -7,60 +7,61 @@ from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"tooling"))
 from generate_domain_003 import Scene, PALETTES, WHITE
+from domain_005_art import draw
 DOMAIN=ROOT/"domains/005-cybersecurite"; OUT=DOMAIN/"holograms"; REPORTS=ROOT/"docs/reports"
 
 # Short labels and a distinct motion statement for each topic; artwork is original and schematic.
 VISUALS=[
-("Donnée","CIA","Service","Les objectifs de confidentialité, d’intégrité et de disponibilité sont représentés comme trois protections complémentaires."),
-("Actifs","inventaire","Priorités","Les actifs inventoriés se relient à leurs responsables et à leur niveau de priorité."),
-("Public","sensible","Accès","Les niveaux de classification orientent le traitement des données."),
-("Menace","risque","Impact","Un scénario relie une menace, une faiblesse et des conséquences possibles."),
-("Scénarios","évaluation","Décision","Les scénarios évalués alimentent une décision de traitement du risque."),
-("Frontières","modèle","Abus","Les frontières de confiance rendent visibles les chemins d’abus à analyser."),
-("Interfaces","surface","Exposition","Les interfaces et dépendances exposées sont repérées autour d’un actif."),
-("Barrière 1","défense","Barrière 2","Plusieurs contrôles réduisent la dépendance à une seule barrière."),
-("Conception","sécurité","Cycle de vie","Les exigences de sécurité accompagnent le système de la conception à l’exploitation."),
-("Organisation","fournisseur","Dépendance","Les dépendances fournisseurs sont suivies avec les actifs et les contrôles partagés."),
-("Arrivée","identité","Départ","Les droits suivent les événements d’arrivée, de changement de rôle et de départ."),
-("Facteur 1","MFA","Facteur 2","Deux facteurs de catégories distinctes sont présentés pour l’authentification."),
-("Clé liée","passkey","Service","Un authentificateur résistant à l’hameçonnage lie le défi au service attendu."),
-("Utilisateur","fédération","IdP","Un fournisseur d’identité remet une assertion à un service selon une relation de confiance."),
-("Rôles","droits","Attributs","Des rôles ou attributs alimentent une décision d’accès à une ressource."),
-("Admin","PAM","Session","Une session privilégiée passe par un contrôle dédié et une trace d’audit."),
-("Demande","temporaire","Expiration","Un privilège temporaire est accordé pour une tâche puis expire."),
-("Service A","identité","Service B","Des identités non humaines dédiées remplacent les comptes partagés."),
-("Secret","coffre","Rotation","Un secret est remis au service autorisé puis renouvelé sans être inscrit dans le code."),
-("Permissions","revue","Retrait","La revue des accès confirme les droits nécessaires et retire ceux devenus superflus."),
-("Conception","SDLC","Livraison","Les activités de sécurité jalonnent toutes les étapes du développement."),
-("Besoin","exigence","Abus","Les exigences et cas d’abus sont reliés à des mesures et tests."),
-("Code","revue","Correction","Une revue humaine suit un défaut potentiel jusqu’à sa correction."),
-("Code","SAST","Constat","L’analyse statique inspecte le code sans lancer l’application."),
-("Application","DAST","Réponse","Des requêtes de test observent le comportement d’une application active."),
-("Dépendances","SCA","Avis","Les composants connus sont rapprochés des vulnérabilités publiées."),
-("Composants","SBOM","Versions","Une nomenclature relie des composants logiciels à leurs versions déclarées."),
-("Source","pipeline","Artefact","Les identités, agents et secrets du pipeline sont protégés de bout en bout."),
-("Build","signature","Provenance","Une signature et une attestation relient un artefact à son origine déclarée."),
-("Chercheur","divulgation","Mainteneur","Le signalement coordonné laisse le temps de corriger avant une publication détaillée."),
-("Découverte","correctif","Vérification","Les vulnérabilités sont triées, corrigées ou compensées, puis la correction est vérifiée."),
-("Services","durcissement","Réduction","La désactivation de fonctions inutiles réduit l’exposition d’un système."),
-("Terminal","EDR","Alerte","Les signaux d’un terminal sont collectés et reliés à une alerte à examiner."),
-("Firmware","démarrage","Mesure","Les étapes de démarrage vérifient des éléments selon une chaîne de confiance."),
-("Base","configuration","Dérive","La configuration observée est comparée à une base approuvée et les écarts sont signalés."),
-("Image","conteneur","Runtime","L’image, le moteur et le plan d’orchestration forment plusieurs surfaces à protéger."),
-("Fournisseur","cloud","Client","Les tâches de sécurité sont réparties selon le modèle de service et les responsabilités partagées."),
-("Donnée","règle DLP","Transfert","Une règle de prévention des fuites examine un transfert selon une politique de données."),
-("Création","clé","Révocation","Une clé est protégée et suivie de sa création à sa révocation ou destruction."),
-("Copie active","sauvegarde","Copie isolée","Une copie isolée est préservée puis utilisée lors d’un test de restauration."),
-("Événements","journaux","Rétention","Les événements utiles sont horodatés, protégés et conservés selon une politique définie."),
-("Sources","SIEM","Corrélation","Des événements centralisés sont corrélés pour fournir du contexte à l’analyste."),
-("Hypothèse","détection","Triage","Une règle de détection relie un signal à une procédure de vérification et de triage."),
-("Indicateur","contexte","Décision","Les renseignements sur une menace sont évalués avant de déclencher une action."),
-("Hypothèse","recherche","Trace","Une recherche proactive examine des données pour tester une hypothèse de menace."),
-("Message","hameçonnage","Signalement","Un message suspect est vérifié puis signalé par un canal prévu."),
-("Prévention","rançongiciel","Restauration","La prévention, l’isolement et la restauration sont montrés comme des étapes complémentaires."),
-("Détecter","répondre","Rétablir","L’équipe suit le cycle de réponse jusqu’au rétablissement et aux leçons apprises."),
-("Source","preuve","Intégrité","Les éléments d’enquête sont collectés, scellés et tracés sans perdre leur provenance."),
-("Activité","continuité","Reprise","Un exercice vérifie les objectifs, les rôles et la restauration des activités essentielles."),
+("Confidentialité","CIA","Disponibilité","La triade CIA entoure un actif : confidentialité, intégrité et disponibilité restent des objectifs distincts à équilibrer."),
+("Équipements","Données","Responsables","Des actifs et données sont rangés par catégories; un responsable est relié au registre qu’il maintient."),
+("Public","Interne","Restreint","Des enveloppes imbriquées illustrent des niveaux croissants de sensibilité, sans prétendre imposer une politique unique."),
+("Probabilité","Impact","Exposition","Un scénario de menace traverse une matrice probabilité-impact et aboutit à une zone de risque élevée."),
+("Réduire","Transférer","Accepter","Une évaluation se ramifie vers quatre options de traitement, plutôt qu’un score isolé."),
+("Périmètre","Service","Adversaire","La frontière de confiance encadre un service tandis qu’un adversaire reste à l’extérieur."),
+("Interfaces","Balayage","Exposition","Un balayage radar révèle des points d’exposition autour du système."),
+("Périmètre","Barrières","Actif","Trois enceintes concentriques imposent plusieurs contrôles avant d’atteindre l’actif central."),
+("Concevoir","Vérifier","Exploiter","Une roue de cycle de vie place un plan de sécurité au centre des étapes du système."),
+("Fournisseurs","Dépendances","Produit","Des fournisseurs de plusieurs niveaux convergent vers un produit et rendent visible la chaîne de dépendance."),
+("Arrivée","Changement","Retrait","Une ligne de vie distingue arrivée, changement de droits, suspension et retrait de l’identité."),
+("Appareil","Clé","Compte","Un appareil et une clé matérielle apportent deux facteurs distincts à l’ouverture du compte."),
+("Défi","Passkey","Origine","Un défi lié à l’origine est répondu par une clé d’authentification résistante à l’hameçonnage."),
+("Émetteur","Assertion","Service","Une assertion traverse un pont de confiance entre fournisseur d’identité et service destinataire."),
+("Rôles","Attributs","Décision","Une matrice d’autorisations et des attributs alimentent une décision de contrôle d’accès."),
+("Administrateur","Coffre PAM","Cible","Un administrateur franchit un coffre PAM avant d’atteindre la ressource privilégiée."),
+("Demande","Durée","Expiration","L’accès temporaire traverse un sablier et expire à la fin de sa fenêtre autorisée."),
+("Service A","Jeton court","Service B","Chaque charge de travail reçoit une identité et un jeton propres, sans compte humain partagé."),
+("Coffre","Secrets masqués","Audit","Un coffre protège des secrets masqués et trace leur consultation."),
+("Confirmer","Révoquer","Tracer","Une revue d’accès coche les droits valides et met en évidence celui à retirer."),
+("Concevoir","Sécuriser","Livrer","Six jalons de développement intègrent des points de contrôle de sécurité."),
+("Usage prévu","Cas d’abus","Contrôle","Le parcours nominal et son embranchement malveillant aboutissent à des contrôles différents."),
+("Code","Relecture","Commentaire","Un commentaire de pair est ancré sur une modification précise du code."),
+("Source","Analyse statique","Constat","Un faisceau de scan parcourt le texte source sans exécuter l’application."),
+("Requête","Application active","Réponse","Des requêtes de test entrent dans une application en fonctionnement et produisent des réponses observables."),
+("Paquets","Dépendances","CVE connue","Le graphe distingue une dépendance vulnérable des autres composants."),
+("Composants","Versions","Manifeste","Une nomenclature relie les composants et leurs versions dans un document, sans attester leur sûreté."),
+("Construire","Garde-fous","Déployer","Les étapes CI/CD passent par des barrières d’identité et de livraison distinctes."),
+("Artefact","Signature","Provenance","Un artefact scellé est relié à sa provenance et à une vérification de signature."),
+("Chercheur","Coordination","Correctif","Un signalement reste coordonné et confidentiel pendant que le mainteneur prépare un correctif."),
+("Signal","Priorité","Retest","Un signal de vulnérabilité est trié, corrigé puis retesté dans une boucle de vérification."),
+("Services","Réglages","Système réduit","Le durcissement retire des services optionnels et conserve les réglages essentiels."),
+("Terminal","Télémétrie","Isolement","Un signal d’activité sur un terminal déclenche son isolement du réseau."),
+("Étapes","Mesure","Démarrage","Chaque étape du démarrage transmet la confiance à la suivante jusqu’au contrôle final."),
+("Référence","Dérive","Système réel","La comparaison côte à côte révèle un écart entre la configuration approuvée et l’état réel."),
+("Images","Conteneurs","Noyau hôte","Des conteneurs isolés reposent sur un même hôte et son noyau partagé."),
+("Client","Partage","Cloud","La couche client et la fondation du fournisseur sont séparées pour clarifier le partage des responsabilités."),
+("Données","Inspection","Blocage","Un flux sensible est inspecté puis bloqué lorsqu’il tente de franchir le périmètre."),
+("Génération","Rotation","Révocation","Quatre étapes du cycle de vie de clé forment une boucle, jusqu’à sa révocation."),
+("Système actif","Copie isolée","Restauration","Une sauvegarde isolée reçoit une copie contrôlée et fournit un chemin de restauration distinct."),
+("Sources","Événements","Journal scellé","Des événements issus de plusieurs sources sont transmis à un registre protégé."),
+("Télémétrie","Corrélation","Analyste","Des flux d’événements convergent dans un tableau de corrélation destiné à l’analyste."),
+("Événements","Règles","Alerte triée","Plusieurs filtres réduisent les signaux avant de produire une alerte à examiner."),
+("Sources","Confiance","Action","Des renseignements de sources différentes passent par un filtre de confiance avant l’action."),
+("Hypothèse","Pistes","Recherche","Une loupe explore des traces dispersées pour tester une hypothèse de menace."),
+("Courriel","Lien trompeur","Signalement","Un courriel suspect est identifié puis envoyé vers un canal de signalement."),
+("Hôte touché","Confinement","Copie saine","Une branche infectée est isolée pendant qu’une copie saine sert à la restauration."),
+("Préparer","Contenir","Rétablir","Cinq phases relient préparation et rétablissement, avec le confinement au cœur de l’incident."),
+("Élément","Scellé","Traçabilité","Une pièce est scellée puis transférée entre responsables avec une trace de garde."),
+("Site principal","Bascule","Reprise","Un service bascule vers un site secondaire pour maintenir les fonctions essentielles."),
 ]
 
 # Official standards/guidance references; current-status notes are explicit where a revision is still a draft.
@@ -187,241 +188,25 @@ def parse_subjects():
     return rows
 
 
-def draw(s,n):
-    fam=(n-1)//5; v=(n-1)%5; cols=(s.accent,"#ffc36b","#88efbd","#69a7ff",WHITE)
-    def block(x,y,w,h,d,k=0,col=None): return s.box(x,y,w,h,d,col or cols[k%5],n+k,mirror=bool((n+k)%2))
-    def node(x,y,k=0):
-        block(x,y,39,31,16,k);s.circle(x+20,y-9,3,WHITE,cols[k%5],.8)
-    def arrow(points,k=0): s.route(points,cols[k%5])
-    def flow(points,k=0): s.path(points,cols[k%5],2.2,"5 4",True)
-    # Each five-item set uses a distinct conceptual composition, not copied reference art.
-    if fam==0: # security objectives, assets, classification and risk
-        if v==0:
-            for j,x in enumerate((91,207,323)):
-                block(x,221,58,43,19,j);s.circle(x+28,170,13,"#102f44",cols[j],1.5)
-                flow([(x+28,183),(x+28,198)],j)
-        elif v==1:
-            for j,(x,y) in enumerate(((72,217),(164,161),(256,217),(348,161))): node(x,y,j)
-            for j in range(3): arrow([(107+j*92,177+(j%2)*34),(164+j*92,150 if j%2 else 206)],j)
-        elif v==2:
-            for j,y in enumerate((148,181,214)): block(121,y,235,24,12,j)
-            for j,x in enumerate((137,198,259,320)): s.circle(x,130,5,cols[j%5],WHITE,1)
-            flow([(137,128),(198,128),(259,128),(320,128)],2)
-        elif v==3:
-            node(72,219,0);node(352,219,2)
-            for j,x in enumerate((160,210,260)): block(x,184,32,28,13,j)
-            arrow([(111,176),(160,158),(210,158),(260,158),(352,176)],1)
-            s.circle(238,126,12,"#132f43",cols[3],1.5)
-        else:
-            node(74,218,0);node(354,218,2)
-            for j,x in enumerate((148,206,264)): s.polygon([(x,147),(x+22,155),(x+19,180),(x,194),(x-19,180),(x-22,155)],"#112d40",cols[j],1.7)
-            arrow([(111,168),(150,168),(204,168),(263,168),(354,168)],1)
-    elif fam==1: # threat modeling, surface, defense, secure design, vendors
-        if v==0:
-            for j,(x,y) in enumerate(((81,208),(202,144),(324,208))): node(x,y,j)
-            arrow([(117,187),(202,135),(324,187)],2);s.line((191,115),(266,115),cols[3],2,"4 3")
-        elif v==1:
-            node(74,219,0);node(351,219,2)
-            for j,x in enumerate((153,213,273)): block(x,182,38,35,14,j)
-            arrow([(112,164),(351,164)],1)
-        elif v==2:
-            for j,(x,y) in enumerate(((87,171),(155,216),(221,148),(293,212),(359,165))): node(x,y,j)
-            for j in range(4): flow([(105+j*66,165+(j%2)*42),(173+j*66,204-(j%2)*42)],j)
-        elif v==3:
-            for j,x in enumerate((72,155,238,321)): block(x,223-j*13,54,34,15,j)
-            arrow([(90,159),(169,159),(252,159),(336,159)],2)
-        else:
-            node(68,217,0);node(351,217,2);block(200,192,77,46,22,1)
-            flow([(105,163),(198,136),(279,136),(352,163)],1)
-            for j in range(3): s.circle(212+j*22,116,4,cols[j],WHITE,.8)
-    elif fam==2: # identities and authentication
-        if v==0:
-            node(80,216,0);block(205,184,64,44,19,1);node(340,216,2)
-            arrow([(119,168),(205,146),(269,146),(340,168)],1)
-        elif v==1:
-            node(76,218,0);block(203,187,63,45,20,2);node(350,218,3)
-            for j,x in enumerate((165,296)): s.circle(x,146,13,"#102f44",cols[j+1],1.5)
-            flow([(115,171),(165,146),(203,171)],1);flow([(266,171),(296,146),(350,171)],3)
-        elif v==2:
-            node(74,219,0);block(194,183,68,43,18,1);node(351,219,2)
-            s.polygon([(222,120),(245,132),(241,158),(222,172),(203,158),(199,132)],"#123448",WHITE,1.4)
-            arrow([(113,163),(194,163),(351,163)],1)
-        elif v==3:
-            node(62,221,0);node(193,157,1);node(356,221,2)
-            arrow([(98,177),(195,136),(356,177)],1);arrow([(356,197),(192,197),(98,197)],2)
-        else:
-            for j,x in enumerate((110,196,282)):
-                block(x,222,52,40,18,j)
-                for k in range(3): s.circle(x+9+k*16,168,4,cols[(j+k)%5],WHITE,.8)
-            arrow([(125,149),(220,126),(319,149)],1)
-    elif fam==3: # privileged access and credential operations
-        if v==0:
-            node(68,220,0);block(200,191,76,49,22,1);node(354,220,2)
-            arrow([(111,170),(200,146),(276,146),(354,170)],1)
-            s.circle(238,129,9,"#102f44",WHITE,1.2)
-        elif v==1:
-            node(74,220,0);block(200,195,75,43,20,2);node(354,220,3)
-            flow([(112,170),(202,170),(274,170),(354,170)],2)
-            s.circle(146,170,8,cols[0],WHITE,1);s.circle(319,170,8,cols[3],WHITE,1)
-        elif v==2:
-            for j,x in enumerate((91,217,343)):
-                node(x,219,j);block(x-16,147,34,23,10,(j+1)%5)
-                arrow([(x+18,169),(x+18,193)],j)
-        elif v==3:
-            node(70,218,0);block(201,185,77,45,20,2);node(352,218,3)
-            for j in range(4): s.circle(166+j*39,150,5,cols[j],WHITE,.7)
-            arrow([(109,167),(201,144),(278,144),(352,167)],2)
-        else:
-            for j,(x,y) in enumerate(((87,157),(240,157),(87,219),(240,219))):
-                block(x,y,73,32,14,j)
-            for j in range(3): arrow([(160,174+j*23),(240,174+j*23)],j)
-    elif fam==4: # secure development and verification
-        if v==0:
-            for j,x in enumerate((66,151,236,321)): node(x,214-(j%2)*30,j)
-            for j in range(3): arrow([(103+j*85,166+(j%2)*30),(151+j*85,166+((j+1)%2)*30)],j)
-        elif v==1:
-            node(76,215,0);block(192,181,79,49,18,1);node(355,215,2)
-            s.line((159,140),(322,140),cols[3],2,"5 4")
-            arrow([(115,166),(192,145),(271,145),(355,166)],1)
-        elif v==2:
-            block(112,207,92,52,18,0);block(274,207,92,52,18,2)
-            for j in range(4): s.line((133+j*18,164),(160+j*18,164),cols[j],2)
-            arrow([(204,178),(274,178)],1)
-        elif v==3:
-            for j,x in enumerate((91,208,325)):
-                block(x,203,61,41,18,j);s.circle(x+31,145,12,"#102f44",cols[j],1.5)
-                arrow([(x+31,157),(x+31,185)],j)
-        else:
-            node(69,218,0);block(200,185,76,44,20,1);node(353,218,2)
-            arrow([(108,166),(200,142),(276,142),(353,166)],2)
-            s.circle(238,126,16,"#102f44",cols[3],1.2)
-    elif fam==5: # components, SBOM, pipeline provenance and disclosure
-        if v==0:
-            for j,(x,y) in enumerate(((75,214),(156,165),(238,215),(321,163))): node(x,y,j)
-            for j in range(3): arrow([(111+j*82,174+(j%2)*32),(156+j*82,152+(j%2)*48)],j)
-        elif v==1:
-            for j in range(5): block(76+j*65,207-(j%2)*28,43,34,14,j)
-            arrow([(82,150),(394,150)],2)
-        elif v==2:
-            block(96,205,88,50,18,0);block(297,205,88,50,18,2)
-            s.box(193,156,95,47,20,cols[1],n+4,mirror=False)
-            arrow([(184,169),(193,169)],1);arrow([(288,169),(297,169)],2)
-            for j in range(3): s.circle(211+j*26,137,4,cols[j],WHITE,.8)
-        elif v==3:
-            node(73,215,0);block(195,187,83,47,20,1);node(353,215,2)
-            s.polygon([(236,115),(258,129),(253,154),(236,168),(219,154),(214,129)],"#102f44",WHITE,1.4)
-            arrow([(111,164),(195,141),(278,141),(353,164)],1)
-        else:
-            node(73,214,0);node(353,214,2)
-            block(198,188,74,44,20,1)
-            flow([(112,165),(198,142),(272,142),(353,165)],1)
-            for j in range(4): s.circle(172+j*38,122,4,cols[j],WHITE,.8)
-    elif fam==6: # vulnerabilities, patching, endpoint, boot and configuration
-        if v==0:
-            node(69,218,0);block(201,186,73,47,20,1);node(355,218,2)
-            arrow([(109,165),(201,141),(274,141),(355,165)],1)
-            s.circle(238,120,13,"#102f44",cols[3],1.4)
-        elif v==1:
-            for j,x in enumerate((85,199,313)):
-                block(x,214,66,43,19,j)
-                for k in range(3): s.line((x+13+k*14,174),(x+13+k*14,188),cols[j%5],2)
-            flow([(94,161),(170,161),(256,161),(332,161)],2)
-        elif v==2:
-            node(71,218,0);block(202,184,73,47,20,1);node(354,218,2)
-            for j in range(4): s.circle(153+j*42,145,5,cols[j],WHITE,.8)
-            arrow([(110,168),(202,143),(275,143),(354,168)],2)
-        elif v==3:
-            for j,y in enumerate((105,145,185)):
-                block(145,y,150,24,12,j);flow([(155,y-14),(285,y-14)],j)
-        else:
-            block(194,178,88,58,23,1)
-            for j,(x,y) in enumerate(((91,156),(344,156),(91,220),(344,220))):
-                node(x,y,j)
-                flow([(128 if x<200 else 344,y-25),(194 if x<200 else 282,182)],j)
-            s.circle(238,126,12,"#102f44",WHITE,1.2)
-    elif fam==7: # containers, cloud, privacy, keys, backups
-        if v==0:
-            for j,(x,y) in enumerate(((89,180),(202,144),(315,180))):
-                block(x,y,69,45,18,j)
-                s.polygon([(x-11,y-12),(x+23,y-30),(x+81,y-30),(x+49,y-12)],"#102c3f",cols[j],1.2)
-            flow([(112,160),(192,139),(285,160),(364,181)],1)
-        elif v==1:
-            block(77,181,112,67,24,0);block(291,181,112,67,24,2)
-            s.line((240,126),(240,224),WHITE,1.5,"5 4")
-            for j,x in enumerate((109,153,323,367)): s.circle(x,151,5,cols[j%5],WHITE,.8)
-            arrow([(189,169),(220,151),(260,151),(291,169)],1)
-        elif v==2:
-            block(85,213,82,47,18,0);block(309,213,82,47,18,2)
-            for j in range(3): s.polygon([(240,125+j*22),(251,136+j*22),(240,147+j*22),(229,136+j*22)],cols[j],WHITE,.8)
-            arrow([(167,171),(229,150),(251,150),(309,171)],1)
-        elif v==3:
-            node(72,216,0);block(203,187,75,48,20,1);node(354,216,2)
-            s.circle(241,126,15,"#102f44",WHITE,1.4)
-            arrow([(111,168),(203,145),(278,145),(354,168)],1)
-        else:
-            block(76,211,85,49,20,0);block(319,211,85,49,20,2)
-            for j in range(4): s.box(177+j*23,166,22,35,10,cols[j],n+j,mirror=False)
-            arrow([(161,176),(177,150),(268,150),(319,176)],2)
-    elif fam==8: # logs, SIEM, detection, intel, hunting
-        if v==0:
-            for j,y in enumerate((145,177,209)): block(75,y,95,24,12,j)
-            block(282,183,95,45,19,2)
-            for j in range(3): arrow([(170,157+j*22),(282,157+j*22)],j)
-        elif v==1:
-            for j,(x,y) in enumerate(((70,208),(145,158),(220,208),(295,158),(370,208))): node(x,y,j)
-            for j in range(4): flow([(105+j*75,169+(j%2)*40),(145+j*75,145+(j%2)*65)],j)
-        elif v==2:
-            node(70,216,0);block(199,184,75,46,20,1);node(354,216,2)
-            s.polygon([(236,117),(258,132),(251,154),(236,169),(221,154),(214,132)],"#102e42",WHITE,1.2)
-            arrow([(108,167),(199,143),(274,143),(354,167)],1)
-        elif v==3:
-            for j in range(4): s.circle(91+j*90,163+(j%2)*36,16,"#102f44",cols[j],1.4)
-            arrow([(106,163),(180,133),(269,171),(376,141)],2)
-            block(194,221,72,33,15,1);block(309,221,58,30,13,3)
-        else:
-            node(70,217,0);block(204,186,69,44,18,1);node(354,217,2)
-            for j in range(5): s.circle(138+j*42,147,4,cols[j],WHITE,.7)
-            flow([(109,167),(204,144),(273,144),(354,167)],2)
-    else: # phishing, ransomware, incident response, evidence, resilience
-        if v==0:
-            block(72,178,103,59,22,0);node(355,211,2)
-            s.polygon([(238,114),(263,131),(257,157),(238,175),(219,157),(213,131)],"#102f44",cols[1],1.4)
-            s.line((99,160),(148,160),WHITE,1.6);s.line((99,174),(148,174),WHITE,1.6)
-            flow([(175,165),(213,145)],0);arrow([(263,145),(318,172),(355,172)],2)
-        elif v==1:
-            node(71,217,0);block(197,183,82,52,22,1);node(354,217,2)
-            for j in range(5): s.circle(138+j*42,137+(j%2)*13,4,cols[j],WHITE,.7)
-            flow([(111,168),(197,143),(279,143),(354,168)],1)
-        elif v==2:
-            for j,(x,y) in enumerate(((83,215),(204,154),(325,215))):
-                block(x,y,64,42,18,j);s.circle(x+32,y-44,8,"#102f44",cols[j],1)
-            arrow([(119,174),(204,132),(325,174)],1);flow([(119,194),(204,215),(325,194)],2)
-        elif v==3:
-            for j,x in enumerate((79,202,325)):
-                block(x,210,65,44,19,j)
-                for k in range(3): s.circle(x+13+k*19,167,4,cols[(j+k)%5],WHITE,.8)
-            arrow([(143,156),(202,140)],1);arrow([(267,140),(325,156)],2)
-        else:
-            node(67,215,0);block(199,185,78,47,21,1);node(354,215,2)
-            for j in range(3): block(183+j*37,126,25,19,9,j)
-            arrow([(106,165),(199,141),(277,141),(354,165)],2)
-
 
 def make_svg(row):
-    n=row["number"]; s=Scene(n+500); s.y_offset+=15; draw(s,n)
-    if s.face_count<6: raise ValueError(f"CYB-{n:03} lacks perspective faces")
+    n=row["number"]; s=Scene(n+500); draw(s,n)
     accent,front,top,side=PALETTES[((n-1)//5)%len(PALETTES)]; base=f"cyb-{n:03}"
     defs=f'''<defs><filter id="{base}-shadow" x="-20%" y="-40%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.1"/></filter>
 <linearGradient id="{base}-front" x1="0%" y1="0%" x2="0%" y2="100%" data-volume-tone-count="3"><stop offset="0%" stop-color="{top}"/><stop offset="48%" stop-color="{front}"/><stop offset="100%" stop-color="{side}"/></linearGradient>
 <linearGradient id="{base}-top" x1="0%" y1="0%" x2="100%" y2="100%" data-volume-tone-count="3"><stop offset="0%" stop-color="{WHITE}"/><stop offset="48%" stop-color="{top}"/><stop offset="100%" stop-color="{accent}"/></linearGradient>
 <linearGradient id="{base}-side" x1="0%" y1="0%" x2="0%" y2="100%" data-volume-tone-count="3"><stop offset="0%" stop-color="{top}"/><stop offset="48%" stop-color="{front}"/><stop offset="100%" stop-color="{side}"/></linearGradient></defs>'''
-    art="".join(s.parts).replace(f'fill="{front}"',f'fill="url(#{base}-front)"').replace(f'fill="{top}"',f'fill="url(#{base}-top)"').replace(f'fill="{side}"',f'fill="url(#{base}-side)"')
+    art=("".join(s.parts).replace(f'fill="{front}"',f'fill="url(#{base}-front)"')
+         .replace(f'fill="{top}"',f'fill="url(#{base}-top)"').replace(f'fill="{side}"',f'fill="url(#{base}-side)"')
+         .replace('fill="#102b3a"',f'fill="url(#{base}-front)"')
+         .replace('fill="#102c3b"',f'fill="url(#{base}-side)"')
+         .replace('fill="#0b2634"',f'fill="url(#{base}-top)"'))
     left,cue,right,_=VISUALS[n-1]; title=f"{row['id']} · {cue}"
     labels=[f'<text x="240" y="44" text-anchor="middle" fill="{WHITE}" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">{escape(title)}</text>',
     f'<text x="108" y="266" text-anchor="middle" fill="#69a7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">{escape(left)}</text>',
     f'<text x="240" y="266" text-anchor="middle" fill="#ffc36b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">{escape(cue)}</text>',
     f'<text x="372" y="266" text-anchor="middle" fill="#88efbd" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">{escape(right)}</text>']
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="3" data-isometric-scene="true" data-isometric-tolerance-deg="3">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="3" data-isometric-scene="false">
 <title>{escape(title)}</title><desc>{escape(row['description'])}</desc>{defs}<style>@keyframes flow{{to{{stroke-dashoffset:-22}}}}.atlas-motion{{animation:flow 2.4s linear infinite}}.atlas-motion-off .atlas-motion{{animation:none!important}}</style>
 <g class="depth-scene" data-safe-bounds="54 57 372 188"><ellipse class="depth-ground-shadow" cx="240" cy="242" rx="143" ry="3.2" fill="#01070c" opacity=".72" filter="url(#{base}-shadow)"/>{art}</g>{''.join(labels)}</svg>'''
 

@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-036-securite-des-conteneurs-et-de-lorchestration.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "L’image, le moteur et le plan d’orchestration forment plusieurs surfaces à protéger."
+  "animation_description_fr": "Des conteneurs isolés reposent sur un même hôte et son noyau partagé."
 }

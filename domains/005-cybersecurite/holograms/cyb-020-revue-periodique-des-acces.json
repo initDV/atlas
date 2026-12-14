@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-020-revue-periodique-des-acces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "La revue des accès confirme les droits nécessaires et retire ceux devenus superflus."
+  "animation_description_fr": "Une revue d’accès coche les droits valides et met en évidence celui à retirer."
 }

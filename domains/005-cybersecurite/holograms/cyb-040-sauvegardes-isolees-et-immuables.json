@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-040-sauvegardes-isolees-et-immuables.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Une copie isolée est préservée puis utilisée lors d’un test de restauration."
+  "animation_description_fr": "Une sauvegarde isolée reçoit une copie contrôlée et fournit un chemin de restauration distinct."
 }

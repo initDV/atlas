@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-037-modele-de-responsabilite-partagee-du-cloud.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les tâches de sécurité sont réparties selon le modèle de service et les responsabilités partagées."
+  "animation_description_fr": "La couche client et la fondation du fournisseur sont séparées pour clarifier le partage des responsabilités."
 }

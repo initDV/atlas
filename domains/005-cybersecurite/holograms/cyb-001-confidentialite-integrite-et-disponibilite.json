@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-001-confidentialite-integrite-et-disponibilite.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les objectifs de confidentialité, d’intégrité et de disponibilité sont représentés comme trois protections complémentaires."
+  "animation_description_fr": "La triade CIA entoure un actif : confidentialité, intégrité et disponibilité restent des objectifs distincts à équilibrer."
 }

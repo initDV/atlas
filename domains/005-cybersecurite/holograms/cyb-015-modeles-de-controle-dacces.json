@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-015-modeles-de-controle-dacces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Des rôles ou attributs alimentent une décision d’accès à une ressource."
+  "animation_description_fr": "Une matrice d’autorisations et des attributs alimentent une décision de contrôle d’accès."
 }

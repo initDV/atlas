@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-014-federation-didentites-et-sso.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un fournisseur d’identité remet une assertion à un service selon une relation de confiance."
+  "animation_description_fr": "Une assertion traverse un pont de confiance entre fournisseur d’identité et service destinataire."
 }

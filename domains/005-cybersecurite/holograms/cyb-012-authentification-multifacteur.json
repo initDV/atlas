@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-012-authentification-multifacteur.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Deux facteurs de catégories distinctes sont présentés pour l’authentification."
+  "animation_description_fr": "Un appareil et une clé matérielle apportent deux facteurs distincts à l’ouverture du compte."
 }

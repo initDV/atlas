@@ -23,61 +23,61 @@
 - **Concept proposé :** Le cycle comprend découverte, priorisation, correction ou mesure compensatoire, vérification et suivi des exceptions.
 - **Référence(s) directe(s) :** [NIST SP 800-40 Rev. 4 — Enterprise Patch Management Planning](https://csrc.nist.gov/pubs/sp/800/40/r4/final), [CISA — Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), [FIRST — Common Vulnerability Scoring System v4.0](https://www.first.org/cvss/v4.0/)
 - **Vérification et limite :** CVSS mesure une sévérité, pas le risque propre à l’organisation; considérer aussi l’exploitation connue (KEV), l’exposition, la criticité et les contrôles compensatoires.
-- **Choix visuel :** Les vulnérabilités sont triées, corrigées ou compensées, puis la correction est vérifiée. Repères : `Découverte → correctif → Vérification`.
+- **Choix visuel :** Un signal de vulnérabilité est trié, corrigé puis retesté dans une boucle de vérification. Repères : `Signal → Priorité → Retest`.
 
 ### CYB-032 — Durcissement d’un système d’exploitation
 - **Concept proposé :** Le durcissement réduit les services, comptes et paramètres inutiles selon une base de configuration adaptée au rôle du système.
 - **Référence(s) directe(s) :** [NIST SP 800-53 Rev. 5 — Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), [NIST CSF 2.0 — Cybersecurity Framework](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
 - **Vérification et limite :** Les bases de durcissement doivent correspondre à la version du système et à son usage; une restriction excessive peut nuire aux fonctions et à la disponibilité.
-- **Choix visuel :** La désactivation de fonctions inutiles réduit l’exposition d’un système. Repères : `Services → durcissement → Réduction`.
+- **Choix visuel :** Le durcissement retire des services optionnels et conserve les réglages essentiels. Repères : `Services → Réglages → Système réduit`.
 
 ### CYB-033 — Détection et réponse sur les terminaux (EDR)
 - **Concept proposé :** Un EDR collecte des signaux d’activité et peut soutenir l’investigation ou la réponse; ses capacités dépendent du produit et de son déploiement.
 - **Référence(s) directe(s) :** [NIST SP 800-53 Rev. 5 — Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), [CISA — Cross-Sector Cybersecurity Performance Goals](https://www.cisa.gov/cross-sector-cybersecurity-performance-goals)
 - **Vérification et limite :** La couverture et la réponse EDR dépendent de l’état de l’agent, de la télémétrie, des règles et de l’examen humain; ce n’est pas une garantie de prévention.
-- **Choix visuel :** Les signaux d’un terminal sont collectés et reliés à une alerte à examiner. Repères : `Terminal → EDR → Alerte`.
+- **Choix visuel :** Un signal d’activité sur un terminal déclenche son isolement du réseau. Repères : `Terminal → Télémétrie → Isolement`.
 
 ### CYB-034 — Démarrage sécurisé et intégrité du micrologiciel
 - **Concept proposé :** Une chaîne de démarrage vérifie des éléments selon des clés et politiques de confiance; elle ne protège pas de toutes les compromissions après le démarrage.
 - **Référence(s) directe(s) :** [NIST SP 800-193 — Platform Firmware Resiliency Guidelines](https://csrc.nist.gov/pubs/sp/800/193/final), [NIST SP 800-53 Rev. 5 — Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
 - **Vérification et limite :** Le démarrage sécurisé aide à vérifier l’intégrité au démarrage selon la configuration de confiance; une compromission en cours d’exécution et une mauvaise gestion des clés restent possibles.
-- **Choix visuel :** Les étapes de démarrage vérifient des éléments selon une chaîne de confiance. Repères : `Firmware → démarrage → Mesure`.
+- **Choix visuel :** Chaque étape du démarrage transmet la confiance à la suivante jusqu’au contrôle final. Repères : `Étapes → Mesure → Démarrage`.
 
 ### CYB-035 — Gestion de configuration et dérive
 - **Concept proposé :** La comparaison à une configuration approuvée révèle des changements inattendus, mais une base incorrecte peut automatiser un état non sûr.
 - **Référence(s) directe(s) :** [NIST SP 800-53 Rev. 5 — Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), [NIST CSF 2.0 — Cybersecurity Framework](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
 - **Vérification et limite :** La conformité de configuration dépend d’une base correcte, versionnée et assortie d’un processus d’exception; détecter une dérive ne la corrige pas sans risque.
-- **Choix visuel :** La configuration observée est comparée à une base approuvée et les écarts sont signalés. Repères : `Base → configuration → Dérive`.
+- **Choix visuel :** La comparaison côte à côte révèle un écart entre la configuration approuvée et l’état réel. Repères : `Référence → Dérive → Système réel`.
 
 ### CYB-036 — Sécurité des conteneurs et de l’orchestration
 - **Concept proposé :** Images, privilèges, secrets, isolation et plan de contrôle demandent des mesures distinctes selon l’environnement.
 - **Référence(s) directe(s) :** [NIST SP 800-190 — Application Container Security Guide](https://csrc.nist.gov/pubs/sp/800/190/final), [NIST SP 800-53 Rev. 5 — Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
 - **Vérification et limite :** Les conteneurs partagent souvent le noyau de l’hôte; l’analyse d’image ne remplace pas les contrôles d’exécution, de l’hôte et de l’orchestrateur.
-- **Choix visuel :** L’image, le moteur et le plan d’orchestration forment plusieurs surfaces à protéger. Repères : `Image → conteneur → Runtime`.
+- **Choix visuel :** Des conteneurs isolés reposent sur un même hôte et son noyau partagé. Repères : `Images → Conteneurs → Noyau hôte`.
 
 ### CYB-037 — Modèle de responsabilité partagée du cloud
 - **Concept proposé :** Le fournisseur et le client se répartissent des responsabilités qui varient selon le service, le contrat et la configuration.
 - **Référence(s) directe(s) :** [NIST SP 800-144 — Guidelines on Security and Privacy in Public Cloud Computing](https://csrc.nist.gov/pubs/sp/800/144/final), [NIST CSF 2.0 — Cybersecurity Framework](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
 - **Vérification et limite :** Les responsabilités dans le nuage varient selon le service, le contrat et le déploiement; les réglages client et identités restent importants.
-- **Choix visuel :** Les tâches de sécurité sont réparties selon le modèle de service et les responsabilités partagées. Repères : `Fournisseur → cloud → Client`.
+- **Choix visuel :** La couche client et la fondation du fournisseur sont séparées pour clarifier le partage des responsabilités. Repères : `Client → Partage → Cloud`.
 
 ### CYB-038 — Prévention des fuites de données
 - **Concept proposé :** Des règles peuvent détecter ou limiter des transferts sensibles, avec un risque de faux positifs et des enjeux de confidentialité.
 - **Référence(s) directe(s) :** [NIST SP 800-53 Rev. 5 — Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), [NIST CSF 2.0 — Cybersecurity Framework](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
 - **Vérification et limite :** Les règles DLP peuvent collecter trop de données ou bloquer un travail légitime; minimisation des données, examen de la vie privée et recours humain sont pertinents.
-- **Choix visuel :** Une règle de prévention des fuites examine un transfert selon une politique de données. Repères : `Donnée → règle DLP → Transfert`.
+- **Choix visuel :** Un flux sensible est inspecté puis bloqué lorsqu’il tente de franchir le périmètre. Repères : `Données → Inspection → Blocage`.
 
 ### CYB-039 — Gestion du cycle de vie des clés
 - **Concept proposé :** Création, stockage, accès, rotation, sauvegarde, révocation et destruction des clés doivent être planifiés sur tout leur cycle de vie.
 - **Référence(s) directe(s) :** [NIST SP 800-57 Part 1 Rev. 5 — Key Management](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final)
 - **Vérification et limite :** Le cycle de vie des clés couvre leur génération, protection, usage, rotation, sauvegarde, révocation et destruction; les choix cryptographiques précis sont hors périmètre ici.
-- **Choix visuel :** Une clé est protégée et suivie de sa création à sa révocation ou destruction. Repères : `Création → clé → Révocation`.
+- **Choix visuel :** Quatre étapes du cycle de vie de clé forment une boucle, jusqu’à sa révocation. Repères : `Génération → Rotation → Révocation`.
 
 ### CYB-040 — Sauvegardes isolées et immuables
 - **Concept proposé :** Des copies séparées et protégées contre la modification facilitent la reprise, à condition que restauration et intégrité soient testées.
 - **Référence(s) directe(s) :** [CISA — StopRansomware Guide](https://www.cisa.gov/stopransomware/ransomware-guide), [NIST SP 800-53 Rev. 5 — Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
 - **Vérification et limite :** Les sauvegardes hors ligne ou immuables réduisent certaines voies d’altération, mais nécessitent des identifiants isolés, des tests de restauration et une reprise saine.
-- **Choix visuel :** Une copie isolée est préservée puis utilisée lors d’un test de restauration. Repères : `Copie active → sauvegarde → Copie isolée`.
+- **Choix visuel :** Une sauvegarde isolée reçoit une copie contrôlée et fournit un chemin de restauration distinct. Repères : `Système actif → Copie isolée → Restauration`.
 
 ## Frontières éditoriales et contrôle
 

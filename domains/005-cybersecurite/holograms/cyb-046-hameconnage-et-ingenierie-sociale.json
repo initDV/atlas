@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-046-hameconnage-et-ingenierie-sociale.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Un message suspect est vérifié puis signalé par un canal prévu."
+  "animation_description_fr": "Un courriel suspect est identifié puis envoyé vers un canal de signalement."
 }

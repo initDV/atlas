@@ -8,5 +8,5 @@
   ],
   "svg": "holograms/cyb-016-gestion-des-acces-privilegies-pam.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Une session privilégiée passe par un contrôle dédié et une trace d’audit."
+  "animation_description_fr": "Un administrateur franchit un coffre PAM avant d’atteindre la ressource privilégiée."
 }
