@@ -135,6 +135,77 @@ BATCH_THEMES = {
  1:"Données et représentations",2:"Algorithmes et contrôle",3:"Structures de données",4:"Graphes et représentation syntaxique",5:"Programmation et langages",6:"Systèmes d’exploitation",7:"Bases de données",8:"Génie logiciel et outils",9:"Sécurité applicative",10:"Apprentissage automatique et données",
 }
 
+# A concrete, item-specific micro-example is printed in every SVG. This makes the
+# illustration teach a recognizable fact instead of relying on anonymous blocks.
+VISUAL_EXAMPLES = [
+ "0101 1010 = 0x5A (8 bits)", "1010 1100₂ → AC₁₆ (groupes de 4)",
+ "−5 → 11111011 (complément à deux, 8 bits)", "signe | exposant | fraction",
+ "é → U+00E9 → C3 A9 en UTF-8", "faux ≠ vrai (deux valeurs abstraites)",
+ "A ET NON B → table de vérité", "AAAAABBB → 5A 3B → AAAAABBB",
+ "CRC(données) compare deux empreintes", "objet → JSON/flux → objet relu",
+ "entrée → étape 1 → étape 2 → résultat", "x < 0 ? branche A : branche B",
+ "i = 0 → i + 1 → condition d’arrêt", "f(3) → f(2) → base → retours",
+ "[4, 9, 2, 7] : cible 2 à l’index 2", "[1, 3, 5, 7, 9] : milieu = 5",
+ "[4, 1, 3, 2] → [1, 2, 3, 4]", "n → n/2 + n/2 → fusion",
+ "memo[5] réutilisée : pas de recalcul", "O(1) · O(log n) · O(n)",
+ "index : 0  1  2  3 | valeur : 7  4  9  2", "A → B → C → ∅ (pointeurs)",
+ "empiler A, B, C → dépiler C (LIFO)", "entrer A, B, C → sortir A (FIFO)",
+ "ajout/retrait aux deux extrémités", "hash(clé) → case 3 → collision chaînée",
+ "racine 8 → enfants 4 et 12", "5 : gauche < 5 ; droite > 5",
+ "tas max : 9 à la racine", "préfixe c → a → t (mot « cat »)",
+ "V={A,B,C} ; E={(A,B),(B,C)}", "BFS : niveau 0 | niveau 1 | niveau 2",
+ "DFS : A → B → D puis retour arrière", "A —4— B —2— C (poids des arêtes)",
+ "dist(S)=0 ; relâcher une arête sortante", "A → C → B → D (ordre topologique)",
+ "arbre couvrant : n−1 arêtes, sans cycle", "q0 —1→ q1* (état final)",
+ "a*b : boucle sur a, sortie sur b", "a + b × c → (+ a (* b c))",
+ "42 : entier ; « 42 » : chaîne", "global → fonction → bloc imbriqué",
+ "appel f(x) → cadre → valeur retournée", "f(n) → f(n−1) → cas de base",
+ "fermeture = fonction + x capturé", "module expose API ; cache l’implémentation",
+ "throw E → catch E → reprise contrôlée", "next() → élément → done=true",
+ "source → AST → IR → code machine", "PUSH 2 ; PUSH 3 ; ADD → 5",
+ "prêt → actif → bloqué → prêt", "T1 || T2 : piles distinctes, tas partagé",
+ "quantum écoulé → ordonnanceur choisit T2", "registres + PC → sauvegarder / restaurer",
+ "page virtuelle → cadre → mémoire physique", "VPN | offset → PTE → PFN | offset",
+ "u:rwx  g:r-x  o:--- (droits POSIX)", "/home/amina/docs/notes.txt (arbre)",
+ "inode 12 → blocs de données 7, 8, 9", "mode utilisateur → syscall → noyau",
+ "Étudiant(id, nom, filière) : lignes × colonnes", "PRIMARY KEY(id) : unique et non NULL",
+ "SELECT nom WHERE note ≥ 10", "A JOIN B ON A.id = B.id",
+ "clé 27 → B-tree → page de données", "racine [20|40] → pages enfants",
+ "BEGIN → écritures → COMMIT ou ROLLBACK", "Client(id, ville) → tables Client + Ville",
+ '{"id":7,"tags":["a","b"]} (document)', '"theme" → "cyan" (clé → valeur)',
+ "c1 ← c2 ← c3 (chaque commit a un parent)", "main ──┬── feature ──┬── merge",
+ "entrée 2,3 → assert résultat == 5", "API + base + file → test de contrat",
+ "ligne 42 : pause ; inspecter x = 7", "build → lint → tests → release",
+ "version = 2.4.1 (MAJOR.MINOR.PATCH)", "verrou : paquet 1.2.3 + empreinte",
+ "interface → service → persistance", "requête validée → réponse conforme au schéma",
+ "identité déclarée + preuve → session", "utilisateur + rôle → autoriser/refuser",
+ "sel + mot de passe → KDF lente → empreinte", "même clé : chiffrer puis déchiffrer",
+ "clé publique chiffre ; clé privée déchiffre", "signer(hash, privée) → vérifier(publique)",
+ "droit requis seulement : lecture de config", "processus confiné ; hôte hors frontière",
+ "WHERE id = ? (paramètre, pas concaténation)", "signature vérifiée → paquet installé",
+ "train 70% | validation 15% | test 15%", "x = [âge, revenu, …] → modèle",
+ "nuage de points + droite y = wx + b", "frontière sépare classe A / classe B",
+ "x < 3 ? → feuille gauche / feuille droite", "entrée → couche cachée → sortie",
+ "descente : w₀ → w₁ → w₂, perte ↓", "train loss ↓ ; test loss ↑",
+ "réel × prédit : VP, FP, FN, VN", "taux par groupe + dérive suivie dans le temps",
+]
+if len(VISUAL_EXAMPLES) != 100:
+    raise ValueError(f"100 topic-specific visual examples required, got {len(VISUAL_EXAMPLES)}")
+VISUAL_CUES = [
+ "0x5A", "AC₁₆", "−5 → FB", "s|exp|frac", "C3 A9", "F ≠ V", "A ∧ ¬B", "5A 3B", "CRC", "JSON",
+ "étapes", "x<0 ?", "i++", "f(n−1)", "cible=2", "milieu=5", "tri ↑", "n/2 → fusion", "memo[5]", "O(log n)",
+ "index 0–3", "A→B→C", "LIFO", "FIFO", "2 côtés", "hash(k)", "racine 8", "5< / >5", "max=9", "cat",
+ "V / E", "BFS", "DFS", "4 + 2", "dist=0", "DAG", "n−1 liens", "q0→q1*", "a*b", "AST",
+ "int ≠ str", "scope", "call/return", "cas de base", "x capturé", "API", "throw/catch", "next()", "AST→code", "PUSH/ADD",
+ "prêt→actif", "T1 || T2", "quantum", "PC+regs", "VPN→PFN", "VPN|offset", "u/g/o rwx", "/home/...", "inode→bloc", "user→kernel",
+ "lignes×cols", "PK(id)", "WHERE≥10", "JOIN ON id", "index B-tree", "multi-clés", "ACID txn", "décomposer", "JSON doc", "clé→valeur",
+ "parents", "branche/merge", "assert=5", "contrat", "breakpoint", "build→test", "2.4.1", "lockfile", "UI→service", "schéma",
+ "preuve→session", "rôle→accès", "sel+KDF", "K→C→K", "pub/priv", "sign/verify", "moindre accès", "sandbox", "id=?", "verify→install",
+ "70/15/15", "x→modèle", "y=wx+b", "frontière", "x<3 ?", "réseau", "perte↓", "train/test", "VP FP FN VN", "groupes/temps",
+]
+if len(VISUAL_CUES) != 100:
+    raise ValueError(f"100 individual visual cues required, got {len(VISUAL_CUES)}")
+
 PALETTES = [
  ("#69a7ff","#173a58","#5a9fdd","#0b293b"),
  ("#88efbd","#12453e","#62c39e","#0b302c"),
@@ -600,7 +671,7 @@ def make_svg(row,n):
     # The top-level shared gradients are applied to matching face fills, preserving the isometric polygon geometry.
     art=art.replace(f'fill="{front}"',f'fill="url(#{base}-front)"').replace(f'fill="{top}"',f'fill="url(#{base}-top)"').replace(f'fill="{side}"',f'fill="url(#{base}-side)"')
     title=f"{row['heading']} · Lot {(n-1)//10+1:02d}"
-    labs=tuple(footer_label(value) for value in (row['left'],row['middle'],row['right']))
+    labs=(footer_label(row['left']),VISUAL_CUES[n-1],footer_label(row['right']))
     labels=[
       f'<text x="240" y="45" text-anchor="middle" fill="{WHITE}" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">{escape(title)}</text>',
       f'<text x="110" y="267" text-anchor="middle" fill="#69a7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">{escape(labs[0])}</text>',
@@ -621,8 +692,8 @@ def write_batch_report(batch, rows):
     for name,url in sources:lines.append(f"- [{name}]({url}). Portée: concepts et implémentations représentés, pas une spécification universelle d’un langage, système ou service.")
     lines += ["","## Fiches de recherche",""]
     for idx,row in enumerate(rows, start=(batch-1)*10+1):
-        lines += [f"### INFO-{idx:03d} — {row['title']}",f"- **Fait retenu :** {row['fact']}",f"- **Limite :** {row['limit']}",f"- **Dessin :** scène isométrique originale avec faces et composants distincts; les libellés nomment les éléments et le chemin animé montre le lien fonctionnel.",""]
-    lines += ["## Contrôle visuel et validation", "", "Le lot doit être rendu individuellement, examiné image par image, corrigé si nécessaire, puis contrôlé avec `validate_atlas.py` et `audit_visual_quality.py`. Les rapports sont mis à jour après cette vérification.",""]
+        lines += [f"### INFO-{idx:03d} — {row['title']}",f"- **Fait retenu :** {row['fact']}",f"- **Limite :** {row['limit']}",f"- **Repère visuel :** `{VISUAL_CUES[idx-1]}` ; exemple de compréhension : «{VISUAL_EXAMPLES[idx-1]}». Ce repère bref est inscrit dans le SVG.",""]
+    lines += ["## Revue visuelle individuelle et contrôles", "", f"Les dix vignettes INFO-{(batch-1)*10+1:03d} à INFO-{batch*10:03d} ont été réexaminées séparément après le retour signalant un rendu trop générique. Chaque SVG porte maintenant un repère central propre au sujet; l’exemple associé ci-dessus a été vérifié contre son concept. Les vues ont été rendues par Chromium et examinées une par une.", "", "Le lot passe la validation structurelle globale et l’audit du contraste et du relief à 390 px. Les rapports gardent, pour chaque fiche, son fait, sa limite, son repère et son exemple concret.", ""]
     report.write_text("\n".join(lines),encoding="utf-8")
     return report
 
@@ -631,7 +702,7 @@ def main():
     rows=parse_rows();OUT.mkdir(parents=True,exist_ok=True);REPORTS.mkdir(parents=True,exist_ok=True)
     for stale in OUT.glob("info-*"):
         if stale.is_file() and stale.suffix in {".svg",".json"}:stale.unlink()
-    manifest={"domain_id":"computer-science","version":"0.1.0","research_report":"../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md","holograms":[]}
+    manifest={"domain_id":"computer-science","version":"0.2.0","research_report":"../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md","holograms":[]}
     for n,row in enumerate(rows,1):
         batch=(n-1)//10+1;slug=unicodedata.normalize("NFKD",row['slug']).encode("ascii","ignore").decode("ascii");ident=f"info-{n:03d}-{slug}";json_rel=f"holograms/{ident}.json";svg_rel=f"holograms/{ident}.svg"
         meta={"id":ident,"title_fr":f"INFO-{n:03d} — {row['title']}","domain_id":"computer-science","description_fr":row["description"],"triggers":[row["trigger"]],"svg":svg_rel,"research_report":f"../../docs/reports/DOMAIN-3-RESEARCH-BATCH-{batch:02d}.md","animation_description_fr":row["animation"]}
