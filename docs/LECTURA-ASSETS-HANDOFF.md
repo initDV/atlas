@@ -17,14 +17,14 @@ Le catalogue Lectura `catalog/domains.json` contient les cinq domaines sources e
 
 Pour chacun : archive ZIP SVG+JSON+manifeste, catalogue JSON sans SVG, icône SVG, archive de miniatures PNG transparentes 240×150, empreinte SHA-256 et entrée dans `catalog/packs-index.json`. Les 400 miniatures ont été rendues avec Chromium et optimisées sans perdre leur transparence. Les URLs stables de l’index sont publiées et accessibles dans la Release v0.7.2.
 
-## Livrables locaux
+## Assets canoniques à utiliser
 
-- `dist/LECTURA-READY-5-DOMAINS.zip` : paquet de transfert avec les cinq packs et tous les assets référencés par l’index.
-- `dist/packs/packs-index.json` : index complet généré.
-- `catalog/domains.json`, `catalog/*-catalog.json` et `catalog/packs-index.json` : manifestes et index sources destinés au dépôt.
-- `dist/thumbnails/` : fichiers PNG rendus par domaine.
+- Index global : `https://github.com/initDV/atlas/releases/latest/download/packs-index.json`.
+- Release stable : [v0.7.2](https://github.com/initDV/atlas/releases/tag/v0.7.2).
+- Index et catalogue des domaines dans le dépôt : `catalog/packs-index.json` et `catalog/domains.json`.
+- Les URLs de packs, icônes, catalogues et miniatures pour chaque domaine figurent dans l’index global.
 
-Les dossiers `dist/` sont ignorés par Git conformément aux conventions du dépôt; garder la copie ZIP pour le transfert ou la publication. Le ZIP de transfert n’est pas un pack unique de contenu applicatif : il regroupe les packs par domaine, leurs catalogues, icônes et miniatures.
+Les dossiers `dist/` sont ignorés par Git. Un paquet de transfert local antérieur a été produit avec des miniatures rendues hors de l’environnement Chromium épinglé; il ne faut pas l’utiliser comme source de vérité. Utiliser les assets de la Release v0.7.2, dont les tailles et SHA-256 sont vérifiés par le workflow public.
 
 ## Vérifications exécutées
 
