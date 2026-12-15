@@ -1,0 +1,14 @@
+{
+  "id": "his-046-restauration-meiji-transformation-etat",
+  "title_fr": "HIS-046 — Restauration de Meiji et transformation de l’État",
+  "domain_id": "history",
+  "description_fr": "La filature de Tomioka associe un grand atelier mécanisé, des cocons et des techniques transférées entre France et Japon au début de l’ère Meiji.",
+  "triggers": [
+    "restauration de meiji et transformation de l’état",
+    "restauration de meiji et transformation de l’état histoire civilisation",
+    "restauration meiji transformation etat"
+  ],
+  "svg": "holograms/his-046-restauration-meiji-transformation-etat.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un fil de soie se déroule lentement depuis le cocon vers l’atelier."
+}

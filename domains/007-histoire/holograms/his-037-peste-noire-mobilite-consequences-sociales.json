@@ -1,0 +1,14 @@
+{
+  "id": "his-037-peste-noire-mobilite-consequences-sociales",
+  "title_fr": "HIS-037 — Peste noire, mobilité et conséquences sociales",
+  "domain_id": "history",
+  "description_fr": "Des routes commerciales relient des ports et des villes; un marché moins fréquenté suggère les bouleversements démographiques et les négociations du travail.",
+  "triggers": [
+    "peste noire, mobilité et conséquences sociales",
+    "peste noire, mobilité et conséquences sociales histoire civilisation",
+    "peste noire mobilite consequences sociales"
+  ],
+  "svg": "holograms/his-037-peste-noire-mobilite-consequences-sociales.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un tracé parcourt lentement les routes et le marché."
+}

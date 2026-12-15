@@ -1,0 +1,14 @@
+{
+  "id": "his-049-decolonisations-independances",
+  "title_fr": "HIS-049 — Décolonisations et indépendances",
+  "domain_id": "history",
+  "description_fr": "Des représentants réunis autour d’une table et des tissus-drapeaux en transition évoquent des processus multiples d’autodétermination et d’indépendance.",
+  "triggers": [
+    "décolonisations et indépendances",
+    "décolonisations et indépendances histoire civilisation",
+    "decolonisations independances"
+  ],
+  "svg": "holograms/his-049-decolonisations-independances.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un repère se déplace lentement vers la table de délibération."
+}

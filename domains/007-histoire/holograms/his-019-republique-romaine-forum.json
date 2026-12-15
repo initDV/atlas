@@ -1,0 +1,14 @@
+{
+  "id": "his-019-republique-romaine-forum",
+  "title_fr": "HIS-019 — République romaine et espaces civiques",
+  "domain_id": "history",
+  "description_fr": "Une maquette du Forum distingue l’espace ouvert du Comitium et le bâtiment de la Curie; ces institutions républicaines évoluèrent et les droits politiques restaient inégaux.",
+  "triggers": [
+    "république romaine et espaces civiques",
+    "république romaine et espaces civiques histoire civilisation",
+    "republique romaine forum"
+  ],
+  "svg": "holograms/his-019-republique-romaine-forum.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un tracé lent relie la place ouverte à la Curie."
+}

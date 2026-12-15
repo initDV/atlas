@@ -17,6 +17,7 @@ DOMAINS = (
     ("004-reseaux", "Réseaux et télécommunications", "Protocoles, topologies, accès filaire et sans fil, routage et sécurité réseau."),
     ("005-cybersecurite", "Cybersécurité et protection des systèmes", "Gouvernance, identités, développement sécurisé, protection des systèmes et réponse aux incidents."),
     ("006-sante", "Santé et corps humain", "Anatomie, physiologie, prévention, soins et santé publique."),
+    ("007-histoire", "Histoire et civilisations", "Sociétés, réseaux, techniques, conflits, indépendances et traces du passé."),
 )
 
 

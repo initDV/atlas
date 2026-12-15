@@ -48,6 +48,14 @@
       "manifest": "../domains/006-sante/manifest.json",
       "version": "0.1.0",
       "hologram_count": 50
+    },
+    {
+      "domain_id": "history",
+      "slug": "007-histoire",
+      "title_fr": "Histoire et civilisations",
+      "manifest": "../domains/007-histoire/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 50
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "id": "his-018-numeration-manuscrit-bakhshali",
+  "title_fr": "HIS-018 — Numération et mathématiques en Inde classique",
+  "domain_id": "history",
+  "description_fr": "Un feuillet fragmentaire d’écorce de bouleau montre des nombres de position et un point marqueur; les datations de 2024 concernent l’écorce, non l’encre ou l’invention du zéro.",
+  "triggers": [
+    "numération et mathématiques en inde classique",
+    "numération et mathématiques en inde classique histoire civilisation",
+    "numeration manuscrit bakhshali"
+  ],
+  "svg": "holograms/his-018-numeration-manuscrit-bakhshali.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un point de lumière glisse lentement le long de la ligne de chiffres."
+}

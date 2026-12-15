@@ -1,0 +1,14 @@
+{
+  "id": "his-024-nasca-lignes-geoglyphes",
+  "title_fr": "HIS-024 — Lignes et géoglyphes de Nasca",
+  "domain_id": "history",
+  "description_fr": "Un tracé animal apparaît par retrait de galets sombres, révélant une couche claire de la pampa; les fonctions de ces figures restent débattues.",
+  "triggers": [
+    "lignes et géoglyphes de nasca",
+    "lignes et géoglyphes de nasca histoire civilisation",
+    "nasca lignes geoglyphes"
+  ],
+  "svg": "holograms/his-024-nasca-lignes-geoglyphes.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Un tracé suit lentement un segment du géoglyphe sans clignoter."
+}

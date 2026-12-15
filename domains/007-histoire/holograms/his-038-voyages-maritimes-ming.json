@@ -1,0 +1,14 @@
+{
+  "id": "his-038-voyages-maritimes-ming",
+  "title_fr": "HIS-038 — Voyages maritimes des Ming",
+  "domain_id": "history",
+  "description_fr": "Une jonque à plusieurs mâts traverse l’océan Indien; les escales relient l’Asie maritime et l’Afrique orientale sans fixer une route unique.",
+  "triggers": [
+    "voyages maritimes des ming",
+    "voyages maritimes des ming histoire civilisation",
+    "voyages maritimes ming"
+  ],
+  "svg": "holograms/his-038-voyages-maritimes-ming.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un reflet discret glisse le long de la coque."
+}

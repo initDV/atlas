@@ -1,0 +1,14 @@
+{
+  "id": "his-015-routes-provinces-achemenides",
+  "title_fr": "HIS-015 — Routes et provinces achéménides",
+  "domain_id": "history",
+  "description_fr": "Un réseau de relais et de coursiers relie des provinces à un centre administratif; il évoque les communications de l’empire achéménide sans figer ses frontières.",
+  "triggers": [
+    "routes et provinces achéménides",
+    "routes et provinces achéménides histoire civilisation",
+    "routes provinces achemenides"
+  ],
+  "svg": "holograms/his-015-routes-provinces-achemenides.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un filet lumineux progresse lentement le long du réseau de relais."
+}

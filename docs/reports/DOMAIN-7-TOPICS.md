@@ -1,6 +1,6 @@
 # Domaine 007 — Plan des 50 sujets d’histoire et civilisations
 
-**État :** plan éditorial de travail pour un domaine comparatif. Le lot 01 (HIS-001–010) est recherché, illustré, validé et revu; les lots 02–05 n’ont pas commencé. Chaque sujet ne sera dessiné qu’après publication de sa notice de recherche factuelle et visuelle. Les dates et interprétations seront contrôlées dans le rapport du lot concerné.
+**État :** plan éditorial confirmé; les cinq lots HIS-001–050 ont maintenant leurs rapports de recherche préalables, paires SVG/JSON et validations. Chaque sujet a été dessiné après publication de sa notice factuelle et visuelle. Les sujets restent des propositions circonscrites, non des résumés complets de civilisations.
 
 **Principe de sélection :** traverser plusieurs millénaires et régions sans présenter une culture comme étape « primitive » d’une autre; privilégier des objets, techniques, lieux ou institutions représentables en trois dimensions; signaler les débats, lacunes et conditions de validité. Les sujets ne prétendent pas résumer une civilisation entière.
 

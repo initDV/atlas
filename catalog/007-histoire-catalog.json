@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "domain_id": "history",
+  "holograms": [
+    {
+      "id": "his-001-agriculture-et-sedentarisation",
+      "title_fr": "Agriculture et sédentarité",
+      "thumb": "his-001-agriculture-et-sedentarisation.png",
+      "weight": 1
+    },
+    {
+      "id": "his-002-uruk-croissance-urbaine",
+      "title_fr": "Uruk, ville ancienne",
+      "thumb": "his-002-uruk-croissance-urbaine.png",
+      "weight": 1
+    },
+    {
+      "id": "his-003-tablettes-ecriture-cuneiforme",
+      "title_fr": "Tablette cunéiforme",
+      "thumb": "his-003-tablettes-ecriture-cuneiforme.png",
+      "weight": 1
+    },
+    {
+      "id": "his-004-complexe-funeraire-ancien-empire",
+      "title_fr": "Complexe pyramidal",
+      "thumb": "his-004-complexe-funeraire-ancien-empire.png",
+      "weight": 1
+    },
+    {
+      "id": "his-005-mohenjo-daro-planification-urbaine",
+      "title_fr": "Mohenjo-daro",
+      "thumb": "his-005-mohenjo-daro-planification-urbaine.png",
+      "weight": 1
+    },
+    {
+      "id": "his-006-shang-os-oraculaires",
+      "title_fr": "Os oraculaires Shang",
+      "thumb": "his-006-shang-os-oraculaires.png",
+      "weight": 1
+    },
+    {
+      "id": "his-007-bronzes-rituels-shang",
+      "title_fr": "Bronze rituel Shang",
+      "thumb": "his-007-bronzes-rituels-shang.png",
+      "weight": 1
+    },
+    {
+      "id": "his-008-caral-plateforme-place-circulaire",
+      "title_fr": "Caral, plateforme et place",
+      "thumb": "his-008-caral-plateforme-place-circulaire.png",
+      "weight": 1
+    },
+    {
+      "id": "his-009-tetes-colossales-olmeques",
+      "title_fr": "Tête colossale olmèque",
+      "thumb": "his-009-tetes-colossales-olmeques.png",
+      "weight": 1
+    },
+    {
+      "id": "his-010-cnossos-images-saut-taureau",
+      "title_fr": "Cnossos, saut au taureau",
+      "thumb": "his-010-cnossos-images-saut-taureau.png",
+      "weight": 1
+    },
+    {
+      "id": "his-011-kerma-royaumes-nubie",
+      "title_fr": "Kerma et les royaumes de Nubie",
+      "thumb": "his-011-kerma-royaumes-nubie.png",
+      "weight": 1
+    },
+    {
+      "id": "his-012-hattusa-capitale-hittite",
+      "title_fr": "Hattusa, capitale hittite",
+      "thumb": "his-012-hattusa-capitale-hittite.png",
+      "weight": 1
+    },
+    {
+      "id": "his-013-navigation-reseaux-pheniciens",
+      "title_fr": "Navigation et réseaux phéniciens",
+      "thumb": "his-013-navigation-reseaux-pheniciens.png",
+      "weight": 1
+    },
+    {
+      "id": "his-014-institutions-democratie-athenienne",
+      "title_fr": "Institutions de la démocratie athénienne",
+      "thumb": "his-014-institutions-democratie-athenienne.png",
+      "weight": 1
+    },
+    {
+      "id": "his-015-routes-provinces-achemenides",
+      "title_fr": "Routes et provinces achéménides",
+      "thumb": "his-015-routes-provinces-achemenides.png",
+      "weight": 1
+    },
+    {
+      "id": "his-016-edits-ashoka-piliers",
+      "title_fr": "Édits d’Ashoka et empire Maurya",
+      "thumb": "his-016-edits-ashoka-piliers.png",
+      "weight": 1
+    },
+    {
+      "id": "his-017-han-administration-echanges",
+      "title_fr": "Administration Han et échanges eurasiatiques",
+      "thumb": "his-017-han-administration-echanges.png",
+      "weight": 1
+    },
+    {
+      "id": "his-018-numeration-manuscrit-bakhshali",
+      "title_fr": "Numération et mathématiques en Inde classique",
+      "thumb": "his-018-numeration-manuscrit-bakhshali.png",
+      "weight": 1
+    },
+    {
+      "id": "his-019-republique-romaine-forum",
+      "title_fr": "République romaine et espaces civiques",
+      "thumb": "his-019-republique-romaine-forum.png",
+      "weight": 1
+    },
+    {
+      "id": "his-020-via-appia-ingenierie-routiere",
+      "title_fr": "Routes, ponts et infrastructures romaines",
+      "thumb": "his-020-via-appia-ingenierie-routiere.png",
+      "weight": 1
+    },
+    {
+      "id": "his-021-aksum-steles-monumentales",
+      "title_fr": "Aksoum et ses stèles monumentales",
+      "thumb": "his-021-aksum-steles-monumentales.png",
+      "weight": 1
+    },
+    {
+      "id": "his-022-calendriers-astronomie-maya",
+      "title_fr": "Calendriers et observations astronomiques mayas",
+      "thumb": "his-022-calendriers-astronomie-maya.png",
+      "weight": 1
+    },
+    {
+      "id": "his-023-teotihuacan-avenue-morts",
+      "title_fr": "Teotihuacan et l’Avenue des Morts",
+      "thumb": "his-023-teotihuacan-avenue-morts.png",
+      "weight": 1
+    },
+    {
+      "id": "his-024-nasca-lignes-geoglyphes",
+      "title_fr": "Lignes et géoglyphes de Nasca",
+      "thumb": "his-024-nasca-lignes-geoglyphes.png",
+      "weight": 1
+    },
+    {
+      "id": "his-025-tiwanaku-architecture-ceremonielle",
+      "title_fr": "Tiwanaku et architecture cérémonielle",
+      "thumb": "his-025-tiwanaku-architecture-ceremonielle.png",
+      "weight": 1
+    },
+    {
+      "id": "his-026-terrasses-routes-inca",
+      "title_fr": "Terrasses et routes de l’empire inca",
+      "thumb": "his-026-terrasses-routes-inca.png",
+      "weight": 1
+    },
+    {
+      "id": "his-027-chinampas-agriculture-mexica",
+      "title_fr": "Chinampas et agriculture mexica",
+      "thumb": "his-027-chinampas-agriculture-mexica.png",
+      "weight": 1
+    },
+    {
+      "id": "his-028-navigation-oceanique-polynesienne",
+      "title_fr": "Navigation océanique polynésienne",
+      "thumb": "his-028-navigation-oceanique-polynesienne.png",
+      "weight": 1
+    },
+    {
+      "id": "his-029-angkor-gestion-eau",
+      "title_fr": "Angkor et la gestion de l’eau",
+      "thumb": "his-029-angkor-gestion-eau.png",
+      "weight": 1
+    },
+    {
+      "id": "his-030-grand-zimbabwe-architecture-pierre",
+      "title_fr": "Architecture de pierre du Grand Zimbabwe",
+      "thumb": "his-030-grand-zimbabwe-architecture-pierre.png",
+      "weight": 1
+    },
+    {
+      "id": "his-031-villes-swahilies-echanges-ocean-indien",
+      "title_fr": "Villes swahilies et échanges de l’océan Indien",
+      "thumb": "his-031-villes-swahilies-echanges-ocean-indien.png",
+      "weight": 1
+    },
+    {
+      "id": "his-032-mali-reseaux-sahariens",
+      "title_fr": "Empire du Mali et réseaux sahariens",
+      "thumb": "his-032-mali-reseaux-sahariens.png",
+      "weight": 1
+    },
+    {
+      "id": "his-033-tombouctou-manuscrits-enseignement",
+      "title_fr": "Manuscrits et enseignement à Tombouctou",
+      "thumb": "his-033-tombouctou-manuscrits-enseignement.png",
+      "weight": 1
+    },
+    {
+      "id": "his-034-circulation-savoirs-islamiques-medievaux",
+      "title_fr": "Circulation des savoirs en sociétés islamiques médiévales",
+      "thumb": "his-034-circulation-savoirs-islamiques-medievaux.png",
+      "weight": 1
+    },
+    {
+      "id": "his-035-relais-communications-mongols",
+      "title_fr": "Relais et communications de l’empire mongol",
+      "thumb": "his-035-relais-communications-mongols.png",
+      "weight": 1
+    },
+    {
+      "id": "his-036-metiers-guildes-urbaines-medievales",
+      "title_fr": "Métiers et guildes urbaines médiévales",
+      "thumb": "his-036-metiers-guildes-urbaines-medievales.png",
+      "weight": 1
+    },
+    {
+      "id": "his-037-peste-noire-mobilite-consequences-sociales",
+      "title_fr": "Peste noire, mobilité et conséquences sociales",
+      "thumb": "his-037-peste-noire-mobilite-consequences-sociales.png",
+      "weight": 1
+    },
+    {
+      "id": "his-038-voyages-maritimes-ming",
+      "title_fr": "Voyages maritimes des Ming",
+      "thumb": "his-038-voyages-maritimes-ming.png",
+      "weight": 1
+    },
+    {
+      "id": "his-039-empire-ottoman-architecture-urbaine",
+      "title_fr": "Empire ottoman et architecture urbaine",
+      "thumb": "his-039-empire-ottoman-architecture-urbaine.png",
+      "weight": 1
+    },
+    {
+      "id": "his-040-imprimerie-caracteres-mobiles-europe",
+      "title_fr": "Imprimerie à caractères mobiles en Europe",
+      "thumb": "his-040-imprimerie-caracteres-mobiles-europe.png",
+      "weight": 1
+    },
+    {
+      "id": "his-041-perspective-ateliers-renaissance",
+      "title_fr": "Perspective et ateliers de la Renaissance",
+      "thumb": "his-041-perspective-ateliers-renaissance.png",
+      "weight": 1
+    },
+    {
+      "id": "his-042-echanges-biologiques-apres-1492",
+      "title_fr": "Échanges biologiques après 1492",
+      "thumb": "his-042-echanges-biologiques-apres-1492.png",
+      "weight": 1
+    },
+    {
+      "id": "his-043-traite-atlantique-deportation-resistances",
+      "title_fr": "Traite atlantique, déportation et résistances",
+      "thumb": "his-043-traite-atlantique-deportation-resistances.png",
+      "weight": 1
+    },
+    {
+      "id": "his-044-revolution-haitienne",
+      "title_fr": "Révolution haïtienne",
+      "thumb": "his-044-revolution-haitienne.png",
+      "weight": 1
+    },
+    {
+      "id": "his-045-industrialisation-mecanisation-textile",
+      "title_fr": "Industrialisation et mécanisation textile",
+      "thumb": "his-045-industrialisation-mecanisation-textile.png",
+      "weight": 1
+    },
+    {
+      "id": "his-046-restauration-meiji-transformation-etat",
+      "title_fr": "Restauration de Meiji et transformation de l’État",
+      "thumb": "his-046-restauration-meiji-transformation-etat.png",
+      "weight": 1
+    },
+    {
+      "id": "his-047-premiere-guerre-mondiale-fronts-logistique",
+      "title_fr": "Première Guerre mondiale, fronts et logistique",
+      "thumb": "his-047-premiere-guerre-mondiale-fronts-logistique.png",
+      "weight": 1
+    },
+    {
+      "id": "his-048-seconde-guerre-ordre-apres-guerre",
+      "title_fr": "Seconde Guerre mondiale et ordre d’après-guerre",
+      "thumb": "his-048-seconde-guerre-ordre-apres-guerre.png",
+      "weight": 1
+    },
+    {
+      "id": "his-049-decolonisations-independances",
+      "title_fr": "Décolonisations et indépendances",
+      "thumb": "his-049-decolonisations-independances.png",
+      "weight": 1
+    },
+    {
+      "id": "his-050-archeologie-stratigraphie-conservation",
+      "title_fr": "Archéologie, stratigraphie et conservation du patrimoine",
+      "thumb": "his-050-archeologie-stratigraphie-conservation.png",
+      "weight": 1
+    }
+  ]
+}

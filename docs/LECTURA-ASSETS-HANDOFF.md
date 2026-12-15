@@ -1,10 +1,8 @@
 # Préparation des assets Atlas pour Lectura
 
-État : assets publiés dans la Release stable [v0.7.3](https://github.com/initDV/atlas/releases/tag/v0.7.3); les catalogues incluent le champ optionnel `weight: 1` avec `schema_version: 1`. L’application Lectura n’a pas été modifiée. Le workflow de publication a vérifié les URLs `latest`, tailles, empreintes SHA-256, contenus des ZIP et égalité de l’index avec `main`.
+**État :** Release stable [v0.7.5](https://github.com/initDV/atlas/releases/tag/v0.7.5); sept domaines et 500 hologrammes publiés. Les catalogues contiennent le champ optionnel `weight: 1` (`schema_version: 1`). L’application Lectura n’a pas été modifiée.
 
-## Contenu préparé
-
-Le catalogue Lectura `catalog/domains.json` contient les cinq domaines sources existants, dont 002 (Matériel électronique, 100 hologrammes) avec son icône monochrome. Chaque entrée de catalogue possède le champ optionnel `weight: 1`; `schema_version` reste à 1 pour préserver la compatibilité.
+## Domaines publiés
 
 | Domaine | Hologrammes | Version pack |
 |---|---:|---:|
@@ -13,28 +11,28 @@ Le catalogue Lectura `catalog/domains.json` contient les cinq domaines sources e
 | 003 — Informatique | 100 | 0.2.0 |
 | 004 — Réseaux et télécommunications | 50 | 0.2.0 |
 | 005 — Cybersécurité et protection des systèmes | 50 | 0.1.0 |
-| **Total** | **400** | |
+| 006 — Santé et corps humain | 50 | 0.1.0 |
+| 007 — Histoire et civilisations | 50 | 0.1.0 |
+| **Total** | **500** | |
 
-Pour chacun : archive ZIP SVG+JSON+manifeste, catalogue JSON sans SVG, icône SVG, archive de miniatures PNG transparentes 240×150, empreinte SHA-256 et entrée dans `catalog/packs-index.json`. Les 400 miniatures ont été rendues avec Chromium et optimisées sans perdre leur transparence. Les URLs stables de l’index sont publiées et accessibles dans la Release v0.7.3.
+Pour chaque domaine sont publiés un pack ZIP de SVG+JSON+manifeste, un catalogue JSON sans SVG, une icône, une archive de miniatures PNG transparentes de 240×150 et des empreintes SHA-256/taille inscrites dans l’index global. Les URL d’assets stables sont les `releases/latest/download` indiquées par `catalog/packs-index.json`.
 
-## Assets canoniques à utiliser
+## Assets canoniques
 
 - Index global : `https://github.com/initDV/atlas/releases/latest/download/packs-index.json`.
-- Release stable : [v0.7.3](https://github.com/initDV/atlas/releases/tag/v0.7.3).
-- Index et catalogue des domaines dans le dépôt : `catalog/packs-index.json` et `catalog/domains.json`.
-- Les URLs de packs, icônes, catalogues et miniatures pour chaque domaine figurent dans l’index global.
+- Release stable : [v0.7.5](https://github.com/initDV/atlas/releases/tag/v0.7.5).
+- Catalogue des domaines : `catalog/domains.json`.
+- Catalogues de chaque domaine : `catalog/<slug>-catalog.json`.
 
-Les dossiers `dist/` sont ignorés par Git. Un paquet de transfert local antérieur a été produit avec des miniatures rendues hors de l’environnement Chromium épinglé; il ne faut pas l’utiliser comme source de vérité. Utiliser les assets de la Release v0.7.3, dont les tailles et SHA-256 sont vérifiés par le workflow public.
+Les dossiers `dist/` sont ignorés par Git; les ZIP et miniatures sont attachés aux releases GitHub. En cas de génération locale antérieure aux contrôles finaux du workflow, utiliser exclusivement les assets vérifiés de la Release stable.
 
-## Vérifications exécutées
+## Vérifications
 
-- `python tooling/validate_atlas.py` — 400 hologrammes dans cinq domaines.
-- `python tooling/build_domain_catalogs.py --check` — cinq catalogues synchronisés.
-- `python tooling/audit_visual_quality.py domains/004-reseaux/holograms/*.svg` — contraste et relief vérifiés pour 50 SVG.
-- `python tooling/audit_visual_quality.py domains/005-cybersecurite/holograms/*.svg` — contraste et relief vérifiés pour 50 SVG.
-- Suite de tests locale — 24 tests réussis (Python avec Pillow 13.0.0 pour le test d’optimisation PNG).
-- Vérification d’assemblage avec `tooling/build_domain_assets.py` — cinq domaines, 400 hologrammes; hashes calculés sur les assets construits.
+- Validateur Atlas : 500 hologrammes, sept domaines.
+- Contrôles finaux du domaine 007 : recherches documentées avant dessin pour les cinq lots; 50 SVG audités à 390 px; flashs conformes; 35 tests unitaires réussis.
+- Génération de 500 miniatures par Chromium épinglé; PNG optimisés avec transparence; archives et index assemblés par les outils Atlas.
+- Le workflow de publication vérifie les contenus des ZIP, les tailles et SHA-256 de tous les assets, les alias `latest`, et l’égalité de l’index public avec `main`.
 
-## Prochaine étape : intégration dans Lectura
+## Prochaine étape d’intégration
 
-Les assets sont publiés et le vérificateur public `tooling/verify_lectura_public_release.py` a été exécuté avec succès dans le workflow de Release. L’agent Lectura peut maintenant vérifier `packs-index.json`, télécharger les assets `latest` et procéder à l’import. Les tests Lectura doivent couvrir tous les domaines énumérés par l’index, pas seulement le processeur. L’application Lectura n’a pas été modifiée par cette publication.
+Le transfert vers l’application Lectura peut utiliser les URL et hashes publiés dans l’index `latest`. Les tests d’import Lectura doivent parcourir tous les domaines de l’index, pas seulement le processeur. Atlas n’a pas modifié cette application.

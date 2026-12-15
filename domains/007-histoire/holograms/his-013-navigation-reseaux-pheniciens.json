@@ -1,0 +1,14 @@
+{
+  "id": "his-013-navigation-reseaux-pheniciens",
+  "title_fr": "HIS-013 — Navigation et réseaux phéniciens",
+  "domain_id": "history",
+  "description_fr": "Un navire marchand à voile transporte amphores entre cités côtières du Levant; les échanges maritimes relient des ports sans former un empire unique.",
+  "triggers": [
+    "navigation et réseaux phéniciens",
+    "navigation et réseaux phéniciens histoire civilisation",
+    "navigation reseaux pheniciens"
+  ],
+  "svg": "holograms/his-013-navigation-reseaux-pheniciens.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un tracé doux suit lentement la route maritime entre les ports."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "his-044-revolution-haitienne",
+  "title_fr": "HIS-044 — Révolution haïtienne",
+  "domain_id": "history",
+  "description_fr": "Un drapeau bleu et rouge cousu, des liens ouverts et une crête montagneuse évoquent l’action collective et l’indépendance haïtienne de 1804.",
+  "triggers": [
+    "révolution haïtienne",
+    "révolution haïtienne histoire civilisation",
+    "revolution haitienne"
+  ],
+  "svg": "holograms/his-044-revolution-haitienne.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Une couture lumineuse glisse doucement entre les deux bandes du drapeau."
+}
