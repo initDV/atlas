@@ -1,0 +1,47 @@
+{
+  "domain_id": "history",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "holograms": [
+    {
+      "metadata": "holograms/his-001-agriculture-et-sedentarisation.json",
+      "svg": "holograms/his-001-agriculture-et-sedentarisation.svg"
+    },
+    {
+      "metadata": "holograms/his-002-uruk-croissance-urbaine.json",
+      "svg": "holograms/his-002-uruk-croissance-urbaine.svg"
+    },
+    {
+      "metadata": "holograms/his-003-tablettes-ecriture-cuneiforme.json",
+      "svg": "holograms/his-003-tablettes-ecriture-cuneiforme.svg"
+    },
+    {
+      "metadata": "holograms/his-004-complexe-funeraire-ancien-empire.json",
+      "svg": "holograms/his-004-complexe-funeraire-ancien-empire.svg"
+    },
+    {
+      "metadata": "holograms/his-005-mohenjo-daro-planification-urbaine.json",
+      "svg": "holograms/his-005-mohenjo-daro-planification-urbaine.svg"
+    },
+    {
+      "metadata": "holograms/his-006-shang-os-oraculaires.json",
+      "svg": "holograms/his-006-shang-os-oraculaires.svg"
+    },
+    {
+      "metadata": "holograms/his-007-bronzes-rituels-shang.json",
+      "svg": "holograms/his-007-bronzes-rituels-shang.svg"
+    },
+    {
+      "metadata": "holograms/his-008-caral-plateforme-place-circulaire.json",
+      "svg": "holograms/his-008-caral-plateforme-place-circulaire.svg"
+    },
+    {
+      "metadata": "holograms/his-009-tetes-colossales-olmeques.json",
+      "svg": "holograms/his-009-tetes-colossales-olmeques.svg"
+    },
+    {
+      "metadata": "holograms/his-010-cnossos-images-saut-taureau.json",
+      "svg": "holograms/his-010-cnossos-images-saut-taureau.svg"
+    }
+  ]
+}

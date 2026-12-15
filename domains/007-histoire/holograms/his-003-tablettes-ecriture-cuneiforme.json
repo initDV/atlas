@@ -1,0 +1,14 @@
+{
+  "id": "his-003-tablettes-ecriture-cuneiforme",
+  "title_fr": "HIS-003 — Tablette cunéiforme",
+  "domain_id": "history",
+  "description_fr": "Une tablette d’argile porte des marques en coins et une empreinte de sceau; ces supports servaient notamment à noter des comptes, et le cunéiforme fut adapté à plusieurs langues.",
+  "triggers": [
+    "tablette cunéiforme",
+    "tablette cunéiforme histoire civilisation",
+    "tablettes ecriture cuneiforme"
+  ],
+  "svg": "holograms/his-003-tablettes-ecriture-cuneiforme.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Une marque discrète glisse lentement le long d’une ligne de signes fictifs."
+}

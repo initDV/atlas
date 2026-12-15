@@ -72,9 +72,14 @@
 - **Composition originale prévue :** panneau de stuc en relief présenté comme une surface architecturale, avec taureau stylisé et figures acrobatiques en poses dynamiques originales; les ruptures de fragments seront visibles. Ne pas reproduire le dessin restauré ni suggérer que la séquence précise est connue.
 - **Limite :** les gestes et le caractère rituel/sportif ne sont pas définitivement établis; l’image doit rester une interprétation prudente d’une iconographie.
 
-## Revue préalable et statut
+## Revue préalable, production et statut final du lot
 
-- 10/10 sujets du lot disposent d’une source factuelle et d’un repère visuel avant production.
-- 10/10 scènes ont un plan distinct, matériellement justifié et original; aucune image tierce ne sera incorporée.
-- Les sources sont de musées, de l’UNESCO ou de notices institutionnelles; les limites d’interprétation sont consignées par sujet.
-- **Dessin, génération, validation et revue visuelle :** non commencés au moment de l’enregistrement de ce rapport. Le rapport sera amendé après la production uniquement pour signaler les écarts/corrections, pas pour remplacer la recherche préalable.
+- 10/10 sujets disposent d’une source factuelle et d’un repère visuel consulté avant la production. Les choix de représentation et les limites restent visibles ci-dessus; la recherche n’a pas été reconstituée après coup.
+- 10/10 paires SVG/JSON HIS-001 à HIS-010 ont été créées, avec des scènes distinctes en perspective/isométrie, des volumes originaux et aucun raster tiers incorporé.
+- Revue du rendu Resvg en 480 × 300, puis contrôle dimensionnel à 390 px; les dix scènes ont été inspectées individuellement. Corrections intégrées après aperçus : axes isométriques exacts, plus de contraste sur les traits faibles, retrait des collisions avec les libellés, relief distinct entre la pyramide de Caral et sa cour en contrebas, et synchronisation des animations avec leur description.
+- `python tooling/validate_atlas.py --domains domains` : **460 hologrammes valides dans sept domaines**, dont les dix du lot.
+- `python tooling/audit_visual_quality.py domains/007-histoire/holograms/his-*.svg` : **10/10 passés** à 390 px pour contraste, dimensions des libellés et relief; minimum constaté des libellés : **13,81 px**.
+- `python tooling/check_flashes.py domains/007-histoire/holograms` : **aucune animation visuelle >3 flashs/s dans 10 SVG**. Les traits animés utilisent un cycle lent de 7,2 s; l’examen WCAG source ne remplace pas l’analyse finale par navigateur.
+- `/tmp/atlas-test-venv/bin/python -m unittest discover -s tests -v` : **35 tests réussis**. `python tooling/build_domain_catalogs.py --check` et `git diff --check` : réussis.
+- Le rapport demeure le lien `research_report` des dix métadonnées; le manifeste HIS-001–010 est temporairement partiel. Le catalogue public n’est pas modifié avant la clôture des 50 sujets.
+- **Reste à faire :** lots 02–05 (HIS-011–050), puis validation/revue complète du domaine et intégration aux catalogues et galeries.

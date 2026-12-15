@@ -1,0 +1,14 @@
+{
+  "id": "his-007-bronzes-rituels-shang",
+  "title_fr": "HIS-007 — Bronze rituel Shang",
+  "domain_id": "history",
+  "description_fr": "Vase tripode à poignées, décor en relief et ligne de joint évoquent les formes des bronzes rituels Shang; l’objet montré est une création originale, pas une réplique précise.",
+  "triggers": [
+    "bronze rituel shang",
+    "bronze rituel shang histoire civilisation",
+    "bronzes rituels shang"
+  ],
+  "svg": "holograms/his-007-bronzes-rituels-shang.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un reflet discret suit lentement la ligne de joint du vase en bronze."
+}

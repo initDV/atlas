@@ -1,0 +1,14 @@
+{
+  "id": "his-006-shang-os-oraculaires",
+  "title_fr": "HIS-006 — Os oraculaires Shang",
+  "domain_id": "history",
+  "description_fr": "Plastron gravé, cavités préparées et fissures stylisées évoquent les consultations rituelles documentées à Anyang; les marques de cet exemple sont inventées.",
+  "triggers": [
+    "os oraculaires shang",
+    "os oraculaires shang histoire civilisation",
+    "shang os oraculaires"
+  ],
+  "svg": "holograms/his-006-shang-os-oraculaires.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un repère souligne progressivement une fissure, sans pulsation ni clignotement."
+}

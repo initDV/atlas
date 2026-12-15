@@ -1,0 +1,14 @@
+{
+  "id": "his-002-uruk-croissance-urbaine",
+  "title_fr": "HIS-002 — Uruk, ville ancienne",
+  "domain_id": "history",
+  "description_fr": "Quartier en briques crues avec grand édifice à degrés, maisons à cour et ruelles évoque l’expansion urbaine de la Mésopotamie méridionale au IVe millénaire av. n. è.",
+  "triggers": [
+    "uruk, ville ancienne",
+    "uruk, ville ancienne histoire civilisation",
+    "uruk croissance urbaine"
+  ],
+  "svg": "holograms/his-002-uruk-croissance-urbaine.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un filet lumineux suit lentement la ruelle entre les maisons et le temple."
+}
