@@ -445,6 +445,9 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertIn('href="001-processeur/"', selector)
         self.assertIn('href="002-electronique/"', selector)
         self.assertIn('href="003-informatique/"', selector)
+        self.assertIn('href="006-sante/"', selector)
+        self.assertIn("Santé et corps humain", selector)
+        self.assertIn("50 dessins animés", selector)
 
     def test_builds_repeatable_offline_pack_and_hash_index(self) -> None:
         output = self.root / "packs"
