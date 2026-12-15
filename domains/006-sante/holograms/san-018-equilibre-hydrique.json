@@ -1,0 +1,14 @@
+{
+  "id": "san-018-equilibre-hydrique",
+  "title_fr": "SAN-018 — Équilibre hydrique",
+  "domain_id": "health",
+  "description_fr": "Les apports et les pertes d'eau varient; les reins et des signaux de régulation, dont l'ADH, ajustent la conservation et l'excrétion d'eau.",
+  "triggers": [
+    "equilibre hydrique",
+    "eau reins ADH pertes",
+    "regulation eau corporelle"
+  ],
+  "svg": "holograms/san-018-equilibre-hydrique.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Des flux d'eau illustrent les apports, la régulation rénale et diverses pertes sans fixer de besoin quotidien."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "san-046-developpement-enfant",
+  "title_fr": "SAN-046 — Développement de l'enfant",
+  "domain_id": "health",
+  "description_fr": "Les domaines moteur, cognitif, langagier et socio-émotionnel interagissent; les rythmes individuels varient et un jalon isolé n'est pas un diagnostic.",
+  "triggers": [
+    "developpement enfant",
+    "motricite cognition langage relations",
+    "domaines developpement"
+  ],
+  "svg": "holograms/san-046-developpement-enfant.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-11.md",
+  "animation_description_fr": "Un enfant explore des objets moteurs, cognitifs, langagiers et sociaux reliés par des trajectoires souples."
+}

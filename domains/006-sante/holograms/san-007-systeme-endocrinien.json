@@ -1,0 +1,14 @@
+{
+  "id": "san-007-systeme-endocrinien",
+  "title_fr": "SAN-007 — Système endocrinien",
+  "domain_id": "health",
+  "description_fr": "Des glandes endocrines libèrent des hormones dans le sang; une cellule à récepteur compatible répond au signal circulant.",
+  "triggers": [
+    "systeme endocrinien",
+    "hormones glandes endocrine",
+    "cellule cible recepteur hormone"
+  ],
+  "svg": "holograms/san-007-systeme-endocrinien.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Des marqueurs hormonaux parcourent lentement le vaisseau, de régions glandulaires vers une cellule cible portant le récepteur correspondant."
+}

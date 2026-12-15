@@ -1,0 +1,14 @@
+{
+  "id": "san-027-phases-du-sommeil",
+  "title_fr": "SAN-027 — Phases du sommeil",
+  "domain_id": "health",
+  "description_fr": "Les phases non-REM et REM se succèdent en cycles dont la durée et la séquence varient au cours de la nuit et entre individus.",
+  "triggers": [
+    "phases du sommeil",
+    "NREM REM cycles",
+    "sommeil profond stades"
+  ],
+  "svg": "holograms/san-027-phases-du-sommeil.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "Un cadran en relief distingue des phases de sommeil et un repère parcourt la séquence sans fixer de durée."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "san-031-agents-infectieux",
+  "title_fr": "SAN-031 — Agents infectieux",
+  "domain_id": "health",
+  "description_fr": "Virus, bactéries, champignons et parasites correspondent à des groupes biologiques distincts dont les formes et cycles de vie sont variés.",
+  "triggers": [
+    "agents infectieux",
+    "virus bacteries champignons parasites",
+    "types microbes"
+  ],
+  "svg": "holograms/san-031-agents-infectieux.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "Quatre formes volumétriques différencient virus, bactérie, champignon et parasite sans échelle comparative."
+}

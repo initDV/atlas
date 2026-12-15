@@ -1,0 +1,14 @@
+{
+  "id": "san-016-foie-et-metabolisme",
+  "title_fr": "SAN-016 — Foie et métabolisme",
+  "domain_id": "health",
+  "description_fr": "Le foie reçoit les nutriments du tube digestif par la veine porte, transforme ou stocke certaines substances et produit la bile vers le duodénum.",
+  "triggers": [
+    "foie et metabolisme",
+    "veine porte hepatique glycogene bile",
+    "foie stockage glucose nutriments"
+  ],
+  "svg": "holograms/san-016-foie-et-metabolisme.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Des particules nutritives arrivent par le sang portal; une fraction de glucose est stockée en glycogène et la bile suit un conduit séparé."
+}

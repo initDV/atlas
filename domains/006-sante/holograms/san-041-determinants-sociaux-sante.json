@@ -1,0 +1,14 @@
+{
+  "id": "san-041-determinants-sociaux-sante",
+  "title_fr": "SAN-041 — Déterminants sociaux de la santé",
+  "domain_id": "health",
+  "description_fr": "Les conditions de vie, de travail et d'environnement interagissent et influencent les possibilités de santé au-delà des seuls choix individuels.",
+  "triggers": [
+    "determinants sociaux sante",
+    "logement ecole transport ressources",
+    "conditions de vie sante"
+  ],
+  "svg": "holograms/san-041-determinants-sociaux-sante.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Des ressources de quartier sont reliées à des personnes par des chemins multiples."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "san-033-chaine-de-transmission",
+  "title_fr": "SAN-033 — Chaîne de transmission",
+  "domain_id": "health",
+  "description_fr": "Le modèle de chaîne distingue agent, réservoir, sortie, transmission, entrée et hôte; des barrières peuvent interrompre plusieurs maillons.",
+  "triggers": [
+    "chaine de transmission",
+    "agent reservoir hote susceptible",
+    "prevention infection maillons"
+  ],
+  "svg": "holograms/san-033-chaine-de-transmission.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-08.md",
+  "animation_description_fr": "Un cycle à six maillons est interrompu par plusieurs barrières illustrées."
+}

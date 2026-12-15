@@ -1,0 +1,13 @@
+{
+  "id": "san-005-systeme-nerveux-central-peripherique",
+  "title_fr": "SAN-005 — Système nerveux central et périphérique",
+  "domain_id": "health",
+  "description_fr": "Le cerveau et la moelle épinière forment le système nerveux central; les nerfs périphériques assurent les échanges avec le reste du corps.",
+  "triggers": [
+    "systeme nerveux central et peripherique",
+    "SNC SNP cerveau moelle nerfs"
+  ],
+  "svg": "holograms/san-005-systeme-nerveux-central-peripherique.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le cerveau et la moelle protégés sont reliés par des nerfs périphériques qui se ramifient vers le tronc et les membres."
+}

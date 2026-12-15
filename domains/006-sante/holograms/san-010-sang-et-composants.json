@@ -1,0 +1,14 @@
+{
+  "id": "san-010-sang-et-composants",
+  "title_fr": "SAN-010 — Sang et ses composants",
+  "domain_id": "health",
+  "description_fr": "Le plasma est le milieu fluide des globules rouges, des globules blancs et des fragments cellulaires que sont les plaquettes.",
+  "triggers": [
+    "sang et composants",
+    "plasma globules rouges blancs plaquettes",
+    "elements figures sang"
+  ],
+  "svg": "holograms/san-010-sang-et-composants.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le tube montre les couches après centrifugation; le hublot agrandit les globules rouges, un leucocyte et des fragments plaquettaires."
+}

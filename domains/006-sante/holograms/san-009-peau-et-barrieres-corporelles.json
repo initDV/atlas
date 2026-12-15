@@ -1,0 +1,14 @@
+{
+  "id": "san-009-peau-et-barrieres-corporelles",
+  "title_fr": "SAN-009 — Peau et barrières corporelles",
+  "domain_id": "health",
+  "description_fr": "La peau associe un épiderme protecteur et un derme vivant; l’hypoderme sous-cutané contient notamment du tissu adipeux.",
+  "triggers": [
+    "peau et barrieres corporelles",
+    "epiderme derme hypoderme",
+    "peau sensation protection"
+  ],
+  "svg": "holograms/san-009-peau-et-barrieres-corporelles.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Un repère lumineux glisse sur la surface tandis que la coupe révèle follicule, glande sudoripare et réseau sensoriel sous la barrière."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "san-022-micronutriments",
+  "title_fr": "SAN-022 — Micronutriments",
+  "domain_id": "health",
+  "description_fr": "Vitamines et minéraux interviennent en petites quantités dans des fonctions diverses; ils ne sont ni des macronutriments énergétiques ni une prescription de supplément.",
+  "triggers": [
+    "micronutriments",
+    "vitamines mineraux",
+    "vitamines et mineraux exemples"
+  ],
+  "svg": "holograms/san-022-micronutriments.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "Un étalage alimentaire est relié à des médaillons moléculaires et minéraux sans dosage."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "san-039-incidence-prevalence",
+  "title_fr": "SAN-039 — Incidence et prévalence",
+  "domain_id": "health",
+  "description_fr": "L'incidence concerne les nouveaux cas pendant une période; la prévalence compte les cas présents à un moment ou durant une période définie.",
+  "triggers": [
+    "incidence prevalence",
+    "nouveaux cas cas presents",
+    "mesure frequence maladie"
+  ],
+  "svg": "holograms/san-039-incidence-prevalence.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "Un flux de nouveaux cas sur une frise rejoint un stock distinct de cas présents."
+}

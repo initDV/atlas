@@ -1,0 +1,13 @@
+{
+  "id": "san-002-plans-anatomiques",
+  "title_fr": "SAN-002 — Plans anatomiques et orientation",
+  "domain_id": "health",
+  "description_fr": "Les plans sagittal, frontal et transverse sont des surfaces imaginaires qui définissent des coupes et des directions anatomiques.",
+  "triggers": [
+    "plans anatomiques",
+    "plans sagittal frontal transverse"
+  ],
+  "svg": "holograms/san-002-plans-anatomiques.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Trois lames translucides s’orientent différemment autour d’une silhouette en position anatomique standard."
+}

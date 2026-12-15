@@ -1,0 +1,14 @@
+{
+  "id": "san-035-antibiotiques-resistance",
+  "title_fr": "SAN-035 — Antibiotiques et résistance",
+  "domain_id": "health",
+  "description_fr": "Les antibiotiques ciblent les bactéries; l'exposition peut sélectionner les bactéries résistantes plutôt que rendre le corps lui-même résistant.",
+  "triggers": [
+    "antibiotiques resistance",
+    "bacteries selection antibiotique",
+    "resistance antimicrobienne"
+  ],
+  "svg": "holograms/san-035-antibiotiques-resistance.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-08.md",
+  "animation_description_fr": "Une population bactérienne mixte traverse un filtre de sélection; les résistantes subsistent et se multiplient."
+}

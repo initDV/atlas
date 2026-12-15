@@ -1,0 +1,14 @@
+{
+  "id": "san-014-transport-oxygene",
+  "title_fr": "SAN-014 — Transport de l’oxygène",
+  "domain_id": "health",
+  "description_fr": "Les globules rouges transportent principalement l’oxygène lié de façon réversible aux groupes hème de l’hémoglobine, des poumons vers les tissus.",
+  "triggers": [
+    "transport oxygene sang",
+    "hemoglobine globule rouge",
+    "liaison reversible oxygene tissus"
+  ],
+  "svg": "holograms/san-014-transport-oxygene.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Une hématie portant des sites hème chargés progresse du repère pulmonaire vers les tissus et y libère une partie de son oxygène."
+}

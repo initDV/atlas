@@ -1,0 +1,14 @@
+{
+  "id": "san-012-cycle-cardiaque",
+  "title_fr": "SAN-012 — Cycle cardiaque",
+  "domain_id": "health",
+  "description_fr": "Le cycle cardiaque coordonne remplissage, systole atriale et ventriculaire, puis relâchement des cavités et fermeture/ouverture séquentielle des valves.",
+  "triggers": [
+    "cycle cardiaque",
+    "systole diastole valves",
+    "remplissage et contraction du coeur"
+  ],
+  "svg": "holograms/san-012-cycle-cardiaque.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un repère parcourt lentement la séquence remplissage, contraction et relâchement autour des cavités cardiaques."
+}

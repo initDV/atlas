@@ -1,0 +1,14 @@
+{
+  "id": "san-048-epidemies-surveillance",
+  "title_fr": "SAN-048 — Épidémies et surveillance",
+  "domain_id": "health",
+  "description_fr": "La surveillance collecte et interprète régulièrement des données; définitions, délais et sous-détection limitent l'interprétation des nombres observés.",
+  "triggers": [
+    "epidemies surveillance",
+    "collecte donnees tendances sante",
+    "surveillance sante publique"
+  ],
+  "svg": "holograms/san-048-epidemies-surveillance.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-11.md",
+  "animation_description_fr": "Des signaux locaux passent par une station d'analyse vers une équipe, avec les cas non observés distingués."
+}

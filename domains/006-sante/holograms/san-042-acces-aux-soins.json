@@ -1,0 +1,14 @@
+{
+  "id": "san-042-acces-aux-soins",
+  "title_fr": "SAN-042 — Accès aux soins",
+  "domain_id": "health",
+  "description_fr": "Distance, coût, langue et accessibilité physique peuvent former des barrières simultanées vers les services de santé.",
+  "triggers": [
+    "acces aux soins",
+    "barrieres distance cout langue",
+    "accessibilite clinique services"
+  ],
+  "svg": "holograms/san-042-acces-aux-soins.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Une personne suit un trajet vers une clinique; plusieurs ponts et adaptations ouvrent des passages."
+}

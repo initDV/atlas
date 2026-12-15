@@ -1,0 +1,14 @@
+{
+  "id": "san-050-litteratie-sante-decision-partagee",
+  "title_fr": "SAN-050 — Littératie en santé et décision partagée",
+  "domain_id": "health",
+  "description_fr": "La compréhension de l'information et le dialogue entre personne et professionnel permettent d'examiner des options en tenant compte des préférences.",
+  "triggers": [
+    "litteratie en sante",
+    "decision partagee options preferences",
+    "comprendre information discuter soins"
+  ],
+  "svg": "holograms/san-050-litteratie-sante-decision-partagee.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-11.md",
+  "animation_description_fr": "Personne et professionnel échangent autour de cartes d'options et d'une loupe de compréhension, sans choix imposé."
+}
