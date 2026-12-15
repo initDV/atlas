@@ -1,0 +1,14 @@
+{
+  "id": "his-048-seconde-guerre-ordre-apres-guerre",
+  "title_fr": "HIS-048 — Seconde Guerre mondiale et ordre d’après-guerre",
+  "domain_id": "history",
+  "description_fr": "Des bâtiments réparés, un dossier d’archives et une balance évoquent les destructions, les procès et les institutions internationales après la guerre.",
+  "triggers": [
+    "seconde guerre mondiale et ordre d’après-guerre",
+    "seconde guerre mondiale et ordre d’après-guerre histoire civilisation",
+    "seconde guerre ordre apres guerre"
+  ],
+  "svg": "holograms/his-048-seconde-guerre-ordre-apres-guerre.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un reflet discret relie les archives aux bâtiments réparés."
+}

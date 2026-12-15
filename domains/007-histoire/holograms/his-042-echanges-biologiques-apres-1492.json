@@ -1,0 +1,14 @@
+{
+  "id": "his-042-echanges-biologiques-apres-1492",
+  "title_fr": "HIS-042 — Échanges biologiques après 1492",
+  "domain_id": "history",
+  "description_fr": "Des plantes cultivées de plusieurs continents entourent des routes océaniques; les transferts furent multiples, mais leurs conséquences coloniales profondément inégales.",
+  "triggers": [
+    "échanges biologiques après 1492",
+    "échanges biologiques après 1492 histoire civilisation",
+    "echanges biologiques apres 1492"
+  ],
+  "svg": "holograms/his-042-echanges-biologiques-apres-1492.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un repère lumineux suit doucement une route maritime entre cultures."
+}

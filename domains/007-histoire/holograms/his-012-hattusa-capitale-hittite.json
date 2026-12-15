@@ -1,0 +1,14 @@
+{
+  "id": "his-012-hattusa-capitale-hittite",
+  "title_fr": "HIS-012 — Hattusa, capitale hittite",
+  "domain_id": "history",
+  "description_fr": "Une porte fortifiée entre tours de pierre et deux lions sculptés évoque les entrées monumentales de Hattusa, capitale hittite en Anatolie.",
+  "triggers": [
+    "hattusa, capitale hittite",
+    "hattusa, capitale hittite histoire civilisation",
+    "hattusa capitale hittite"
+  ],
+  "svg": "holograms/his-012-hattusa-capitale-hittite.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un reflet se déplace lentement le long du passage de la porte."
+}

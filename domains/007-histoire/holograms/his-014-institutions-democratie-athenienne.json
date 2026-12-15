@@ -1,0 +1,14 @@
+{
+  "id": "his-014-institutions-democratie-athenienne",
+  "title_fr": "HIS-014 — Institutions de la démocratie athénienne",
+  "domain_id": "history",
+  "description_fr": "Gradins de la Pnyx font face à une estrade d’orateur; l’Assemblée réunissait des hommes citoyens, tandis que femmes, esclaves et étrangers en étaient exclus.",
+  "triggers": [
+    "institutions de la démocratie athénienne",
+    "institutions de la démocratie athénienne histoire civilisation",
+    "institutions democratie athenienne"
+  ],
+  "svg": "holograms/his-014-institutions-democratie-athenienne.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un repère suit lentement la courbe des gradins vers l’estrade."
+}

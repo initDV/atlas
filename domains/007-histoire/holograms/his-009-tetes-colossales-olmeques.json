@@ -1,0 +1,14 @@
+{
+  "id": "his-009-tetes-colossales-olmeques",
+  "title_fr": "HIS-009 — Tête colossale olmèque",
+  "domain_id": "history",
+  "description_fr": "Portrait sculpté dans un grand bloc de basalte avec coiffe et traits individualisés; l’échelle humaine rend visible le caractère monumental des têtes olmèques.",
+  "triggers": [
+    "tête colossale olmèque",
+    "tête colossale olmèque histoire civilisation",
+    "tetes colossales olmeques"
+  ],
+  "svg": "holograms/his-009-tetes-colossales-olmeques.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le repère de mesure se déplace lentement près de la sculpture monumentale."
+}

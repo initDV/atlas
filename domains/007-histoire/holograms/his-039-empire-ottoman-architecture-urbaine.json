@@ -1,0 +1,14 @@
+{
+  "id": "his-039-empire-ottoman-architecture-urbaine",
+  "title_fr": "HIS-039 — Empire ottoman et architecture urbaine",
+  "domain_id": "history",
+  "description_fr": "Une cour regroupe mosquée à dôme, école et bain; les complexes de Bursa ont contribué à structurer la première capitale ottomane.",
+  "triggers": [
+    "empire ottoman et architecture urbaine",
+    "empire ottoman et architecture urbaine histoire civilisation",
+    "empire ottoman architecture urbaine"
+  ],
+  "svg": "holograms/his-039-empire-ottoman-architecture-urbaine.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un filet lumineux relie lentement la cour aux bâtiments."
+}

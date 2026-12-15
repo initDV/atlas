@@ -1,0 +1,14 @@
+{
+  "id": "his-041-perspective-ateliers-renaissance",
+  "title_fr": "HIS-041 — Perspective et ateliers de la Renaissance",
+  "domain_id": "history",
+  "description_fr": "Un chevalet, un panneau quadrillé et des lignes convergentes montrent une méthode de construction de l’espace parmi plusieurs pratiques renaissantes.",
+  "triggers": [
+    "perspective et ateliers de la renaissance",
+    "perspective et ateliers de la renaissance histoire civilisation",
+    "perspective ateliers renaissance"
+  ],
+  "svg": "holograms/his-041-perspective-ateliers-renaissance.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un reflet parcourt lentement les lignes de fuite du panneau."
+}

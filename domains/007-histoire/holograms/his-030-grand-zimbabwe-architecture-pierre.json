@@ -1,0 +1,14 @@
+{
+  "id": "his-030-grand-zimbabwe-architecture-pierre",
+  "title_fr": "HIS-030 — Architecture de pierre du Grand Zimbabwe",
+  "domain_id": "history",
+  "description_fr": "Un mur de granite construit sans mortier dessine une enceinte courbe; une tour conique et un passage étroit évoquent l’architecture shona.",
+  "triggers": [
+    "architecture de pierre du grand zimbabwe",
+    "architecture de pierre du grand zimbabwe histoire civilisation",
+    "grand zimbabwe architecture pierre"
+  ],
+  "svg": "holograms/his-030-grand-zimbabwe-architecture-pierre.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Un repère souligne lentement les assises de l’enceinte de granite."
+}

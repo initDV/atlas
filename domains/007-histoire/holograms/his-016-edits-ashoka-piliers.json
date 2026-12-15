@@ -1,0 +1,14 @@
+{
+  "id": "his-016-edits-ashoka-piliers",
+  "title_fr": "HIS-016 — Édits d’Ashoka et empire Maurya",
+  "domain_id": "history",
+  "description_fr": "Un pilier de grès poli porte une inscription en lignes; les édits d’Ashoka furent gravés sur des piliers et des rochers, avec des textes variant selon les lieux.",
+  "triggers": [
+    "édits d’ashoka et empire maurya",
+    "édits d’ashoka et empire maurya histoire civilisation",
+    "edits ashoka piliers"
+  ],
+  "svg": "holograms/his-016-edits-ashoka-piliers.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un reflet discret parcourt une ligne gravée, sans pulsation."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "his-035-relais-communications-mongols",
+  "title_fr": "HIS-035 — Relais et communications de l’empire mongol",
+  "domain_id": "history",
+  "description_fr": "Un messager remet un pli dans un relais de steppe où sont gardés chevaux et provisions; le service dépend aussi des ressources locales.",
+  "triggers": [
+    "relais et communications de l’empire mongol",
+    "relais et communications de l’empire mongol histoire civilisation",
+    "relais communications mongols"
+  ],
+  "svg": "holograms/his-035-relais-communications-mongols.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un repère avance du cavalier vers le relais, sans clignotement."
+}

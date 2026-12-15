@@ -1,0 +1,14 @@
+{
+  "id": "his-008-caral-plateforme-place-circulaire",
+  "title_fr": "HIS-008 — Caral, plateforme et place",
+  "domain_id": "history",
+  "description_fr": "Plateforme en terrasses, escalier et cour circulaire en contrebas évoquent l’architecture monumentale de Caral-Supe; des sacs de pierre sont montrés comme détail constructif.",
+  "triggers": [
+    "caral, plateforme et place",
+    "caral, plateforme et place histoire civilisation",
+    "caral plateforme place circulaire"
+  ],
+  "svg": "holograms/his-008-caral-plateforme-place-circulaire.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un repère suit lentement l’escalier vers la cour circulaire en contrebas."
+}

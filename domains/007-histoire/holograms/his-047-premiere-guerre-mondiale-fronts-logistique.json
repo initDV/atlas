@@ -1,0 +1,14 @@
+{
+  "id": "his-047-premiere-guerre-mondiale-fronts-logistique",
+  "title_fr": "HIS-047 — Première Guerre mondiale, fronts et logistique",
+  "domain_id": "history",
+  "description_fr": "Un train, un dépôt, des caisses et des tranchées reliées montrent la logistique du front occidental, sans scène de combat.",
+  "triggers": [
+    "première guerre mondiale, fronts et logistique",
+    "première guerre mondiale, fronts et logistique histoire civilisation",
+    "premiere guerre mondiale fronts logistique"
+  ],
+  "svg": "holograms/his-047-premiere-guerre-mondiale-fronts-logistique.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un repère suit lentement la voie ferrée jusqu’au dépôt."
+}

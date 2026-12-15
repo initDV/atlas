@@ -1,0 +1,14 @@
+{
+  "id": "his-020-via-appia-ingenierie-routiere",
+  "title_fr": "HIS-020 — Routes, ponts et infrastructures romaines",
+  "domain_id": "history",
+  "description_fr": "Une chaussée en pierre s’éloigne entre bordures; une coupe révèle des couches de fondation et un caniveau, exemple d’ingénierie routière sans prétendre à une coupe universelle.",
+  "triggers": [
+    "routes, ponts et infrastructures romaines",
+    "routes, ponts et infrastructures romaines histoire civilisation",
+    "via appia ingenierie routiere"
+  ],
+  "svg": "holograms/his-020-via-appia-ingenierie-routiere.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un repère parcourt lentement la chaussée vers l’horizon."
+}

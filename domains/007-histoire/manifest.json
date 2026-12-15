@@ -1,0 +1,207 @@
+{
+  "domain_id": "history",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-7-PROGRESS.md",
+  "holograms": [
+    {
+      "metadata": "holograms/his-001-agriculture-et-sedentarisation.json",
+      "svg": "holograms/his-001-agriculture-et-sedentarisation.svg"
+    },
+    {
+      "metadata": "holograms/his-002-uruk-croissance-urbaine.json",
+      "svg": "holograms/his-002-uruk-croissance-urbaine.svg"
+    },
+    {
+      "metadata": "holograms/his-003-tablettes-ecriture-cuneiforme.json",
+      "svg": "holograms/his-003-tablettes-ecriture-cuneiforme.svg"
+    },
+    {
+      "metadata": "holograms/his-004-complexe-funeraire-ancien-empire.json",
+      "svg": "holograms/his-004-complexe-funeraire-ancien-empire.svg"
+    },
+    {
+      "metadata": "holograms/his-005-mohenjo-daro-planification-urbaine.json",
+      "svg": "holograms/his-005-mohenjo-daro-planification-urbaine.svg"
+    },
+    {
+      "metadata": "holograms/his-006-shang-os-oraculaires.json",
+      "svg": "holograms/his-006-shang-os-oraculaires.svg"
+    },
+    {
+      "metadata": "holograms/his-007-bronzes-rituels-shang.json",
+      "svg": "holograms/his-007-bronzes-rituels-shang.svg"
+    },
+    {
+      "metadata": "holograms/his-008-caral-plateforme-place-circulaire.json",
+      "svg": "holograms/his-008-caral-plateforme-place-circulaire.svg"
+    },
+    {
+      "metadata": "holograms/his-009-tetes-colossales-olmeques.json",
+      "svg": "holograms/his-009-tetes-colossales-olmeques.svg"
+    },
+    {
+      "metadata": "holograms/his-010-cnossos-images-saut-taureau.json",
+      "svg": "holograms/his-010-cnossos-images-saut-taureau.svg"
+    },
+    {
+      "metadata": "holograms/his-011-kerma-royaumes-nubie.json",
+      "svg": "holograms/his-011-kerma-royaumes-nubie.svg"
+    },
+    {
+      "metadata": "holograms/his-012-hattusa-capitale-hittite.json",
+      "svg": "holograms/his-012-hattusa-capitale-hittite.svg"
+    },
+    {
+      "metadata": "holograms/his-013-navigation-reseaux-pheniciens.json",
+      "svg": "holograms/his-013-navigation-reseaux-pheniciens.svg"
+    },
+    {
+      "metadata": "holograms/his-014-institutions-democratie-athenienne.json",
+      "svg": "holograms/his-014-institutions-democratie-athenienne.svg"
+    },
+    {
+      "metadata": "holograms/his-015-routes-provinces-achemenides.json",
+      "svg": "holograms/his-015-routes-provinces-achemenides.svg"
+    },
+    {
+      "metadata": "holograms/his-016-edits-ashoka-piliers.json",
+      "svg": "holograms/his-016-edits-ashoka-piliers.svg"
+    },
+    {
+      "metadata": "holograms/his-017-han-administration-echanges.json",
+      "svg": "holograms/his-017-han-administration-echanges.svg"
+    },
+    {
+      "metadata": "holograms/his-018-numeration-manuscrit-bakhshali.json",
+      "svg": "holograms/his-018-numeration-manuscrit-bakhshali.svg"
+    },
+    {
+      "metadata": "holograms/his-019-republique-romaine-forum.json",
+      "svg": "holograms/his-019-republique-romaine-forum.svg"
+    },
+    {
+      "metadata": "holograms/his-020-via-appia-ingenierie-routiere.json",
+      "svg": "holograms/his-020-via-appia-ingenierie-routiere.svg"
+    },
+    {
+      "metadata": "holograms/his-021-aksum-steles-monumentales.json",
+      "svg": "holograms/his-021-aksum-steles-monumentales.svg"
+    },
+    {
+      "metadata": "holograms/his-022-calendriers-astronomie-maya.json",
+      "svg": "holograms/his-022-calendriers-astronomie-maya.svg"
+    },
+    {
+      "metadata": "holograms/his-023-teotihuacan-avenue-morts.json",
+      "svg": "holograms/his-023-teotihuacan-avenue-morts.svg"
+    },
+    {
+      "metadata": "holograms/his-024-nasca-lignes-geoglyphes.json",
+      "svg": "holograms/his-024-nasca-lignes-geoglyphes.svg"
+    },
+    {
+      "metadata": "holograms/his-025-tiwanaku-architecture-ceremonielle.json",
+      "svg": "holograms/his-025-tiwanaku-architecture-ceremonielle.svg"
+    },
+    {
+      "metadata": "holograms/his-026-terrasses-routes-inca.json",
+      "svg": "holograms/his-026-terrasses-routes-inca.svg"
+    },
+    {
+      "metadata": "holograms/his-027-chinampas-agriculture-mexica.json",
+      "svg": "holograms/his-027-chinampas-agriculture-mexica.svg"
+    },
+    {
+      "metadata": "holograms/his-028-navigation-oceanique-polynesienne.json",
+      "svg": "holograms/his-028-navigation-oceanique-polynesienne.svg"
+    },
+    {
+      "metadata": "holograms/his-029-angkor-gestion-eau.json",
+      "svg": "holograms/his-029-angkor-gestion-eau.svg"
+    },
+    {
+      "metadata": "holograms/his-030-grand-zimbabwe-architecture-pierre.json",
+      "svg": "holograms/his-030-grand-zimbabwe-architecture-pierre.svg"
+    },
+    {
+      "metadata": "holograms/his-031-villes-swahilies-echanges-ocean-indien.json",
+      "svg": "holograms/his-031-villes-swahilies-echanges-ocean-indien.svg"
+    },
+    {
+      "metadata": "holograms/his-032-mali-reseaux-sahariens.json",
+      "svg": "holograms/his-032-mali-reseaux-sahariens.svg"
+    },
+    {
+      "metadata": "holograms/his-033-tombouctou-manuscrits-enseignement.json",
+      "svg": "holograms/his-033-tombouctou-manuscrits-enseignement.svg"
+    },
+    {
+      "metadata": "holograms/his-034-circulation-savoirs-islamiques-medievaux.json",
+      "svg": "holograms/his-034-circulation-savoirs-islamiques-medievaux.svg"
+    },
+    {
+      "metadata": "holograms/his-035-relais-communications-mongols.json",
+      "svg": "holograms/his-035-relais-communications-mongols.svg"
+    },
+    {
+      "metadata": "holograms/his-036-metiers-guildes-urbaines-medievales.json",
+      "svg": "holograms/his-036-metiers-guildes-urbaines-medievales.svg"
+    },
+    {
+      "metadata": "holograms/his-037-peste-noire-mobilite-consequences-sociales.json",
+      "svg": "holograms/his-037-peste-noire-mobilite-consequences-sociales.svg"
+    },
+    {
+      "metadata": "holograms/his-038-voyages-maritimes-ming.json",
+      "svg": "holograms/his-038-voyages-maritimes-ming.svg"
+    },
+    {
+      "metadata": "holograms/his-039-empire-ottoman-architecture-urbaine.json",
+      "svg": "holograms/his-039-empire-ottoman-architecture-urbaine.svg"
+    },
+    {
+      "metadata": "holograms/his-040-imprimerie-caracteres-mobiles-europe.json",
+      "svg": "holograms/his-040-imprimerie-caracteres-mobiles-europe.svg"
+    },
+    {
+      "metadata": "holograms/his-041-perspective-ateliers-renaissance.json",
+      "svg": "holograms/his-041-perspective-ateliers-renaissance.svg"
+    },
+    {
+      "metadata": "holograms/his-042-echanges-biologiques-apres-1492.json",
+      "svg": "holograms/his-042-echanges-biologiques-apres-1492.svg"
+    },
+    {
+      "metadata": "holograms/his-043-traite-atlantique-deportation-resistances.json",
+      "svg": "holograms/his-043-traite-atlantique-deportation-resistances.svg"
+    },
+    {
+      "metadata": "holograms/his-044-revolution-haitienne.json",
+      "svg": "holograms/his-044-revolution-haitienne.svg"
+    },
+    {
+      "metadata": "holograms/his-045-industrialisation-mecanisation-textile.json",
+      "svg": "holograms/his-045-industrialisation-mecanisation-textile.svg"
+    },
+    {
+      "metadata": "holograms/his-046-restauration-meiji-transformation-etat.json",
+      "svg": "holograms/his-046-restauration-meiji-transformation-etat.svg"
+    },
+    {
+      "metadata": "holograms/his-047-premiere-guerre-mondiale-fronts-logistique.json",
+      "svg": "holograms/his-047-premiere-guerre-mondiale-fronts-logistique.svg"
+    },
+    {
+      "metadata": "holograms/his-048-seconde-guerre-ordre-apres-guerre.json",
+      "svg": "holograms/his-048-seconde-guerre-ordre-apres-guerre.svg"
+    },
+    {
+      "metadata": "holograms/his-049-decolonisations-independances.json",
+      "svg": "holograms/his-049-decolonisations-independances.svg"
+    },
+    {
+      "metadata": "holograms/his-050-archeologie-stratigraphie-conservation.json",
+      "svg": "holograms/his-050-archeologie-stratigraphie-conservation.svg"
+    }
+  ]
+}

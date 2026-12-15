@@ -1,0 +1,14 @@
+{
+  "id": "his-043-traite-atlantique-deportation-resistances",
+  "title_fr": "HIS-043 — Traite atlantique, déportation et résistances",
+  "domain_id": "history",
+  "description_fr": "Une route forcée à travers l’Atlantique, une chaîne rompue, un tambour et un refuge rappellent déportation, résistances et communautés marronnes.",
+  "triggers": [
+    "traite atlantique, déportation et résistances",
+    "traite atlantique, déportation et résistances histoire civilisation",
+    "traite atlantique deportation resistances"
+  ],
+  "svg": "holograms/his-043-traite-atlantique-deportation-resistances.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le tracé avance lentement sur la route transatlantique puis s’arrête sur le refuge."
+}

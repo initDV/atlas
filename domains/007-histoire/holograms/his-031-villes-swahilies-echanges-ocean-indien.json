@@ -1,0 +1,14 @@
+{
+  "id": "his-031-villes-swahilies-echanges-ocean-indien",
+  "title_fr": "HIS-031 — Villes swahilies et échanges de l’océan Indien",
+  "domain_id": "history",
+  "description_fr": "Un port de corail, une mosquée à dômes et un boutre évoquent les échanges maritimes et les villes swahilies de la côte est-africaine.",
+  "triggers": [
+    "villes swahilies et échanges de l’océan indien",
+    "villes swahilies et échanges de l’océan indien histoire civilisation",
+    "villes swahilies echanges ocean indien"
+  ],
+  "svg": "holograms/his-031-villes-swahilies-echanges-ocean-indien.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un filet lumineux glisse du boutre vers le quai."
+}

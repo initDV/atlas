@@ -1,0 +1,14 @@
+{
+  "id": "his-033-tombouctou-manuscrits-enseignement",
+  "title_fr": "HIS-033 — Manuscrits et enseignement à Tombouctou",
+  "domain_id": "history",
+  "description_fr": "Un manuscrit relié, une boîte d’archives et une lampe évoquent les collections savantes familiales et institutionnelles, multilingues et conservées.",
+  "triggers": [
+    "manuscrits et enseignement à tombouctou",
+    "manuscrits et enseignement à tombouctou histoire civilisation",
+    "tombouctou manuscrits enseignement"
+  ],
+  "svg": "holograms/his-033-tombouctou-manuscrits-enseignement.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un reflet parcourt doucement les lignes abstraites du folio."
+}

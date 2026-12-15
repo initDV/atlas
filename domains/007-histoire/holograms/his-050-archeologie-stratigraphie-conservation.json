@@ -1,0 +1,14 @@
+{
+  "id": "his-050-archeologie-stratigraphie-conservation",
+  "title_fr": "HIS-050 — Archéologie, stratigraphie et conservation du patrimoine",
+  "domain_id": "history",
+  "description_fr": "Une coupe de couches archéologiques, une truelle et une zone laissée intacte montrent comment fouille, documentation et conservation vont ensemble.",
+  "triggers": [
+    "archéologie, stratigraphie et conservation du patrimoine",
+    "archéologie, stratigraphie et conservation du patrimoine histoire civilisation",
+    "archeologie stratigraphie conservation"
+  ],
+  "svg": "holograms/his-050-archeologie-stratigraphie-conservation.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un trait souligne lentement les couches sans franchir la zone préservée."
+}

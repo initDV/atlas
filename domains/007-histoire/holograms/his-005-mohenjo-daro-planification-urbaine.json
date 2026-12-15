@@ -1,0 +1,14 @@
+{
+  "id": "his-005-mohenjo-daro-planification-urbaine",
+  "title_fr": "HIS-005 — Mohenjo-daro",
+  "domain_id": "history",
+  "description_fr": "Îlot de briques, rues à angle droit, puits et caniveau en coupe représentent des éléments documentés de la planification urbaine de Mohenjo-daro.",
+  "triggers": [
+    "mohenjo-daro",
+    "mohenjo-daro histoire civilisation",
+    "mohenjo daro planification urbaine"
+  ],
+  "svg": "holograms/his-005-mohenjo-daro-planification-urbaine.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un filet d’eau avance lentement dans le canal représenté en coupe."
+}

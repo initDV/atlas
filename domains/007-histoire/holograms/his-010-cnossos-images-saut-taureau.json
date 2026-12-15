@@ -1,0 +1,14 @@
+{
+  "id": "his-010-cnossos-images-saut-taureau",
+  "title_fr": "HIS-010 — Cnossos, saut au taureau",
+  "domain_id": "history",
+  "description_fr": "Panneau peint en stuc avec fragments visibles, taureau en mouvement et figure acrobatique évoque l’iconographie minoenne; la composition est une interprétation originale, non la copie d’une fresque restaurée.",
+  "triggers": [
+    "cnossos, saut au taureau",
+    "cnossos, saut au taureau histoire civilisation",
+    "cnossos images saut taureau"
+  ],
+  "svg": "holograms/his-010-cnossos-images-saut-taureau.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un reflet doux longe lentement le bord du panneau peint en stuc."
+}

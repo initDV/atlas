@@ -1,0 +1,14 @@
+{
+  "id": "his-004-complexe-funeraire-ancien-empire",
+  "title_fr": "HIS-004 — Complexe pyramidal",
+  "domain_id": "history",
+  "description_fr": "Pyramide, temples reliés par une chaussée et zone cultivée au bord du Nil évoquent les composantes d’un complexe royal de l’Ancien Empire; le plan variait selon le règne.",
+  "triggers": [
+    "complexe pyramidal",
+    "complexe pyramidal histoire civilisation",
+    "complexe funeraire ancien empire"
+  ],
+  "svg": "holograms/his-004-complexe-funeraire-ancien-empire.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "La ligne claire suit lentement le bord du Nil représenté près du complexe."
+}

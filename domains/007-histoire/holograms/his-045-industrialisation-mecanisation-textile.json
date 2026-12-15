@@ -1,0 +1,14 @@
+{
+  "id": "his-045-industrialisation-mecanisation-textile",
+  "title_fr": "HIS-045 — Industrialisation et mécanisation textile",
+  "domain_id": "history",
+  "description_fr": "Des bobines, engrenages et fils montrent la mécanisation textile; la silhouette ouvrière rappelle que l’usine dépend aussi du travail humain.",
+  "triggers": [
+    "industrialisation et mécanisation textile",
+    "industrialisation et mécanisation textile histoire civilisation",
+    "industrialisation mecanisation textile"
+  ],
+  "svg": "holograms/his-045-industrialisation-mecanisation-textile.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Un filet de fil se déplace lentement entre les bobines de la filature."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "his-011-kerma-royaumes-nubie",
+  "title_fr": "HIS-011 — Kerma et les royaumes de Nubie",
+  "domain_id": "history",
+  "description_fr": "La Deffufa occidentale en brique crue domine un centre urbain de Kerma; une poterie rouge à bord noir rappelle une tradition céramique nubienne.",
+  "triggers": [
+    "kerma et les royaumes de nubie",
+    "kerma et les royaumes de nubie histoire civilisation",
+    "kerma royaumes nubie"
+  ],
+  "svg": "holograms/his-011-kerma-royaumes-nubie.svg",
+  "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un repère longe lentement la base du monument vers la poterie, sans clignotement."
+}
