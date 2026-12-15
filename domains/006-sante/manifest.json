@@ -1,7 +1,7 @@
 {
   "domain_id": "health",
   "version": "0.1.0",
-  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
   "holograms": [
     {
       "metadata": "holograms/san-001-niveaux-organisation-corps.json",
@@ -46,6 +46,26 @@
     {
       "metadata": "holograms/san-011-circulation-sanguine.json",
       "svg": "holograms/san-011-circulation-sanguine.svg"
+    },
+    {
+      "metadata": "holograms/san-012-cycle-cardiaque.json",
+      "svg": "holograms/san-012-cycle-cardiaque.svg"
+    },
+    {
+      "metadata": "holograms/san-013-echanges-gazeux-poumons.json",
+      "svg": "holograms/san-013-echanges-gazeux-poumons.svg"
+    },
+    {
+      "metadata": "holograms/san-014-transport-oxygene.json",
+      "svg": "holograms/san-014-transport-oxygene.svg"
+    },
+    {
+      "metadata": "holograms/san-015-digestion-et-absorption.json",
+      "svg": "holograms/san-015-digestion-et-absorption.svg"
+    },
+    {
+      "metadata": "holograms/san-016-foie-et-metabolisme.json",
+      "svg": "holograms/san-016-foie-et-metabolisme.svg"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Domaine 006 — Santé et corps humain : proposition de 50 sujets
 
-**État :** 50 sujets proposés. SAN-001 est documenté et illustré dans `../../docs/reports/DOMAIN-6-RESEARCH-BATCH-01.md`; SAN-002 à SAN-006 sont recherchés puis illustrés dans le rapport de lot 02; SAN-007 à SAN-011 sont recherchés puis illustrés dans le rapport de lot 03. SAN-012 à SAN-050 restent à rechercher avant toute illustration. Aucun contenu médical personnalisé ni conseil de diagnostic ou de traitement n’est visé.
+**État :** 50 sujets proposés. SAN-001 est documenté et illustré dans `../../docs/reports/DOMAIN-6-RESEARCH-BATCH-01.md`; SAN-002 à SAN-006 sont recherchés puis illustrés dans le rapport de lot 02; SAN-007 à SAN-011 dans le rapport de lot 03; SAN-012 à SAN-016 dans le rapport de lot 04. SAN-017 à SAN-050 restent à rechercher avant toute illustration. Aucun contenu médical personnalisé ni conseil de diagnostic ou de traitement n’est visé.
 
 **Frontières éditoriales :** notions générales sur le corps, la prévention et la santé publique. Les explications restent pédagogiques, sourcées et adaptées au contexte; elles ne remplacent pas l’avis d’un professionnel de santé. Les appareils et circuits électroniques relèvent du domaine 002; l’informatique médicale et la cybersécurité ne sont abordées que comme contexte.
 

@@ -1,0 +1,14 @@
+{
+  "id": "san-013-echanges-gazeux-poumons",
+  "title_fr": "SAN-013 — Échanges gazeux",
+  "domain_id": "health",
+  "description_fr": "À la membrane respiratoire, l’oxygène diffuse de l’air alvéolaire vers le sang et le dioxyde de carbone diffuse du sang vers l’alvéole.",
+  "triggers": [
+    "echanges gazeux poumons",
+    "alveole oxygene dioxyde de carbone",
+    "membrane respiratoire diffusion"
+  ],
+  "svg": "holograms/san-013-echanges-gazeux-poumons.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Des repères moléculaires illustrent lentement les directions opposées de diffusion des gaz à travers la membrane alvéolo-capillaire."
+}
