@@ -1,0 +1,13 @@
+{
+  "id": "san-001-niveaux-organisation-corps",
+  "title_fr": "SAN-001 — Niveaux d’organisation du corps",
+  "domain_id": "health",
+  "description_fr": "La cellule, le tissu, l’organe, le système d’organes et l’organisme sont des niveaux emboîtés d’organisation biologique.",
+  "triggers": [
+    "niveaux organisation corps humain",
+    "cellule tissu organe systeme organisme"
+  ],
+  "svg": "holograms/san-001-niveaux-organisation-corps.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un guide lumineux se déplace lentement sous la progression anatomique reliant une cellule musculaire lisse, son tissu, la vessie, l’appareil urinaire et le corps humain entier."
+}

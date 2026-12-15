@@ -1,0 +1,11 @@
+{
+  "domain_id": "health",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-01.md",
+  "holograms": [
+    {
+      "metadata": "holograms/san-001-niveaux-organisation-corps.json",
+      "svg": "holograms/san-001-niveaux-organisation-corps.svg"
+    }
+  ]
+}
