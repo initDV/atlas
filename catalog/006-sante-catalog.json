@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "domain_id": "health",
+  "holograms": [
+    {
+      "id": "san-001-niveaux-organisation-corps",
+      "title_fr": "Niveaux d’organisation du corps",
+      "thumb": "san-001-niveaux-organisation-corps.png",
+      "weight": 1
+    },
+    {
+      "id": "san-002-plans-anatomiques",
+      "title_fr": "Plans anatomiques et orientation",
+      "thumb": "san-002-plans-anatomiques.png",
+      "weight": 1
+    },
+    {
+      "id": "san-003-cellules-humaines-et-tissus",
+      "title_fr": "Cellules humaines et tissus",
+      "thumb": "san-003-cellules-humaines-et-tissus.png",
+      "weight": 1
+    },
+    {
+      "id": "san-004-homeostasie",
+      "title_fr": "Homéostasie",
+      "thumb": "san-004-homeostasie.png",
+      "weight": 1
+    },
+    {
+      "id": "san-005-systeme-nerveux-central-peripherique",
+      "title_fr": "Système nerveux central et périphérique",
+      "thumb": "san-005-systeme-nerveux-central-peripherique.png",
+      "weight": 1
+    },
+    {
+      "id": "san-006-reflexe-reponse-nerveuse",
+      "title_fr": "Réflexe et réponse nerveuse",
+      "thumb": "san-006-reflexe-reponse-nerveuse.png",
+      "weight": 1
+    },
+    {
+      "id": "san-007-systeme-endocrinien",
+      "title_fr": "Système endocrinien",
+      "thumb": "san-007-systeme-endocrinien.png",
+      "weight": 1
+    },
+    {
+      "id": "san-008-systeme-musculosquelettique",
+      "title_fr": "Système musculosquelettique",
+      "thumb": "san-008-systeme-musculosquelettique.png",
+      "weight": 1
+    },
+    {
+      "id": "san-009-peau-et-barrieres-corporelles",
+      "title_fr": "Peau et barrières corporelles",
+      "thumb": "san-009-peau-et-barrieres-corporelles.png",
+      "weight": 1
+    },
+    {
+      "id": "san-010-sang-et-composants",
+      "title_fr": "Sang et ses composants",
+      "thumb": "san-010-sang-et-composants.png",
+      "weight": 1
+    },
+    {
+      "id": "san-011-circulation-sanguine",
+      "title_fr": "Circulation sanguine",
+      "thumb": "san-011-circulation-sanguine.png",
+      "weight": 1
+    },
+    {
+      "id": "san-012-cycle-cardiaque",
+      "title_fr": "Cycle cardiaque",
+      "thumb": "san-012-cycle-cardiaque.png",
+      "weight": 1
+    },
+    {
+      "id": "san-013-echanges-gazeux-poumons",
+      "title_fr": "Échanges gazeux",
+      "thumb": "san-013-echanges-gazeux-poumons.png",
+      "weight": 1
+    },
+    {
+      "id": "san-014-transport-oxygene",
+      "title_fr": "Transport de l’oxygène",
+      "thumb": "san-014-transport-oxygene.png",
+      "weight": 1
+    },
+    {
+      "id": "san-015-digestion-et-absorption",
+      "title_fr": "Digestion et absorption",
+      "thumb": "san-015-digestion-et-absorption.png",
+      "weight": 1
+    },
+    {
+      "id": "san-016-foie-et-metabolisme",
+      "title_fr": "Foie et métabolisme",
+      "thumb": "san-016-foie-et-metabolisme.png",
+      "weight": 1
+    },
+    {
+      "id": "san-017-reins-et-filtration",
+      "title_fr": "Reins et filtration",
+      "thumb": "san-017-reins-et-filtration.png",
+      "weight": 1
+    },
+    {
+      "id": "san-018-equilibre-hydrique",
+      "title_fr": "Équilibre hydrique",
+      "thumb": "san-018-equilibre-hydrique.png",
+      "weight": 1
+    },
+    {
+      "id": "san-019-thermoregulation",
+      "title_fr": "Thermorégulation",
+      "thumb": "san-019-thermoregulation.png",
+      "weight": 1
+    },
+    {
+      "id": "san-020-immunite-innee-adaptative",
+      "title_fr": "Immunité innée et adaptative",
+      "thumb": "san-020-immunite-innee-adaptative.png",
+      "weight": 1
+    },
+    {
+      "id": "san-021-macronutriments",
+      "title_fr": "Macronutriments",
+      "thumb": "san-021-macronutriments.png",
+      "weight": 1
+    },
+    {
+      "id": "san-022-micronutriments",
+      "title_fr": "Micronutriments",
+      "thumb": "san-022-micronutriments.png",
+      "weight": 1
+    },
+    {
+      "id": "san-023-metabolisme-energetique",
+      "title_fr": "Métabolisme énergétique",
+      "thumb": "san-023-metabolisme-energetique.png",
+      "weight": 1
+    },
+    {
+      "id": "san-024-hydratation-besoins-variables",
+      "title_fr": "Hydratation et besoins variables",
+      "thumb": "san-024-hydratation-besoins-variables.png",
+      "weight": 1
+    },
+    {
+      "id": "san-025-fibres-et-digestion",
+      "title_fr": "Fibres et digestion",
+      "thumb": "san-025-fibres-et-digestion.png",
+      "weight": 1
+    },
+    {
+      "id": "san-026-sommeil-rythmes-circadiens",
+      "title_fr": "Sommeil et rythmes circadiens",
+      "thumb": "san-026-sommeil-rythmes-circadiens.png",
+      "weight": 1
+    },
+    {
+      "id": "san-027-phases-du-sommeil",
+      "title_fr": "Phases du sommeil",
+      "thumb": "san-027-phases-du-sommeil.png",
+      "weight": 1
+    },
+    {
+      "id": "san-028-activite-physique-systemes",
+      "title_fr": "Activité physique et systèmes corporels",
+      "thumb": "san-028-activite-physique-systemes.png",
+      "weight": 1
+    },
+    {
+      "id": "san-029-stress-reponse-physiologique",
+      "title_fr": "Stress et réponse physiologique",
+      "thumb": "san-029-stress-reponse-physiologique.png",
+      "weight": 1
+    },
+    {
+      "id": "san-030-vieillissement-variabilite",
+      "title_fr": "Vieillissement et variabilité individuelle",
+      "thumb": "san-030-vieillissement-variabilite.png",
+      "weight": 1
+    },
+    {
+      "id": "san-031-agents-infectieux",
+      "title_fr": "Agents infectieux",
+      "thumb": "san-031-agents-infectieux.png",
+      "weight": 1
+    },
+    {
+      "id": "san-032-voies-de-transmission",
+      "title_fr": "Voies de transmission",
+      "thumb": "san-032-voies-de-transmission.png",
+      "weight": 1
+    },
+    {
+      "id": "san-033-chaine-de-transmission",
+      "title_fr": "Chaîne de transmission",
+      "thumb": "san-033-chaine-de-transmission.png",
+      "weight": 1
+    },
+    {
+      "id": "san-034-vaccination-memoire-immunitaire",
+      "title_fr": "Vaccination et mémoire immunitaire",
+      "thumb": "san-034-vaccination-memoire-immunitaire.png",
+      "weight": 1
+    },
+    {
+      "id": "san-035-antibiotiques-resistance",
+      "title_fr": "Antibiotiques et résistance",
+      "thumb": "san-035-antibiotiques-resistance.png",
+      "weight": 1
+    },
+    {
+      "id": "san-036-hygiene-des-mains",
+      "title_fr": "Hygiène des mains et prévention",
+      "thumb": "san-036-hygiene-des-mains.png",
+      "weight": 1
+    },
+    {
+      "id": "san-037-prevention-niveaux",
+      "title_fr": "Prévention primaire, secondaire et tertiaire",
+      "thumb": "san-037-prevention-niveaux.png",
+      "weight": 1
+    },
+    {
+      "id": "san-038-depistage-diagnostic",
+      "title_fr": "Dépistage et diagnostic",
+      "thumb": "san-038-depistage-diagnostic.png",
+      "weight": 1
+    },
+    {
+      "id": "san-039-incidence-prevalence",
+      "title_fr": "Incidence et prévalence",
+      "thumb": "san-039-incidence-prevalence.png",
+      "weight": 1
+    },
+    {
+      "id": "san-040-risque-relatif-absolu",
+      "title_fr": "Risque relatif et risque absolu",
+      "thumb": "san-040-risque-relatif-absolu.png",
+      "weight": 1
+    },
+    {
+      "id": "san-041-determinants-sociaux-sante",
+      "title_fr": "Déterminants sociaux de la santé",
+      "thumb": "san-041-determinants-sociaux-sante.png",
+      "weight": 1
+    },
+    {
+      "id": "san-042-acces-aux-soins",
+      "title_fr": "Accès aux soins",
+      "thumb": "san-042-acces-aux-soins.png",
+      "weight": 1
+    },
+    {
+      "id": "san-043-sante-mentale-bien-etre",
+      "title_fr": "Santé mentale et bien-être",
+      "thumb": "san-043-sante-mentale-bien-etre.png",
+      "weight": 1
+    },
+    {
+      "id": "san-044-handicap-environnement",
+      "title_fr": "Handicap et environnement",
+      "thumb": "san-044-handicap-environnement.png",
+      "weight": 1
+    },
+    {
+      "id": "san-045-sante-maternelle-developpement-prenatal",
+      "title_fr": "Santé maternelle et développement prénatal",
+      "thumb": "san-045-sante-maternelle-developpement-prenatal.png",
+      "weight": 1
+    },
+    {
+      "id": "san-046-developpement-enfant",
+      "title_fr": "Développement de l'enfant",
+      "thumb": "san-046-developpement-enfant.png",
+      "weight": 1
+    },
+    {
+      "id": "san-047-maladies-chroniques-facteurs-risque",
+      "title_fr": "Maladies chroniques et facteurs de risque",
+      "thumb": "san-047-maladies-chroniques-facteurs-risque.png",
+      "weight": 1
+    },
+    {
+      "id": "san-048-epidemies-surveillance",
+      "title_fr": "Épidémies et surveillance",
+      "thumb": "san-048-epidemies-surveillance.png",
+      "weight": 1
+    },
+    {
+      "id": "san-049-communication-risque-sanitaire",
+      "title_fr": "Communication du risque sanitaire",
+      "thumb": "san-049-communication-risque-sanitaire.png",
+      "weight": 1
+    },
+    {
+      "id": "san-050-litteratie-sante-decision-partagee",
+      "title_fr": "Littératie en santé et décision partagée",
+      "thumb": "san-050-litteratie-sante-decision-partagee.png",
+      "weight": 1
+    }
+  ]
+}

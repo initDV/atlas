@@ -40,6 +40,14 @@
       "manifest": "../domains/005-cybersecurite/manifest.json",
       "version": "0.1.0",
       "hologram_count": 50
+    },
+    {
+      "domain_id": "health",
+      "slug": "006-sante",
+      "title_fr": "Santé et corps humain",
+      "manifest": "../domains/006-sante/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 50
     }
   ]
 }
