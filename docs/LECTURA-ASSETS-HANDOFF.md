@@ -4,7 +4,7 @@
 
 ## Contenu préparé
 
-Le catalogue Lectura `catalog/domains.json` contient les cinq domaines sources existants. Le domaine 002 (Matériel électronique, 100 hologrammes), jusque-là hors du catalogue de distribution, a été ajouté à cette préparation avec une icône monochrome.
+Le catalogue Lectura `catalog/domains.json` contient les cinq domaines sources existants. Le domaine 002 (Matériel électronique, 100 hologrammes), jusque-là hors du catalogue de distribution, a été ajouté avec une icône monochrome. La branche courante ajoute aussi le champ optionnel `weight: 1` à chaque entrée de catalogue, sans changer `schema_version: 1`; la Release stable v0.7.2 reste inchangée jusqu’à une publication ultérieure.
 
 | Domaine | Hologrammes | Version pack |
 |---|---:|---:|

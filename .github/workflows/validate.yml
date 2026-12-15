@@ -31,6 +31,8 @@ jobs:
             @sparticuz/chromium@158.0.1 puppeteer-core@26.0.0 @fontsource/open-sans@5.3.1
       - name: Valider les hologrammes sources
         run: python3 tooling/validate_atlas.py --allow-pending-isometric
+      - name: Bloquer les flashs au-dessus de 3 par seconde (WCAG)
+        run: python3 tooling/check_flashes.py domains
       - name: Vérifier les catalogues français
         run: python3 tooling/build_domain_catalogs.py --check
       - name: Construire le pack versionné

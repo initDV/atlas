@@ -5,502 +5,602 @@
     {
       "id": "info-001-bits-octets",
       "title_fr": "Bits et octets",
-      "thumb": "info-001-bits-octets.png"
+      "thumb": "info-001-bits-octets.png",
+      "weight": 1
     },
     {
       "id": "info-002-representation-binaire-hex",
       "title_fr": "Binaire et hexadécimal",
-      "thumb": "info-002-representation-binaire-hex.png"
+      "thumb": "info-002-representation-binaire-hex.png",
+      "weight": 1
     },
     {
       "id": "info-003-entiers-signes",
       "title_fr": "Entiers signés",
-      "thumb": "info-003-entiers-signes.png"
+      "thumb": "info-003-entiers-signes.png",
+      "weight": 1
     },
     {
       "id": "info-004-nombres-flottants",
       "title_fr": "Nombres flottants",
-      "thumb": "info-004-nombres-flottants.png"
+      "thumb": "info-004-nombres-flottants.png",
+      "weight": 1
     },
     {
       "id": "info-005-unicode-scalaires",
       "title_fr": "Unicode et caractères",
-      "thumb": "info-005-unicode-scalaires.png"
+      "thumb": "info-005-unicode-scalaires.png",
+      "weight": 1
     },
     {
       "id": "info-006-booleens",
       "title_fr": "Valeurs booléennes",
-      "thumb": "info-006-booleens.png"
+      "thumb": "info-006-booleens.png",
+      "weight": 1
     },
     {
       "id": "info-007-logique-propositions",
       "title_fr": "Opérateurs logiques",
-      "thumb": "info-007-logique-propositions.png"
+      "thumb": "info-007-logique-propositions.png",
+      "weight": 1
     },
     {
       "id": "info-008-compression-sans-perte",
       "title_fr": "Compression sans perte",
-      "thumb": "info-008-compression-sans-perte.png"
+      "thumb": "info-008-compression-sans-perte.png",
+      "weight": 1
     },
     {
       "id": "info-009-empreinte-controle",
       "title_fr": "Somme de contrôle",
-      "thumb": "info-009-empreinte-controle.png"
+      "thumb": "info-009-empreinte-controle.png",
+      "weight": 1
     },
     {
       "id": "info-010-serialisation",
       "title_fr": "Sérialisation",
-      "thumb": "info-010-serialisation.png"
+      "thumb": "info-010-serialisation.png",
+      "weight": 1
     },
     {
       "id": "info-011-algorithme-sequence",
       "title_fr": "Séquence d’instructions",
-      "thumb": "info-011-algorithme-sequence.png"
+      "thumb": "info-011-algorithme-sequence.png",
+      "weight": 1
     },
     {
       "id": "info-012-condition-branchement",
       "title_fr": "Branchement conditionnel",
-      "thumb": "info-012-condition-branchement.png"
+      "thumb": "info-012-condition-branchement.png",
+      "weight": 1
     },
     {
       "id": "info-013-boucle-iteration",
       "title_fr": "Boucle",
-      "thumb": "info-013-boucle-iteration.png"
+      "thumb": "info-013-boucle-iteration.png",
+      "weight": 1
     },
     {
       "id": "info-014-recursion-algorithme",
       "title_fr": "Récursion",
-      "thumb": "info-014-recursion-algorithme.png"
+      "thumb": "info-014-recursion-algorithme.png",
+      "weight": 1
     },
     {
       "id": "info-015-recherche-lineaire",
       "title_fr": "Recherche linéaire",
-      "thumb": "info-015-recherche-lineaire.png"
+      "thumb": "info-015-recherche-lineaire.png",
+      "weight": 1
     },
     {
       "id": "info-016-recherche-binaire",
       "title_fr": "Recherche binaire",
-      "thumb": "info-016-recherche-binaire.png"
+      "thumb": "info-016-recherche-binaire.png",
+      "weight": 1
     },
     {
       "id": "info-017-tri-comparaison",
       "title_fr": "Tri par comparaison",
-      "thumb": "info-017-tri-comparaison.png"
+      "thumb": "info-017-tri-comparaison.png",
+      "weight": 1
     },
     {
       "id": "info-018-diviser-regner",
       "title_fr": "Diviser pour régner",
-      "thumb": "info-018-diviser-regner.png"
+      "thumb": "info-018-diviser-regner.png",
+      "weight": 1
     },
     {
       "id": "info-019-programmation-dynamique",
       "title_fr": "Programmation dynamique",
-      "thumb": "info-019-programmation-dynamique.png"
+      "thumb": "info-019-programmation-dynamique.png",
+      "weight": 1
     },
     {
       "id": "info-020-complexite-asymptotique",
       "title_fr": "Complexité asymptotique",
-      "thumb": "info-020-complexite-asymptotique.png"
+      "thumb": "info-020-complexite-asymptotique.png",
+      "weight": 1
     },
     {
       "id": "info-021-array-tableau",
       "title_fr": "Tableau contigu",
-      "thumb": "info-021-array-tableau.png"
+      "thumb": "info-021-array-tableau.png",
+      "weight": 1
     },
     {
       "id": "info-022-liste-chainee",
       "title_fr": "Liste chaînée",
-      "thumb": "info-022-liste-chainee.png"
+      "thumb": "info-022-liste-chainee.png",
+      "weight": 1
     },
     {
       "id": "info-023-pile-lifo",
       "title_fr": "Pile LIFO",
-      "thumb": "info-023-pile-lifo.png"
+      "thumb": "info-023-pile-lifo.png",
+      "weight": 1
     },
     {
       "id": "info-024-file-fifo",
       "title_fr": "File FIFO",
-      "thumb": "info-024-file-fifo.png"
+      "thumb": "info-024-file-fifo.png",
+      "weight": 1
     },
     {
       "id": "info-025-deque",
       "title_fr": "Double file",
-      "thumb": "info-025-deque.png"
+      "thumb": "info-025-deque.png",
+      "weight": 1
     },
     {
       "id": "info-026-hachage-dictionnaire",
       "title_fr": "Table de hachage",
-      "thumb": "info-026-hachage-dictionnaire.png"
+      "thumb": "info-026-hachage-dictionnaire.png",
+      "weight": 1
     },
     {
       "id": "info-027-arbre-binaire",
       "title_fr": "Arbre binaire",
-      "thumb": "info-027-arbre-binaire.png"
+      "thumb": "info-027-arbre-binaire.png",
+      "weight": 1
     },
     {
       "id": "info-028-arbre-recherche-binaire",
       "title_fr": "Arbre de recherche",
-      "thumb": "info-028-arbre-recherche-binaire.png"
+      "thumb": "info-028-arbre-recherche-binaire.png",
+      "weight": 1
     },
     {
       "id": "info-029-tas-priorite",
       "title_fr": "Tas binaire",
-      "thumb": "info-029-tas-priorite.png"
+      "thumb": "info-029-tas-priorite.png",
+      "weight": 1
     },
     {
       "id": "info-030-trie-prefixe",
       "title_fr": "Trie de préfixes",
-      "thumb": "info-030-trie-prefixe.png"
+      "thumb": "info-030-trie-prefixe.png",
+      "weight": 1
     },
     {
       "id": "info-031-graphe-sommets-aretes",
       "title_fr": "Graphe",
-      "thumb": "info-031-graphe-sommets-aretes.png"
+      "thumb": "info-031-graphe-sommets-aretes.png",
+      "weight": 1
     },
     {
       "id": "info-032-parcours-largeur",
       "title_fr": "Parcours en largeur",
-      "thumb": "info-032-parcours-largeur.png"
+      "thumb": "info-032-parcours-largeur.png",
+      "weight": 1
     },
     {
       "id": "info-033-parcours-profondeur",
       "title_fr": "Parcours en profondeur",
-      "thumb": "info-033-parcours-profondeur.png"
+      "thumb": "info-033-parcours-profondeur.png",
+      "weight": 1
     },
     {
       "id": "info-034-chemin-pondere",
       "title_fr": "Chemin pondéré",
-      "thumb": "info-034-chemin-pondere.png"
+      "thumb": "info-034-chemin-pondere.png",
+      "weight": 1
     },
     {
       "id": "info-035-dijkstra",
       "title_fr": "Plus court chemin",
-      "thumb": "info-035-dijkstra.png"
+      "thumb": "info-035-dijkstra.png",
+      "weight": 1
     },
     {
       "id": "info-036-tri-topologique",
       "title_fr": "Tri topologique",
-      "thumb": "info-036-tri-topologique.png"
+      "thumb": "info-036-tri-topologique.png",
+      "weight": 1
     },
     {
       "id": "info-037-arbre-couvrant",
       "title_fr": "Arbre couvrant",
-      "thumb": "info-037-arbre-couvrant.png"
+      "thumb": "info-037-arbre-couvrant.png",
+      "weight": 1
     },
     {
       "id": "info-038-etat-fini",
       "title_fr": "Machine à états",
-      "thumb": "info-038-etat-fini.png"
+      "thumb": "info-038-etat-fini.png",
+      "weight": 1
     },
     {
       "id": "info-039-automate-regulier",
       "title_fr": "Automate régulier",
-      "thumb": "info-039-automate-regulier.png"
+      "thumb": "info-039-automate-regulier.png",
+      "weight": 1
     },
     {
       "id": "info-040-arbre-syntaxique",
       "title_fr": "Arbre syntaxique",
-      "thumb": "info-040-arbre-syntaxique.png"
+      "thumb": "info-040-arbre-syntaxique.png",
+      "weight": 1
     },
     {
       "id": "info-041-valeurs-types",
       "title_fr": "Types de données",
-      "thumb": "info-041-valeurs-types.png"
+      "thumb": "info-041-valeurs-types.png",
+      "weight": 1
     },
     {
       "id": "info-042-portee-lexicale",
       "title_fr": "Portée lexicale",
-      "thumb": "info-042-portee-lexicale.png"
+      "thumb": "info-042-portee-lexicale.png",
+      "weight": 1
     },
     {
       "id": "info-043-appel-fonction",
       "title_fr": "Appel de fonction",
-      "thumb": "info-043-appel-fonction.png"
+      "thumb": "info-043-appel-fonction.png",
+      "weight": 1
     },
     {
       "id": "info-044-recursion-empilee",
       "title_fr": "Pile de récursion",
-      "thumb": "info-044-recursion-empilee.png"
+      "thumb": "info-044-recursion-empilee.png",
+      "weight": 1
     },
     {
       "id": "info-045-fermeture-lexicale",
       "title_fr": "Fermeture lexicale",
-      "thumb": "info-045-fermeture-lexicale.png"
+      "thumb": "info-045-fermeture-lexicale.png",
+      "weight": 1
     },
     {
       "id": "info-046-module-interface",
       "title_fr": "Module logiciel",
-      "thumb": "info-046-module-interface.png"
+      "thumb": "info-046-module-interface.png",
+      "weight": 1
     },
     {
       "id": "info-047-exceptions",
       "title_fr": "Exceptions",
-      "thumb": "info-047-exceptions.png"
+      "thumb": "info-047-exceptions.png",
+      "weight": 1
     },
     {
       "id": "info-048-iterateurs",
       "title_fr": "Itérateur",
-      "thumb": "info-048-iterateurs.png"
+      "thumb": "info-048-iterateurs.png",
+      "weight": 1
     },
     {
       "id": "info-049-compilateur-interprete",
       "title_fr": "Compilateur et interpréteur",
-      "thumb": "info-049-compilateur-interprete.png"
+      "thumb": "info-049-compilateur-interprete.png",
+      "weight": 1
     },
     {
       "id": "info-050-bytecode-machine-virtuelle",
       "title_fr": "Machine virtuelle",
-      "thumb": "info-050-bytecode-machine-virtuelle.png"
+      "thumb": "info-050-bytecode-machine-virtuelle.png",
+      "weight": 1
     },
     {
       "id": "info-051-processus-etats",
       "title_fr": "Cycle de vie d’un processus",
-      "thumb": "info-051-processus-etats.png"
+      "thumb": "info-051-processus-etats.png",
+      "weight": 1
     },
     {
       "id": "info-052-threads-concurrence",
       "title_fr": "Threads",
-      "thumb": "info-052-threads-concurrence.png"
+      "thumb": "info-052-threads-concurrence.png",
+      "weight": 1
     },
     {
       "id": "info-053-ordonnanceur",
       "title_fr": "Ordonnanceur",
-      "thumb": "info-053-ordonnanceur.png"
+      "thumb": "info-053-ordonnanceur.png",
+      "weight": 1
     },
     {
       "id": "info-054-commutation-contexte",
       "title_fr": "Commutation de contexte",
-      "thumb": "info-054-commutation-contexte.png"
+      "thumb": "info-054-commutation-contexte.png",
+      "weight": 1
     },
     {
       "id": "info-055-memoire-virtuelle",
       "title_fr": "Mémoire virtuelle",
-      "thumb": "info-055-memoire-virtuelle.png"
+      "thumb": "info-055-memoire-virtuelle.png",
+      "weight": 1
     },
     {
       "id": "info-056-pagination",
       "title_fr": "Pagination mémoire",
-      "thumb": "info-056-pagination.png"
+      "thumb": "info-056-pagination.png",
+      "weight": 1
     },
     {
       "id": "info-057-permissions-fichiers",
       "title_fr": "Permissions de fichiers",
-      "thumb": "info-057-permissions-fichiers.png"
+      "thumb": "info-057-permissions-fichiers.png",
+      "weight": 1
     },
     {
       "id": "info-058-systeme-fichiers",
       "title_fr": "Arborescence de fichiers",
-      "thumb": "info-058-systeme-fichiers.png"
+      "thumb": "info-058-systeme-fichiers.png",
+      "weight": 1
     },
     {
       "id": "info-059-inode-blocs",
       "title_fr": "Métadonnées de fichier",
-      "thumb": "info-059-inode-blocs.png"
+      "thumb": "info-059-inode-blocs.png",
+      "weight": 1
     },
     {
       "id": "info-060-appel-systeme",
       "title_fr": "Appel système",
-      "thumb": "info-060-appel-systeme.png"
+      "thumb": "info-060-appel-systeme.png",
+      "weight": 1
     },
     {
       "id": "info-061-modele-relationnel",
       "title_fr": "Modèle relationnel",
-      "thumb": "info-061-modele-relationnel.png"
+      "thumb": "info-061-modele-relationnel.png",
+      "weight": 1
     },
     {
       "id": "info-062-cles-primaires",
       "title_fr": "Clés et références",
-      "thumb": "info-062-cles-primaires.png"
+      "thumb": "info-062-cles-primaires.png",
+      "weight": 1
     },
     {
       "id": "info-063-requete-selection",
       "title_fr": "Sélection et projection",
-      "thumb": "info-063-requete-selection.png"
+      "thumb": "info-063-requete-selection.png",
+      "weight": 1
     },
     {
       "id": "info-064-joindre-relations",
       "title_fr": "Jointure",
-      "thumb": "info-064-joindre-relations.png"
+      "thumb": "info-064-joindre-relations.png",
+      "weight": 1
     },
     {
       "id": "info-065-index-btree",
       "title_fr": "Index de base de données",
-      "thumb": "info-065-index-btree.png"
+      "thumb": "info-065-index-btree.png",
+      "weight": 1
     },
     {
       "id": "info-066-btree",
       "title_fr": "Arbre B",
-      "thumb": "info-066-btree.png"
+      "thumb": "info-066-btree.png",
+      "weight": 1
     },
     {
       "id": "info-067-transaction-acid",
       "title_fr": "Transaction",
-      "thumb": "info-067-transaction-acid.png"
+      "thumb": "info-067-transaction-acid.png",
+      "weight": 1
     },
     {
       "id": "info-068-normalisation",
       "title_fr": "Normalisation relationnelle",
-      "thumb": "info-068-normalisation.png"
+      "thumb": "info-068-normalisation.png",
+      "weight": 1
     },
     {
       "id": "info-069-document-store",
       "title_fr": "Base orientée documents",
-      "thumb": "info-069-document-store.png"
+      "thumb": "info-069-document-store.png",
+      "weight": 1
     },
     {
       "id": "info-070-cle-valeur",
       "title_fr": "Magasin clé-valeur",
-      "thumb": "info-070-cle-valeur.png"
+      "thumb": "info-070-cle-valeur.png",
+      "weight": 1
     },
     {
       "id": "info-071-git-commits",
       "title_fr": "Historique Git",
-      "thumb": "info-071-git-commits.png"
+      "thumb": "info-071-git-commits.png",
+      "weight": 1
     },
     {
       "id": "info-072-git-branches",
       "title_fr": "Branches et fusion",
-      "thumb": "info-072-git-branches.png"
+      "thumb": "info-072-git-branches.png",
+      "weight": 1
     },
     {
       "id": "info-073-tests-unitaires",
       "title_fr": "Test unitaire",
-      "thumb": "info-073-tests-unitaires.png"
+      "thumb": "info-073-tests-unitaires.png",
+      "weight": 1
     },
     {
       "id": "info-074-tests-integration",
       "title_fr": "Niveaux de tests",
-      "thumb": "info-074-tests-integration.png"
+      "thumb": "info-074-tests-integration.png",
+      "weight": 1
     },
     {
       "id": "info-075-debugger-breakpoints",
       "title_fr": "Débogueur",
-      "thumb": "info-075-debugger-breakpoints.png"
+      "thumb": "info-075-debugger-breakpoints.png",
+      "weight": 1
     },
     {
       "id": "info-076-ci-pipeline",
       "title_fr": "Intégration continue",
-      "thumb": "info-076-ci-pipeline.png"
+      "thumb": "info-076-ci-pipeline.png",
+      "weight": 1
     },
     {
       "id": "info-077-semver",
       "title_fr": "Version sémantique",
-      "thumb": "info-077-semver.png"
+      "thumb": "info-077-semver.png",
+      "weight": 1
     },
     {
       "id": "info-078-verrou-dependances",
       "title_fr": "Verrouillage des dépendances",
-      "thumb": "info-078-verrou-dependances.png"
+      "thumb": "info-078-verrou-dependances.png",
+      "weight": 1
     },
     {
       "id": "info-079-architecture-couches",
       "title_fr": "Architecture en couches",
-      "thumb": "info-079-architecture-couches.png"
+      "thumb": "info-079-architecture-couches.png",
+      "weight": 1
     },
     {
       "id": "info-080-contrat-api",
       "title_fr": "Contrat d’API",
-      "thumb": "info-080-contrat-api.png"
+      "thumb": "info-080-contrat-api.png",
+      "weight": 1
     },
     {
       "id": "info-081-authentification",
       "title_fr": "Authentification",
-      "thumb": "info-081-authentification.png"
+      "thumb": "info-081-authentification.png",
+      "weight": 1
     },
     {
       "id": "info-082-autorisation",
       "title_fr": "Autorisation",
-      "thumb": "info-082-autorisation.png"
+      "thumb": "info-082-autorisation.png",
+      "weight": 1
     },
     {
       "id": "info-083-hachage-mot-de-passe",
       "title_fr": "Stockage de mots de passe",
-      "thumb": "info-083-hachage-mot-de-passe.png"
+      "thumb": "info-083-hachage-mot-de-passe.png",
+      "weight": 1
     },
     {
       "id": "info-084-chiffrement-symetrique",
       "title_fr": "Chiffrement symétrique",
-      "thumb": "info-084-chiffrement-symetrique.png"
+      "thumb": "info-084-chiffrement-symetrique.png",
+      "weight": 1
     },
     {
       "id": "info-085-cryptographie-asymetrique",
       "title_fr": "Clé publique et privée",
-      "thumb": "info-085-cryptographie-asymetrique.png"
+      "thumb": "info-085-cryptographie-asymetrique.png",
+      "weight": 1
     },
     {
       "id": "info-086-signature-numerique",
       "title_fr": "Signature numérique",
-      "thumb": "info-086-signature-numerique.png"
+      "thumb": "info-086-signature-numerique.png",
+      "weight": 1
     },
     {
       "id": "info-087-moindre-privilege",
       "title_fr": "Moindre privilège",
-      "thumb": "info-087-moindre-privilege.png"
+      "thumb": "info-087-moindre-privilege.png",
+      "weight": 1
     },
     {
       "id": "info-088-sandbox",
       "title_fr": "Bac à sable logiciel",
-      "thumb": "info-088-sandbox.png"
+      "thumb": "info-088-sandbox.png",
+      "weight": 1
     },
     {
       "id": "info-089-injection-requetes",
       "title_fr": "Paramètres de requête",
-      "thumb": "info-089-injection-requetes.png"
+      "thumb": "info-089-injection-requetes.png",
+      "weight": 1
     },
     {
       "id": "info-090-chaine-mise-a-jour",
       "title_fr": "Mise à jour logicielle",
-      "thumb": "info-090-chaine-mise-a-jour.png"
+      "thumb": "info-090-chaine-mise-a-jour.png",
+      "weight": 1
     },
     {
       "id": "info-091-separation-donnees-ml",
       "title_fr": "Entraînement et test",
-      "thumb": "info-091-separation-donnees-ml.png"
+      "thumb": "info-091-separation-donnees-ml.png",
+      "weight": 1
     },
     {
       "id": "info-092-variables-entrees-ml",
       "title_fr": "Variables et cible",
-      "thumb": "info-092-variables-entrees-ml.png"
+      "thumb": "info-092-variables-entrees-ml.png",
+      "weight": 1
     },
     {
       "id": "info-093-regression-lineaire",
       "title_fr": "Régression",
-      "thumb": "info-093-regression-lineaire.png"
+      "thumb": "info-093-regression-lineaire.png",
+      "weight": 1
     },
     {
       "id": "info-094-classification",
       "title_fr": "Classification",
-      "thumb": "info-094-classification.png"
+      "thumb": "info-094-classification.png",
+      "weight": 1
     },
     {
       "id": "info-095-arbre-decision",
       "title_fr": "Arbre de décision",
-      "thumb": "info-095-arbre-decision.png"
+      "thumb": "info-095-arbre-decision.png",
+      "weight": 1
     },
     {
       "id": "info-096-reseau-neurones",
       "title_fr": "Réseau de neurones",
-      "thumb": "info-096-reseau-neurones.png"
+      "thumb": "info-096-reseau-neurones.png",
+      "weight": 1
     },
     {
       "id": "info-097-descente-gradient",
       "title_fr": "Descente de gradient",
-      "thumb": "info-097-descente-gradient.png"
+      "thumb": "info-097-descente-gradient.png",
+      "weight": 1
     },
     {
       "id": "info-098-surapprentissage",
       "title_fr": "Surapprentissage",
-      "thumb": "info-098-surapprentissage.png"
+      "thumb": "info-098-surapprentissage.png",
+      "weight": 1
     },
     {
       "id": "info-099-matrice-confusion",
       "title_fr": "Matrice de confusion",
-      "thumb": "info-099-matrice-confusion.png"
+      "thumb": "info-099-matrice-confusion.png",
+      "weight": 1
     },
     {
       "id": "info-100-equite-derive",
       "title_fr": "Dérive et équité",
-      "thumb": "info-100-equite-derive.png"
+      "thumb": "info-100-equite-derive.png",
+      "weight": 1
     }
   ]
 }

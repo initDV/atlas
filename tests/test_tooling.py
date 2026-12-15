@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tooling"))
 
 from build_domain_catalogs import build_catalogs  # noqa: E402
+from build_domain_assets import validate_catalog  # noqa: E402
 from build_gallery import build_gallery  # noqa: E402
 from build_split_galleries import DOMAINS, build_split_galleries  # noqa: E402
 from build_packs import build_packs  # noqa: E402
@@ -150,8 +151,36 @@ class AtlasToolingTests(unittest.TestCase):
             "id": "cpu-001-system-overview",
             "title_fr": "Processeur dans un ordinateur",
             "thumb": "cpu-001-system-overview.png",
+            "weight": 1,
         })
-        self.assertTrue(all(set(item) == {"id", "title_fr", "thumb"} for item in catalog["holograms"]))
+        self.assertEqual(catalog["schema_version"], 1)
+        self.assertTrue(all(set(item) == {"id", "title_fr", "thumb", "weight"} for item in catalog["holograms"]))
+        self.assertTrue(all(item["weight"] == 1 for item in catalog["holograms"]))
+
+    def test_catalog_weight_is_optional_for_schema_version_one_consumers(self) -> None:
+        payload = {
+            "schema_version": 1,
+            "domain_id": "legacy",
+            "holograms": [{"id": "legacy-001", "title_fr": "Ancien", "thumb": "legacy-001.png"}],
+        }
+        encoded = json.dumps(payload).encode("utf-8")
+        path = self.root / "legacy-catalog.json"
+        path.write_bytes(encoded)
+        self.assertEqual(validate_catalog("legacy", path, encoded), payload)
+
+    def test_catalog_weight_must_be_a_positive_finite_number(self) -> None:
+        path = self.root / "weighted-catalog.json"
+        for weight in (0, -1, True, "1", float("inf")):
+            with self.subTest(weight=weight):
+                payload = {
+                    "schema_version": 1,
+                    "domain_id": "weighted",
+                    "holograms": [{"id": "weighted-001", "title_fr": "Pondéré", "thumb": "weighted-001.png", "weight": weight}],
+                }
+                encoded = json.dumps(payload).encode("utf-8")
+                path.write_bytes(encoded)
+                with self.assertRaisesRegex(ValueError, "weight doit être un nombre fini strictement positif"):
+                    validate_catalog("weighted", path, encoded)
 
     def test_informatique_visual_cues_are_topic_specific_and_visible(self) -> None:
         self.assertEqual(len(generate_info_domain.VISUAL_EXAMPLES), 100)

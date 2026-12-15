@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import shutil
 import sys
 import xml.etree.ElementTree as ET
@@ -49,11 +50,17 @@ def validate_catalog(slug: str, catalog_path: Path, expected_bytes: bytes) -> di
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     if set(catalog) != {"schema_version", "domain_id", "holograms"} or catalog["schema_version"] != 1:
         raise ValueError(f"schéma de catalogue Lectura invalide : {catalog_path}")
+    required = {"id", "title_fr", "thumb"}
+    allowed = required | {"weight"}
     for item in catalog["holograms"]:
-        if set(item) != {"id", "title_fr", "thumb"}:
+        if not isinstance(item, dict) or not required <= set(item) or not set(item) <= allowed:
             raise ValueError(f"champs de catalogue inattendus pour {slug}: {item}")
         if not item["id"] or not item["title_fr"] or item["thumb"] != f"{item['id']}.png":
             raise ValueError(f"entrée de catalogue invalide pour {slug}: {item}")
+        if "weight" in item:
+            weight = item["weight"]
+            if isinstance(weight, bool) or not isinstance(weight, (int, float)) or not math.isfinite(weight) or weight <= 0:
+                raise ValueError(f"weight doit être un nombre fini strictement positif pour {slug}: {item}")
     return catalog
 
 

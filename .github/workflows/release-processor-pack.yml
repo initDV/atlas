@@ -48,6 +48,7 @@ jobs:
           NODE_PATH: ${{ runner.temp }}/atlas-thumbnail-deps/node_modules
         run: |
           python3 tooling/validate_atlas.py
+          python3 tooling/check_flashes.py domains
           python3 tooling/build_domain_catalogs.py --check
           python3 tooling/build_packs.py --output dist/packs
           node tooling/render_thumbnails.cjs dist/thumbnails
