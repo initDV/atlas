@@ -47,6 +47,8 @@ def build_catalogs(root: Path) -> dict[str, bytes]:
                 "id": identifier,
                 "title_fr": title_fr,
                 "thumb": f"{identifier}.png",
+                # Absolute scheduler weight: never derive this from installed-pack count.
+                "weight": 1,
             })
 
         if len(holograms) != domain["hologram_count"]:

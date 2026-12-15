@@ -5,502 +5,602 @@
     {
       "id": "cpu-001-system-overview",
       "title_fr": "Processeur dans un ordinateur",
-      "thumb": "cpu-001-system-overview.png"
+      "thumb": "cpu-001-system-overview.png",
+      "weight": 1
     },
     {
       "id": "cpu-002-package-isometrique",
       "title_fr": "Boîtier et couches internes",
-      "thumb": "cpu-002-package-isometrique.png"
+      "thumb": "cpu-002-package-isometrique.png",
+      "weight": 1
     },
     {
       "id": "cpu-003-substrat-interposeur",
       "title_fr": "Substrat et interposeur",
-      "thumb": "cpu-003-substrat-interposeur.png"
+      "thumb": "cpu-003-substrat-interposeur.png",
+      "weight": 1
     },
     {
       "id": "cpu-004-monolithique-chiplets",
       "title_fr": "Die monolithique ou chiplets",
-      "thumb": "cpu-004-monolithique-chiplets.png"
+      "thumb": "cpu-004-monolithique-chiplets.png",
+      "weight": 1
     },
     {
       "id": "cpu-005-contacts-pga-lga",
       "title_fr": "Contacts PGA et LGA",
-      "thumb": "cpu-005-contacts-pga-lga.png"
+      "thumb": "cpu-005-contacts-pga-lga.png",
+      "weight": 1
     },
     {
       "id": "cpu-006-socket-detrompeur",
       "title_fr": "Socket, détrompeur et rétention",
-      "thumb": "cpu-006-socket-detrompeur.png"
+      "thumb": "cpu-006-socket-detrompeur.png",
+      "weight": 1
     },
     {
       "id": "cpu-007-wafer-dies-rendement",
       "title_fr": "Du wafer aux dies testés",
-      "thumb": "cpu-007-wafer-dies-rendement.png"
+      "thumb": "cpu-007-wafer-dies-rendement.png",
+      "weight": 1
     },
     {
       "id": "cpu-008-noeud-procede",
       "title_fr": "Nœud de procédé et nanomètres",
-      "thumb": "cpu-008-noeud-procede.png"
+      "thumb": "cpu-008-noeud-procede.png",
+      "weight": 1
     },
     {
       "id": "cpu-009-binning",
       "title_fr": "Tri et binning des puces",
-      "thumb": "cpu-009-binning.png"
+      "thumb": "cpu-009-binning.png",
+      "weight": 1
     },
     {
       "id": "cpu-010-histoire-moore",
       "title_fr": "Histoire et loi de Moore",
-      "thumb": "cpu-010-histoire-moore.png"
+      "thumb": "cpu-010-histoire-moore.png",
+      "weight": 1
     },
     {
       "id": "cpu-011-cmos-porte-logique",
       "title_fr": "Transistors CMOS et porte logique",
-      "thumb": "cpu-011-cmos-porte-logique.png"
+      "thumb": "cpu-011-cmos-porte-logique.png",
+      "weight": 1
     },
     {
       "id": "cpu-012-topologie-package-coeurs",
       "title_fr": "Package, cœurs et processeurs logiques",
-      "thumb": "cpu-012-topologie-package-coeurs.png"
+      "thumb": "cpu-012-topologie-package-coeurs.png",
+      "weight": 1
     },
     {
       "id": "cpu-013-alu-addition",
       "title_fr": "ALU et addition entière",
-      "thumb": "cpu-013-alu-addition.png"
+      "thumb": "cpu-013-alu-addition.png",
+      "weight": 1
     },
     {
       "id": "cpu-014-unite-controle",
       "title_fr": "Unité de contrôle",
-      "thumb": "cpu-014-unite-controle.png"
+      "thumb": "cpu-014-unite-controle.png",
+      "weight": 1
     },
     {
       "id": "cpu-015-registres-generaux",
       "title_fr": "Registres généraux",
-      "thumb": "cpu-015-registres-generaux.png"
+      "thumb": "cpu-015-registres-generaux.png",
+      "weight": 1
     },
     {
       "id": "cpu-016-registre-etat-drapeaux",
       "title_fr": "Drapeaux x86",
-      "thumb": "cpu-016-registre-etat-drapeaux.png"
+      "thumb": "cpu-016-registre-etat-drapeaux.png",
+      "weight": 1
     },
     {
       "id": "cpu-017-compteur-programme",
       "title_fr": "Compteur ordinal et PC",
-      "thumb": "cpu-017-compteur-programme.png"
+      "thumb": "cpu-017-compteur-programme.png",
+      "weight": 1
     },
     {
       "id": "cpu-018-unite-flottante",
       "title_fr": "Unité flottante et registres",
-      "thumb": "cpu-018-unite-flottante.png"
+      "thumb": "cpu-018-unite-flottante.png",
+      "weight": 1
     },
     {
       "id": "cpu-019-simd-lanes",
       "title_fr": "Unité vectorielle SIMD",
-      "thumb": "cpu-019-simd-lanes.png"
+      "thumb": "cpu-019-simd-lanes.png",
+      "weight": 1
     },
     {
       "id": "cpu-020-unite-load-store",
       "title_fr": "Unité load/store et interface mémoire",
-      "thumb": "cpu-020-unite-load-store.png"
+      "thumb": "cpu-020-unite-load-store.png",
+      "weight": 1
     },
     {
       "id": "cpu-021-recuperation-instruction",
       "title_fr": "Récupération d'instruction",
-      "thumb": "cpu-021-recuperation-instruction.png"
+      "thumb": "cpu-021-recuperation-instruction.png",
+      "weight": 1
     },
     {
       "id": "cpu-022-decodage-microcode",
       "title_fr": "Décodage et micro-opérations",
-      "thumb": "cpu-022-decodage-microcode.png"
+      "thumb": "cpu-022-decodage-microcode.png",
+      "weight": 1
     },
     {
       "id": "cpu-023-format-instruction-binaire",
       "title_fr": "Champs d'instruction",
-      "thumb": "cpu-023-format-instruction-binaire.png"
+      "thumb": "cpu-023-format-instruction-binaire.png",
+      "weight": 1
     },
     {
       "id": "cpu-024-cycle-instruction",
       "title_fr": "Cycle d'instruction",
-      "thumb": "cpu-024-cycle-instruction.png"
+      "thumb": "cpu-024-cycle-instruction.png",
+      "weight": 1
     },
     {
       "id": "cpu-025-pipeline-isometrique",
       "title_fr": "Pipeline classique en cinq étapes",
-      "thumb": "cpu-025-pipeline-isometrique.png"
+      "thumb": "cpu-025-pipeline-isometrique.png",
+      "weight": 1
     },
     {
       "id": "cpu-026-conflit-structurel",
       "title_fr": "Conflit structurel",
-      "thumb": "cpu-026-conflit-structurel.png"
+      "thumb": "cpu-026-conflit-structurel.png",
+      "weight": 1
     },
     {
       "id": "cpu-027-dependances-donnees",
       "title_fr": "Dépendances de données RAW, WAR et WAW",
-      "thumb": "cpu-027-dependances-donnees.png"
+      "thumb": "cpu-027-dependances-donnees.png",
+      "weight": 1
     },
     {
       "id": "cpu-028-forwarding-bulle",
       "title_fr": "Transfert direct et attente du pipeline",
-      "thumb": "cpu-028-forwarding-bulle.png"
+      "thumb": "cpu-028-forwarding-bulle.png",
+      "weight": 1
     },
     {
       "id": "cpu-029-branch-prediction",
       "title_fr": "Prédiction de branchement",
-      "thumb": "cpu-029-branch-prediction.png"
+      "thumb": "cpu-029-branch-prediction.png",
+      "weight": 1
     },
     {
       "id": "cpu-030-speculation-retour-arriere",
       "title_fr": "Exécution spéculative et retour arrière",
-      "thumb": "cpu-030-speculation-retour-arriere.png"
+      "thumb": "cpu-030-speculation-retour-arriere.png",
+      "weight": 1
     },
     {
       "id": "cpu-031-cache-l1-instructions",
       "title_fr": "Cache L1 d'instructions",
-      "thumb": "cpu-031-cache-l1-instructions.png"
+      "thumb": "cpu-031-cache-l1-instructions.png",
+      "weight": 1
     },
     {
       "id": "cpu-032-l1-data-cache",
       "title_fr": "Cache L1 de données",
-      "thumb": "cpu-032-l1-data-cache.png"
+      "thumb": "cpu-032-l1-data-cache.png",
+      "weight": 1
     },
     {
       "id": "cpu-033-cache-l2",
       "title_fr": "Cache L2",
-      "thumb": "cpu-033-cache-l2.png"
+      "thumb": "cpu-033-cache-l2.png",
+      "weight": 1
     },
     {
       "id": "cpu-034-cache-l3-llc-partage",
       "title_fr": "Cache L3 ou LLC partagé",
-      "thumb": "cpu-034-cache-l3-llc-partage.png"
+      "thumb": "cpu-034-cache-l3-llc-partage.png",
+      "weight": 1
     },
     {
       "id": "cpu-035-cache-miss-isometrique",
       "title_fr": "Parcours d'un défaut de cache",
-      "thumb": "cpu-035-cache-miss-isometrique.png"
+      "thumb": "cpu-035-cache-miss-isometrique.png",
+      "weight": 1
     },
     {
       "id": "cpu-036-ligne-cache-localite",
       "title_fr": "Ligne de cache",
-      "thumb": "cpu-036-ligne-cache-localite.png"
+      "thumb": "cpu-036-ligne-cache-localite.png",
+      "weight": 1
     },
     {
       "id": "cpu-037-ensembles-voies-tags",
       "title_fr": "Ensembles, voies et étiquettes",
-      "thumb": "cpu-037-ensembles-voies-tags.png"
+      "thumb": "cpu-037-ensembles-voies-tags.png",
+      "weight": 1
     },
     {
       "id": "cpu-038-succes-defaut-latence",
       "title_fr": "Succès, défaut et latence de cache",
-      "thumb": "cpu-038-succes-defaut-latence.png"
+      "thumb": "cpu-038-succes-defaut-latence.png",
+      "weight": 1
     },
     {
       "id": "cpu-039-mesi-coherence",
       "title_fr": "Cohérence MESI entre caches",
-      "thumb": "cpu-039-mesi-coherence.png"
+      "thumb": "cpu-039-mesi-coherence.png",
+      "weight": 1
     },
     {
       "id": "cpu-040-tlb-traduction-adresse",
       "title_fr": "TLB et traduction d'adresse",
-      "thumb": "cpu-040-tlb-traduction-adresse.png"
+      "thumb": "cpu-040-tlb-traduction-adresse.png",
+      "weight": 1
     },
     {
       "id": "cpu-041-travail-parallele-coeurs",
       "title_fr": "Travail parallèle sur plusieurs cœurs",
-      "thumb": "cpu-041-travail-parallele-coeurs.png"
+      "thumb": "cpu-041-travail-parallele-coeurs.png",
+      "weight": 1
     },
     {
       "id": "cpu-042-smt-threads",
       "title_fr": "SMT et partage des ressources",
-      "thumb": "cpu-042-smt-threads.png"
+      "thumb": "cpu-042-smt-threads.png",
+      "weight": 1
     },
     {
       "id": "cpu-043-coeurs-performance-efficacite",
       "title_fr": "Cœurs de performance et d'efficacité",
-      "thumb": "cpu-043-coeurs-performance-efficacite.png"
+      "thumb": "cpu-043-coeurs-performance-efficacite.png",
+      "weight": 1
     },
     {
       "id": "cpu-044-topologie-coeurs-clusters",
       "title_fr": "Topologie des cœurs et clusters",
-      "thumb": "cpu-044-topologie-coeurs-clusters.png"
+      "thumb": "cpu-044-topologie-coeurs-clusters.png",
+      "weight": 1
     },
     {
       "id": "cpu-045-ordonnanceur-migration-thread",
       "title_fr": "Ordonnanceur et migration d'un thread",
-      "thumb": "cpu-045-ordonnanceur-migration-thread.png"
+      "thumb": "cpu-045-ordonnanceur-migration-thread.png",
+      "weight": 1
     },
     {
       "id": "cpu-046-affinite-cpu-cpuset",
       "title_fr": "Affinité CPU et cpuset",
-      "thumb": "cpu-046-affinite-cpu-cpuset.png"
+      "thumb": "cpu-046-affinite-cpu-cpuset.png",
+      "weight": 1
     },
     {
       "id": "cpu-047-changement-contexte",
       "title_fr": "Changement de contexte",
-      "thumb": "cpu-047-changement-contexte.png"
+      "thumb": "cpu-047-changement-contexte.png",
+      "weight": 1
     },
     {
       "id": "cpu-048-interruptions-exceptions-traps",
       "title_fr": "Interruptions et exceptions",
-      "thumb": "cpu-048-interruptions-exceptions-traps.png"
+      "thumb": "cpu-048-interruptions-exceptions-traps.png",
+      "weight": 1
     },
     {
       "id": "cpu-049-atomiques-barrieres-memoire",
       "title_fr": "Atomique et barrière",
-      "thumb": "cpu-049-atomiques-barrieres-memoire.png"
+      "thumb": "cpu-049-atomiques-barrieres-memoire.png",
+      "weight": 1
     },
     {
       "id": "cpu-050-numa-sockets-memoire",
       "title_fr": "NUMA et processeurs à plusieurs sockets",
-      "thumb": "cpu-050-numa-sockets-memoire.png"
+      "thumb": "cpu-050-numa-sockets-memoire.png",
+      "weight": 1
     },
     {
       "id": "cpu-051-isa-microarchitecture",
       "title_fr": "Jeu d'instructions et microarchitecture",
-      "thumb": "cpu-051-isa-microarchitecture.png"
+      "thumb": "cpu-051-isa-microarchitecture.png",
+      "weight": 1
     },
     {
       "id": "cpu-052-modes-x86",
       "title_fr": "Modes x86",
-      "thumb": "cpu-052-modes-x86.png"
+      "thumb": "cpu-052-modes-x86.png",
+      "weight": 1
     },
     {
       "id": "cpu-053-arm-aarch64",
       "title_fr": "États Arm",
-      "thumb": "cpu-053-arm-aarch64.png"
+      "thumb": "cpu-053-arm-aarch64.png",
+      "weight": 1
     },
     {
       "id": "cpu-054-riscv-base-extensions",
       "title_fr": "RISC-V : base et extensions",
-      "thumb": "cpu-054-riscv-base-extensions.png"
+      "thumb": "cpu-054-riscv-base-extensions.png",
+      "weight": 1
     },
     {
       "id": "cpu-055-risc-cisc",
       "title_fr": "RISC et CISC sans raccourci",
-      "thumb": "cpu-055-risc-cisc.png"
+      "thumb": "cpu-055-risc-cisc.png",
+      "weight": 1
     },
     {
       "id": "cpu-056-extensions-vectorielles",
       "title_fr": "Extensions vectorielles AVX, NEON et SVE",
-      "thumb": "cpu-056-extensions-vectorielles.png"
+      "thumb": "cpu-056-extensions-vectorielles.png",
+      "weight": 1
     },
     {
       "id": "cpu-057-intel-core-amd-ryzen",
       "title_fr": "Familles Intel et AMD",
-      "thumb": "cpu-057-intel-core-amd-ryzen.png"
+      "thumb": "cpu-057-intel-core-amd-ryzen.png",
+      "weight": 1
     },
     {
       "id": "cpu-058-apple-silicon-soc",
       "title_fr": "Apple Silicon et SoC",
-      "thumb": "cpu-058-apple-silicon-soc.png"
+      "thumb": "cpu-058-apple-silicon-soc.png",
+      "weight": 1
     },
     {
       "id": "cpu-059-snapdragon-soc-mobile",
       "title_fr": "Snapdragon et SoC mobile",
-      "thumb": "cpu-059-snapdragon-soc-mobile.png"
+      "thumb": "cpu-059-snapdragon-soc-mobile.png",
+      "weight": 1
     },
     {
       "id": "cpu-060-extensions-virtualisation",
       "title_fr": "Extensions de virtualisation",
-      "thumb": "cpu-060-extensions-virtualisation.png"
+      "thumb": "cpu-060-extensions-virtualisation.png",
+      "weight": 1
     },
     {
       "id": "cpu-061-bus-address-data-control",
       "title_fr": "Bus de données, d’adresses et de contrôle",
-      "thumb": "cpu-061-bus-address-data-control.png"
+      "thumb": "cpu-061-bus-address-data-control.png",
+      "weight": 1
     },
     {
       "id": "cpu-062-ring-mesh-fabric",
       "title_fr": "Anneau, mesh ou fabric",
-      "thumb": "cpu-062-ring-mesh-fabric.png"
+      "thumb": "cpu-062-ring-mesh-fabric.png",
+      "weight": 1
     },
     {
       "id": "cpu-063-pcie-cpu-lanes",
       "title_fr": "Lignes PCIe venant du CPU",
-      "thumb": "cpu-063-pcie-cpu-lanes.png"
+      "thumb": "cpu-063-pcie-cpu-lanes.png",
+      "weight": 1
     },
     {
       "id": "cpu-064-memory-channels",
       "title_fr": "Contrôleur mémoire et canaux DDR",
-      "thumb": "cpu-064-memory-channels.png"
+      "thumb": "cpu-064-memory-channels.png",
+      "weight": 1
     },
     {
       "id": "cpu-065-cpu-chipset-link",
       "title_fr": "Liaison CPU-chipset",
-      "thumb": "cpu-065-cpu-chipset-link.png"
+      "thumb": "cpu-065-cpu-chipset-link.png",
+      "weight": 1
     },
     {
       "id": "cpu-066-integrated-discrete-gpu",
       "title_fr": "GPU intégré ou carte graphique séparée",
-      "thumb": "cpu-066-integrated-discrete-gpu.png"
+      "thumb": "cpu-066-integrated-discrete-gpu.png",
+      "weight": 1
     },
     {
       "id": "cpu-067-nvme-dma",
       "title_fr": "CPU, SSD NVMe et DMA",
-      "thumb": "cpu-067-nvme-dma.png"
+      "thumb": "cpu-067-nvme-dma.png",
+      "weight": 1
     },
     {
       "id": "cpu-068-socket-chipset-bios",
       "title_fr": "Socket, chipset et BIOS compatibles",
-      "thumb": "cpu-068-socket-chipset-bios.png"
+      "thumb": "cpu-068-socket-chipset-bios.png",
+      "weight": 1
     },
     {
       "id": "cpu-069-vrm-eps-power",
       "title_fr": "VRM, connecteur EPS et alimentation du CPU",
-      "thumb": "cpu-069-vrm-eps-power.png"
+      "thumb": "cpu-069-vrm-eps-power.png",
+      "weight": 1
     },
     {
       "id": "cpu-070-reset-vector-post",
       "title_fr": "Démarrage, reset vector et POST",
-      "thumb": "cpu-070-reset-vector-post.png"
+      "thumb": "cpu-070-reset-vector-post.png",
+      "weight": 1
     },
     {
       "id": "cpu-071-quartz-clock-pll",
       "title_fr": "Quartz, horloge et PLL",
-      "thumb": "cpu-071-quartz-clock-pll.png"
+      "thumb": "cpu-071-quartz-clock-pll.png",
+      "weight": 1
     },
     {
       "id": "cpu-072-frequency-ghz",
       "title_fr": "Fréquence de base et GHz",
-      "thumb": "cpu-072-frequency-ghz.png"
+      "thumb": "cpu-072-frequency-ghz.png",
+      "weight": 1
     },
     {
       "id": "cpu-073-turbo-boost",
       "title_fr": "Turbo et boost par cœur",
-      "thumb": "cpu-073-turbo-boost.png"
+      "thumb": "cpu-073-turbo-boost.png",
+      "weight": 1
     },
     {
       "id": "cpu-074-ipc",
       "title_fr": "IPC",
-      "thumb": "cpu-074-ipc.png"
+      "thumb": "cpu-074-ipc.png",
+      "weight": 1
     },
     {
       "id": "cpu-075-latency-throughput",
       "title_fr": "Latence et débit",
-      "thumb": "cpu-075-latency-throughput.png"
+      "thumb": "cpu-075-latency-throughput.png",
+      "weight": 1
     },
     {
       "id": "cpu-076-benchmark-reproducible",
       "title_fr": "Benchmark juste et reproductible",
-      "thumb": "cpu-076-benchmark-reproducible.png"
+      "thumb": "cpu-076-benchmark-reproducible.png",
+      "weight": 1
     },
     {
       "id": "cpu-077-amdahl-parallel-speedup",
       "title_fr": "Gain multicœur et loi d’Amdahl",
-      "thumb": "cpu-077-amdahl-parallel-speedup.png"
+      "thumb": "cpu-077-amdahl-parallel-speedup.png",
+      "weight": 1
     },
     {
       "id": "cpu-078-resource-bottleneck",
       "title_fr": "Goulot CPU, GPU, RAM ou SSD",
-      "thumb": "cpu-078-resource-bottleneck.png"
+      "thumb": "cpu-078-resource-bottleneck.png",
+      "weight": 1
     },
     {
       "id": "cpu-079-tdp-package-power",
       "title_fr": "TDP et puissance réelle du package",
-      "thumb": "cpu-079-tdp-package-power.png"
+      "thumb": "cpu-079-tdp-package-power.png",
+      "weight": 1
     },
     {
       "id": "cpu-080-dvfs-cstates",
       "title_fr": "DVFS, veille et performance par watt",
-      "thumb": "cpu-080-dvfs-cstates.png"
+      "thumb": "cpu-080-dvfs-cstates.png",
+      "weight": 1
     },
     {
       "id": "cpu-081-die-ihs-heatsink-path",
       "title_fr": "Trajet thermique du die au radiateur",
-      "thumb": "cpu-081-die-ihs-heatsink-path.png"
+      "thumb": "cpu-081-die-ihs-heatsink-path.png",
+      "weight": 1
     },
     {
       "id": "cpu-082-thermal-paste-contact",
       "title_fr": "Pâte thermique et qualité du contact",
-      "thumb": "cpu-082-thermal-paste-contact.png"
+      "thumb": "cpu-082-thermal-paste-contact.png",
+      "weight": 1
     },
     {
       "id": "cpu-083-heatpipes-heatsink",
       "title_fr": "Caloducs et dissipateur à ailettes",
-      "thumb": "cpu-083-heatpipes-heatsink.png"
+      "thumb": "cpu-083-heatpipes-heatsink.png",
+      "weight": 1
     },
     {
       "id": "cpu-084-case-airflow-noise",
       "title_fr": "Flux d’air du boîtier et bruit",
-      "thumb": "cpu-084-case-airflow-noise.png"
+      "thumb": "cpu-084-case-airflow-noise.png",
+      "weight": 1
     },
     {
       "id": "cpu-085-aio-liquid-loop",
       "title_fr": "Boucle liquide AIO",
-      "thumb": "cpu-085-aio-liquid-loop.png"
+      "thumb": "cpu-085-aio-liquid-loop.png",
+      "weight": 1
     },
     {
       "id": "cpu-086-thermal-sensor-limit",
       "title_fr": "Capteur thermique et limite du processeur",
-      "thumb": "cpu-086-thermal-sensor-limit.png"
+      "thumb": "cpu-086-thermal-sensor-limit.png",
+      "weight": 1
     },
     {
       "id": "cpu-087-thermal-throttling",
       "title_fr": "Throttling thermique",
-      "thumb": "cpu-087-thermal-throttling.png"
+      "thumb": "cpu-087-thermal-throttling.png",
+      "weight": 1
     },
     {
       "id": "cpu-088-overclock-stability",
       "title_fr": "Overclock et stabilité thermique",
-      "thumb": "cpu-088-overclock-stability.png"
+      "thumb": "cpu-088-overclock-stability.png",
+      "weight": 1
     },
     {
       "id": "cpu-089-undervolting-stability",
       "title_fr": "Undervolting et stabilité",
-      "thumb": "cpu-089-undervolting-stability.png"
+      "thumb": "cpu-089-undervolting-stability.png",
+      "weight": 1
     },
     {
       "id": "cpu-090-install-remove-socket",
       "title_fr": "Poser ou retirer un processeur",
-      "thumb": "cpu-090-install-remove-socket.png"
+      "thumb": "cpu-090-install-remove-socket.png",
+      "weight": 1
     },
     {
       "id": "cpu-091-read-cpu-name-specs",
       "title_fr": "Lire le nom et la fiche technique",
-      "thumb": "cpu-091-read-cpu-name-specs.png"
+      "thumb": "cpu-091-read-cpu-name-specs.png",
+      "weight": 1
     },
     {
       "id": "cpu-092-choose-by-workload",
       "title_fr": "Choisir un CPU selon l’usage",
-      "thumb": "cpu-092-choose-by-workload.png"
+      "thumb": "cpu-092-choose-by-workload.png",
+      "weight": 1
     },
     {
       "id": "cpu-093-identify-linux-cpu",
       "title_fr": "Identifier le processeur sous Linux",
-      "thumb": "cpu-093-identify-linux-cpu.png"
+      "thumb": "cpu-093-identify-linux-cpu.png",
+      "weight": 1
     },
     {
       "id": "cpu-094-linux-monitoring",
       "title_fr": "Surveiller CPU et température sous Linux",
-      "thumb": "cpu-094-linux-monitoring.png"
+      "thumb": "cpu-094-linux-monitoring.png",
+      "weight": 1
     },
     {
       "id": "cpu-095-cpu-100-percent",
       "title_fr": "Comprendre un CPU à 100 %",
-      "thumb": "cpu-095-cpu-100-percent.png"
+      "thumb": "cpu-095-cpu-100-percent.png",
+      "weight": 1
     },
     {
       "id": "cpu-096-no-post-diagnostic",
       "title_fr": "Diagnostiquer un PC sans POST",
-      "thumb": "cpu-096-no-post-diagnostic.png"
+      "thumb": "cpu-096-no-post-diagnostic.png",
+      "weight": 1
     },
     {
       "id": "cpu-097-bent-pins-socket-damage",
       "title_fr": "Broches tordues et socket abîmé",
-      "thumb": "cpu-097-bent-pins-socket-damage.png"
+      "thumb": "cpu-097-bent-pins-socket-damage.png",
+      "weight": 1
     },
     {
       "id": "cpu-098-spectre-speculative-execution",
       "title_fr": "Spectre et exécution spéculative",
-      "thumb": "cpu-098-spectre-speculative-execution.png"
+      "thumb": "cpu-098-spectre-speculative-execution.png",
+      "weight": 1
     },
     {
       "id": "cpu-099-meltdown-privilege-check",
       "title_fr": "Meltdown et contrôle de privilège",
-      "thumb": "cpu-099-meltdown-privilege-check.png"
+      "thumb": "cpu-099-meltdown-privilege-check.png",
+      "weight": 1
     },
     {
       "id": "cpu-100-classical-quantum-processor",
       "title_fr": "Processeur classique et processeur quantique",
-      "thumb": "cpu-100-classical-quantum-processor.png"
+      "thumb": "cpu-100-classical-quantum-processor.png",
+      "weight": 1
     }
   ]
 }

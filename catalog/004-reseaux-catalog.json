@@ -5,252 +5,302 @@
     {
       "id": "net-001-reseau-de-paquets",
       "title_fr": "Réseau de paquets",
-      "thumb": "net-001-reseau-de-paquets.png"
+      "thumb": "net-001-reseau-de-paquets.png",
+      "weight": 1
     },
     {
       "id": "net-002-suite-tcp-ip",
       "title_fr": "Suite TCP/IP",
-      "thumb": "net-002-suite-tcp-ip.png"
+      "thumb": "net-002-suite-tcp-ip.png",
+      "weight": 1
     },
     {
       "id": "net-003-encapsulation-et-desencapsulation",
       "title_fr": "Encapsulation et désencapsulation",
-      "thumb": "net-003-encapsulation-et-desencapsulation.png"
+      "thumb": "net-003-encapsulation-et-desencapsulation.png",
+      "weight": 1
     },
     {
       "id": "net-004-topologie-maillee",
       "title_fr": "Topologie maillée",
-      "thumb": "net-004-topologie-maillee.png"
+      "thumb": "net-004-topologie-maillee.png",
+      "weight": 1
     },
     {
       "id": "net-005-debit-bande-passante-latence-et-gigue",
       "title_fr": "Débit, bande passante, latence et gigue",
-      "thumb": "net-005-debit-bande-passante-latence-et-gigue.png"
+      "thumb": "net-005-debit-bande-passante-latence-et-gigue.png",
+      "weight": 1
     },
     {
       "id": "net-006-debit-binaire-et-debit-symbole",
       "title_fr": "Débit binaire et débit symbole",
-      "thumb": "net-006-debit-binaire-et-debit-symbole.png"
+      "thumb": "net-006-debit-binaire-et-debit-symbole.png",
+      "weight": 1
     },
     {
       "id": "net-007-attenuation-et-budget-de-liaison",
       "title_fr": "Atténuation et budget de liaison",
-      "thumb": "net-007-attenuation-et-budget-de-liaison.png"
+      "thumb": "net-007-attenuation-et-budget-de-liaison.png",
+      "weight": 1
     },
     {
       "id": "net-008-paire-torsadee-ethernet",
       "title_fr": "Paire torsadée Ethernet",
-      "thumb": "net-008-paire-torsadee-ethernet.png"
+      "thumb": "net-008-paire-torsadee-ethernet.png",
+      "weight": 1
     },
     {
       "id": "net-009-fibre-optique-monomode-et-multimode",
       "title_fr": "Fibre optique monomode et multimode",
-      "thumb": "net-009-fibre-optique-monomode-et-multimode.png"
+      "thumb": "net-009-fibre-optique-monomode-et-multimode.png",
+      "weight": 1
     },
     {
       "id": "net-010-emetteur-recepteur-optique",
       "title_fr": "Émetteur-récepteur optique",
-      "thumb": "net-010-emetteur-recepteur-optique.png"
+      "thumb": "net-010-emetteur-recepteur-optique.png",
+      "weight": 1
     },
     {
       "id": "net-011-trame-ethernet",
       "title_fr": "Trame Ethernet",
-      "thumb": "net-011-trame-ethernet.png"
+      "thumb": "net-011-trame-ethernet.png",
+      "weight": 1
     },
     {
       "id": "net-012-commutateur-et-apprentissage-mac",
       "title_fr": "Commutateur et apprentissage MAC",
-      "thumb": "net-012-commutateur-et-apprentissage-mac.png"
+      "thumb": "net-012-commutateur-et-apprentissage-mac.png",
+      "weight": 1
     },
     {
       "id": "net-013-vlan-802-1q",
       "title_fr": "VLAN 802.1Q",
-      "thumb": "net-013-vlan-802-1q.png"
+      "thumb": "net-013-vlan-802-1q.png",
+      "weight": 1
     },
     {
       "id": "net-014-spanning-tree",
       "title_fr": "Spanning Tree",
-      "thumb": "net-014-spanning-tree.png"
+      "thumb": "net-014-spanning-tree.png",
+      "weight": 1
     },
     {
       "id": "net-015-agregation-de-liens",
       "title_fr": "Agrégation de liens",
-      "thumb": "net-015-agregation-de-liens.png"
+      "thumb": "net-015-agregation-de-liens.png",
+      "weight": 1
     },
     {
       "id": "net-016-prefixe-cidr",
       "title_fr": "Préfixe CIDR",
-      "thumb": "net-016-prefixe-cidr.png"
+      "thumb": "net-016-prefixe-cidr.png",
+      "weight": 1
     },
     {
       "id": "net-017-sous-reseau-ipv4",
       "title_fr": "Sous-réseau IPv4",
-      "thumb": "net-017-sous-reseau-ipv4.png"
+      "thumb": "net-017-sous-reseau-ipv4.png",
+      "weight": 1
     },
     {
       "id": "net-018-passerelle-par-defaut",
       "title_fr": "Passerelle par défaut",
-      "thumb": "net-018-passerelle-par-defaut.png"
+      "thumb": "net-018-passerelle-par-defaut.png",
+      "weight": 1
     },
     {
       "id": "net-019-paquet-ipv6",
       "title_fr": "Paquet IPv6",
-      "thumb": "net-019-paquet-ipv6.png"
+      "thumb": "net-019-paquet-ipv6.png",
+      "weight": 1
     },
     {
       "id": "net-020-neighbor-discovery",
       "title_fr": "Neighbor Discovery",
-      "thumb": "net-020-neighbor-discovery.png"
+      "thumb": "net-020-neighbor-discovery.png",
+      "weight": 1
     },
     {
       "id": "net-021-table-de-routage",
       "title_fr": "Table de routage",
-      "thumb": "net-021-table-de-routage.png"
+      "thumb": "net-021-table-de-routage.png",
+      "weight": 1
     },
     {
       "id": "net-022-plus-long-prefixe-correspondant",
       "title_fr": "Plus long préfixe correspondant",
-      "thumb": "net-022-plus-long-prefixe-correspondant.png"
+      "thumb": "net-022-plus-long-prefixe-correspondant.png",
+      "weight": 1
     },
     {
       "id": "net-023-route-statique-et-route-dynamique",
       "title_fr": "Route statique et route dynamique",
-      "thumb": "net-023-route-statique-et-route-dynamique.png"
+      "thumb": "net-023-route-statique-et-route-dynamique.png",
+      "weight": 1
     },
     {
       "id": "net-024-ospf-et-etat-de-liens",
       "title_fr": "OSPF et état de liens",
-      "thumb": "net-024-ospf-et-etat-de-liens.png"
+      "thumb": "net-024-ospf-et-etat-de-liens.png",
+      "weight": 1
     },
     {
       "id": "net-025-bgp-et-systemes-autonomes",
       "title_fr": "BGP et systèmes autonomes",
-      "thumb": "net-025-bgp-et-systemes-autonomes.png"
+      "thumb": "net-025-bgp-et-systemes-autonomes.png",
+      "weight": 1
     },
     {
       "id": "net-026-ports-tcp-et-udp",
       "title_fr": "Ports TCP et UDP",
-      "thumb": "net-026-ports-tcp-et-udp.png"
+      "thumb": "net-026-ports-tcp-et-udp.png",
+      "weight": 1
     },
     {
       "id": "net-027-connexion-tcp-et-poignee-de-main",
       "title_fr": "Connexion TCP et poignée de main",
-      "thumb": "net-027-connexion-tcp-et-poignee-de-main.png"
+      "thumb": "net-027-connexion-tcp-et-poignee-de-main.png",
+      "weight": 1
     },
     {
       "id": "net-028-controle-de-congestion-tcp",
       "title_fr": "Contrôle de congestion TCP",
-      "thumb": "net-028-controle-de-congestion-tcp.png"
+      "thumb": "net-028-controle-de-congestion-tcp.png",
+      "weight": 1
     },
     {
       "id": "net-029-udp-et-datagrammes",
       "title_fr": "UDP et datagrammes",
-      "thumb": "net-029-udp-et-datagrammes.png"
+      "thumb": "net-029-udp-et-datagrammes.png",
+      "weight": 1
     },
     {
       "id": "net-030-quic-et-transport-sur-udp",
       "title_fr": "QUIC et transport sur UDP",
-      "thumb": "net-030-quic-et-transport-sur-udp.png"
+      "thumb": "net-030-quic-et-transport-sur-udp.png",
+      "weight": 1
     },
     {
       "id": "net-031-dns-et-resolution-de-noms",
       "title_fr": "DNS et résolution de noms",
-      "thumb": "net-031-dns-et-resolution-de-noms.png"
+      "thumb": "net-031-dns-et-resolution-de-noms.png",
+      "weight": 1
     },
     {
       "id": "net-032-resolveur-recursif-et-serveur-faisant-autorite",
       "title_fr": "Résolveur récursif et serveur faisant autorité",
-      "thumb": "net-032-resolveur-recursif-et-serveur-faisant-autorite.png"
+      "thumb": "net-032-resolveur-recursif-et-serveur-faisant-autorite.png",
+      "weight": 1
     },
     {
       "id": "net-033-dhcp-et-attribution-ipv4",
       "title_fr": "DHCP et attribution IPv4",
-      "thumb": "net-033-dhcp-et-attribution-ipv4.png"
+      "thumb": "net-033-dhcp-et-attribution-ipv4.png",
+      "weight": 1
     },
     {
       "id": "net-034-nat-et-traduction-dadresses",
       "title_fr": "NAT et traduction d’adresses",
-      "thumb": "net-034-nat-et-traduction-dadresses.png"
+      "thumb": "net-034-nat-et-traduction-dadresses.png",
+      "weight": 1
     },
     {
       "id": "net-035-http-et-echange-requete-reponse",
       "title_fr": "HTTP et échange requête-réponse",
-      "thumb": "net-035-http-et-echange-requete-reponse.png"
+      "thumb": "net-035-http-et-echange-requete-reponse.png",
+      "weight": 1
     },
     {
       "id": "net-036-cellule-wi-fi-et-point-dacces",
       "title_fr": "Cellule Wi-Fi et point d’accès",
-      "thumb": "net-036-cellule-wi-fi-et-point-dacces.png"
+      "thumb": "net-036-cellule-wi-fi-et-point-dacces.png",
+      "weight": 1
     },
     {
       "id": "net-037-canaux-et-largeur-de-canal-wi-fi",
       "title_fr": "Canaux et largeur de canal Wi-Fi",
-      "thumb": "net-037-canaux-et-largeur-de-canal-wi-fi.png"
+      "thumb": "net-037-canaux-et-largeur-de-canal-wi-fi.png",
+      "weight": 1
     },
     {
       "id": "net-038-csma-ca-et-acces-radio",
       "title_fr": "CSMA/CA et accès radio",
-      "thumb": "net-038-csma-ca-et-acces-radio.png"
+      "thumb": "net-038-csma-ca-et-acces-radio.png",
+      "weight": 1
     },
     {
       "id": "net-039-itinerance-entre-points-dacces",
       "title_fr": "Itinérance entre points d’accès",
-      "thumb": "net-039-itinerance-entre-points-dacces.png"
+      "thumb": "net-039-itinerance-entre-points-dacces.png",
+      "weight": 1
     },
     {
       "id": "net-040-reseau-cellulaire-et-cellules",
       "title_fr": "Réseau cellulaire et cellules",
-      "thumb": "net-040-reseau-cellulaire-et-cellules.png"
+      "thumb": "net-040-reseau-cellulaire-et-cellules.png",
+      "weight": 1
     },
     {
       "id": "net-041-tls-et-canal-chiffre",
       "title_fr": "TLS et canal chiffré",
-      "thumb": "net-041-tls-et-canal-chiffre.png"
+      "thumb": "net-041-tls-et-canal-chiffre.png",
+      "weight": 1
     },
     {
       "id": "net-042-certificat-et-chaine-de-confiance",
       "title_fr": "Certificat et chaîne de confiance",
-      "thumb": "net-042-certificat-et-chaine-de-confiance.png"
+      "thumb": "net-042-certificat-et-chaine-de-confiance.png",
+      "weight": 1
     },
     {
       "id": "net-043-pare-feu-a-etats",
       "title_fr": "Pare-feu à états",
-      "thumb": "net-043-pare-feu-a-etats.png"
+      "thumb": "net-043-pare-feu-a-etats.png",
+      "weight": 1
     },
     {
       "id": "net-044-segmentation-reseau",
       "title_fr": "Segmentation réseau",
-      "thumb": "net-044-segmentation-reseau.png"
+      "thumb": "net-044-segmentation-reseau.png",
+      "weight": 1
     },
     {
       "id": "net-045-ddos-et-saturation-de-capacite",
       "title_fr": "DDoS et saturation de capacité",
-      "thumb": "net-045-ddos-et-saturation-de-capacite.png"
+      "thumb": "net-045-ddos-et-saturation-de-capacite.png",
+      "weight": 1
     },
     {
       "id": "net-046-ping-et-icmp-echo",
       "title_fr": "Ping et ICMP Echo",
-      "thumb": "net-046-ping-et-icmp-echo.png"
+      "thumb": "net-046-ping-et-icmp-echo.png",
+      "weight": 1
     },
     {
       "id": "net-047-traceroute-et-ttl",
       "title_fr": "Traceroute et TTL",
-      "thumb": "net-047-traceroute-et-ttl.png"
+      "thumb": "net-047-traceroute-et-ttl.png",
+      "weight": 1
     },
     {
       "id": "net-048-capture-de-paquets",
       "title_fr": "Capture de paquets",
-      "thumb": "net-048-capture-de-paquets.png"
+      "thumb": "net-048-capture-de-paquets.png",
+      "weight": 1
     },
     {
       "id": "net-049-debit-utile-et-overhead",
       "title_fr": "Débit utile et overhead",
-      "thumb": "net-049-debit-utile-et-overhead.png"
+      "thumb": "net-049-debit-utile-et-overhead.png",
+      "weight": 1
     },
     {
       "id": "net-050-temps-de-convergence-reseau",
       "title_fr": "Temps de convergence réseau",
-      "thumb": "net-050-temps-de-convergence-reseau.png"
+      "thumb": "net-050-temps-de-convergence-reseau.png",
+      "weight": 1
     }
   ]
 }

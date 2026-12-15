@@ -18,8 +18,8 @@
       },
       "catalog": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/001-processeur-catalog.json",
-        "size_bytes": 15491,
-        "sha256": "edddcf2e985f5d8eef4ce375caaaacff5cd7260822bcfe9d06c708d65feea764"
+        "size_bytes": 17391,
+        "sha256": "372b910fb3d07a574ef7a6ac32437de0fa7bf1198065718cf733724ab0834ac9"
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-001-processeur.zip",
@@ -46,8 +46,8 @@
       },
       "catalog": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/002-electronique-catalog.json",
-        "size_bytes": 16239,
-        "sha256": "a3a5009937924a4abc3ab8a50e15fb14d9ead2b2fbc4bb3231d4ae0bfd1537e7"
+        "size_bytes": 18139,
+        "sha256": "990cba88a170ff05f35c06f8d54880b9e29b00dbb7bd80b1974f7f2e1f92781a"
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-002-electronique.zip",
@@ -74,8 +74,8 @@
       },
       "catalog": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/003-informatique-catalog.json",
-        "size_bytes": 14071,
-        "sha256": "fe943b8f38e8160cd729589b9871bdf7cf32ef8ef5183bad49b3797a5e2f33dc"
+        "size_bytes": 15971,
+        "sha256": "77c3f26b62d57f828dde4b32cad453ca8adbaab3783dc1bcfe44059ca0ef219a"
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-003-informatique.zip",
@@ -102,8 +102,8 @@
       },
       "catalog": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/004-reseaux-catalog.json",
-        "size_bytes": 8137,
-        "sha256": "a4131760ca940e2c8e1d29d87881597b92042bb034927ea6a61e1a5100e9283d"
+        "size_bytes": 9087,
+        "sha256": "e29627fe161e989b3e0b2a026be3fb4a29337602382d345ecc4e736a8ca6ac13"
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-004-reseaux.zip",
@@ -130,8 +130,8 @@
       },
       "catalog": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/005-cybersecurite-catalog.json",
-        "size_bytes": 9541,
-        "sha256": "fca71de83fcef72168c67b020d69c36f4586945e54dfcd102823ea908a0984b7"
+        "size_bytes": 10491,
+        "sha256": "5d60f6c51bac075a05d9ade337359f4228fa0797bae498b2ee005cbfe176639b"
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-005-cybersecurite.zip",

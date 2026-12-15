@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel :** cinq domaines et 400 hologrammes sont préparés pour Lectura : packs par domaine, miniatures PNG transparentes, icônes, catalogues et index SHA-256. Le domaine 002 Électronique (100 sujets) est maintenant inclus dans le catalogue de préparation. Le paquet de transfert `dist/LECTURA-READY-5-DOMAINS.zip` est généré; il reste à publier les assets dans une Release stable puis à connecter Lectura. L’application Lectura n’a pas été modifiée. Voir le [dossier de transfert Lectura](docs/LECTURA-ASSETS-HANDOFF.md) et le [rapport final du domaine 1](docs/reports/DOMAIN-1-FINAL-REPORT.md).
+> **État actuel :** cinq domaines et 400 hologrammes sont publiés dans la Release stable [v0.7.2](https://github.com/initDV/atlas/releases/tag/v0.7.2) pour Lectura : packs par domaine, miniatures PNG transparentes, icônes, catalogues et index SHA-256. Le domaine 002 Électronique (100 sujets) est inclus. L’intégration à l’application Lectura reste à effectuer; Atlas n’a pas modifié cette application. Voir le [dossier de transfert Lectura](docs/LECTURA-ASSETS-HANDOFF.md) et le [rapport final du domaine 1](docs/reports/DOMAIN-1-FINAL-REPORT.md).
 
 ## Objectifs
 
