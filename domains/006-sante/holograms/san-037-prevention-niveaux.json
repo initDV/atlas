@@ -1,0 +1,14 @@
+{
+  "id": "san-037-prevention-niveaux",
+  "title_fr": "SAN-037 — Prévention primaire, secondaire et tertiaire",
+  "domain_id": "health",
+  "description_fr": "La prévention primaire précède la maladie, la secondaire la repère tôt, et la tertiaire vise à limiter complications ou handicap.",
+  "triggers": [
+    "prevention primaire secondaire tertiaire",
+    "prevention depistage complications",
+    "niveaux prevention sante"
+  ],
+  "svg": "holograms/san-037-prevention-niveaux.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-09.md",
+  "animation_description_fr": "Trois paliers représentent prévention avant maladie, dépistage et limitation des complications."
+}

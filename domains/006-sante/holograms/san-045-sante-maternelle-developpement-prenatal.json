@@ -1,0 +1,14 @@
+{
+  "id": "san-045-sante-maternelle-developpement-prenatal",
+  "title_fr": "SAN-045 — Santé maternelle et développement prénatal",
+  "domain_id": "health",
+  "description_fr": "Le placenta permet des échanges entre circulations maternelle et fœtale distinctes; le développement prénatal est illustré schématiquement.",
+  "triggers": [
+    "sante maternelle developpement prenatal",
+    "placenta circulation maternelle foetale",
+    "grossesse developpement"
+  ],
+  "svg": "holograms/san-045-sante-maternelle-developpement-prenatal.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Une coupe utérine en relief montre un fœtus stylisé, le placenta et des réseaux d'échange distincts sans prescription clinique."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "san-023-metabolisme-energetique",
+  "title_fr": "SAN-023 — Métabolisme énergétique",
+  "domain_id": "health",
+  "description_fr": "Les cellules transfèrent l'énergie des nutriments vers l'ATP; la glycolyse et les étapes mitochondriales de respiration cellulaire sont montrées schématiquement.",
+  "triggers": [
+    "metabolisme energetique",
+    "ATP mitochondrie glycolyse",
+    "production energie cellulaire"
+  ],
+  "svg": "holograms/san-023-metabolisme-energetique.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "Des molécules entrent dans une mitochondrie en coupe et un symbole ATP en ressort; les flux n'indiquent aucun rendement."
+}

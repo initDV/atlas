@@ -1,0 +1,14 @@
+{
+  "id": "san-028-activite-physique-systemes",
+  "title_fr": "SAN-028 — Activité physique et systèmes corporels",
+  "domain_id": "health",
+  "description_fr": "Le mouvement mobilise les muscles et s'accompagne d'ajustements respiratoires et circulatoires selon l'activité et la personne.",
+  "triggers": [
+    "activite physique systemes corporels",
+    "muscles respiration circulation",
+    "mouvement coeur poumons"
+  ],
+  "svg": "holograms/san-028-activite-physique-systemes.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-07.md",
+  "animation_description_fr": "Une personne en foulée relie muscles, poumons et cœur par des voies distinctes sans prescription d'intensité."
+}

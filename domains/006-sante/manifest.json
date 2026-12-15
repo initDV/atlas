@@ -1,7 +1,7 @@
 {
   "domain_id": "health",
   "version": "0.1.0",
-  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-11.md",
   "holograms": [
     {
       "metadata": "holograms/san-001-niveaux-organisation-corps.json",
@@ -66,6 +66,142 @@
     {
       "metadata": "holograms/san-016-foie-et-metabolisme.json",
       "svg": "holograms/san-016-foie-et-metabolisme.svg"
+    },
+    {
+      "metadata": "holograms/san-017-reins-et-filtration.json",
+      "svg": "holograms/san-017-reins-et-filtration.svg"
+    },
+    {
+      "metadata": "holograms/san-018-equilibre-hydrique.json",
+      "svg": "holograms/san-018-equilibre-hydrique.svg"
+    },
+    {
+      "metadata": "holograms/san-019-thermoregulation.json",
+      "svg": "holograms/san-019-thermoregulation.svg"
+    },
+    {
+      "metadata": "holograms/san-020-immunite-innee-adaptative.json",
+      "svg": "holograms/san-020-immunite-innee-adaptative.svg"
+    },
+    {
+      "metadata": "holograms/san-021-macronutriments.json",
+      "svg": "holograms/san-021-macronutriments.svg"
+    },
+    {
+      "metadata": "holograms/san-022-micronutriments.json",
+      "svg": "holograms/san-022-micronutriments.svg"
+    },
+    {
+      "metadata": "holograms/san-023-metabolisme-energetique.json",
+      "svg": "holograms/san-023-metabolisme-energetique.svg"
+    },
+    {
+      "metadata": "holograms/san-024-hydratation-besoins-variables.json",
+      "svg": "holograms/san-024-hydratation-besoins-variables.svg"
+    },
+    {
+      "metadata": "holograms/san-025-fibres-et-digestion.json",
+      "svg": "holograms/san-025-fibres-et-digestion.svg"
+    },
+    {
+      "metadata": "holograms/san-026-sommeil-rythmes-circadiens.json",
+      "svg": "holograms/san-026-sommeil-rythmes-circadiens.svg"
+    },
+    {
+      "metadata": "holograms/san-027-phases-du-sommeil.json",
+      "svg": "holograms/san-027-phases-du-sommeil.svg"
+    },
+    {
+      "metadata": "holograms/san-028-activite-physique-systemes.json",
+      "svg": "holograms/san-028-activite-physique-systemes.svg"
+    },
+    {
+      "metadata": "holograms/san-029-stress-reponse-physiologique.json",
+      "svg": "holograms/san-029-stress-reponse-physiologique.svg"
+    },
+    {
+      "metadata": "holograms/san-030-vieillissement-variabilite.json",
+      "svg": "holograms/san-030-vieillissement-variabilite.svg"
+    },
+    {
+      "metadata": "holograms/san-031-agents-infectieux.json",
+      "svg": "holograms/san-031-agents-infectieux.svg"
+    },
+    {
+      "metadata": "holograms/san-032-voies-de-transmission.json",
+      "svg": "holograms/san-032-voies-de-transmission.svg"
+    },
+    {
+      "metadata": "holograms/san-033-chaine-de-transmission.json",
+      "svg": "holograms/san-033-chaine-de-transmission.svg"
+    },
+    {
+      "metadata": "holograms/san-034-vaccination-memoire-immunitaire.json",
+      "svg": "holograms/san-034-vaccination-memoire-immunitaire.svg"
+    },
+    {
+      "metadata": "holograms/san-035-antibiotiques-resistance.json",
+      "svg": "holograms/san-035-antibiotiques-resistance.svg"
+    },
+    {
+      "metadata": "holograms/san-036-hygiene-des-mains.json",
+      "svg": "holograms/san-036-hygiene-des-mains.svg"
+    },
+    {
+      "metadata": "holograms/san-037-prevention-niveaux.json",
+      "svg": "holograms/san-037-prevention-niveaux.svg"
+    },
+    {
+      "metadata": "holograms/san-038-depistage-diagnostic.json",
+      "svg": "holograms/san-038-depistage-diagnostic.svg"
+    },
+    {
+      "metadata": "holograms/san-039-incidence-prevalence.json",
+      "svg": "holograms/san-039-incidence-prevalence.svg"
+    },
+    {
+      "metadata": "holograms/san-040-risque-relatif-absolu.json",
+      "svg": "holograms/san-040-risque-relatif-absolu.svg"
+    },
+    {
+      "metadata": "holograms/san-041-determinants-sociaux-sante.json",
+      "svg": "holograms/san-041-determinants-sociaux-sante.svg"
+    },
+    {
+      "metadata": "holograms/san-042-acces-aux-soins.json",
+      "svg": "holograms/san-042-acces-aux-soins.svg"
+    },
+    {
+      "metadata": "holograms/san-043-sante-mentale-bien-etre.json",
+      "svg": "holograms/san-043-sante-mentale-bien-etre.svg"
+    },
+    {
+      "metadata": "holograms/san-044-handicap-environnement.json",
+      "svg": "holograms/san-044-handicap-environnement.svg"
+    },
+    {
+      "metadata": "holograms/san-045-sante-maternelle-developpement-prenatal.json",
+      "svg": "holograms/san-045-sante-maternelle-developpement-prenatal.svg"
+    },
+    {
+      "metadata": "holograms/san-046-developpement-enfant.json",
+      "svg": "holograms/san-046-developpement-enfant.svg"
+    },
+    {
+      "metadata": "holograms/san-047-maladies-chroniques-facteurs-risque.json",
+      "svg": "holograms/san-047-maladies-chroniques-facteurs-risque.svg"
+    },
+    {
+      "metadata": "holograms/san-048-epidemies-surveillance.json",
+      "svg": "holograms/san-048-epidemies-surveillance.svg"
+    },
+    {
+      "metadata": "holograms/san-049-communication-risque-sanitaire.json",
+      "svg": "holograms/san-049-communication-risque-sanitaire.svg"
+    },
+    {
+      "metadata": "holograms/san-050-litteratie-sante-decision-partagee.json",
+      "svg": "holograms/san-050-litteratie-sante-decision-partagee.svg"
     }
   ]
 }

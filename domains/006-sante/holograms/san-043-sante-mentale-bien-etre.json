@@ -1,0 +1,14 @@
+{
+  "id": "san-043-sante-mentale-bien-etre",
+  "title_fr": "SAN-043 — Santé mentale et bien-être",
+  "domain_id": "health",
+  "description_fr": "La santé mentale comprend le bien-être et varie avec des facteurs biologiques, psychologiques et sociaux; une émotion isolée n'établit pas un diagnostic.",
+  "triggers": [
+    "sante mentale bien etre",
+    "soutien social repos activite",
+    "facteurs bien etre mental"
+  ],
+  "svg": "holograms/san-043-sante-mentale-bien-etre.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-10.md",
+  "animation_description_fr": "Une personne est reliée à des soutiens et activités sans score ni étiquette diagnostique."
+}

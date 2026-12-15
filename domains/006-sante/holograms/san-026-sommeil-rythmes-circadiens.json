@@ -1,0 +1,14 @@
+{
+  "id": "san-026-sommeil-rythmes-circadiens",
+  "title_fr": "SAN-026 — Sommeil et rythmes circadiens",
+  "domain_id": "health",
+  "description_fr": "La lumière peut synchroniser l'horloge circadienne centrale et contribuer au calendrier veille-sommeil; les rythmes varient selon les personnes.",
+  "triggers": [
+    "sommeil rythmes circadiens",
+    "lumiere horloge interne",
+    "veille repos cycle jour nuit"
+  ],
+  "svg": "holograms/san-026-sommeil-rythmes-circadiens.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-06.md",
+  "animation_description_fr": "Une horloge jour-nuit relie la lumière captée par l'œil à une région cérébrale et au rythme veille-repos."
+}
