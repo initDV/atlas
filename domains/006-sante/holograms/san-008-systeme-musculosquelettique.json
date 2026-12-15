@@ -1,0 +1,14 @@
+{
+  "id": "san-008-systeme-musculosquelettique",
+  "title_fr": "SAN-008 — Système musculosquelettique",
+  "domain_id": "health",
+  "description_fr": "Au coude, un muscle squelettique transmet sa traction par un tendon à l’avant-bras; l’articulation permet le mouvement des os.",
+  "triggers": [
+    "systeme musculosquelettique",
+    "muscle os articulation mouvement",
+    "coude biceps tendon"
+  ],
+  "svg": "holograms/san-008-systeme-musculosquelettique.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "La contraction du biceps est suivie d’une traction tendineuse et d’une flexion lente de l’avant-bras autour du coude."
+}

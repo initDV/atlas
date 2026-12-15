@@ -1,0 +1,14 @@
+{
+  "id": "san-011-circulation-sanguine",
+  "title_fr": "SAN-011 — Circulation sanguine",
+  "domain_id": "health",
+  "description_fr": "Le circuit pulmonaire relie cœur et poumons; le circuit systémique distribue le sang aux tissus et le ramène au cœur.",
+  "triggers": [
+    "circulation sanguine",
+    "circuit pulmonaire systemique",
+    "trajet sang coeur poumons tissus"
+  ],
+  "svg": "holograms/san-011-circulation-sanguine.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Des repères lumineux progressent lentement sur les voies pulmonaire et systémique, de façon continue entre cœur, poumons et tissus."
+}

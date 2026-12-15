@@ -1,7 +1,7 @@
 {
   "domain_id": "health",
   "version": "0.1.0",
-  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
   "holograms": [
     {
       "metadata": "holograms/san-001-niveaux-organisation-corps.json",
@@ -26,6 +26,26 @@
     {
       "metadata": "holograms/san-006-reflexe-reponse-nerveuse.json",
       "svg": "holograms/san-006-reflexe-reponse-nerveuse.svg"
+    },
+    {
+      "metadata": "holograms/san-007-systeme-endocrinien.json",
+      "svg": "holograms/san-007-systeme-endocrinien.svg"
+    },
+    {
+      "metadata": "holograms/san-008-systeme-musculosquelettique.json",
+      "svg": "holograms/san-008-systeme-musculosquelettique.svg"
+    },
+    {
+      "metadata": "holograms/san-009-peau-et-barrieres-corporelles.json",
+      "svg": "holograms/san-009-peau-et-barrieres-corporelles.svg"
+    },
+    {
+      "metadata": "holograms/san-010-sang-et-composants.json",
+      "svg": "holograms/san-010-sang-et-composants.svg"
+    },
+    {
+      "metadata": "holograms/san-011-circulation-sanguine.json",
+      "svg": "holograms/san-011-circulation-sanguine.svg"
     }
   ]
 }
