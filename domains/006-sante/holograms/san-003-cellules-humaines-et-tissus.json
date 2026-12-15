@@ -1,0 +1,13 @@
+{
+  "id": "san-003-cellules-humaines-et-tissus",
+  "title_fr": "SAN-003 — Cellules humaines et tissus",
+  "domain_id": "health",
+  "description_fr": "Les tissus épithélial, conjonctif, musculaire et nerveux se distinguent par l’organisation de leurs cellules et de leur matrice.",
+  "triggers": [
+    "cellules humaines et tissus",
+    "quatre types tissus"
+  ],
+  "svg": "holograms/san-003-cellules-humaines-et-tissus.svg",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Quatre architectures tissulaires en relief montrent cellules serrées, matrice fibreuse, fibres contractiles et neurone ramifié."
+}

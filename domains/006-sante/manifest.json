@@ -1,11 +1,31 @@
 {
   "domain_id": "health",
   "version": "0.1.0",
-  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-01.md",
+  "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
   "holograms": [
     {
       "metadata": "holograms/san-001-niveaux-organisation-corps.json",
       "svg": "holograms/san-001-niveaux-organisation-corps.svg"
+    },
+    {
+      "metadata": "holograms/san-002-plans-anatomiques.json",
+      "svg": "holograms/san-002-plans-anatomiques.svg"
+    },
+    {
+      "metadata": "holograms/san-003-cellules-humaines-et-tissus.json",
+      "svg": "holograms/san-003-cellules-humaines-et-tissus.svg"
+    },
+    {
+      "metadata": "holograms/san-004-homeostasie.json",
+      "svg": "holograms/san-004-homeostasie.svg"
+    },
+    {
+      "metadata": "holograms/san-005-systeme-nerveux-central-peripherique.json",
+      "svg": "holograms/san-005-systeme-nerveux-central-peripherique.svg"
+    },
+    {
+      "metadata": "holograms/san-006-reflexe-reponse-nerveuse.json",
+      "svg": "holograms/san-006-reflexe-reponse-nerveuse.svg"
     }
   ]
 }
