@@ -140,6 +140,34 @@
       },
       "access": "free",
       "price_label": ""
+    },
+    {
+      "domain_id": "health",
+      "slug": "006-sante",
+      "title_fr": "Santé et corps humain",
+      "version": "0.1.0",
+      "file": "006-sante-v0.1.0.zip",
+      "url": "https://github.com/initDV/atlas/releases/latest/download/006-sante-latest.zip",
+      "size_bytes": 130175,
+      "sha256": "20cfb152357cc21e82bcdc7dfe46a98596885dd94e2504c1d6992a44e7447960",
+      "hologram_count": 50,
+      "icon": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/icon-006-sante.svg",
+        "size_bytes": 474,
+        "sha256": "ee78c20b21beff0f357096203f073703d9fe249af8e7a0ed57762ee7d490aedf"
+      },
+      "catalog": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/006-sante-catalog.json",
+        "size_bytes": 9080,
+        "sha256": "61e7725c8b43d6c4da61849335ca3e3e1204bc352425b2e51452f29739472688"
+      },
+      "miniatures": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-006-sante.zip",
+        "size_bytes": 214823,
+        "sha256": "70593461fff940838eff1e31f4c8eea8fe38b8db220f41f3c7f962b1963cf224"
+      },
+      "access": "free",
+      "price_label": ""
     }
   ]
 }
