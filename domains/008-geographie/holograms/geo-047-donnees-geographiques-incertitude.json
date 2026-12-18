@@ -1,0 +1,14 @@
+{
+  "id": "geo-047-donnees-geographiques-incertitude",
+  "title_fr": "GEO-047 — Données géographiques et incertitude",
+  "domain_id": "geography",
+  "description_fr": "Date, résolution, couverture et indicateurs qualité décrivent limites; haute résolution ne garantit pas exactitude.",
+  "triggers": [
+    "données géographiques et incertitude",
+    "données géographiques et incertitude géographie cartographie",
+    "donnees geographiques incertitude"
+  ],
+  "svg": "holograms/geo-047-donnees-geographiques-incertitude.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les couches documentaires se dévoilent progressivement."
+}

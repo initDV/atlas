@@ -1,0 +1,14 @@
+{
+  "id": "geo-039-frontieres-territoires-politiques",
+  "title_fr": "GEO-039 — Frontières et territoires politiques",
+  "domain_id": "geography",
+  "description_fr": "Une frontière politique est une délimitation historique et juridique dont le statut doit être sourcé et daté.",
+  "triggers": [
+    "frontières et territoires politiques",
+    "frontières et territoires politiques géographie cartographie",
+    "frontieres territoires politiques"
+  ],
+  "svg": "holograms/geo-039-frontieres-territoires-politiques.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Les traits de frontière apparaissent successivement."
+}

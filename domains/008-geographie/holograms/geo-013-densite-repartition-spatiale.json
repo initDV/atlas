@@ -1,0 +1,14 @@
+{
+  "id": "geo-013-densite-repartition-spatiale",
+  "title_fr": "GEO-013 — Densité et répartition",
+  "domain_id": "geography",
+  "description_fr": "La densité moyenne et la concentration spatiale sont différentes; les unités d’agrégation peuvent modifier le motif.",
+  "triggers": [
+    "densité et répartition",
+    "densité et répartition géographie cartographie",
+    "densite repartition spatiale"
+  ],
+  "svg": "holograms/geo-013-densite-repartition-spatiale.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les points se regroupent puis s’espacent."
+}

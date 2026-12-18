@@ -1,0 +1,18 @@
+# Domaine 008 — Recherche préalable, lot GEO-031–040
+
+Sources et garde-fous consignés avant réalisation du lot. Les visuels sont conceptuels, sans statistiques ou limites climatiques absolues inventées.
+
+| Sujet | Faits retenus et précautions | Sources |
+|---|---|---|
+| GEO-031 Population et âge | Fécondité, mortalité, migrations et structure par âge forment des trajectoires démographiques hétérogènes; données datées et sources nationales/importantes. | UN DESA, *World Population Prospects 2024: Summary of Results*, https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf |
+| GEO-032 Transition démographique | Le modèle décrit des transitions de fécondité et mortalité, mais ne doit pas devenir une trajectoire universelle ou obligatoire. | UN DESA, *World Population Prospects 2024*, https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf |
+| GEO-033 Migrations | Distinguer migration interne/internationale, temporaire/durable et déplacement; les motifs et contraintes peuvent coexister. | OIM, *Glossary on Migration*, https://publications.iom.int/system/files/pdf/iml25_1.pdf |
+| GEO-034 Urbanisation | Croissance de population, densification et extension bâtie sont des phénomènes distincts; définition urbaine statistique n’est pas nécessairement administrative. | UN-Habitat, *World Cities Report 2022 — Degree of Urbanization*, https://unhabitat.org/sites/default/files/2022/07/chapter_2_wcr_2022.pdf ; Commission européenne et partenaires, *Methodological Manual to Define Cities, Towns and Rural Areas*, https://documents1.worldbank.org/curated/en/837011617092867075/pdf/A-Methodological-Manual-to-Define-Cities-Towns-and-Rural-Areas-for-International-Comparisons.pdf |
+| GEO-035 Morphologie urbaine | Trame de rues, îlots, bâti et fonctions évoluent; fonctions mixtes et changements d’usage empêchent de figer un quartier dans une seule catégorie. | UN-Habitat, *World Cities Report 2022*, https://unhabitat.org/wcr/ ; European Commission, *Degree of Urbanisation*, https://ghsl.jrc.ec.europa.eu/degurba.php |
+| GEO-036 Accessibilité | L’accès dépend des destinations, réseau, mode, temps et obstacles; distance en ligne droite ne suffit pas. | Banque mondiale, *Measuring access to rural populations*, https://blogs.worldbank.org/en/opendata/road-sustainable-growth-measuring-access-rural-populations-0 |
+| GEO-037 Réseaux de transport | Nœuds/corridors décrivent la structure du réseau; flux, capacité et fréquence exigent des mesures distinctes et datées. | Banque mondiale, *Rural Transport and Rural Development*, https://openknowledge.worldbank.org/server/api/core/bitstreams/0afbd2de-8ca0-5dbd-a987-72d378186b05/content |
+| GEO-038 Espaces ruraux | Les moyens de vie ruraux combinent cultures, élevage, ressources, marchés, services et revenus diversifiés. | FAO, *Farming Systems and Poverty*, https://www.fao.org/4/ac349e/ac349e03.htm |
+| GEO-039 Frontières | Les lignes politiques ont des fondements juridiques et historiques; sources, date et statut de contestation/inconnu doivent être explicites. | Banque mondiale, *Official Boundaries*, https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries |
+| GEO-040 Régions | Régions administratives, fonctionnelles et culturelles s’appuient sur des critères différents; elles peuvent se chevaucher. | Commission européenne et partenaires, *Methodological Manual to Define Cities, Towns and Rural Areas*, https://documents1.worldbank.org/curated/en/837011617092867075/pdf/A-Methodological-Manual-to-Define-Cities-Towns-and-Rural-Areas-for-International-Comparisons.pdf |
+
+Les représentations n’affichent ni effectifs, limites contestées ni taux réels. La documentation précise les divergences de définition et d’échelle.

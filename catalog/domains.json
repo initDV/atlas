@@ -56,6 +56,14 @@
       "manifest": "../domains/007-histoire/manifest.json",
       "version": "0.1.0",
       "hologram_count": 50
+    },
+    {
+      "domain_id": "geography",
+      "slug": "008-geographie",
+      "title_fr": "Géographie et cartographie",
+      "manifest": "../domains/008-geographie/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 50
     }
   ]
 }

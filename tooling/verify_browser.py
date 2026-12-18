@@ -40,7 +40,9 @@ def main() -> None:
                 check(page.locator(".preview-toggle").count() == count, f"preview controls expected {count}, got {page.locator('.preview-toggle').count()}")
                 print(f"Chromium: galerie responsive chargée avec {count} commandes individuelles", flush=True)
 
-                page.screenshot(path=str(artifact_dir / "gallery-mobile.png"), full_page=True)
+                # The growing one-card-per-item catalogue can exceed Chromium's maximum
+                # full-page texture height; capture a representative mobile viewport.
+                page.screenshot(path=str(artifact_dir / "gallery-mobile.png"), full_page=False)
                 page.locator(".preview-toggle").first.click()
                 check(page.locator(".card").first.locator(".still").is_visible(), "per-card button did not show the still preview")
                 check(page.locator(".card").first.locator(".preview-toggle").get_attribute("aria-pressed") == "true", "per-card aria-pressed not true")

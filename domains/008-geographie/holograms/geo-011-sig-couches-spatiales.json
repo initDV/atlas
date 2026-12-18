@@ -1,0 +1,14 @@
+{
+  "id": "geo-011-sig-couches-spatiales",
+  "title_fr": "GEO-011 — Systèmes d’information géographique",
+  "domain_id": "geography",
+  "description_fr": "Un SIG analyse des données géoréférencées en couches; leur superposition ne suffit pas à établir une causalité.",
+  "triggers": [
+    "systèmes d’information géographique",
+    "systèmes d’information géographique géographie cartographie",
+    "sig couches spatiales"
+  ],
+  "svg": "holograms/geo-011-sig-couches-spatiales.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les couches glissent l’une au-dessus de l’autre."
+}

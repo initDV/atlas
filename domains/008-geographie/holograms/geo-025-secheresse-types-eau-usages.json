@@ -1,0 +1,14 @@
+{
+  "id": "geo-025-secheresse-types-eau-usages",
+  "title_fr": "GEO-025 — Sécheresse et disponibilité de l’eau",
+  "domain_id": "geography",
+  "description_fr": "Les sécheresses météorologique, agricole, hydrologique et socio-économique diffèrent par indicateurs et impacts.",
+  "triggers": [
+    "sécheresse et disponibilité de l’eau",
+    "sécheresse et disponibilité de l’eau géographie cartographie",
+    "secheresse types eau usages"
+  ],
+  "svg": "holograms/geo-025-secheresse-types-eau-usages.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le niveau de la réserve baisse lentement."
+}

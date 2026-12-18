@@ -1,0 +1,13 @@
+{
+  "id": "geo-046-cartographie-participative",
+  "title_fr": "GEO-046 — Cartographie participative",
+  "domain_id": "geography",
+  "description_fr": "Une démarche responsable prévoit consentement, contrôle du partage et restitution; les données sensibles peuvent rester privées.",
+  "triggers": [
+    "cartographie participative",
+    "cartographie participative géographie cartographie"
+  ],
+  "svg": "holograms/geo-046-cartographie-participative.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les marqueurs de contribution apparaissent un à un."
+}

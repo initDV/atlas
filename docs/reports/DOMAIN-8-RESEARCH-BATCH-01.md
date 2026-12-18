@@ -1,0 +1,18 @@
+# Domaine 008 — Recherche préalable, lot GEO-001–010
+
+Références de travail consignées avant création des visuels. Les dix illustrations seront des schémas conceptuels, sans fonds de carte factuels ni données locales inventées.
+
+| Sujet | Repères factuels et précautions | Sources |
+|---|---|---|
+| GEO-001 Globe et carte | Toute projection plane déforme au moins une propriété géométrique; représenter les compromis plutôt qu’une carte plane « parfaite ». | NASA Earth Observatory, *Map Projections*, https://earthobservatory.nasa.gov/features/Maps ; USGS, *What are map projections?*, https://www.usgs.gov/faqs/what-are-map-projections |
+| GEO-002 Latitude et longitude | Latitude mesure la position angulaire au nord/sud de l’équateur; longitude à l’est/ouest d’un méridien de référence. Les coordonnées exigent un datum/référentiel pour une localisation précise. | NOAA National Ocean Service, *Latitude and Longitude*, https://oceanservice.noaa.gov/facts/longitude.html |
+| GEO-003 Parallèles majeurs | Équateur, tropiques et cercles polaires sont des repères définis par la géométrie et l’inclinaison de l’axe; les dessiner comme lignes conventionnelles, sans frontières climatiques absolues. | NASA Space Place, *What is latitude and longitude?*, https://spaceplace.nasa.gov/latitude-longitude/en/ |
+| GEO-004 Méridiens et fuseaux | Le temps solaire est lié à la longitude, mais les fuseaux civils sont des conventions politiques, avec exceptions et changements saisonniers. | IANA, *Time Zone Database*, https://www.iana.org/time-zones ; NOAA, *Time Zones*, https://www.ncei.noaa.gov/products/time-tables |
+| GEO-005 Échelle | L’échelle est un rapport entre distance cartographique et distance correspondante; elle dépend de la projection et du support. Distinguer grande échelle (petite emprise détaillée) et petite échelle (grande emprise). | National Geographic Society, *Map Scale*, https://education.nationalgeographic.org/resource/map-scale/ |
+| GEO-006 Légende | Les symboles, catégories, unités et périodes gouvernent l’interprétation; un symbole n’a pas de signification universelle hors de sa légende. | USGS, *Topographic Map Symbols*, https://www.usgs.gov/programs/national-geospatial-program/topographic-map-symbols |
+| GEO-007 Projections | Les projections privilégient différentes propriétés (surface, forme, distance ou direction) et induisent des déformations variant selon lieu et échelle. | USGS, *Map Projections*, https://www.usgs.gov/programs/national-geospatial-program/map-projections |
+| GEO-008 Mercator | Mercator conserve localement les angles et sert à certaines navigations; l’échelle augmente avec la latitude et les superficies élevées paraissent agrandies. | NASA Earth Observatory, *Map Projections*, https://earthobservatory.nasa.gov/features/Maps |
+| GEO-009 Classes thématiques | Lire variable, unité, période, dénominateur et seuils avant de comparer des classes; des méthodes différentes changent l’apparence du motif. | Esri, *Create and use a choropleth map*, https://doc.arcgis.com/en/insights/2023.2/create/choropleth-maps.htm |
+| GEO-010 Courbes de niveau | Une courbe relie des points de même altitude; l’espacement traduit la pente selon l’équidistance et l’échelle de la carte. | USGS, *Topographic Maps*, https://www.usgs.gov/programs/national-geospatial-program/topographic-maps |
+
+Les rendus éviteront coordonnées réelles, valeurs mesurées ou frontières géopolitiques litigieuses. Les légendes sont pédagogiques et non des données observées.

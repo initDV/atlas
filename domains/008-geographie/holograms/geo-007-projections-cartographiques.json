@@ -1,0 +1,13 @@
+{
+  "id": "geo-007-projections-cartographiques",
+  "title_fr": "GEO-007 — Projections cartographiques",
+  "domain_id": "geography",
+  "description_fr": "Les projections cartographiques privilégient différentes propriétés et produisent des déformations selon la latitude.",
+  "triggers": [
+    "projections cartographiques",
+    "projections cartographiques géographie cartographie"
+  ],
+  "svg": "holograms/geo-007-projections-cartographiques.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le contour se transforme doucement du globe vers le plan."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "geo-032-transition-demographique",
+  "title_fr": "GEO-032 — Transition démographique",
+  "domain_id": "geography",
+  "description_fr": "Le modèle de transition décrit des variations de fécondité et mortalité, sans imposer une trajectoire universelle.",
+  "triggers": [
+    "transition démographique",
+    "transition démographique géographie cartographie",
+    "transition demographique"
+  ],
+  "svg": "holograms/geo-032-transition-demographique.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Les courbes évoluent lentement sans imposer de trajectoire universelle."
+}

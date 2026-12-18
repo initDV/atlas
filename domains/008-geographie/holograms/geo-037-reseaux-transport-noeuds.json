@@ -1,0 +1,14 @@
+{
+  "id": "geo-037-reseaux-transport-noeuds",
+  "title_fr": "GEO-037 — Réseaux de transport et nœuds",
+  "domain_id": "geography",
+  "description_fr": "Un réseau relie nœuds et corridors; les flux réels exigent des données de capacité et de fréquence.",
+  "triggers": [
+    "réseaux de transport et nœuds",
+    "réseaux de transport et nœuds géographie cartographie",
+    "reseaux transport noeuds"
+  ],
+  "svg": "holograms/geo-037-reseaux-transport-noeuds.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un flux parcourt les corridors et leurs nœuds."
+}

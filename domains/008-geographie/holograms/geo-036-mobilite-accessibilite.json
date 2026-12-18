@@ -1,0 +1,14 @@
+{
+  "id": "geo-036-mobilite-accessibilite",
+  "title_fr": "GEO-036 — Mobilité et accessibilité",
+  "domain_id": "geography",
+  "description_fr": "L’accessibilité dépend des destinations, réseaux, modes, temps et obstacles; la distance directe seule ne suffit pas.",
+  "triggers": [
+    "mobilité et accessibilité",
+    "mobilité et accessibilité géographie cartographie",
+    "mobilite accessibilite"
+  ],
+  "svg": "holograms/geo-036-mobilite-accessibilite.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le trajet lumineux suit le réseau vers un service."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "geo-049-cartes-flux-mouvements",
+  "title_fr": "GEO-049 — Cartes de flux et mouvements",
+  "domain_id": "geography",
+  "description_fr": "Les flèches indiquent des directions et largeurs relatives; unités, période et caractère schématique doivent être précisés.",
+  "triggers": [
+    "cartes de flux et mouvements",
+    "cartes de flux et mouvements géographie cartographie",
+    "cartes flux mouvements"
+  ],
+  "svg": "holograms/geo-049-cartes-flux-mouvements.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les flèches se déplacent lentement entre les nœuds."
+}

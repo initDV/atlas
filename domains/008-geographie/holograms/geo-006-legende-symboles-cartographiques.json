@@ -1,0 +1,14 @@
+{
+  "id": "geo-006-legende-symboles-cartographiques",
+  "title_fr": "GEO-006 — Légende et symboles",
+  "domain_id": "geography",
+  "description_fr": "Les symboles cartographiques s’interprètent selon une légende, ses unités, catégories et conventions.",
+  "triggers": [
+    "légende et symboles",
+    "légende et symboles géographie cartographie",
+    "legende symboles cartographiques"
+  ],
+  "svg": "holograms/geo-006-legende-symboles-cartographiques.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les symboles apparaissent un à un."
+}

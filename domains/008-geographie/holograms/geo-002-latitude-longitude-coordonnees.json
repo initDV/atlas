@@ -1,0 +1,14 @@
+{
+  "id": "geo-002-latitude-longitude-coordonnees",
+  "title_fr": "GEO-002 — Latitude et longitude",
+  "domain_id": "geography",
+  "description_fr": "La latitude situe un point au nord ou au sud de l’équateur; la longitude à l’est ou à l’ouest du méridien de référence.",
+  "triggers": [
+    "latitude et longitude",
+    "latitude et longitude géographie cartographie",
+    "latitude longitude coordonnees"
+  ],
+  "svg": "holograms/geo-002-latitude-longitude-coordonnees.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le point se déplace le long des coordonnées."
+}

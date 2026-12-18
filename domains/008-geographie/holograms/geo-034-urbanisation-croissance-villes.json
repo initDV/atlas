@@ -1,0 +1,14 @@
+{
+  "id": "geo-034-urbanisation-croissance-villes",
+  "title_fr": "GEO-034 — Urbanisation et croissance des villes",
+  "domain_id": "geography",
+  "description_fr": "Urbanisation peut combiner densification, extension continue et développement périphérique discontinu.",
+  "triggers": [
+    "urbanisation et croissance des villes",
+    "urbanisation et croissance des villes géographie cartographie",
+    "urbanisation croissance villes"
+  ],
+  "svg": "holograms/geo-034-urbanisation-croissance-villes.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Les bâtiments s’étendent progressivement autour du centre."
+}

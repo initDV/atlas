@@ -1,0 +1,14 @@
+{
+  "id": "geo-024-cycle-eau-bassin",
+  "title_fr": "GEO-024 — Cycle de l’eau",
+  "domain_id": "geography",
+  "description_fr": "Évaporation, condensation, précipitation, infiltration et ruissellement relient atmosphère et bassin.",
+  "triggers": [
+    "cycle de l’eau",
+    "cycle de l’eau géographie cartographie",
+    "cycle eau bassin"
+  ],
+  "svg": "holograms/geo-024-cycle-eau-bassin.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les flèches parcourent doucement le cycle."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "geo-010-contours-topographiques",
+  "title_fr": "GEO-010 — Courbes topographiques",
+  "domain_id": "geography",
+  "description_fr": "Les courbes de niveau joignent des altitudes égales; espacement, pente et équidistance guident la lecture.",
+  "triggers": [
+    "courbes topographiques",
+    "courbes topographiques géographie cartographie",
+    "contours topographiques"
+  ],
+  "svg": "holograms/geo-010-contours-topographiques.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le tracé suit lentement les courbes du relief."
+}

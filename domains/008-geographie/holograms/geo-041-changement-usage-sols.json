@@ -1,0 +1,14 @@
+{
+  "id": "geo-041-changement-usage-sols",
+  "title_fr": "GEO-041 — Changement d’usage des sols",
+  "domain_id": "geography",
+  "description_fr": "Couverture du sol décrit des classes biophysiques; usage humain et cause d’un changement demandent d’autres éléments.",
+  "triggers": [
+    "changement d’usage des sols",
+    "changement d’usage des sols géographie cartographie",
+    "changement usage sols"
+  ],
+  "svg": "holograms/geo-041-changement-usage-sols.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le repère de date glisse entre deux configurations schématiques."
+}
