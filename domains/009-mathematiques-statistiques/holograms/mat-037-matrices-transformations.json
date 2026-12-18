@@ -1,0 +1,14 @@
+{
+  "id": "mat-037-matrices-transformations",
+  "title_fr": "MAT-037 — Matrices et transformations",
+  "domain_id": "mathematics",
+  "description_fr": "Une matrice représente une transformation linéaire et envoie des vecteurs d’entrée vers des vecteurs transformés.",
+  "triggers": [
+    "matrices et transformations",
+    "matrices et transformations mathématiques statistiques",
+    "matrices transformations"
+  ],
+  "svg": "holograms/mat-037-matrices-transformations.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La grille se déforme sous l’action d’une transformation matricielle."
+}

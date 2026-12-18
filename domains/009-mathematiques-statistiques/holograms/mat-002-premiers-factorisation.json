@@ -1,0 +1,14 @@
+{
+  "id": "mat-002-premiers-factorisation",
+  "title_fr": "MAT-002 — Premiers et facteurs",
+  "domain_id": "mathematics",
+  "description_fr": "Un entier composé peut être décomposé en facteurs premiers; 1 n’est ni premier ni composé.",
+  "triggers": [
+    "premiers et facteurs",
+    "premiers et facteurs mathématiques statistiques",
+    "premiers factorisation"
+  ],
+  "svg": "holograms/mat-002-premiers-factorisation.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les branches décomposent l’entier en facteurs."
+}

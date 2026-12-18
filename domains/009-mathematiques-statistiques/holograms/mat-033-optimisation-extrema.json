@@ -1,0 +1,14 @@
+{
+  "id": "mat-033-optimisation-extrema",
+  "title_fr": "MAT-033 — Optimisation et extrema",
+  "domain_id": "mathematics",
+  "description_fr": "Un problème d’optimisation cherche des extrêmes sur un domaine; les contraintes déterminent les candidats pertinents.",
+  "triggers": [
+    "optimisation et extrema",
+    "optimisation et extrema mathématiques statistiques",
+    "optimisation extrema"
+  ],
+  "svg": "holograms/mat-033-optimisation-extrema.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le sommet candidat s’allume dans l’intervalle autorisé."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mat-016-polynomes-racines",
+  "title_fr": "MAT-016 — Polynômes et racines",
+  "domain_id": "mathematics",
+  "description_fr": "Les racines réelles d’un polynôme sont les valeurs qui annulent le polynôme et où son graphe touche ou traverse l’axe.",
+  "triggers": [
+    "polynômes et racines",
+    "polynômes et racines mathématiques statistiques",
+    "polynomes racines"
+  ],
+  "svg": "holograms/mat-016-polynomes-racines.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le tracé parcourt les racines et les changements de signe."
+}

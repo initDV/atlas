@@ -1,0 +1,14 @@
+{
+  "id": "mat-042-mediane-quartiles-boite",
+  "title_fr": "MAT-042 — Médiane et quartiles",
+  "domain_id": "mathematics",
+  "description_fr": "La médiane partage les données ordonnées en deux moitiés; les quartiles et l’IQR décrivent leur position.",
+  "triggers": [
+    "médiane et quartiles",
+    "médiane et quartiles mathématiques statistiques",
+    "mediane quartiles boite"
+  ],
+  "svg": "holograms/mat-042-mediane-quartiles-boite.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le repère parcourt la boîte et ses cinq positions caractéristiques."
+}

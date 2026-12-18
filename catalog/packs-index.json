@@ -224,6 +224,34 @@
       },
       "access": "free",
       "price_label": ""
+    },
+    {
+      "domain_id": "mathematics",
+      "slug": "009-mathematiques-statistiques",
+      "title_fr": "Mathématiques et statistiques",
+      "version": "0.1.0",
+      "file": "009-mathematiques-statistiques-v0.1.0.zip",
+      "url": "https://github.com/initDV/atlas/releases/latest/download/009-mathematiques-statistiques-latest.zip",
+      "size_bytes": 94762,
+      "sha256": "a0fd1f8a9babc68fe9b1f62e427383087f5389518f459a74d0151a19e314eb92",
+      "hologram_count": 50,
+      "icon": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/icon-009-mathematiques-statistiques.svg",
+        "size_bytes": 310,
+        "sha256": "345322202eef054fce9f9868c0b7da408b92bd1f262c58c631d6f838c077e732"
+      },
+      "catalog": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/009-mathematiques-statistiques-catalog.json",
+        "size_bytes": 8739,
+        "sha256": "6db455b115e5fdf8113f62c6b96245b77b5cc2765554a39c6e9599c92b320bda"
+      },
+      "miniatures": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-009-mathematiques-statistiques.zip",
+        "size_bytes": 152525,
+        "sha256": "d3dd5e822cb3390c8fee42036eba0cc27b52ab944a0416a6be301fa6fe237bd0"
+      },
+      "access": "free",
+      "price_label": ""
     }
   ]
 }

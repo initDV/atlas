@@ -1,0 +1,14 @@
+{
+  "id": "mat-019-cercle-trigonometrique",
+  "title_fr": "MAT-019 — Cercle trigonométrique",
+  "domain_id": "mathematics",
+  "description_fr": "Sur le cercle unité, cosinus et sinus sont respectivement les coordonnées horizontale et verticale du point.",
+  "triggers": [
+    "cercle trigonométrique",
+    "cercle trigonométrique mathématiques statistiques",
+    "cercle trigonometrique"
+  ],
+  "svg": "holograms/mat-019-cercle-trigonometrique.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le rayon tourne et ses coordonnées suivent le cercle unité."
+}

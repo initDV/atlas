@@ -1,0 +1,14 @@
+{
+  "id": "mat-007-logique-quantificateurs",
+  "title_fr": "MAT-007 — Logique et quantificateurs",
+  "domain_id": "mathematics",
+  "description_fr": "Une proposition logique peut être évaluée comme vraie ou fausse; « tous » et « certains » ont des portées différentes.",
+  "triggers": [
+    "logique et quantificateurs",
+    "logique et quantificateurs mathématiques statistiques",
+    "logique quantificateurs"
+  ],
+  "svg": "holograms/mat-007-logique-quantificateurs.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les éléments testent une inclusion puis une intersection."
+}

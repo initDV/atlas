@@ -1,0 +1,14 @@
+{
+  "id": "mat-003-fractions-rapports",
+  "title_fr": "MAT-003 — Fractions et proportions",
+  "domain_id": "mathematics",
+  "description_fr": "Des fractions équivalentes représentent la même valeur; un rapport compare deux quantités.",
+  "triggers": [
+    "fractions et proportions",
+    "fractions et proportions mathématiques statistiques",
+    "fractions rapports"
+  ],
+  "svg": "holograms/mat-003-fractions-rapports.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "La barre de fraction se transforme en partage de parts égales."
+}

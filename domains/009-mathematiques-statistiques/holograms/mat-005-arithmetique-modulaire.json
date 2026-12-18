@@ -1,0 +1,14 @@
+{
+  "id": "mat-005-arithmetique-modulaire",
+  "title_fr": "MAT-005 — Arithmétique modulo",
+  "domain_id": "mathematics",
+  "description_fr": "L’arithmétique modulo n classe les entiers selon le reste de leur division par n.",
+  "triggers": [
+    "arithmétique modulo",
+    "arithmétique modulo mathématiques statistiques",
+    "arithmetique modulaire"
+  ],
+  "svg": "holograms/mat-005-arithmetique-modulaire.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un repère effectue lentement un tour dans le cycle des restes."
+}

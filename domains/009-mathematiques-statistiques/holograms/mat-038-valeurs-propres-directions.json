@@ -1,0 +1,14 @@
+{
+  "id": "mat-038-valeurs-propres-directions",
+  "title_fr": "MAT-038 — Valeurs propres et directions",
+  "domain_id": "mathematics",
+  "description_fr": "Un vecteur propre non nul d’une transformation linéaire conserve sa direction et est multiplié par une valeur propre.",
+  "triggers": [
+    "valeurs propres et directions",
+    "valeurs propres et directions mathématiques statistiques",
+    "valeurs propres directions"
+  ],
+  "svg": "holograms/mat-038-valeurs-propres-directions.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le vecteur invariant s’allonge sans changer de direction."
+}

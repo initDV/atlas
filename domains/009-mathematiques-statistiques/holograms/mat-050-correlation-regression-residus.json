@@ -1,0 +1,14 @@
+{
+  "id": "mat-050-correlation-regression-residus",
+  "title_fr": "MAT-050 — Corrélation et régression",
+  "domain_id": "mathematics",
+  "description_fr": "Une corrélation linéaire décrit une association; une droite de régression n’établit pas une causalité.",
+  "triggers": [
+    "corrélation et régression",
+    "corrélation et régression mathématiques statistiques",
+    "correlation regression residus"
+  ],
+  "svg": "holograms/mat-050-correlation-regression-residus.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La droite s’ajuste au nuage et les résidus restent visibles."
+}

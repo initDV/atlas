@@ -1,0 +1,207 @@
+{
+  "domain_id": "mathematics",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-9-TOPICS.md",
+  "holograms": [
+    {
+      "metadata": "holograms/mat-001-ensembles-nombres.json",
+      "svg": "holograms/mat-001-ensembles-nombres.svg"
+    },
+    {
+      "metadata": "holograms/mat-002-premiers-factorisation.json",
+      "svg": "holograms/mat-002-premiers-factorisation.svg"
+    },
+    {
+      "metadata": "holograms/mat-003-fractions-rapports.json",
+      "svg": "holograms/mat-003-fractions-rapports.svg"
+    },
+    {
+      "metadata": "holograms/mat-004-puissances-notation-scientifique.json",
+      "svg": "holograms/mat-004-puissances-notation-scientifique.svg"
+    },
+    {
+      "metadata": "holograms/mat-005-arithmetique-modulaire.json",
+      "svg": "holograms/mat-005-arithmetique-modulaire.svg"
+    },
+    {
+      "metadata": "holograms/mat-006-suites-recurrence.json",
+      "svg": "holograms/mat-006-suites-recurrence.svg"
+    },
+    {
+      "metadata": "holograms/mat-007-logique-quantificateurs.json",
+      "svg": "holograms/mat-007-logique-quantificateurs.svg"
+    },
+    {
+      "metadata": "holograms/mat-008-denombrement-regle-produit.json",
+      "svg": "holograms/mat-008-denombrement-regle-produit.svg"
+    },
+    {
+      "metadata": "holograms/mat-009-demonstration-recurrence.json",
+      "svg": "holograms/mat-009-demonstration-recurrence.svg"
+    },
+    {
+      "metadata": "holograms/mat-010-infini-denombrable.json",
+      "svg": "holograms/mat-010-infini-denombrable.svg"
+    },
+    {
+      "metadata": "holograms/mat-011-equation-balance.json",
+      "svg": "holograms/mat-011-equation-balance.svg"
+    },
+    {
+      "metadata": "holograms/mat-012-systemes-lineaires.json",
+      "svg": "holograms/mat-012-systemes-lineaires.svg"
+    },
+    {
+      "metadata": "holograms/mat-013-inegalites-intervalles.json",
+      "svg": "holograms/mat-013-inegalites-intervalles.svg"
+    },
+    {
+      "metadata": "holograms/mat-014-fonction-domaine-image.json",
+      "svg": "holograms/mat-014-fonction-domaine-image.svg"
+    },
+    {
+      "metadata": "holograms/mat-015-transformations-fonctions.json",
+      "svg": "holograms/mat-015-transformations-fonctions.svg"
+    },
+    {
+      "metadata": "holograms/mat-016-polynomes-racines.json",
+      "svg": "holograms/mat-016-polynomes-racines.svg"
+    },
+    {
+      "metadata": "holograms/mat-017-rationnelles-asymptotes.json",
+      "svg": "holograms/mat-017-rationnelles-asymptotes.svg"
+    },
+    {
+      "metadata": "holograms/mat-018-exponentielle-logarithme.json",
+      "svg": "holograms/mat-018-exponentielle-logarithme.svg"
+    },
+    {
+      "metadata": "holograms/mat-019-cercle-trigonometrique.json",
+      "svg": "holograms/mat-019-cercle-trigonometrique.svg"
+    },
+    {
+      "metadata": "holograms/mat-020-nombres-complexes-plan.json",
+      "svg": "holograms/mat-020-nombres-complexes-plan.svg"
+    },
+    {
+      "metadata": "holograms/mat-021-angles-polygones.json",
+      "svg": "holograms/mat-021-angles-polygones.svg"
+    },
+    {
+      "metadata": "holograms/mat-022-pythagore-aires.json",
+      "svg": "holograms/mat-022-pythagore-aires.svg"
+    },
+    {
+      "metadata": "holograms/mat-023-similitude-echelle.json",
+      "svg": "holograms/mat-023-similitude-echelle.svg"
+    },
+    {
+      "metadata": "holograms/mat-024-cercle-pi.json",
+      "svg": "holograms/mat-024-cercle-pi.svg"
+    },
+    {
+      "metadata": "holograms/mat-025-sections-coniques.json",
+      "svg": "holograms/mat-025-sections-coniques.svg"
+    },
+    {
+      "metadata": "holograms/mat-026-symetrie-transformations.json",
+      "svg": "holograms/mat-026-symetrie-transformations.svg"
+    },
+    {
+      "metadata": "holograms/mat-027-pavages-tessellations.json",
+      "svg": "holograms/mat-027-pavages-tessellations.svg"
+    },
+    {
+      "metadata": "holograms/mat-028-fractales-autosimilarite.json",
+      "svg": "holograms/mat-028-fractales-autosimilarite.svg"
+    },
+    {
+      "metadata": "holograms/mat-029-solides-volume.json",
+      "svg": "holograms/mat-029-solides-volume.svg"
+    },
+    {
+      "metadata": "holograms/mat-030-pentagone-nombre-or.json",
+      "svg": "holograms/mat-030-pentagone-nombre-or.svg"
+    },
+    {
+      "metadata": "holograms/mat-031-limite-continuite.json",
+      "svg": "holograms/mat-031-limite-continuite.svg"
+    },
+    {
+      "metadata": "holograms/mat-032-derivee-pente-tangente.json",
+      "svg": "holograms/mat-032-derivee-pente-tangente.svg"
+    },
+    {
+      "metadata": "holograms/mat-033-optimisation-extrema.json",
+      "svg": "holograms/mat-033-optimisation-extrema.svg"
+    },
+    {
+      "metadata": "holograms/mat-034-integrale-aire-signee.json",
+      "svg": "holograms/mat-034-integrale-aire-signee.svg"
+    },
+    {
+      "metadata": "holograms/mat-035-theoreme-fondamental.json",
+      "svg": "holograms/mat-035-theoreme-fondamental.svg"
+    },
+    {
+      "metadata": "holograms/mat-036-vecteurs-coordonnees.json",
+      "svg": "holograms/mat-036-vecteurs-coordonnees.svg"
+    },
+    {
+      "metadata": "holograms/mat-037-matrices-transformations.json",
+      "svg": "holograms/mat-037-matrices-transformations.svg"
+    },
+    {
+      "metadata": "holograms/mat-038-valeurs-propres-directions.json",
+      "svg": "holograms/mat-038-valeurs-propres-directions.svg"
+    },
+    {
+      "metadata": "holograms/mat-039-theorie-graphes.json",
+      "svg": "holograms/mat-039-theorie-graphes.svg"
+    },
+    {
+      "metadata": "holograms/mat-040-chemin-plus-court.json",
+      "svg": "holograms/mat-040-chemin-plus-court.svg"
+    },
+    {
+      "metadata": "holograms/mat-041-population-echantillon.json",
+      "svg": "holograms/mat-041-population-echantillon.svg"
+    },
+    {
+      "metadata": "holograms/mat-042-mediane-quartiles-boite.json",
+      "svg": "holograms/mat-042-mediane-quartiles-boite.svg"
+    },
+    {
+      "metadata": "holograms/mat-043-variance-ecart-type.json",
+      "svg": "holograms/mat-043-variance-ecart-type.svg"
+    },
+    {
+      "metadata": "holograms/mat-044-histogramme-distribution.json",
+      "svg": "holograms/mat-044-histogramme-distribution.svg"
+    },
+    {
+      "metadata": "holograms/mat-045-espace-issues-probabilite.json",
+      "svg": "holograms/mat-045-espace-issues-probabilite.svg"
+    },
+    {
+      "metadata": "holograms/mat-046-conditionnelle-independance.json",
+      "svg": "holograms/mat-046-conditionnelle-independance.svg"
+    },
+    {
+      "metadata": "holograms/mat-047-distribution-normale.json",
+      "svg": "holograms/mat-047-distribution-normale.svg"
+    },
+    {
+      "metadata": "holograms/mat-048-echantillonnage-theoreme-central.json",
+      "svg": "holograms/mat-048-echantillonnage-theoreme-central.svg"
+    },
+    {
+      "metadata": "holograms/mat-049-intervalle-confiance-incertitude.json",
+      "svg": "holograms/mat-049-intervalle-confiance-incertitude.svg"
+    },
+    {
+      "metadata": "holograms/mat-050-correlation-regression-residus.json",
+      "svg": "holograms/mat-050-correlation-regression-residus.svg"
+    }
+  ]
+}

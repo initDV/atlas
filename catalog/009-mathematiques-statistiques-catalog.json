@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "domain_id": "mathematics",
+  "holograms": [
+    {
+      "id": "mat-001-ensembles-nombres",
+      "title_fr": "Ensembles de nombres",
+      "thumb": "mat-001-ensembles-nombres.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-002-premiers-factorisation",
+      "title_fr": "Premiers et facteurs",
+      "thumb": "mat-002-premiers-factorisation.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-003-fractions-rapports",
+      "title_fr": "Fractions et proportions",
+      "thumb": "mat-003-fractions-rapports.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-004-puissances-notation-scientifique",
+      "title_fr": "Puissances et échelles",
+      "thumb": "mat-004-puissances-notation-scientifique.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-005-arithmetique-modulaire",
+      "title_fr": "Arithmétique modulo",
+      "thumb": "mat-005-arithmetique-modulaire.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-006-suites-recurrence",
+      "title_fr": "Suites récurrentes",
+      "thumb": "mat-006-suites-recurrence.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-007-logique-quantificateurs",
+      "title_fr": "Logique et quantificateurs",
+      "thumb": "mat-007-logique-quantificateurs.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-008-denombrement-regle-produit",
+      "title_fr": "Dénombrement de choix",
+      "thumb": "mat-008-denombrement-regle-produit.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-009-demonstration-recurrence",
+      "title_fr": "Preuve par récurrence",
+      "thumb": "mat-009-demonstration-recurrence.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-010-infini-denombrable",
+      "title_fr": "Infini dénombrable",
+      "thumb": "mat-010-infini-denombrable.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-011-equation-balance",
+      "title_fr": "Équations et inconnues",
+      "thumb": "mat-011-equation-balance.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-012-systemes-lineaires",
+      "title_fr": "Systèmes linéaires",
+      "thumb": "mat-012-systemes-lineaires.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-013-inegalites-intervalles",
+      "title_fr": "Inégalités et intervalles",
+      "thumb": "mat-013-inegalites-intervalles.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-014-fonction-domaine-image",
+      "title_fr": "Fonction et domaine",
+      "thumb": "mat-014-fonction-domaine-image.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-015-transformations-fonctions",
+      "title_fr": "Transformations de fonctions",
+      "thumb": "mat-015-transformations-fonctions.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-016-polynomes-racines",
+      "title_fr": "Polynômes et racines",
+      "thumb": "mat-016-polynomes-racines.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-017-rationnelles-asymptotes",
+      "title_fr": "Fonctions rationnelles",
+      "thumb": "mat-017-rationnelles-asymptotes.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-018-exponentielle-logarithme",
+      "title_fr": "Exponentielle et logarithme",
+      "thumb": "mat-018-exponentielle-logarithme.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-019-cercle-trigonometrique",
+      "title_fr": "Cercle trigonométrique",
+      "thumb": "mat-019-cercle-trigonometrique.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-020-nombres-complexes-plan",
+      "title_fr": "Plan des complexes",
+      "thumb": "mat-020-nombres-complexes-plan.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-021-angles-polygones",
+      "title_fr": "Angles et polygones",
+      "thumb": "mat-021-angles-polygones.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-022-pythagore-aires",
+      "title_fr": "Théorème de Pythagore",
+      "thumb": "mat-022-pythagore-aires.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-023-similitude-echelle",
+      "title_fr": "Similitude et échelle",
+      "thumb": "mat-023-similitude-echelle.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-024-cercle-pi",
+      "title_fr": "Cercle et pi",
+      "thumb": "mat-024-cercle-pi.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-025-sections-coniques",
+      "title_fr": "Sections coniques",
+      "thumb": "mat-025-sections-coniques.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-026-symetrie-transformations",
+      "title_fr": "Symétrie et transformations",
+      "thumb": "mat-026-symetrie-transformations.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-027-pavages-tessellations",
+      "title_fr": "Pavages du plan",
+      "thumb": "mat-027-pavages-tessellations.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-028-fractales-autosimilarite",
+      "title_fr": "Fractales et échelles",
+      "thumb": "mat-028-fractales-autosimilarite.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-029-solides-volume",
+      "title_fr": "Solides et volume",
+      "thumb": "mat-029-solides-volume.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-030-pentagone-nombre-or",
+      "title_fr": "Pentagone et nombre d’or",
+      "thumb": "mat-030-pentagone-nombre-or.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-031-limite-continuite",
+      "title_fr": "Limite et continuité",
+      "thumb": "mat-031-limite-continuite.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-032-derivee-pente-tangente",
+      "title_fr": "Dérivée et tangente",
+      "thumb": "mat-032-derivee-pente-tangente.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-033-optimisation-extrema",
+      "title_fr": "Optimisation et extrema",
+      "thumb": "mat-033-optimisation-extrema.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-034-integrale-aire-signee",
+      "title_fr": "Intégrale et aire signée",
+      "thumb": "mat-034-integrale-aire-signee.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-035-theoreme-fondamental",
+      "title_fr": "Théorème fondamental du calcul",
+      "thumb": "mat-035-theoreme-fondamental.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-036-vecteurs-coordonnees",
+      "title_fr": "Vecteurs et coordonnées",
+      "thumb": "mat-036-vecteurs-coordonnees.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-037-matrices-transformations",
+      "title_fr": "Matrices et transformations",
+      "thumb": "mat-037-matrices-transformations.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-038-valeurs-propres-directions",
+      "title_fr": "Valeurs propres et directions",
+      "thumb": "mat-038-valeurs-propres-directions.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-039-theorie-graphes",
+      "title_fr": "Théorie des graphes",
+      "thumb": "mat-039-theorie-graphes.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-040-chemin-plus-court",
+      "title_fr": "Chemin le plus court",
+      "thumb": "mat-040-chemin-plus-court.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-041-population-echantillon",
+      "title_fr": "Population et échantillon",
+      "thumb": "mat-041-population-echantillon.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-042-mediane-quartiles-boite",
+      "title_fr": "Médiane et quartiles",
+      "thumb": "mat-042-mediane-quartiles-boite.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-043-variance-ecart-type",
+      "title_fr": "Variance et dispersion",
+      "thumb": "mat-043-variance-ecart-type.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-044-histogramme-distribution",
+      "title_fr": "Histogrammes et classes",
+      "thumb": "mat-044-histogramme-distribution.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-045-espace-issues-probabilite",
+      "title_fr": "Probabilité et événements",
+      "thumb": "mat-045-espace-issues-probabilite.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-046-conditionnelle-independance",
+      "title_fr": "Conditionnelle et indépendance",
+      "thumb": "mat-046-conditionnelle-independance.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-047-distribution-normale",
+      "title_fr": "Distribution normale",
+      "thumb": "mat-047-distribution-normale.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-048-echantillonnage-theoreme-central",
+      "title_fr": "Échantillonnage et moyennes",
+      "thumb": "mat-048-echantillonnage-theoreme-central.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-049-intervalle-confiance-incertitude",
+      "title_fr": "Intervalle de confiance",
+      "thumb": "mat-049-intervalle-confiance-incertitude.png",
+      "weight": 1
+    },
+    {
+      "id": "mat-050-correlation-regression-residus",
+      "title_fr": "Corrélation et régression",
+      "thumb": "mat-050-correlation-regression-residus.png",
+      "weight": 1
+    }
+  ]
+}

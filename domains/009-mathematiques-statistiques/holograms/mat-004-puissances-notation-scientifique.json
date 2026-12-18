@@ -1,0 +1,14 @@
+{
+  "id": "mat-004-puissances-notation-scientifique",
+  "title_fr": "MAT-004 — Puissances et échelles",
+  "domain_id": "mathematics",
+  "description_fr": "La notation scientifique exprime un nombre comme un coefficient multiplié par une puissance de dix.",
+  "triggers": [
+    "puissances et échelles",
+    "puissances et échelles mathématiques statistiques",
+    "puissances notation scientifique"
+  ],
+  "svg": "holograms/mat-004-puissances-notation-scientifique.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les puissances marquent des ordres de grandeur croissants."
+}

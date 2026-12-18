@@ -1,0 +1,14 @@
+{
+  "id": "mat-014-fonction-domaine-image",
+  "title_fr": "MAT-014 — Fonction et domaine",
+  "domain_id": "mathematics",
+  "description_fr": "Une fonction associe une sortie unique à chaque entrée de son domaine; toutes les sorties possibles forment son image.",
+  "triggers": [
+    "fonction et domaine",
+    "fonction et domaine mathématiques statistiques",
+    "fonction domaine image"
+  ],
+  "svg": "holograms/mat-014-fonction-domaine-image.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les flèches relient chaque entrée à une seule sortie."
+}

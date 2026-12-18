@@ -19,6 +19,7 @@ DOMAINS = (
     ("006-sante", "Santé et corps humain", "Anatomie, physiologie, prévention, soins et santé publique."),
     ("007-histoire", "Histoire et civilisations", "Sociétés, réseaux, techniques, conflits, indépendances et traces du passé."),
     ("008-geographie", "Géographie et cartographie", "Cartes, milieux, populations, villes et représentation critique des territoires."),
+    ("009-mathematiques-statistiques", "Mathématiques et statistiques", "Nombres, algèbre, géométrie, calcul, probabilités et analyse statistique."),
 )
 
 

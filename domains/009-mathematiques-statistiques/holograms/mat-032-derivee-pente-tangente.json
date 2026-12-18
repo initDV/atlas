@@ -1,0 +1,14 @@
+{
+  "id": "mat-032-derivee-pente-tangente",
+  "title_fr": "MAT-032 — Dérivée et tangente",
+  "domain_id": "mathematics",
+  "description_fr": "La dérivée en un point, lorsqu’elle existe, est la pente de la tangente et un taux de variation local.",
+  "triggers": [
+    "dérivée et tangente",
+    "dérivée et tangente mathématiques statistiques",
+    "derivee pente tangente"
+  ],
+  "svg": "holograms/mat-032-derivee-pente-tangente.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La sécante se rapproche de la tangente au point choisi."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mat-041-population-echantillon",
+  "title_fr": "MAT-041 — Population et échantillon",
+  "domain_id": "mathematics",
+  "description_fr": "Un échantillon vise à informer sur une population; sa sélection et sa couverture influencent les conclusions.",
+  "triggers": [
+    "population et échantillon",
+    "population et échantillon mathématiques statistiques",
+    "population echantillon"
+  ],
+  "svg": "holograms/mat-041-population-echantillon.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Quelques unités sont tirées de la population pour former un échantillon."
+}

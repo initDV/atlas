@@ -1,0 +1,14 @@
+{
+  "id": "mat-011-equation-balance",
+  "title_fr": "MAT-011 — Équations et inconnues",
+  "domain_id": "mathematics",
+  "description_fr": "Une transformation d’équation conserve l’égalité si la même opération réversible s’applique aux deux membres.",
+  "triggers": [
+    "équations et inconnues",
+    "équations et inconnues mathématiques statistiques",
+    "equation balance"
+  ],
+  "svg": "holograms/mat-011-equation-balance.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les plateaux s’ajustent tout en conservant l’équilibre."
+}

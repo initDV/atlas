@@ -64,6 +64,14 @@
       "manifest": "../domains/008-geographie/manifest.json",
       "version": "0.1.0",
       "hologram_count": 50
+    },
+    {
+      "domain_id": "mathematics",
+      "slug": "009-mathematiques-statistiques",
+      "title_fr": "Mathématiques et statistiques",
+      "manifest": "../domains/009-mathematiques-statistiques/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 50
     }
   ]
 }
