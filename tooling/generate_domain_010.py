@@ -5,6 +5,7 @@ import argparse, json, math, xml.etree.ElementTree as ET
 from pathlib import Path
 from xml.sax.saxutils import escape
 from svgpathtools import Arc, CubicBezier, Line, QuadraticBezier, parse_path
+from botanical_illustrations_010 import draw_scene, motion_scene
 
 ROOT=Path(__file__).resolve().parents[1]
 DOMAIN=ROOT/'domains/010-plantes'
@@ -44,7 +45,7 @@ D=[
 ('epiphytes-support','Plantes épiphytes','Une épiphyte pousse sur une autre plante comme support sans nécessairement prélever ses ressources nutritives.','Support|Racines|Humidité','epiphyte'),
 ('plantes-parasites','Plantes parasites','Une plante parasite prélève des ressources à un hôte; certaines dépendent entièrement de lui, d’autres photosynthétisent.','Hôte|Connexion|Ressources','parasite'),
 ('plantes-carnivores','Plantes carnivores','Les pièges de certaines plantes capturent des proies et leur procurent des minéraux; la photosynthèse reste une source de carbone.','Piège|Proie|Minéraux','carnivory'),
-('alternance-generations','Alternance des générations','Le cycle végétal alterne gamétophyte haploïde et sporophyte diploïde; méiose et fécondation relient ces phases.','n|Gamétophyte|Sporophyte','alternation'),
+('alternance-generations','Alternance des générations','Le cycle végétal alterne gamétophyte haploïde et sporophyte diploïde; méiose et fécondation relient ces phases.','Spores (n)|Gamétophyte|Sporophyte','alternation'),
 ('cycle-de-vie-mousse','Cycle de vie des mousses','Chez les mousses, le gamétophyte constitue la phase visible dominante et porte le sporophyte.','Spore|Gamétophyte|Capsule','moss'),
 ('cycle-de-vie-fougere','Cycle de vie des fougères','La fougère adulte est un sporophyte qui forme des spores; le gamétophyte est un prothalle distinct.','Sores|Prothalle|Fougère','fern'),
 ('plantes-a-graines','Plantes à graines','Le pollen et les graines ont contribué à réduire la dépendance de la reproduction à l’eau libre chez les plantes à graines.','Pollen|Ovule|Graine','seedplants'),
@@ -224,20 +225,17 @@ def main():
     OUT.mkdir(parents=True,exist_ok=True);start=(args.batch-1)*10
     for i in range(start,start+10):
         slug,title,desc,labels,kind=D[i]; number=i+1; ident=f'plt-{number:03d}-{slug}'
-        art_svg=art(kind,i)
-        left_y=31+(i*29+23)%160; right_y=33+(i*47+101)%160
-        accents=(f'<path d="M42 {left_y+30}L58 {left_y+16}L71 {left_y+2}M51 {left_y+22}L47 {left_y+9}L60 {left_y+15}M60 {left_y+14}L72 {left_y+5}L69 {left_y+20}Z" fill="none" stroke="#9ce7ed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>'
-                 f'<path d="M438 {right_y+31}L422 {right_y+16}L409 {right_y+2}M429 {right_y+23}L433 {right_y+10}L420 {right_y+15}M420 {right_y+14}L408 {right_y+5}L411 {right_y+20}Z" fill="none" stroke="#f0d18a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>')
+        art_svg=draw_scene(kind,i)
         x=190+(i%4)*21; y=218
-        platform=tile(x,y,58,11,('#b4aa78','#75815a','#51634e'))+tile(min(354,x+47),y,54,11,('#d0bd80','#8a7352','#65534b'))
-        motion=f'<path d="M{122+(i%5)*43} {112+(i%3)*12}h{28+(i%4)*9}m-8-7 8 7-8 7" fill="none" stroke="#b8e8a2" stroke-width="2.6" stroke-dasharray="4 8" class="atlas-motion"/>'
+        platform=tile(x,y,42,6,('#786148','#5f493a','#4d3e34'))+tile(min(330,x+37),y,38,6,('#80664a','#66503d','#4c3d32'))
+        motion=motion_scene(kind,i)
         labels_svg=''.join(f'<text x="{cx}" y="267" text-anchor="middle" fill="{col}" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">{escape(label)}</text>' for cx,col,label in zip((110,240,370),('#ffe2a1','#9ce7ed','#ffc0a4'),labels.split('|')))
-        svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="4" data-isometric-scene="true"><title>PLT-{number:03d} — {escape(title)}</title><desc>{escape(desc)}</desc>{STYLE}{DEFS}<g class="depth-scene" data-safe-bounds="40 24 400 252"><ellipse class="depth-ground-shadow" cx="240" cy="237" rx="172" ry="2.2" fill="#01070c" opacity=".82"/>{platform}{accents}{art_svg}{motion}</g>{labels_svg}</svg>'''
+        svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="4" data-isometric-scene="true"><title>PLT-{number:03d} — {escape(title)}</title><desc>{escape(desc)}</desc>{STYLE}{DEFS}<g class="depth-scene" data-safe-bounds="40 24 400 252"><ellipse class="depth-ground-shadow" cx="240" cy="237" rx="172" ry="2.2" fill="#01070c" opacity=".82"/>{platform}{art_svg}{motion}</g>{labels_svg}</svg>'''
         root=ET.fromstring(svg);ET.register_namespace('', 'http://www.w3.org/2000/svg')
         for node in root.iter():
             if node.tag.endswith('}path') and 'd' in node.attrib: node.set('d',_absolute_path(node.attrib['d']))
         svg=ET.tostring(root,encoding='unicode')
-        meta={'id':ident,'title_fr':f'PLT-{number:03d} — {title}','domain_id':'plants','description_fr':desc,'triggers':list(dict.fromkeys([title.casefold(),f'{title.casefold()} plantes botanique',slug.replace('-',' ')])),'svg':f'holograms/{ident}.svg','research_report':f'../../docs/reports/DOMAIN-10-RESEARCH-BATCH-{args.batch:02d}.md','animation_description_fr':f'Le motif animé illustre lentement le processus associé à {title.casefold()}.'}
+        meta={'id':ident,'title_fr':f'PLT-{number:03d} — {title}','domain_id':'plants','description_fr':desc,'triggers':list(dict.fromkeys([title.casefold(),f'{title.casefold()} plantes botanique',slug.replace('-',' ')])),'svg':f'holograms/{ident}.svg','research_report':f'../../docs/reports/DOMAIN-10-RESEARCH-BATCH-{args.batch:02d}.md','animation_description_fr':f'Un trait animé suit la structure botanique présentée dans {title.casefold()}.'}
         (OUT/f'{ident}.svg').write_text(svg,encoding='utf-8');(OUT/f'{ident}.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     records=[]
     for p in sorted(OUT.glob('plt-*.json')):
