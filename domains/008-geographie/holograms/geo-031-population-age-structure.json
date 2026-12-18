@@ -1,0 +1,14 @@
+{
+  "id": "geo-031-population-age-structure",
+  "title_fr": "GEO-031 — Structure de la population",
+  "domain_id": "geography",
+  "description_fr": "La structure par âge dépend notamment de fécondité, mortalité et migrations; trajectoires et contextes diffèrent.",
+  "triggers": [
+    "structure de la population",
+    "structure de la population géographie cartographie",
+    "population age structure"
+  ],
+  "svg": "holograms/geo-031-population-age-structure.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le repère parcourt la structure par cohortes."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "geo-019-seismes-foyer-epicentre-failles",
+  "title_fr": "GEO-019 — Séismes et failles",
+  "domain_id": "geography",
+  "description_fr": "Le foyer est le point de rupture en profondeur; l’épicentre est sa projection en surface.",
+  "triggers": [
+    "séismes et failles",
+    "séismes et failles géographie cartographie",
+    "seismes foyer epicentre failles"
+  ],
+  "svg": "holograms/geo-019-seismes-foyer-epicentre-failles.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les ondes s’élargissent lentement depuis le foyer."
+}

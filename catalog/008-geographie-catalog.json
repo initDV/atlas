@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "domain_id": "geography",
+  "holograms": [
+    {
+      "id": "geo-001-globe-carte-representation",
+      "title_fr": "Globe et carte",
+      "thumb": "geo-001-globe-carte-representation.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-002-latitude-longitude-coordonnees",
+      "title_fr": "Latitude et longitude",
+      "thumb": "geo-002-latitude-longitude-coordonnees.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-003-equateur-tropiques-cercles-polaires",
+      "title_fr": "Parallèles majeurs",
+      "thumb": "geo-003-equateur-tropiques-cercles-polaires.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-004-meridiens-fuseaux-horaires",
+      "title_fr": "Méridiens et fuseaux",
+      "thumb": "geo-004-meridiens-fuseaux-horaires.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-005-echelle-cartographique",
+      "title_fr": "Échelle cartographique",
+      "thumb": "geo-005-echelle-cartographique.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-006-legende-symboles-cartographiques",
+      "title_fr": "Légende et symboles",
+      "thumb": "geo-006-legende-symboles-cartographiques.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-007-projections-cartographiques",
+      "title_fr": "Projections cartographiques",
+      "thumb": "geo-007-projections-cartographiques.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-008-mercator-surfaces",
+      "title_fr": "Mercator et surfaces",
+      "thumb": "geo-008-mercator-surfaces.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-009-cartes-thematiques-classes",
+      "title_fr": "Cartes thématiques et classes",
+      "thumb": "geo-009-cartes-thematiques-classes.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-010-contours-topographiques",
+      "title_fr": "Courbes topographiques",
+      "thumb": "geo-010-contours-topographiques.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-011-sig-couches-spatiales",
+      "title_fr": "Systèmes d’information géographique",
+      "thumb": "geo-011-sig-couches-spatiales.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-012-teledetection-images-satellitaires",
+      "title_fr": "Télédétection et satellites",
+      "thumb": "geo-012-teledetection-images-satellitaires.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-013-densite-repartition-spatiale",
+      "title_fr": "Densité et répartition",
+      "thumb": "geo-013-densite-repartition-spatiale.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-014-bassins-versants-partage-eaux",
+      "title_fr": "Bassins versants",
+      "thumb": "geo-014-bassins-versants-partage-eaux.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-015-reseau-fluvial-delta",
+      "title_fr": "Réseau fluvial et delta",
+      "thumb": "geo-015-reseau-fluvial-delta.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-016-littoraux-erosion-cotiere",
+      "title_fr": "Littoraux et érosion",
+      "thumb": "geo-016-littoraux-erosion-cotiere.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-017-tectonique-plaques-limites",
+      "title_fr": "Tectonique des plaques",
+      "thumb": "geo-017-tectonique-plaques-limites.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-018-volcans-contextes-tectoniques",
+      "title_fr": "Volcans et contextes tectoniques",
+      "thumb": "geo-018-volcans-contextes-tectoniques.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-019-seismes-foyer-epicentre-failles",
+      "title_fr": "Séismes et failles",
+      "thumb": "geo-019-seismes-foyer-epicentre-failles.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-020-reliefs-processus-geomorphologiques",
+      "title_fr": "Reliefs et processus",
+      "thumb": "geo-020-reliefs-processus-geomorphologiques.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-021-meteo-climat-echelles-temporelles",
+      "title_fr": "Météo et climat",
+      "thumb": "geo-021-meteo-climat-echelles-temporelles.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-022-facteurs-climatiques-interactions",
+      "title_fr": "Facteurs climatiques",
+      "thumb": "geo-022-facteurs-climatiques-interactions.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-023-zones-climatiques-transitions",
+      "title_fr": "Zones climatiques",
+      "thumb": "geo-023-zones-climatiques-transitions.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-024-cycle-eau-bassin",
+      "title_fr": "Cycle de l’eau",
+      "thumb": "geo-024-cycle-eau-bassin.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-025-secheresse-types-eau-usages",
+      "title_fr": "Sécheresse et disponibilité de l’eau",
+      "thumb": "geo-025-secheresse-types-eau-usages.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-026-mousson-saisons-pluie",
+      "title_fr": "Moussons et saisons des pluies",
+      "thumb": "geo-026-mousson-saisons-pluie.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-027-biomes-gradients",
+      "title_fr": "Biomes et gradients écologiques",
+      "thumb": "geo-027-biomes-gradients.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-028-sols-pente-usages",
+      "title_fr": "Sols, pente et usages",
+      "thumb": "geo-028-sols-pente-usages.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-029-ressources-territoires-acces",
+      "title_fr": "Ressources et territoires",
+      "thumb": "geo-029-ressources-territoires-acces.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-030-risques-aleas-exposition-vulnerabilite",
+      "title_fr": "Risques naturels et exposition",
+      "thumb": "geo-030-risques-aleas-exposition-vulnerabilite.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-031-population-age-structure",
+      "title_fr": "Structure de la population",
+      "thumb": "geo-031-population-age-structure.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-032-transition-demographique",
+      "title_fr": "Transition démographique",
+      "thumb": "geo-032-transition-demographique.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-033-migrations-mobilites",
+      "title_fr": "Migrations et mobilités",
+      "thumb": "geo-033-migrations-mobilites.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-034-urbanisation-croissance-villes",
+      "title_fr": "Urbanisation et croissance des villes",
+      "thumb": "geo-034-urbanisation-croissance-villes.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-035-morphologie-urbaine-fonctions",
+      "title_fr": "Morphologie urbaine et fonctions",
+      "thumb": "geo-035-morphologie-urbaine-fonctions.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-036-mobilite-accessibilite",
+      "title_fr": "Mobilité et accessibilité",
+      "thumb": "geo-036-mobilite-accessibilite.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-037-reseaux-transport-noeuds",
+      "title_fr": "Réseaux de transport et nœuds",
+      "thumb": "geo-037-reseaux-transport-noeuds.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-038-espaces-ruraux-systemes-agricoles",
+      "title_fr": "Espaces ruraux et systèmes agricoles",
+      "thumb": "geo-038-espaces-ruraux-systemes-agricoles.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-039-frontieres-territoires-politiques",
+      "title_fr": "Frontières et territoires politiques",
+      "thumb": "geo-039-frontieres-territoires-politiques.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-040-regions-identites-territoriales",
+      "title_fr": "Régions et identités territoriales",
+      "thumb": "geo-040-regions-identites-territoriales.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-041-changement-usage-sols",
+      "title_fr": "Changement d’usage des sols",
+      "thumb": "geo-041-changement-usage-sols.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-042-ilots-chaleur-urbains",
+      "title_fr": "Îlots de chaleur urbains",
+      "thumb": "geo-042-ilots-chaleur-urbains.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-043-inegalites-spatiales-acces",
+      "title_fr": "Inégalités spatiales d’accès",
+      "thumb": "geo-043-inegalites-spatiales-acces.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-044-risques-inondation-amenagement",
+      "title_fr": "Risques d’inondation et aménagement",
+      "thumb": "geo-044-risques-inondation-amenagement.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-045-littoral-urbanisation-montee-mer",
+      "title_fr": "Littoral, urbanisation et niveau marin",
+      "thumb": "geo-045-littoral-urbanisation-montee-mer.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-046-cartographie-participative",
+      "title_fr": "Cartographie participative",
+      "thumb": "geo-046-cartographie-participative.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-047-donnees-geographiques-incertitude",
+      "title_fr": "Données géographiques et incertitude",
+      "thumb": "geo-047-donnees-geographiques-incertitude.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-048-choroplethe-choix-classes",
+      "title_fr": "Choroplèthes et choix de classes",
+      "thumb": "geo-048-choroplethe-choix-classes.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-049-cartes-flux-mouvements",
+      "title_fr": "Cartes de flux et mouvements",
+      "thumb": "geo-049-cartes-flux-mouvements.png",
+      "weight": 1
+    },
+    {
+      "id": "geo-050-paysage-lecture-multiechelle",
+      "title_fr": "Paysage et lecture multi-échelle",
+      "thumb": "geo-050-paysage-lecture-multiechelle.png",
+      "weight": 1
+    }
+  ]
+}

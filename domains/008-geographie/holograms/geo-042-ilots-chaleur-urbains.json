@@ -1,0 +1,14 @@
+{
+  "id": "geo-042-ilots-chaleur-urbains",
+  "title_fr": "GEO-042 — Îlots de chaleur urbains",
+  "domain_id": "geography",
+  "description_fr": "Bâti, surfaces imperméables et végétation influencent les températures; mesures dépendent du lieu et du protocole.",
+  "triggers": [
+    "îlots de chaleur urbains",
+    "îlots de chaleur urbains géographie cartographie",
+    "ilots chaleur urbains"
+  ],
+  "svg": "holograms/geo-042-ilots-chaleur-urbains.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les contours thermiques se déplacent lentement autour du bâti et des espaces verts."
+}

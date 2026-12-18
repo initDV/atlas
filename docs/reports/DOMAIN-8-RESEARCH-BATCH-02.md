@@ -1,0 +1,18 @@
+# Domaine 008 — Recherche préalable, lot GEO-011–020
+
+Recherche et choix de conception consignés avant les illustrations. Les diagrammes seront des modèles explicatifs, pas des cartes de mesures locales.
+
+| Sujet | Faits retenus et précautions | Sources |
+|---|---|---|
+| GEO-011 SIG | Un SIG organise et analyse des données référencées dans l’espace; superposition de couches ne signifie pas causalité. | USGS, *What is a geographic information system (GIS)?*, https://www.usgs.gov/faqs/what-a-geographic-information-system-gis |
+| GEO-012 Télédétection | Les capteurs mesurent des plages spectrales spécifiques; résolution spatiale, temporelle, spectrale et radiométrique contraignent ce qu’on peut inférer. | NASA Earth Observatory, *Remote Sensing*, https://earthobservatory.nasa.gov/features/RemoteSensing |
+| GEO-013 Densité | Une densité moyenne masque dispersion et concentration à l’intérieur d’unités; le choix de limites d’agrégation peut modifier les motifs cartographiés. | UN Statistics Division, *Population density*, https://unstats.un.org/unsd/demographic-social/products/dyb/ ; US Census Bureau, *Population Density*, https://www.census.gov/ |
+| GEO-014 Bassin versant | Un bassin est l’aire drainée vers un exutoire; les limites de partage des eaux suivent généralement les reliefs et peuvent traverser des frontières politiques. | USGS Water Science School, *Watersheds and Drainage Basins*, https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins |
+| GEO-015 Réseau fluvial et delta | Un réseau relie cours principal et affluents; les deltas se forment par dépôt de sédiments à l’embouchure, selon les processus côtiers et fluviaux. | USGS Water Science School, *Rivers and streams*, https://www.usgs.gov/special-topics/water-science-school/science/rivers-streams ; NOAA Ocean Service, *What is a delta?*, https://oceanservice.noaa.gov/facts/delta.html |
+| GEO-016 Littoraux | Érosion et accumulation résultent de vagues, courants, sédiments, niveau marin et interventions; les côtes sont dynamiques et dépendantes du site. | NOAA Ocean Service, *What is beach erosion?*, https://oceanservice.noaa.gov/facts/beacherosion.html |
+| GEO-017 Tectonique | Les plaques lithosphériques se déplacent; limites divergentes, convergentes et transformantes sont des modèles de grands processus, pas des lignes immobiles. | USGS, *This Dynamic Earth*, https://pubs.usgs.gov/gip/dynamic/ |
+| GEO-018 Volcans | Beaucoup de volcans sont associés aux limites de plaques, mais existent aussi des contextes intraplaques; le lien n’est donc pas universel. | USGS, *Where do volcanoes occur?*, https://www.usgs.gov/faqs/where-do-volcanoes-occur |
+| GEO-019 Séismes | Foyer (hypocentre), épicentre en surface et ondes sismiques sont des notions distinctes; les symboles ne prédisent pas l’occurrence d’un séisme. | USGS, *Earthquake Hazards Program: Earthquakes*, https://www.usgs.gov/programs/earthquake-hazards/earthquakes |
+| GEO-020 Reliefs | Montagnes, plateaux et plaines décrivent formes; tectonique, érosion, dépôt et temps façonnent les paysages par processus variés. | USGS, *Geomorphology*, https://www.usgs.gov/centers/geosciences-and-environmental-change-science-center/science/geomorphology |
+
+Aucun site précis, niveau de risque ou itinéraire local n’est représenté comme observation. Les sujets physiques seront symbolisés par formes génériques et non par contours de pays.

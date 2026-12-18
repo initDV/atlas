@@ -1,0 +1,14 @@
+{
+  "id": "geo-044-risques-inondation-amenagement",
+  "title_fr": "GEO-044 — Risques d’inondation et aménagement",
+  "domain_id": "geography",
+  "description_fr": "Le risque d’inondation relie aléa, exposition et vulnérabilité; les cartes dépendent des données et scénarios.",
+  "triggers": [
+    "risques d’inondation et aménagement",
+    "risques d’inondation et aménagement géographie cartographie",
+    "risques inondation amenagement"
+  ],
+  "svg": "holograms/geo-044-risques-inondation-amenagement.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le cours d’eau ondule doucement dans le bassin conceptuel."
+}

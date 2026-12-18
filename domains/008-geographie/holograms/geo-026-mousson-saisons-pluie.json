@@ -1,0 +1,14 @@
+{
+  "id": "geo-026-mousson-saisons-pluie",
+  "title_fr": "GEO-026 — Moussons et saisons des pluies",
+  "domain_id": "geography",
+  "description_fr": "Les circulations de mousson changent selon saison et région; ce schéma ne représente pas une prévision ni un lieu précis.",
+  "triggers": [
+    "moussons et saisons des pluies",
+    "moussons et saisons des pluies géographie cartographie",
+    "mousson saisons pluie"
+  ],
+  "svg": "holograms/geo-026-mousson-saisons-pluie.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le vent change graduellement de direction saisonnière."
+}

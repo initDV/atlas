@@ -1,6 +1,6 @@
 # Domaine 008 — Géographie et cartographie : proposition de 50 sujets
 
-**État :** première proposition de périmètre et de sujets, à revoir avant recherche détaillée, métadonnées et illustrations.
+**État :** périmètre de 50 sujets produit. Chaque sujet a une recherche préalable, une paire SVG/JSON et une entrée de manifeste; validations de qualité et intégration au catalogue en cours.
 
 **Frontières éditoriales :** lecture de l’espace, représentation cartographique, milieux physiques et sociétés. Les cartes auront une date, une échelle, une légende et un point de vue explicites lorsque nécessaires; les frontières, données démographiques et catégories régionales varient selon les sources.
 

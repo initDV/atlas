@@ -1,0 +1,14 @@
+{
+  "id": "geo-023-zones-climatiques-transitions",
+  "title_fr": "GEO-023 — Zones climatiques",
+  "domain_id": "geography",
+  "description_fr": "Les classes climatiques simplifient des gradients; leurs frontières cartographiques ne sont pas toujours nettes dans la nature.",
+  "triggers": [
+    "zones climatiques",
+    "zones climatiques géographie cartographie",
+    "zones climatiques transitions"
+  ],
+  "svg": "holograms/geo-023-zones-climatiques-transitions.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le repère glisse au travers du gradient climatique."
+}

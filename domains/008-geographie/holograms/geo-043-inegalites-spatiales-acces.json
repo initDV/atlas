@@ -1,0 +1,14 @@
+{
+  "id": "geo-043-inegalites-spatiales-acces",
+  "title_fr": "GEO-043 — Inégalités spatiales d’accès",
+  "domain_id": "geography",
+  "description_fr": "Le temps de trajet vers un service décrit accessibilité potentielle, pas disponibilité ni accès effectif.",
+  "triggers": [
+    "inégalités spatiales d’accès",
+    "inégalités spatiales d’accès géographie cartographie",
+    "inegalites spatiales acces"
+  ],
+  "svg": "holograms/geo-043-inegalites-spatiales-acces.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les chemins d’accès s’allument successivement, sans valeur locale."
+}

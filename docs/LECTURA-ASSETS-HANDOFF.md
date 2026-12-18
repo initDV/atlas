@@ -1,6 +1,6 @@
 # Préparation des assets Atlas pour Lectura
 
-**État :** Release stable [v0.7.5](https://github.com/initDV/atlas/releases/tag/v0.7.5); sept domaines et 500 hologrammes publiés. Les catalogues contiennent le champ optionnel `weight: 1` (`schema_version: 1`). L’application Lectura n’a pas été modifiée.
+**État :** Release stable [v0.7.5](https://github.com/initDV/atlas/releases/tag/v0.7.5); sept domaines et 500 hologrammes publiés. Le domaine 008, 50 hologrammes, est préparé et validé sur la branche de travail, avec catalogues et assets locaux; il n’est pas encore publié dans une Release. Les catalogues contiennent le champ optionnel `weight: 1` (`schema_version: 1`). L’application Lectura n’a pas été modifiée.
 
 ## Domaines publiés
 
@@ -13,7 +13,9 @@
 | 005 — Cybersécurité et protection des systèmes | 50 | 0.1.0 |
 | 006 — Santé et corps humain | 50 | 0.1.0 |
 | 007 — Histoire et civilisations | 50 | 0.1.0 |
-| **Total** | **500** | |
+| **008 — Géographie et cartographie (branche, non publié)** | **50** | **0.1.0** |
+| **Total publié** | **500** | |
+| **Total prêt sur la branche** | **550** | |
 
 Pour chaque domaine sont publiés un pack ZIP de SVG+JSON+manifeste, un catalogue JSON sans SVG, une icône, une archive de miniatures PNG transparentes de 240×150 et des empreintes SHA-256/taille inscrites dans l’index global. Les URL d’assets stables sont les `releases/latest/download` indiquées par `catalog/packs-index.json`.
 
@@ -28,9 +30,9 @@ Les dossiers `dist/` sont ignorés par Git; les ZIP et miniatures sont attachés
 
 ## Vérifications
 
-- Validateur Atlas : 500 hologrammes, sept domaines.
-- Contrôles finaux du domaine 007 : recherches documentées avant dessin pour les cinq lots; 50 SVG audités à 390 px; flashs conformes; 35 tests unitaires réussis.
-- Génération de 500 miniatures par Chromium épinglé; PNG optimisés avec transparence; archives et index assemblés par les outils Atlas.
+- Validateur Atlas, sur la branche : 550 hologrammes, huit domaines.
+- Contrôles du domaine 008 : recherches documentées avant dessin pour les cinq lots; 50 SVG audités à 390 px; contraste/profondeur et flashs conformes; 35 tests unitaires réussis.
+- Génération locale des miniatures par Chromium; PNG optimisés avec transparence; archives et index assemblés par les outils Atlas. Le workflow de publication après fusion doit générer les assets canoniques sur `main`.
 - Le workflow de publication vérifie les contenus des ZIP, les tailles et SHA-256 de tous les assets, les alias `latest`, et l’égalité de l’index public avec `main`.
 
 ## Prochaine étape d’intégration

@@ -1,0 +1,14 @@
+{
+  "id": "geo-045-littoral-urbanisation-montee-mer",
+  "title_fr": "GEO-045 — Littoral, urbanisation et niveau marin",
+  "domain_id": "geography",
+  "description_fr": "La hausse moyenne mondiale et le niveau relatif local diffèrent; mouvements du sol et adaptation modulent les impacts.",
+  "triggers": [
+    "littoral, urbanisation et niveau marin",
+    "littoral, urbanisation et niveau marin géographie cartographie",
+    "littoral urbanisation montee mer"
+  ],
+  "svg": "holograms/geo-045-littoral-urbanisation-montee-mer.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La ligne d’eau se déplace le long du littoral schématique."
+}

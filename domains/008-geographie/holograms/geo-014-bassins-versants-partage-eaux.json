@@ -1,0 +1,14 @@
+{
+  "id": "geo-014-bassins-versants-partage-eaux",
+  "title_fr": "GEO-014 — Bassins versants",
+  "domain_id": "geography",
+  "description_fr": "Un bassin versant collecte l’eau vers un exutoire; sa ligne de partage suit le relief, pas nécessairement une frontière politique.",
+  "triggers": [
+    "bassins versants",
+    "bassins versants géographie cartographie",
+    "bassins versants partage eaux"
+  ],
+  "svg": "holograms/geo-014-bassins-versants-partage-eaux.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le cours d’eau suit lentement les lignes de relief."
+}

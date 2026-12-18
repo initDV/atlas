@@ -1,0 +1,14 @@
+{
+  "id": "geo-030-risques-aleas-exposition-vulnerabilite",
+  "title_fr": "GEO-030 — Risques naturels et exposition",
+  "domain_id": "geography",
+  "description_fr": "Le risque articule aléa, exposition et vulnérabilité; un aléa seul n’exprime pas le risque complet.",
+  "triggers": [
+    "risques naturels et exposition",
+    "risques naturels et exposition géographie cartographie",
+    "risques aleas exposition vulnerabilite"
+  ],
+  "svg": "holograms/geo-030-risques-aleas-exposition-vulnerabilite.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le cours d’eau traverse lentement la zone exposée."
+}

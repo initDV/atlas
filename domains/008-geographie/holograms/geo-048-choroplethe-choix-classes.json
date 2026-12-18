@@ -1,0 +1,14 @@
+{
+  "id": "geo-048-choroplethe-choix-classes",
+  "title_fr": "GEO-048 — Choroplèthes et choix de classes",
+  "domain_id": "geography",
+  "description_fr": "Une choroplèthe convient à des ratios; unités et seuils de classes influencent la lecture des motifs spatiaux.",
+  "triggers": [
+    "choroplèthes et choix de classes",
+    "choroplèthes et choix de classes géographie cartographie",
+    "choroplethe choix classes"
+  ],
+  "svg": "holograms/geo-048-choroplethe-choix-classes.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les classes sont mises en évidence l’une après l’autre."
+}

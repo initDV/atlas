@@ -1,0 +1,14 @@
+{
+  "id": "geo-008-mercator-surfaces",
+  "title_fr": "GEO-008 — Mercator et surfaces",
+  "domain_id": "geography",
+  "description_fr": "La projection de Mercator conserve localement les angles mais agrandit visuellement les régions de haute latitude.",
+  "triggers": [
+    "mercator et surfaces",
+    "mercator et surfaces géographie cartographie",
+    "mercator surfaces"
+  ],
+  "svg": "holograms/geo-008-mercator-surfaces.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le quadrillage révèle graduellement l’agrandissement latitudinal."
+}

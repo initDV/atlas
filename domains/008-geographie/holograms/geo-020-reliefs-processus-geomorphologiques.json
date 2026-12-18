@@ -1,0 +1,14 @@
+{
+  "id": "geo-020-reliefs-processus-geomorphologiques",
+  "title_fr": "GEO-020 — Reliefs et processus",
+  "domain_id": "geography",
+  "description_fr": "Montagnes, plateaux et plaines sont des formes de relief façonnées par des processus variés.",
+  "triggers": [
+    "reliefs et processus",
+    "reliefs et processus géographie cartographie",
+    "reliefs processus geomorphologiques"
+  ],
+  "svg": "holograms/geo-020-reliefs-processus-geomorphologiques.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Un repère suit le profil des reliefs."
+}

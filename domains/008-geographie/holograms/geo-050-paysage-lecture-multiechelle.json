@@ -1,0 +1,14 @@
+{
+  "id": "geo-050-paysage-lecture-multiechelle",
+  "title_fr": "GEO-050 — Paysage et lecture multi-échelle",
+  "domain_id": "geography",
+  "description_fr": "Motifs paysagers dépendent du grain et de l’étendue observés; les échelles locales et globales ne sont pas interchangeables.",
+  "triggers": [
+    "paysage et lecture multi-échelle",
+    "paysage et lecture multi-échelle géographie cartographie",
+    "paysage lecture multiechelle"
+  ],
+  "svg": "holograms/geo-050-paysage-lecture-multiechelle.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Le repère passe du site à la région puis au globe."
+}

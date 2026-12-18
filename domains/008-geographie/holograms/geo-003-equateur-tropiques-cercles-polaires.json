@@ -1,0 +1,14 @@
+{
+  "id": "geo-003-equateur-tropiques-cercles-polaires",
+  "title_fr": "GEO-003 — Parallèles majeurs",
+  "domain_id": "geography",
+  "description_fr": "Équateur, tropiques et cercles polaires sont des repères de latitude, pas des limites climatiques universelles.",
+  "triggers": [
+    "parallèles majeurs",
+    "parallèles majeurs géographie cartographie",
+    "equateur tropiques cercles polaires"
+  ],
+  "svg": "holograms/geo-003-equateur-tropiques-cercles-polaires.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les parallèles s’illuminent successivement."
+}

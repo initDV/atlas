@@ -1,0 +1,14 @@
+{
+  "id": "geo-001-globe-carte-representation",
+  "title_fr": "GEO-001 — Globe et carte",
+  "domain_id": "geography",
+  "description_fr": "La représentation plane d’un globe implique des compromis de projection et de déformation.",
+  "triggers": [
+    "globe et carte",
+    "globe et carte géographie cartographie",
+    "globe carte representation"
+  ],
+  "svg": "holograms/geo-001-globe-carte-representation.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un repère parcourt lentement le globe et la carte plane."
+}

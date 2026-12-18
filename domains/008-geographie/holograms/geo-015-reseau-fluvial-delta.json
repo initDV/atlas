@@ -1,0 +1,14 @@
+{
+  "id": "geo-015-reseau-fluvial-delta",
+  "title_fr": "GEO-015 — Réseau fluvial et delta",
+  "domain_id": "geography",
+  "description_fr": "Un cours principal et ses affluents convergent vers l’aval; un delta peut se former par dépôt sédimentaire à l’embouchure.",
+  "triggers": [
+    "réseau fluvial et delta",
+    "réseau fluvial et delta géographie cartographie",
+    "reseau fluvial delta"
+  ],
+  "svg": "holograms/geo-015-reseau-fluvial-delta.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "L’eau se ramifie vers l’embouchure."
+}

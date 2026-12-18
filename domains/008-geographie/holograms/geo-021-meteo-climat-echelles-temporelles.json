@@ -1,0 +1,14 @@
+{
+  "id": "geo-021-meteo-climat-echelles-temporelles",
+  "title_fr": "GEO-021 — Météo et climat",
+  "domain_id": "geography",
+  "description_fr": "La météo décrit l’état atmosphérique à court terme; le climat résume statistiques de plus longue durée.",
+  "triggers": [
+    "météo et climat",
+    "météo et climat géographie cartographie",
+    "meteo climat echelles temporelles"
+  ],
+  "svg": "holograms/geo-021-meteo-climat-echelles-temporelles.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les courbes météo et climat se déplacent à des rythmes distincts."
+}

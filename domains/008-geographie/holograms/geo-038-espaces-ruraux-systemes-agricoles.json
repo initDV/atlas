@@ -1,0 +1,14 @@
+{
+  "id": "geo-038-espaces-ruraux-systemes-agricoles",
+  "title_fr": "GEO-038 — Espaces ruraux et systèmes agricoles",
+  "domain_id": "geography",
+  "description_fr": "Les systèmes agricoles combinent ressources, activités, accès aux marchés et services; les moyens de vie sont divers.",
+  "triggers": [
+    "espaces ruraux et systèmes agricoles",
+    "espaces ruraux et systèmes agricoles géographie cartographie",
+    "espaces ruraux systemes agricoles"
+  ],
+  "svg": "holograms/geo-038-espaces-ruraux-systemes-agricoles.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le repère suit un chemin des champs vers le marché."
+}

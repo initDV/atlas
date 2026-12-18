@@ -1,0 +1,14 @@
+{
+  "id": "geo-005-echelle-cartographique",
+  "title_fr": "GEO-005 — Échelle cartographique",
+  "domain_id": "geography",
+  "description_fr": "Une échelle exprime le rapport entre une distance mesurée sur la carte et celle représentée au sol.",
+  "triggers": [
+    "échelle cartographique",
+    "échelle cartographique géographie cartographie",
+    "echelle cartographique"
+  ],
+  "svg": "holograms/geo-005-echelle-cartographique.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le segment de distance s’allonge doucement."
+}

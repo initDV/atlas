@@ -2,7 +2,7 @@
 
 Projet indépendant de Lectura, destiné à fournir des hologrammes SVG animés, pédagogiques et téléchargeables par domaine.
 
-> **État actuel :** sept domaines et 500 hologrammes sont publiés dans la Release stable [v0.7.5](https://github.com/initDV/atlas/releases/tag/v0.7.5) pour Lectura : packs par domaine, miniatures PNG transparentes, icônes, catalogues, index SHA-256 et `weight: 1` par hologramme. Le domaine 007 (Histoire et civilisations) comprend 50 hologrammes validés. L’intégration à l’application Lectura reste à effectuer; Atlas n’a pas modifié cette application. Voir le [dossier de transfert Lectura](docs/LECTURA-ASSETS-HANDOFF.md) et le [rapport final du domaine 1](docs/reports/DOMAIN-1-FINAL-REPORT.md).
+> **État actuel :** sept domaines et 500 hologrammes sont publiés dans la Release stable [v0.7.5](https://github.com/initDV/atlas/releases/tag/v0.7.5) pour Lectura. Le domaine 008 (Géographie et cartographie) vient d’être ajouté à la branche de travail : 50 hologrammes validés et assets construits localement; ils ne seront publics dans une Release qu’après fusion et publication. L’intégration à l’application Lectura reste à effectuer; Atlas n’a pas modifié cette application. Voir le [rapport d’avancement du domaine 8](docs/reports/DOMAIN-8-PROGRESS.md), le [dossier de transfert Lectura](docs/LECTURA-ASSETS-HANDOFF.md) et le [rapport final du domaine 1](docs/reports/DOMAIN-1-FINAL-REPORT.md).
 
 ## Objectifs
 
@@ -28,4 +28,4 @@ Voir [la feuille de route](docs/ROADMAP.md), [l'état d'avancement](docs/STATUS.
 
 ## Galerie
 
-[Ouvrir la galerie publiée](https://initdv.github.io/atlas/). Elle contient les 16 animations et leurs images fixes.
+[Ouvrir la galerie publiée](https://initdv.github.io/atlas/). La prochaine publication ajoutera les 50 visuels du domaine Géographie.

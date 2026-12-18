@@ -1,0 +1,14 @@
+{
+  "id": "geo-027-biomes-gradients",
+  "title_fr": "GEO-027 — Biomes et gradients écologiques",
+  "domain_id": "geography",
+  "description_fr": "Les biomes regroupent des ensembles écologiques; transitions et limites varient avec climat, altitude et définition.",
+  "triggers": [
+    "biomes et gradients écologiques",
+    "biomes et gradients écologiques géographie cartographie",
+    "biomes gradients"
+  ],
+  "svg": "holograms/geo-027-biomes-gradients.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le repère traverse les zones écologiques en transition."
+}

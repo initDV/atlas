@@ -1,0 +1,14 @@
+{
+  "id": "geo-033-migrations-mobilites",
+  "title_fr": "GEO-033 — Migrations et mobilités",
+  "domain_id": "geography",
+  "description_fr": "Les migrations peuvent être internes ou transfrontalières, temporaires ou durables; motifs et contraintes se combinent.",
+  "triggers": [
+    "migrations et mobilités",
+    "migrations et mobilités géographie cartographie",
+    "migrations mobilites"
+  ],
+  "svg": "holograms/geo-033-migrations-mobilites.svg",
+  "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un flux suit un parcours puis franchit une limite schématique."
+}

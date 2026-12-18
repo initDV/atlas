@@ -1,0 +1,207 @@
+{
+  "domain_id": "geography",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-8-PROGRESS.md",
+  "holograms": [
+    {
+      "metadata": "holograms/geo-001-globe-carte-representation.json",
+      "svg": "holograms/geo-001-globe-carte-representation.svg"
+    },
+    {
+      "metadata": "holograms/geo-002-latitude-longitude-coordonnees.json",
+      "svg": "holograms/geo-002-latitude-longitude-coordonnees.svg"
+    },
+    {
+      "metadata": "holograms/geo-003-equateur-tropiques-cercles-polaires.json",
+      "svg": "holograms/geo-003-equateur-tropiques-cercles-polaires.svg"
+    },
+    {
+      "metadata": "holograms/geo-004-meridiens-fuseaux-horaires.json",
+      "svg": "holograms/geo-004-meridiens-fuseaux-horaires.svg"
+    },
+    {
+      "metadata": "holograms/geo-005-echelle-cartographique.json",
+      "svg": "holograms/geo-005-echelle-cartographique.svg"
+    },
+    {
+      "metadata": "holograms/geo-006-legende-symboles-cartographiques.json",
+      "svg": "holograms/geo-006-legende-symboles-cartographiques.svg"
+    },
+    {
+      "metadata": "holograms/geo-007-projections-cartographiques.json",
+      "svg": "holograms/geo-007-projections-cartographiques.svg"
+    },
+    {
+      "metadata": "holograms/geo-008-mercator-surfaces.json",
+      "svg": "holograms/geo-008-mercator-surfaces.svg"
+    },
+    {
+      "metadata": "holograms/geo-009-cartes-thematiques-classes.json",
+      "svg": "holograms/geo-009-cartes-thematiques-classes.svg"
+    },
+    {
+      "metadata": "holograms/geo-010-contours-topographiques.json",
+      "svg": "holograms/geo-010-contours-topographiques.svg"
+    },
+    {
+      "metadata": "holograms/geo-011-sig-couches-spatiales.json",
+      "svg": "holograms/geo-011-sig-couches-spatiales.svg"
+    },
+    {
+      "metadata": "holograms/geo-012-teledetection-images-satellitaires.json",
+      "svg": "holograms/geo-012-teledetection-images-satellitaires.svg"
+    },
+    {
+      "metadata": "holograms/geo-013-densite-repartition-spatiale.json",
+      "svg": "holograms/geo-013-densite-repartition-spatiale.svg"
+    },
+    {
+      "metadata": "holograms/geo-014-bassins-versants-partage-eaux.json",
+      "svg": "holograms/geo-014-bassins-versants-partage-eaux.svg"
+    },
+    {
+      "metadata": "holograms/geo-015-reseau-fluvial-delta.json",
+      "svg": "holograms/geo-015-reseau-fluvial-delta.svg"
+    },
+    {
+      "metadata": "holograms/geo-016-littoraux-erosion-cotiere.json",
+      "svg": "holograms/geo-016-littoraux-erosion-cotiere.svg"
+    },
+    {
+      "metadata": "holograms/geo-017-tectonique-plaques-limites.json",
+      "svg": "holograms/geo-017-tectonique-plaques-limites.svg"
+    },
+    {
+      "metadata": "holograms/geo-018-volcans-contextes-tectoniques.json",
+      "svg": "holograms/geo-018-volcans-contextes-tectoniques.svg"
+    },
+    {
+      "metadata": "holograms/geo-019-seismes-foyer-epicentre-failles.json",
+      "svg": "holograms/geo-019-seismes-foyer-epicentre-failles.svg"
+    },
+    {
+      "metadata": "holograms/geo-020-reliefs-processus-geomorphologiques.json",
+      "svg": "holograms/geo-020-reliefs-processus-geomorphologiques.svg"
+    },
+    {
+      "metadata": "holograms/geo-021-meteo-climat-echelles-temporelles.json",
+      "svg": "holograms/geo-021-meteo-climat-echelles-temporelles.svg"
+    },
+    {
+      "metadata": "holograms/geo-022-facteurs-climatiques-interactions.json",
+      "svg": "holograms/geo-022-facteurs-climatiques-interactions.svg"
+    },
+    {
+      "metadata": "holograms/geo-023-zones-climatiques-transitions.json",
+      "svg": "holograms/geo-023-zones-climatiques-transitions.svg"
+    },
+    {
+      "metadata": "holograms/geo-024-cycle-eau-bassin.json",
+      "svg": "holograms/geo-024-cycle-eau-bassin.svg"
+    },
+    {
+      "metadata": "holograms/geo-025-secheresse-types-eau-usages.json",
+      "svg": "holograms/geo-025-secheresse-types-eau-usages.svg"
+    },
+    {
+      "metadata": "holograms/geo-026-mousson-saisons-pluie.json",
+      "svg": "holograms/geo-026-mousson-saisons-pluie.svg"
+    },
+    {
+      "metadata": "holograms/geo-027-biomes-gradients.json",
+      "svg": "holograms/geo-027-biomes-gradients.svg"
+    },
+    {
+      "metadata": "holograms/geo-028-sols-pente-usages.json",
+      "svg": "holograms/geo-028-sols-pente-usages.svg"
+    },
+    {
+      "metadata": "holograms/geo-029-ressources-territoires-acces.json",
+      "svg": "holograms/geo-029-ressources-territoires-acces.svg"
+    },
+    {
+      "metadata": "holograms/geo-030-risques-aleas-exposition-vulnerabilite.json",
+      "svg": "holograms/geo-030-risques-aleas-exposition-vulnerabilite.svg"
+    },
+    {
+      "metadata": "holograms/geo-031-population-age-structure.json",
+      "svg": "holograms/geo-031-population-age-structure.svg"
+    },
+    {
+      "metadata": "holograms/geo-032-transition-demographique.json",
+      "svg": "holograms/geo-032-transition-demographique.svg"
+    },
+    {
+      "metadata": "holograms/geo-033-migrations-mobilites.json",
+      "svg": "holograms/geo-033-migrations-mobilites.svg"
+    },
+    {
+      "metadata": "holograms/geo-034-urbanisation-croissance-villes.json",
+      "svg": "holograms/geo-034-urbanisation-croissance-villes.svg"
+    },
+    {
+      "metadata": "holograms/geo-035-morphologie-urbaine-fonctions.json",
+      "svg": "holograms/geo-035-morphologie-urbaine-fonctions.svg"
+    },
+    {
+      "metadata": "holograms/geo-036-mobilite-accessibilite.json",
+      "svg": "holograms/geo-036-mobilite-accessibilite.svg"
+    },
+    {
+      "metadata": "holograms/geo-037-reseaux-transport-noeuds.json",
+      "svg": "holograms/geo-037-reseaux-transport-noeuds.svg"
+    },
+    {
+      "metadata": "holograms/geo-038-espaces-ruraux-systemes-agricoles.json",
+      "svg": "holograms/geo-038-espaces-ruraux-systemes-agricoles.svg"
+    },
+    {
+      "metadata": "holograms/geo-039-frontieres-territoires-politiques.json",
+      "svg": "holograms/geo-039-frontieres-territoires-politiques.svg"
+    },
+    {
+      "metadata": "holograms/geo-040-regions-identites-territoriales.json",
+      "svg": "holograms/geo-040-regions-identites-territoriales.svg"
+    },
+    {
+      "metadata": "holograms/geo-041-changement-usage-sols.json",
+      "svg": "holograms/geo-041-changement-usage-sols.svg"
+    },
+    {
+      "metadata": "holograms/geo-042-ilots-chaleur-urbains.json",
+      "svg": "holograms/geo-042-ilots-chaleur-urbains.svg"
+    },
+    {
+      "metadata": "holograms/geo-043-inegalites-spatiales-acces.json",
+      "svg": "holograms/geo-043-inegalites-spatiales-acces.svg"
+    },
+    {
+      "metadata": "holograms/geo-044-risques-inondation-amenagement.json",
+      "svg": "holograms/geo-044-risques-inondation-amenagement.svg"
+    },
+    {
+      "metadata": "holograms/geo-045-littoral-urbanisation-montee-mer.json",
+      "svg": "holograms/geo-045-littoral-urbanisation-montee-mer.svg"
+    },
+    {
+      "metadata": "holograms/geo-046-cartographie-participative.json",
+      "svg": "holograms/geo-046-cartographie-participative.svg"
+    },
+    {
+      "metadata": "holograms/geo-047-donnees-geographiques-incertitude.json",
+      "svg": "holograms/geo-047-donnees-geographiques-incertitude.svg"
+    },
+    {
+      "metadata": "holograms/geo-048-choroplethe-choix-classes.json",
+      "svg": "holograms/geo-048-choroplethe-choix-classes.svg"
+    },
+    {
+      "metadata": "holograms/geo-049-cartes-flux-mouvements.json",
+      "svg": "holograms/geo-049-cartes-flux-mouvements.svg"
+    },
+    {
+      "metadata": "holograms/geo-050-paysage-lecture-multiechelle.json",
+      "svg": "holograms/geo-050-paysage-lecture-multiechelle.svg"
+    }
+  ]
+}
