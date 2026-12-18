@@ -1,0 +1,13 @@
+{
+  "id": "plt-038-pollinisation",
+  "title_fr": "PLT-038 — Pollinisation",
+  "domain_id": "plants",
+  "description_fr": "La pollinisation est le transfert de pollen vers le stigmate chez les angiospermes; agents et adaptations varient.",
+  "triggers": [
+    "pollinisation",
+    "pollinisation plantes botanique"
+  ],
+  "svg": "holograms/plt-038-pollinisation.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à pollinisation."
+}

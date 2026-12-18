@@ -1,0 +1,13 @@
+{
+  "id": "plt-029-plantes-parasites",
+  "title_fr": "PLT-029 — Plantes parasites",
+  "domain_id": "plants",
+  "description_fr": "Une plante parasite prélève des ressources à un hôte; certaines dépendent entièrement de lui, d’autres photosynthétisent.",
+  "triggers": [
+    "plantes parasites",
+    "plantes parasites plantes botanique"
+  ],
+  "svg": "holograms/plt-029-plantes-parasites.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à plantes parasites."
+}

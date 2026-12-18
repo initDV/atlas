@@ -1,0 +1,13 @@
+{
+  "id": "plt-017-mycorhizes",
+  "title_fr": "PLT-017 — Mycorhizes",
+  "domain_id": "plants",
+  "description_fr": "Les mycorhizes associent racines et champignons; des échanges de ressources peuvent bénéficier aux deux partenaires selon le contexte.",
+  "triggers": [
+    "mycorhizes",
+    "mycorhizes plantes botanique"
+  ],
+  "svg": "holograms/plt-017-mycorhizes.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à mycorhizes."
+}

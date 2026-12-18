@@ -1,0 +1,14 @@
+{
+  "id": "plt-026-feuilles-secheresse",
+  "title_fr": "PLT-026 — Feuilles et sécheresse",
+  "domain_id": "plants",
+  "description_fr": "Certaines feuilles limitent les pertes d’eau par leur forme, leur cuticule ou la régulation des stomates.",
+  "triggers": [
+    "feuilles et sécheresse",
+    "feuilles et sécheresse plantes botanique",
+    "feuilles secheresse"
+  ],
+  "svg": "holograms/plt-026-feuilles-secheresse.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à feuilles et sécheresse."
+}

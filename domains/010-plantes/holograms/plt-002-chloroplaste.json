@@ -1,0 +1,13 @@
+{
+  "id": "plt-002-chloroplaste",
+  "title_fr": "PLT-002 — Chloroplaste",
+  "domain_id": "plants",
+  "description_fr": "Le chloroplaste contient des membranes thylakoïdiennes et un stroma, deux compartiments impliqués dans des étapes de la photosynthèse.",
+  "triggers": [
+    "chloroplaste",
+    "chloroplaste plantes botanique"
+  ],
+  "svg": "holograms/plt-002-chloroplaste.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à chloroplaste."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "plt-006-anatomie-feuille",
+  "title_fr": "PLT-006 — Anatomie de la feuille",
+  "domain_id": "plants",
+  "description_fr": "Le limbe porte des nervures et comprend plusieurs tissus; ses dimensions et ses formes varient selon les espèces et les milieux.",
+  "triggers": [
+    "anatomie de la feuille",
+    "anatomie de la feuille plantes botanique",
+    "anatomie feuille"
+  ],
+  "svg": "holograms/plt-006-anatomie-feuille.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à anatomie de la feuille."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "plt-019-meristemes-croissance",
+  "title_fr": "PLT-019 — Méristèmes",
+  "domain_id": "plants",
+  "description_fr": "Les méristèmes apicaux contribuent à l’allongement des organes; les méristèmes latéraux contribuent à leur croissance en diamètre.",
+  "triggers": [
+    "méristèmes",
+    "méristèmes plantes botanique",
+    "meristemes croissance"
+  ],
+  "svg": "holograms/plt-019-meristemes-croissance.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à méristèmes."
+}

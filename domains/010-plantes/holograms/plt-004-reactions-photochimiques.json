@@ -1,0 +1,14 @@
+{
+  "id": "plt-004-reactions-photochimiques",
+  "title_fr": "PLT-004 — Réactions photochimiques",
+  "domain_id": "plants",
+  "description_fr": "Les réactions dépendantes de la lumière se déroulent dans les membranes thylakoïdiennes et produisent notamment ATP et NADPH.",
+  "triggers": [
+    "réactions photochimiques",
+    "réactions photochimiques plantes botanique",
+    "reactions photochimiques"
+  ],
+  "svg": "holograms/plt-004-reactions-photochimiques.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à réactions photochimiques."
+}

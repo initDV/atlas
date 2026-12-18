@@ -1,0 +1,14 @@
+{
+  "id": "plt-028-epiphytes-support",
+  "title_fr": "PLT-028 — Plantes épiphytes",
+  "domain_id": "plants",
+  "description_fr": "Une épiphyte pousse sur une autre plante comme support sans nécessairement prélever ses ressources nutritives.",
+  "triggers": [
+    "plantes épiphytes",
+    "plantes épiphytes plantes botanique",
+    "epiphytes support"
+  ],
+  "svg": "holograms/plt-028-epiphytes-support.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à plantes épiphytes."
+}

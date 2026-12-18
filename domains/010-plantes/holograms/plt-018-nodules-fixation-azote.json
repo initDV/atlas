@@ -1,0 +1,14 @@
+{
+  "id": "plt-018-nodules-fixation-azote",
+  "title_fr": "PLT-018 — Nodules et azote",
+  "domain_id": "plants",
+  "description_fr": "Des bactéries symbiotiques fixent l’azote atmosphérique dans des nodules racinaires de certaines légumineuses.",
+  "triggers": [
+    "nodules et azote",
+    "nodules et azote plantes botanique",
+    "nodules fixation azote"
+  ],
+  "svg": "holograms/plt-018-nodules-fixation-azote.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à nodules et azote."
+}

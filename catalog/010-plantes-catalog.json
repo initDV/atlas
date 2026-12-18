@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "domain_id": "plants",
+  "holograms": [
+    {
+      "id": "plt-001-cellule-vegetale",
+      "title_fr": "Cellule végétale",
+      "thumb": "plt-001-cellule-vegetale.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-002-chloroplaste",
+      "title_fr": "Chloroplaste",
+      "thumb": "plt-002-chloroplaste.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-003-photosynthese",
+      "title_fr": "Photosynthèse",
+      "thumb": "plt-003-photosynthese.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-004-reactions-photochimiques",
+      "title_fr": "Réactions photochimiques",
+      "thumb": "plt-004-reactions-photochimiques.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-005-cycle-calvin-fixation-carbone",
+      "title_fr": "Cycle de Calvin",
+      "thumb": "plt-005-cycle-calvin-fixation-carbone.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-006-anatomie-feuille",
+      "title_fr": "Anatomie de la feuille",
+      "thumb": "plt-006-anatomie-feuille.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-007-stomates-echanges-gazeux",
+      "title_fr": "Stomates et échanges",
+      "thumb": "plt-007-stomates-echanges-gazeux.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-008-anatomie-racine",
+      "title_fr": "Anatomie de la racine",
+      "thumb": "plt-008-anatomie-racine.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-009-systemes-racinaires",
+      "title_fr": "Systèmes racinaires",
+      "thumb": "plt-009-systemes-racinaires.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-010-tige-noeuds-entre-noeuds",
+      "title_fr": "Tige et nœuds",
+      "thumb": "plt-010-tige-noeuds-entre-noeuds.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-011-xyleme-conduction",
+      "title_fr": "Xylème",
+      "thumb": "plt-011-xyleme-conduction.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-012-phloeme-sources-puits",
+      "title_fr": "Phloème et assimilats",
+      "thumb": "plt-012-phloeme-sources-puits.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-013-transpiration-potentiel-hydrique",
+      "title_fr": "Transpiration",
+      "thumb": "plt-013-transpiration-potentiel-hydrique.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-014-nutriments-mineraux",
+      "title_fr": "Nutrition minérale",
+      "thumb": "plt-014-nutriments-mineraux.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-015-sol-horizons",
+      "title_fr": "Sol et horizons",
+      "thumb": "plt-015-sol-horizons.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-016-rhizosphere-interactions",
+      "title_fr": "Rhizosphère",
+      "thumb": "plt-016-rhizosphere-interactions.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-017-mycorhizes",
+      "title_fr": "Mycorhizes",
+      "thumb": "plt-017-mycorhizes.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-018-nodules-fixation-azote",
+      "title_fr": "Nodules et azote",
+      "thumb": "plt-018-nodules-fixation-azote.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-019-meristemes-croissance",
+      "title_fr": "Méristèmes",
+      "thumb": "plt-019-meristemes-croissance.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-020-cambium-anneaux-croissance",
+      "title_fr": "Cambium et bois",
+      "thumb": "plt-020-cambium-anneaux-croissance.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-021-phototropisme",
+      "title_fr": "Phototropisme",
+      "thumb": "plt-021-phototropisme.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-022-gravitropisme",
+      "title_fr": "Gravitropisme",
+      "thumb": "plt-022-gravitropisme.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-023-hormones-vegetales",
+      "title_fr": "Hormones végétales",
+      "thumb": "plt-023-hormones-vegetales.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-024-photoperiodisme-floraison",
+      "title_fr": "Photopériodisme",
+      "thumb": "plt-024-photoperiodisme-floraison.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-025-defenses-herbivorie",
+      "title_fr": "Défenses végétales",
+      "thumb": "plt-025-defenses-herbivorie.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-026-feuilles-secheresse",
+      "title_fr": "Feuilles et sécheresse",
+      "thumb": "plt-026-feuilles-secheresse.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-027-plantes-aquatiques",
+      "title_fr": "Plantes aquatiques",
+      "thumb": "plt-027-plantes-aquatiques.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-028-epiphytes-support",
+      "title_fr": "Plantes épiphytes",
+      "thumb": "plt-028-epiphytes-support.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-029-plantes-parasites",
+      "title_fr": "Plantes parasites",
+      "thumb": "plt-029-plantes-parasites.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-030-plantes-carnivores",
+      "title_fr": "Plantes carnivores",
+      "thumb": "plt-030-plantes-carnivores.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-031-alternance-generations",
+      "title_fr": "Alternance des générations",
+      "thumb": "plt-031-alternance-generations.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-032-cycle-de-vie-mousse",
+      "title_fr": "Cycle de vie des mousses",
+      "thumb": "plt-032-cycle-de-vie-mousse.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-033-cycle-de-vie-fougere",
+      "title_fr": "Cycle de vie des fougères",
+      "thumb": "plt-033-cycle-de-vie-fougere.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-034-plantes-a-graines",
+      "title_fr": "Plantes à graines",
+      "thumb": "plt-034-plantes-a-graines.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-035-gymnospermes-cones",
+      "title_fr": "Gymnospermes et cônes",
+      "thumb": "plt-035-gymnospermes-cones.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-036-angiospermes-fleurs-fruits",
+      "title_fr": "Angiospermes",
+      "thumb": "plt-036-angiospermes-fleurs-fruits.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-037-anatomie-fleur",
+      "title_fr": "Anatomie de la fleur",
+      "thumb": "plt-037-anatomie-fleur.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-038-pollinisation",
+      "title_fr": "Pollinisation",
+      "thumb": "plt-038-pollinisation.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-039-double-fecondation",
+      "title_fr": "Double fécondation",
+      "thumb": "plt-039-double-fecondation.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-040-anatomie-graine",
+      "title_fr": "Anatomie de la graine",
+      "thumb": "plt-040-anatomie-graine.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-041-germination",
+      "title_fr": "Germination",
+      "thumb": "plt-041-germination.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-042-dormance-graines",
+      "title_fr": "Dormance des graines",
+      "thumb": "plt-042-dormance-graines.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-043-fruits-protection",
+      "title_fr": "Fruit et protection",
+      "thumb": "plt-043-fruits-protection.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-044-dispersion-graines",
+      "title_fr": "Dispersion des graines",
+      "thumb": "plt-044-dispersion-graines.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-045-reproduction-vegetative",
+      "title_fr": "Reproduction végétative",
+      "thumb": "plt-045-reproduction-vegetative.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-046-mouvements-rapides",
+      "title_fr": "Mouvements végétaux rapides",
+      "thumb": "plt-046-mouvements-rapides.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-047-senescence-abscission",
+      "title_fr": "Sénescence et abscission",
+      "thumb": "plt-047-senescence-abscission.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-048-symbioses-plantes",
+      "title_fr": "Symbioses des plantes",
+      "thumb": "plt-048-symbioses-plantes.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-049-adaptations-secheresse",
+      "title_fr": "Adaptations à la sécheresse",
+      "thumb": "plt-049-adaptations-secheresse.png",
+      "weight": 1
+    },
+    {
+      "id": "plt-050-diversite-vegetale",
+      "title_fr": "Diversité des plantes terrestres",
+      "thumb": "plt-050-diversite-vegetale.png",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "plt-011-xyleme-conduction",
+  "title_fr": "PLT-011 — Xylème",
+  "domain_id": "plants",
+  "description_fr": "Le xylème conduit principalement l’eau et les minéraux depuis les racines vers les organes aériens.",
+  "triggers": [
+    "xylème",
+    "xylème plantes botanique",
+    "xyleme conduction"
+  ],
+  "svg": "holograms/plt-011-xyleme-conduction.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à xylème."
+}

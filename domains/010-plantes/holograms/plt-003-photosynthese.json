@@ -1,0 +1,14 @@
+{
+  "id": "plt-003-photosynthese",
+  "title_fr": "PLT-003 — Photosynthèse",
+  "domain_id": "plants",
+  "description_fr": "La photosynthèse utilise énergie lumineuse, eau et dioxyde de carbone pour former des composés carbonés et libérer de l’oxygène.",
+  "triggers": [
+    "photosynthèse",
+    "photosynthèse plantes botanique",
+    "photosynthese"
+  ],
+  "svg": "holograms/plt-003-photosynthese.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à photosynthèse."
+}

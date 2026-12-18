@@ -1,0 +1,14 @@
+{
+  "id": "plt-039-double-fecondation",
+  "title_fr": "PLT-039 — Double fécondation",
+  "domain_id": "plants",
+  "description_fr": "Chez les angiospermes, deux fusions impliquant les gamètes mâles participent à la formation du zygote et de l’endosperme.",
+  "triggers": [
+    "double fécondation",
+    "double fécondation plantes botanique",
+    "double fecondation"
+  ],
+  "svg": "holograms/plt-039-double-fecondation.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à double fécondation."
+}
