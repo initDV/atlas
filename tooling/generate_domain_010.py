@@ -45,7 +45,7 @@ D=[
 ('epiphytes-support','Plantes épiphytes','Une épiphyte pousse sur une autre plante comme support sans nécessairement prélever ses ressources nutritives.','Support|Racines|Humidité','epiphyte'),
 ('plantes-parasites','Plantes parasites','Une plante parasite prélève des ressources à un hôte; certaines dépendent entièrement de lui, d’autres photosynthétisent.','Hôte|Connexion|Ressources','parasite'),
 ('plantes-carnivores','Plantes carnivores','Les pièges de certaines plantes capturent des proies et leur procurent des minéraux; la photosynthèse reste une source de carbone.','Piège|Proie|Minéraux','carnivory'),
-('alternance-generations','Alternance des générations','Le cycle végétal alterne gamétophyte haploïde et sporophyte diploïde; méiose et fécondation relient ces phases.','n|Gamétophyte|Sporophyte','alternation'),
+('alternance-generations','Alternance des générations','Le cycle végétal alterne gamétophyte haploïde et sporophyte diploïde; méiose et fécondation relient ces phases.','Spores (n)|Gamétophyte|Sporophyte','alternation'),
 ('cycle-de-vie-mousse','Cycle de vie des mousses','Chez les mousses, le gamétophyte constitue la phase visible dominante et porte le sporophyte.','Spore|Gamétophyte|Capsule','moss'),
 ('cycle-de-vie-fougere','Cycle de vie des fougères','La fougère adulte est un sporophyte qui forme des spores; le gamétophyte est un prothalle distinct.','Sores|Prothalle|Fougère','fern'),
 ('plantes-a-graines','Plantes à graines','Le pollen et les graines ont contribué à réduire la dépendance de la reproduction à l’eau libre chez les plantes à graines.','Pollen|Ovule|Graine','seedplants'),

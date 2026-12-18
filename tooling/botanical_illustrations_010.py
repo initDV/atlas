@@ -110,7 +110,7 @@ def motion_scene(kind,index=0):
         'defense':'M 172 145 Q 212 130 244 140', 'xerophyte':'M 259 187 Q 260 145 259 103',
         'aquatic':'M 240 193 Q 239 166 240 142', 'epiphyte':'M 214 108 Q 208 132 218 151',
         'parasite':'M 218 127 Q 242 111 263 127', 'carnivory':'M 191 146 Q 214 148 235 160',
-        'alternation':'M 151 173 Q 155 145 163 123', 'moss':'M 209 116 Q 208 96 210 78',
+        'alternation':'M 198 142 Q 211 130 225 137', 'moss':'M 209 116 Q 208 96 210 78',
         'fern':'M 176 181 Q 180 148 190 120', 'seedplants':'M 127 175 Q 126 150 127 130',
         'cone':'M 300 104 Q 284 124 299 145', 'angiosperm':'M 194 187 Q 194 159 194 137',
         'flower':'M 240 145 Q 240 121 240 101', 'pollination':'M 177 143 Q 220 104 278 125',
@@ -157,10 +157,16 @@ def draw_scene(kind,index=0):
         art+=_circle(110,79,10,GOLD,INK,1)+_circle(129,72,6,"#f1db92",INK,1)+_circle(245,78,10,GOLD,INK,1)
         art+=_path('M153 74v26m-6-8 6 8 6-8 M276 76v22m-6-8 6 8 6-8',WATER,2.5)
     elif kind=='cycle':
-        # Calvin-cycle inset anchored inside a real leaf silhouette.
-        art+=leaf(131,178,210,96,25,"#668f61")+_path('M132 178Q175 137 207 98',"#dce6bc",2)
-        for x,y in [(269,101),(330,139),(303,187),(235,179),(217,126)]: art+=_circle(x,y,10,["#b7795e","#75956c","#a48761"][int((x+y)%3)],INK,1.5)
-        art+=_path('M280 104Q319 111 327 130m-8-5 8 5 1-10 M330 150Q329 173 311 181m1-9-1 9 9-3 M291 190l-42-5m10 6-10-6 10-4 M228 166Q211 145 218 134m-6 10 6-10 6 9 M229 116Q244 99 258 99m-9-4 9 4-7 6',GOLD,2)
+        # Leaf tissue leads to a chloroplast cutaway; the Calvin cycle sits in stroma.
+        art+=leaf(119,178,192,111,22,"#668f61")+_path('M120 178Q158 143 190 112',"#dce6bc",2)
+        art+=_path('M201 146Q201 103 277 96Q359 91 382 141Q388 183 307 195Q221 202 201 159Z',INK,2.5,"#32664c")
+        art+=_path('M210 146Q211 109 279 104Q350 100 373 142Q376 176 306 187Q228 194 210 157Z',"#b1d38d",1.2,"#447e58")
+        for gx in (234,249,264):
+            for gy in (127,135,143,151,159,167): art+=_path(f'M {gx-5} {gy}h10',"#d2d9a1",1.5)
+        art+=_path('M274 119Q295 108 314 117T344 137',"#9bbc77",1.4)+_path('M277 174Q299 184 324 172',"#9bbc77",1.4)
+        art+=_circle(286,126,7,"#b7795e",INK,1.2)+_circle(340,148,7,"#75956c",INK,1.2)+_circle(291,170,7,"#a48761",INK,1.2)
+        art+=_path('M297 121Q320 119 333 139m-7-4 7 4 1-8 M334 157Q327 174 305 172m8-5-8 5 9 2 M282 163Q269 148 280 134m-8 7 8-7 3 9',GOLD,1.8)
+        art+=_circle(207,123,4,WATER,INK,1)+_circle(196,133,3,WATER,INK,1)+_path('M206 127Q217 131 225 139m-8-4 8 4-8 3',WATER,1.7)
     elif kind=='leaf':
         art+=leaf(126,178,352,89,28,"#699564")+leaf(131,176,218,94,16,"#84ad6d",False)
         art+=_path('M 85 142Q 96 118 121 123L 126 161Q 102 172 85 142Z',"#c28a67",1.5,"#91654d")+_path('M 92 143L 117 145 M 98 133L 113 139 M 102 153L 119 150',"#f2d7b5",1)
@@ -283,8 +289,20 @@ def draw_scene(kind,index=0):
         art+=_path('M240 153Q230 132 244 124Q257 123 252 140',"#5c6e4b",3)+_circle(245,128,3,CORAL,INK,1)
         art+=_path('M237 145q-19-23-15-35m17 34q18-23 21-36',GREEN,2.2)
     elif kind=='alternation':
-        art+=whole_plant(151,193,.55,4,True)+flower(332,110,5,18)+_circle(239,133,21,"#8c7962",INK,1.5)+_path('M198 115Q170 91 158 111m13-2-13 2 4-12M258 115Q291 90 313 103m-11-2 11 2-5 9M315 139Q316 170 267 177m9-7-9 7 9 3M216 177Q183 178 175 151m-1 11 1-11 9 7',GOLD,2)
-        art+=_circle(239,133,5,"#d6c39a",INK,1)
+        # Haploid spores, a heart-shaped fern prothallus, and the diploid fern frond.
+        art+=_circle(119,141,5,"#d6c39a",INK,1.2)+_circle(131,151,4,"#d6c39a",INK,1)+_circle(115,160,3.5,"#d6c39a",INK,1)
+        art+=_path('M141 149Q164 137 184 139m-8-5 8 5-7 5',GOLD,2)
+        art+='<path d="M190 142Q192 124 212 122Q225 121 237 132Q249 121 262 123Q282 127 283 144Q281 160 261 170Q246 177 237 189Q229 177 211 170Q193 161 190 142Z" fill="#6c9d70" stroke="#f1ead4" stroke-width="2.2"/>'
+        art+=_path('M237 132Q236 150 237 181M236 148Q221 138 205 137M238 149Q254 138 270 138M236 161Q221 156 211 150M238 161Q254 155 265 149',"#d2e2b5",1.3)
+        art+=_path('M221 168q-10 8-12 16m31-4q-2 7 0 13m17-23q10 7 12 15',"#b8a77f",1.7)
+        art+=_circle(211,145,4,"#d18b68",INK,1)+_circle(258,145,4,"#d18b68",INK,1)+_path('M237 132v-15m-5 6 5-6 5 6',GOLD,1.8)
+        art+=_path('M285 148Q302 139 319 141m-8-5 8 5-7 5',GOLD,2)
+        art+=_path('M337 195Q341 151 337 101',LEAF_DARK,3)
+        for j in range(5):
+            by=180-j*15; bx=340-j*.5
+            art+=leaf(bx,by,bx-22+j*2,by-8,6,"#79ad79",False)+leaf(bx,by,bx+20-j*2,by-9,6,"#79ad79",False)
+        for x,y in [(319,169),(323,154),(326,139),(329,124),(349,162),(350,147),(350,132)]: art+=_ellipse(x,y,2.6,4,"#cf9b58","#f0d18a",.8)
+        art+=_path('M348 120Q261 81 162 112',GOLD,1.6,extra='stroke-dasharray="3 5"')+_path('M164 109l-7 3 6 4',GOLD,1.6)
     elif kind=='moss':
         for x,h in [(139,49),(160,76),(184,61),(205,92),(227,71),(251,85),(274,59),(298,79),(324,53),(347,67)]:
             art+=_path(f'M {x} 203Q {x-4} {203-h/2} {x} {203-h}',LEAF_DARK,2.2)
