@@ -1,0 +1,14 @@
+{
+  "id": "mat-039-theorie-graphes",
+  "title_fr": "MAT-039 — Théorie des graphes",
+  "domain_id": "mathematics",
+  "description_fr": "Un graphe de réseau est constitué de sommets et d’arêtes; il ne s’agit pas forcément d’une courbe de fonction.",
+  "triggers": [
+    "théorie des graphes",
+    "théorie des graphes mathématiques statistiques",
+    "theorie graphes"
+  ],
+  "svg": "holograms/mat-039-theorie-graphes.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Un chemin met en évidence une suite d’arêtes dans le réseau."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mat-040-chemin-plus-court",
+  "title_fr": "MAT-040 — Chemin le plus court",
+  "domain_id": "mathematics",
+  "description_fr": "Le plus court chemin dépend du poids choisi pour chaque arête; les poids illustratifs ici ne sont pas des mesures réelles.",
+  "triggers": [
+    "chemin le plus court",
+    "chemin le plus court mathématiques statistiques",
+    "chemin plus court"
+  ],
+  "svg": "holograms/mat-040-chemin-plus-court.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le trajet marqué suit les arêtes de poids total minimal de cet exemple."
+}

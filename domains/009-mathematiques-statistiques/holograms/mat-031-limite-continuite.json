@@ -1,0 +1,14 @@
+{
+  "id": "mat-031-limite-continuite",
+  "title_fr": "MAT-031 — Limite et continuité",
+  "domain_id": "mathematics",
+  "description_fr": "Une limite décrit le comportement d’une fonction près d’un point; elle n’est pas nécessairement sa valeur en ce point.",
+  "triggers": [
+    "limite et continuité",
+    "limite et continuité mathématiques statistiques",
+    "limite continuite"
+  ],
+  "svg": "holograms/mat-031-limite-continuite.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Les deux côtés s’approchent de la limite malgré le point manquant."
+}

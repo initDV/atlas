@@ -1,0 +1,14 @@
+{
+  "id": "mat-008-denombrement-regle-produit",
+  "title_fr": "MAT-008 — Dénombrement de choix",
+  "domain_id": "mathematics",
+  "description_fr": "La règle du produit compte les combinaisons de choix successifs; un arbre explicite les issues possibles.",
+  "triggers": [
+    "dénombrement de choix",
+    "dénombrement de choix mathématiques statistiques",
+    "denombrement regle produit"
+  ],
+  "svg": "holograms/mat-008-denombrement-regle-produit.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Un chemin lumineux parcourt les choix de la première étape."
+}

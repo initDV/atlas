@@ -1,0 +1,13 @@
+{
+  "id": "mat-047-distribution-normale",
+  "title_fr": "MAT-047 — Distribution normale",
+  "domain_id": "mathematics",
+  "description_fr": "La loi normale est une distribution continue symétrique définie par ses paramètres; ce n’est pas un modèle universel.",
+  "triggers": [
+    "distribution normale",
+    "distribution normale mathématiques statistiques"
+  ],
+  "svg": "holograms/mat-047-distribution-normale.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "La courbe symétrique met en évidence son centre et sa dispersion."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mat-023-similitude-echelle",
+  "title_fr": "MAT-023 — Similitude et échelle",
+  "domain_id": "mathematics",
+  "description_fr": "Sous un agrandissement de facteur k, les longueurs sont multipliées par k et les aires par k au carré.",
+  "triggers": [
+    "similitude et échelle",
+    "similitude et échelle mathématiques statistiques",
+    "similitude echelle"
+  ],
+  "svg": "holograms/mat-023-similitude-echelle.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le petit triangle se dilate en conservant ses proportions."
+}

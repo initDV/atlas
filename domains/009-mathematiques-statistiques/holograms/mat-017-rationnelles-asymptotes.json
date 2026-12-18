@@ -1,0 +1,14 @@
+{
+  "id": "mat-017-rationnelles-asymptotes",
+  "title_fr": "MAT-017 — Fonctions rationnelles",
+  "domain_id": "mathematics",
+  "description_fr": "Une fonction rationnelle exclut les zéros du dénominateur; les facteurs annulés peuvent former un trou.",
+  "triggers": [
+    "fonctions rationnelles",
+    "fonctions rationnelles mathématiques statistiques",
+    "rationnelles asymptotes"
+  ],
+  "svg": "holograms/mat-017-rationnelles-asymptotes.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les branches approchent les asymptotes et marquent un trou."
+}

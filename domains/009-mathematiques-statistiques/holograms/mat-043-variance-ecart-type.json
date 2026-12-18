@@ -1,0 +1,14 @@
+{
+  "id": "mat-043-variance-ecart-type",
+  "title_fr": "MAT-043 — Variance et dispersion",
+  "domain_id": "mathematics",
+  "description_fr": "La variance et l’écart-type résument la dispersion autour de la moyenne selon des définitions précises.",
+  "triggers": [
+    "variance et dispersion",
+    "variance et dispersion mathématiques statistiques",
+    "variance ecart type"
+  ],
+  "svg": "holograms/mat-043-variance-ecart-type.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les écarts de points autour de la moyenne deviennent visibles."
+}

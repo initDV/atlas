@@ -1,0 +1,14 @@
+{
+  "id": "mat-006-suites-recurrence",
+  "title_fr": "MAT-006 — Suites récurrentes",
+  "domain_id": "mathematics",
+  "description_fr": "Une suite récurrente est définie par un ou plusieurs termes initiaux et une règle de passage.",
+  "triggers": [
+    "suites récurrentes",
+    "suites récurrentes mathématiques statistiques",
+    "suites recurrence"
+  ],
+  "svg": "holograms/mat-006-suites-recurrence.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Les termes apparaissent suivant la règle de récurrence."
+}

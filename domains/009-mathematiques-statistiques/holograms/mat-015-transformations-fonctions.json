@@ -1,0 +1,14 @@
+{
+  "id": "mat-015-transformations-fonctions",
+  "title_fr": "MAT-015 — Transformations de fonctions",
+  "domain_id": "mathematics",
+  "description_fr": "Une transformation déplace, réfléchit ou étire un graphe sans changer arbitrairement ses correspondances.",
+  "triggers": [
+    "transformations de fonctions",
+    "transformations de fonctions mathématiques statistiques",
+    "transformations fonctions"
+  ],
+  "svg": "holograms/mat-015-transformations-fonctions.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le graphe transformé se déplace par rapport à sa fonction de base."
+}

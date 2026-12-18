@@ -1,0 +1,14 @@
+{
+  "id": "mat-036-vecteurs-coordonnees",
+  "title_fr": "MAT-036 — Vecteurs et coordonnées",
+  "domain_id": "mathematics",
+  "description_fr": "Un vecteur se décompose en composantes; sa norme mesure sa longueur et sa direction indique son orientation.",
+  "triggers": [
+    "vecteurs et coordonnées",
+    "vecteurs et coordonnées mathématiques statistiques",
+    "vecteurs coordonnees"
+  ],
+  "svg": "holograms/mat-036-vecteurs-coordonnees.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "La flèche se décompose en composantes horizontale et verticale."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mat-044-histogramme-distribution",
+  "title_fr": "MAT-044 — Histogrammes et classes",
+  "domain_id": "mathematics",
+  "description_fr": "Un histogramme regroupe des observations par intervalles; les choix de classes influencent la forme perçue.",
+  "triggers": [
+    "histogrammes et classes",
+    "histogrammes et classes mathématiques statistiques",
+    "histogramme distribution"
+  ],
+  "svg": "holograms/mat-044-histogramme-distribution.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les classes se remplissent et dessinent la distribution fictive."
+}

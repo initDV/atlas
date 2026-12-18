@@ -1,0 +1,14 @@
+{
+  "id": "mat-012-systemes-lineaires",
+  "title_fr": "MAT-012 — Systèmes linéaires",
+  "domain_id": "mathematics",
+  "description_fr": "Un système de deux équations linéaires peut avoir une intersection unique, aucune ou une infinité de solutions.",
+  "triggers": [
+    "systèmes linéaires",
+    "systèmes linéaires mathématiques statistiques",
+    "systemes lineaires"
+  ],
+  "svg": "holograms/mat-012-systemes-lineaires.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Les droites se croisent au point-solution."
+}

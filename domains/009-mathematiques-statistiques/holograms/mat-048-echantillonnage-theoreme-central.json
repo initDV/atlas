@@ -1,0 +1,14 @@
+{
+  "id": "mat-048-echantillonnage-theoreme-central",
+  "title_fr": "MAT-048 — Échantillonnage et moyennes",
+  "domain_id": "mathematics",
+  "description_fr": "Sous des conditions adaptées, la distribution des moyennes d’échantillons tend vers une forme normale lorsque la taille augmente.",
+  "triggers": [
+    "échantillonnage et moyennes",
+    "échantillonnage et moyennes mathématiques statistiques",
+    "echantillonnage theoreme central"
+  ],
+  "svg": "holograms/mat-048-echantillonnage-theoreme-central.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les distributions de moyennes deviennent plus resserrées sous l’échantillonnage répété."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mat-030-pentagone-nombre-or",
+  "title_fr": "MAT-030 — Pentagone et nombre d’or",
+  "domain_id": "mathematics",
+  "description_fr": "Dans le pentagone régulier, le rapport diagonale sur côté est le nombre d’or (1+√5)/2.",
+  "triggers": [
+    "pentagone et nombre d’or",
+    "pentagone et nombre d’or mathématiques statistiques",
+    "pentagone nombre or"
+  ],
+  "svg": "holograms/mat-030-pentagone-nombre-or.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Les diagonales révèlent des rapports géométriques du pentagone régulier."
+}

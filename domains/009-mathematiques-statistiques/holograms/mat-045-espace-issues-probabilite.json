@@ -1,0 +1,14 @@
+{
+  "id": "mat-045-espace-issues-probabilite",
+  "title_fr": "MAT-045 — Probabilité et événements",
+  "domain_id": "mathematics",
+  "description_fr": "Un espace d’issues décrit les résultats possibles d’une expérience aléatoire; un événement est un ensemble d’issues.",
+  "triggers": [
+    "probabilité et événements",
+    "probabilité et événements mathématiques statistiques",
+    "espace issues probabilite"
+  ],
+  "svg": "holograms/mat-045-espace-issues-probabilite.svg",
+  "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
+  "animation_description_fr": "Les issues d’un événement se distinguent dans l’univers des possibles."
+}
