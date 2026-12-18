@@ -1,0 +1,14 @@
+{
+  "id": "plt-020-cambium-anneaux-croissance",
+  "title_fr": "PLT-020 — Cambium et bois",
+  "domain_id": "plants",
+  "description_fr": "Les méristèmes latéraux produisent des tissus secondaires; les cernes reflètent des rythmes de croissance, qui dépendent du contexte.",
+  "triggers": [
+    "cambium et bois",
+    "cambium et bois plantes botanique",
+    "cambium anneaux croissance"
+  ],
+  "svg": "holograms/plt-020-cambium-anneaux-croissance.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à cambium et bois."
+}

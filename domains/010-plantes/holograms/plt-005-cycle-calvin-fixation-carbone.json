@@ -1,0 +1,14 @@
+{
+  "id": "plt-005-cycle-calvin-fixation-carbone",
+  "title_fr": "PLT-005 — Cycle de Calvin",
+  "domain_id": "plants",
+  "description_fr": "Dans le stroma, le cycle de Calvin fixe du CO₂, le réduit et régénère son accepteur de carbone.",
+  "triggers": [
+    "cycle de calvin",
+    "cycle de calvin plantes botanique",
+    "cycle calvin fixation carbone"
+  ],
+  "svg": "holograms/plt-005-cycle-calvin-fixation-carbone.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à cycle de calvin."
+}

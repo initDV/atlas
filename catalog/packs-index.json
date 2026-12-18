@@ -23,8 +23,8 @@
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-001-processeur.zip",
-        "size_bytes": 519380,
-        "sha256": "ebd2e51f274bb206ab0bf6afb011f6343653118fae424ceb4a5fbc7299c50b2c"
+        "size_bytes": 519377,
+        "sha256": "8d07a6065453fb23421b4736c7e3d43170a29dfabe931218bbc8af58fa5ba882"
       },
       "access": "free",
       "price_label": ""
@@ -249,6 +249,34 @@
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-009-mathematiques-statistiques.zip",
         "size_bytes": 152525,
         "sha256": "d3dd5e822cb3390c8fee42036eba0cc27b52ab944a0416a6be301fa6fe237bd0"
+      },
+      "access": "free",
+      "price_label": ""
+    },
+    {
+      "domain_id": "plants",
+      "slug": "010-plantes",
+      "title_fr": "Plantes et botanique",
+      "version": "0.1.0",
+      "file": "010-plantes-v0.1.0.zip",
+      "url": "https://github.com/initDV/atlas/releases/latest/download/010-plantes-latest.zip",
+      "size_bytes": 99088,
+      "sha256": "140e401f4b3061c9df6c88aa393fe132cdb12a0352b3fd4c9cd52967cf244576",
+      "hologram_count": 50,
+      "icon": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/icon-010-plantes.svg",
+        "size_bytes": 336,
+        "sha256": "fcb9a13be2458503f2655499717fe8643a51d79b9f86afc6e80028338646eee0"
+      },
+      "catalog": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/010-plantes-catalog.json",
+        "size_bytes": 8281,
+        "sha256": "e7d6750e042399f89ca2959aa7df2b7f9da81f41c10c72f3f2850c42bc152151"
+      },
+      "miniatures": {
+        "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-010-plantes.zip",
+        "size_bytes": 153468,
+        "sha256": "56f4ae69bcede0946433154744197754cd4a2a60251f425e4c72fd88dd926f5b"
       },
       "access": "free",
       "price_label": ""

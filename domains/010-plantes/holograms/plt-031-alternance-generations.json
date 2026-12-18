@@ -1,0 +1,14 @@
+{
+  "id": "plt-031-alternance-generations",
+  "title_fr": "PLT-031 — Alternance des générations",
+  "domain_id": "plants",
+  "description_fr": "Le cycle végétal alterne gamétophyte haploïde et sporophyte diploïde; méiose et fécondation relient ces phases.",
+  "triggers": [
+    "alternance des générations",
+    "alternance des générations plantes botanique",
+    "alternance generations"
+  ],
+  "svg": "holograms/plt-031-alternance-generations.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à alternance des générations."
+}

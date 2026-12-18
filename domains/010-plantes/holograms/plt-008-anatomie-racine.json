@@ -1,0 +1,14 @@
+{
+  "id": "plt-008-anatomie-racine",
+  "title_fr": "PLT-008 — Anatomie de la racine",
+  "domain_id": "plants",
+  "description_fr": "La coiffe protège l’extrémité racinaire; division, élongation et maturation correspondent à des zones de croissance et de différenciation.",
+  "triggers": [
+    "anatomie de la racine",
+    "anatomie de la racine plantes botanique",
+    "anatomie racine"
+  ],
+  "svg": "holograms/plt-008-anatomie-racine.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à anatomie de la racine."
+}

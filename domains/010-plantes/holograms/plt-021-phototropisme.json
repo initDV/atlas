@@ -1,0 +1,13 @@
+{
+  "id": "plt-021-phototropisme",
+  "title_fr": "PLT-021 — Phototropisme",
+  "domain_id": "plants",
+  "description_fr": "Une pousse peut orienter sa croissance vers la lumière par élongation différentielle de ses tissus.",
+  "triggers": [
+    "phototropisme",
+    "phototropisme plantes botanique"
+  ],
+  "svg": "holograms/plt-021-phototropisme.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à phototropisme."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "plt-010-tige-noeuds-entre-noeuds",
+  "title_fr": "PLT-010 — Tige et nœuds",
+  "domain_id": "plants",
+  "description_fr": "Les nœuds portent feuilles ou bourgeons; les entre-nœuds sont les portions de tige qui les séparent.",
+  "triggers": [
+    "tige et nœuds",
+    "tige et nœuds plantes botanique",
+    "tige noeuds entre noeuds"
+  ],
+  "svg": "holograms/plt-010-tige-noeuds-entre-noeuds.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à tige et nœuds."
+}

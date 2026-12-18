@@ -1,0 +1,14 @@
+{
+  "id": "plt-015-sol-horizons",
+  "title_fr": "PLT-015 — Sol et horizons",
+  "domain_id": "plants",
+  "description_fr": "Le sol associe matière minérale, matière organique, eau et air, et peut présenter des horizons distincts.",
+  "triggers": [
+    "sol et horizons",
+    "sol et horizons plantes botanique",
+    "sol horizons"
+  ],
+  "svg": "holograms/plt-015-sol-horizons.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-02.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à sol et horizons."
+}

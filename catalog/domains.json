@@ -72,6 +72,14 @@
       "manifest": "../domains/009-mathematiques-statistiques/manifest.json",
       "version": "0.1.0",
       "hologram_count": 50
+    },
+    {
+      "domain_id": "plants",
+      "slug": "010-plantes",
+      "title_fr": "Plantes et botanique",
+      "manifest": "../domains/010-plantes/manifest.json",
+      "version": "0.1.0",
+      "hologram_count": 50
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "id": "plt-037-anatomie-fleur",
+  "title_fr": "PLT-037 — Anatomie de la fleur",
+  "domain_id": "plants",
+  "description_fr": "Une fleur courante comprend sépales, pétales, étamines et carpelles, avec de nombreuses variations de forme.",
+  "triggers": [
+    "anatomie de la fleur",
+    "anatomie de la fleur plantes botanique",
+    "anatomie fleur"
+  ],
+  "svg": "holograms/plt-037-anatomie-fleur.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à anatomie de la fleur."
+}

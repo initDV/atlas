@@ -1,0 +1,14 @@
+{
+  "id": "plt-007-stomates-echanges-gazeux",
+  "title_fr": "PLT-007 — Stomates et échanges",
+  "domain_id": "plants",
+  "description_fr": "Les cellules de garde modulent l’ouverture des stomates, qui participent aux échanges gazeux et à la régulation de l’eau.",
+  "triggers": [
+    "stomates et échanges",
+    "stomates et échanges plantes botanique",
+    "stomates echanges gazeux"
+  ],
+  "svg": "holograms/plt-007-stomates-echanges-gazeux.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à stomates et échanges."
+}

@@ -1,0 +1,207 @@
+{
+  "domain_id": "plants",
+  "version": "0.1.0",
+  "research_report": "../../docs/reports/DOMAIN-10-TOPICS.md",
+  "holograms": [
+    {
+      "metadata": "holograms/plt-001-cellule-vegetale.json",
+      "svg": "holograms/plt-001-cellule-vegetale.svg"
+    },
+    {
+      "metadata": "holograms/plt-002-chloroplaste.json",
+      "svg": "holograms/plt-002-chloroplaste.svg"
+    },
+    {
+      "metadata": "holograms/plt-003-photosynthese.json",
+      "svg": "holograms/plt-003-photosynthese.svg"
+    },
+    {
+      "metadata": "holograms/plt-004-reactions-photochimiques.json",
+      "svg": "holograms/plt-004-reactions-photochimiques.svg"
+    },
+    {
+      "metadata": "holograms/plt-005-cycle-calvin-fixation-carbone.json",
+      "svg": "holograms/plt-005-cycle-calvin-fixation-carbone.svg"
+    },
+    {
+      "metadata": "holograms/plt-006-anatomie-feuille.json",
+      "svg": "holograms/plt-006-anatomie-feuille.svg"
+    },
+    {
+      "metadata": "holograms/plt-007-stomates-echanges-gazeux.json",
+      "svg": "holograms/plt-007-stomates-echanges-gazeux.svg"
+    },
+    {
+      "metadata": "holograms/plt-008-anatomie-racine.json",
+      "svg": "holograms/plt-008-anatomie-racine.svg"
+    },
+    {
+      "metadata": "holograms/plt-009-systemes-racinaires.json",
+      "svg": "holograms/plt-009-systemes-racinaires.svg"
+    },
+    {
+      "metadata": "holograms/plt-010-tige-noeuds-entre-noeuds.json",
+      "svg": "holograms/plt-010-tige-noeuds-entre-noeuds.svg"
+    },
+    {
+      "metadata": "holograms/plt-011-xyleme-conduction.json",
+      "svg": "holograms/plt-011-xyleme-conduction.svg"
+    },
+    {
+      "metadata": "holograms/plt-012-phloeme-sources-puits.json",
+      "svg": "holograms/plt-012-phloeme-sources-puits.svg"
+    },
+    {
+      "metadata": "holograms/plt-013-transpiration-potentiel-hydrique.json",
+      "svg": "holograms/plt-013-transpiration-potentiel-hydrique.svg"
+    },
+    {
+      "metadata": "holograms/plt-014-nutriments-mineraux.json",
+      "svg": "holograms/plt-014-nutriments-mineraux.svg"
+    },
+    {
+      "metadata": "holograms/plt-015-sol-horizons.json",
+      "svg": "holograms/plt-015-sol-horizons.svg"
+    },
+    {
+      "metadata": "holograms/plt-016-rhizosphere-interactions.json",
+      "svg": "holograms/plt-016-rhizosphere-interactions.svg"
+    },
+    {
+      "metadata": "holograms/plt-017-mycorhizes.json",
+      "svg": "holograms/plt-017-mycorhizes.svg"
+    },
+    {
+      "metadata": "holograms/plt-018-nodules-fixation-azote.json",
+      "svg": "holograms/plt-018-nodules-fixation-azote.svg"
+    },
+    {
+      "metadata": "holograms/plt-019-meristemes-croissance.json",
+      "svg": "holograms/plt-019-meristemes-croissance.svg"
+    },
+    {
+      "metadata": "holograms/plt-020-cambium-anneaux-croissance.json",
+      "svg": "holograms/plt-020-cambium-anneaux-croissance.svg"
+    },
+    {
+      "metadata": "holograms/plt-021-phototropisme.json",
+      "svg": "holograms/plt-021-phototropisme.svg"
+    },
+    {
+      "metadata": "holograms/plt-022-gravitropisme.json",
+      "svg": "holograms/plt-022-gravitropisme.svg"
+    },
+    {
+      "metadata": "holograms/plt-023-hormones-vegetales.json",
+      "svg": "holograms/plt-023-hormones-vegetales.svg"
+    },
+    {
+      "metadata": "holograms/plt-024-photoperiodisme-floraison.json",
+      "svg": "holograms/plt-024-photoperiodisme-floraison.svg"
+    },
+    {
+      "metadata": "holograms/plt-025-defenses-herbivorie.json",
+      "svg": "holograms/plt-025-defenses-herbivorie.svg"
+    },
+    {
+      "metadata": "holograms/plt-026-feuilles-secheresse.json",
+      "svg": "holograms/plt-026-feuilles-secheresse.svg"
+    },
+    {
+      "metadata": "holograms/plt-027-plantes-aquatiques.json",
+      "svg": "holograms/plt-027-plantes-aquatiques.svg"
+    },
+    {
+      "metadata": "holograms/plt-028-epiphytes-support.json",
+      "svg": "holograms/plt-028-epiphytes-support.svg"
+    },
+    {
+      "metadata": "holograms/plt-029-plantes-parasites.json",
+      "svg": "holograms/plt-029-plantes-parasites.svg"
+    },
+    {
+      "metadata": "holograms/plt-030-plantes-carnivores.json",
+      "svg": "holograms/plt-030-plantes-carnivores.svg"
+    },
+    {
+      "metadata": "holograms/plt-031-alternance-generations.json",
+      "svg": "holograms/plt-031-alternance-generations.svg"
+    },
+    {
+      "metadata": "holograms/plt-032-cycle-de-vie-mousse.json",
+      "svg": "holograms/plt-032-cycle-de-vie-mousse.svg"
+    },
+    {
+      "metadata": "holograms/plt-033-cycle-de-vie-fougere.json",
+      "svg": "holograms/plt-033-cycle-de-vie-fougere.svg"
+    },
+    {
+      "metadata": "holograms/plt-034-plantes-a-graines.json",
+      "svg": "holograms/plt-034-plantes-a-graines.svg"
+    },
+    {
+      "metadata": "holograms/plt-035-gymnospermes-cones.json",
+      "svg": "holograms/plt-035-gymnospermes-cones.svg"
+    },
+    {
+      "metadata": "holograms/plt-036-angiospermes-fleurs-fruits.json",
+      "svg": "holograms/plt-036-angiospermes-fleurs-fruits.svg"
+    },
+    {
+      "metadata": "holograms/plt-037-anatomie-fleur.json",
+      "svg": "holograms/plt-037-anatomie-fleur.svg"
+    },
+    {
+      "metadata": "holograms/plt-038-pollinisation.json",
+      "svg": "holograms/plt-038-pollinisation.svg"
+    },
+    {
+      "metadata": "holograms/plt-039-double-fecondation.json",
+      "svg": "holograms/plt-039-double-fecondation.svg"
+    },
+    {
+      "metadata": "holograms/plt-040-anatomie-graine.json",
+      "svg": "holograms/plt-040-anatomie-graine.svg"
+    },
+    {
+      "metadata": "holograms/plt-041-germination.json",
+      "svg": "holograms/plt-041-germination.svg"
+    },
+    {
+      "metadata": "holograms/plt-042-dormance-graines.json",
+      "svg": "holograms/plt-042-dormance-graines.svg"
+    },
+    {
+      "metadata": "holograms/plt-043-fruits-protection.json",
+      "svg": "holograms/plt-043-fruits-protection.svg"
+    },
+    {
+      "metadata": "holograms/plt-044-dispersion-graines.json",
+      "svg": "holograms/plt-044-dispersion-graines.svg"
+    },
+    {
+      "metadata": "holograms/plt-045-reproduction-vegetative.json",
+      "svg": "holograms/plt-045-reproduction-vegetative.svg"
+    },
+    {
+      "metadata": "holograms/plt-046-mouvements-rapides.json",
+      "svg": "holograms/plt-046-mouvements-rapides.svg"
+    },
+    {
+      "metadata": "holograms/plt-047-senescence-abscission.json",
+      "svg": "holograms/plt-047-senescence-abscission.svg"
+    },
+    {
+      "metadata": "holograms/plt-048-symbioses-plantes.json",
+      "svg": "holograms/plt-048-symbioses-plantes.svg"
+    },
+    {
+      "metadata": "holograms/plt-049-adaptations-secheresse.json",
+      "svg": "holograms/plt-049-adaptations-secheresse.svg"
+    },
+    {
+      "metadata": "holograms/plt-050-diversite-vegetale.json",
+      "svg": "holograms/plt-050-diversite-vegetale.svg"
+    }
+  ]
+}

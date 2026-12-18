@@ -1,0 +1,13 @@
+{
+  "id": "plt-030-plantes-carnivores",
+  "title_fr": "PLT-030 — Plantes carnivores",
+  "domain_id": "plants",
+  "description_fr": "Les pièges de certaines plantes capturent des proies et leur procurent des minéraux; la photosynthèse reste une source de carbone.",
+  "triggers": [
+    "plantes carnivores",
+    "plantes carnivores plantes botanique"
+  ],
+  "svg": "holograms/plt-030-plantes-carnivores.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à plantes carnivores."
+}

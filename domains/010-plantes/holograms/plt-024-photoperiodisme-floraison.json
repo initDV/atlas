@@ -1,0 +1,14 @@
+{
+  "id": "plt-024-photoperiodisme-floraison",
+  "title_fr": "PLT-024 — Photopériodisme",
+  "domain_id": "plants",
+  "description_fr": "Chez certaines plantes, la durée relative du jour et de la nuit participe au déclenchement de réponses saisonnières comme la floraison.",
+  "triggers": [
+    "photopériodisme",
+    "photopériodisme plantes botanique",
+    "photoperiodisme floraison"
+  ],
+  "svg": "holograms/plt-024-photoperiodisme-floraison.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à photopériodisme."
+}

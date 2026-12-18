@@ -1,0 +1,13 @@
+{
+  "id": "plt-022-gravitropisme",
+  "title_fr": "PLT-022 — Gravitropisme",
+  "domain_id": "plants",
+  "description_fr": "Racines et pousses présentent souvent des orientations de croissance différentes en réponse à la gravité.",
+  "triggers": [
+    "gravitropisme",
+    "gravitropisme plantes botanique"
+  ],
+  "svg": "holograms/plt-022-gravitropisme.svg",
+  "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
+  "animation_description_fr": "Le motif animé illustre lentement le processus associé à gravitropisme."
+}
