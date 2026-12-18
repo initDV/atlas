@@ -26,31 +26,50 @@ def _rect(x,y,w,h,fill,stroke=INK,width=1.7,rx=0,extra=""):
     return f'<rect x="{_n(x)}" y="{_n(y)}" width="{_n(w)}" height="{_n(h)}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="{width}" {extra}/>'
 
 def leaf(bx,by,tx,ty,width=15,fill=LEAF,veins=True):
-    """An individually placed leaf with an organic blade, midrib and side veins."""
-    dx=tx-bx; dy=ty-by; length=max(1,math.hypot(dx,dy)); ux=dx/length; uy=dy/length; nx=-uy; ny=ux
+    """A tapered botanical leaf with an uneven blade, midrib, curved veins and light."""
+    dx=tx-bx; dy=ty-by; length=max(1,math.hypot(dx,dy)); nx=-dy/length; ny=dx/length
     def p(t,off): return (_n(bx+dx*t+nx*off),_n(by+dy*t+ny*off))
-    a=p(.20,width); b=p(.68,width*.55); c=p(.70,-width*.55); d=p(.22,-width)
-    blade=f'M {_n(bx)} {_n(by)} C {a[0]} {a[1]} {b[0]} {b[1]} {_n(tx)} {_n(ty)} C {c[0]} {c[1]} {d[0]} {d[1]} {_n(bx)} {_n(by)} Z'
-    out=_path(blade,INK,1.6,fill)
+    # Unequal shoulders and a gently curved tip avoid the mirrored, icon-like blade.
+    a,b,c,d=p(.17,width*.58),p(.43,width*1.02),p(.73,width*.72),p(.94,width*.16)
+    e,f,g,h=p(.84,-width*.43),p(.56,-width*.91),p(.25,-width*.67),p(.07,-width*.24)
+    blade=(f'M {_n(bx)} {_n(by)} C {a[0]} {a[1]} {b[0]} {b[1]} {c[0]} {c[1]} '
+           f'Q {d[0]} {d[1]} {_n(tx)} {_n(ty)} C {e[0]} {e[1]} {f[0]} {f[1]} {g[0]} {g[1]} '
+           f'Q {h[0]} {h[1]} {_n(bx)} {_n(by)} Z')
+    out=_path(blade,INK,1.45,fill)
+    # Soft reflected light and a shaded half give the blade some volume without filters.
+    sh1,sh2=p(.25,-width*.18),p(.73,-width*.12)
+    out+=f'<path d="M {_n(bx)} {_n(by)} Q {sh1[0]} {sh1[1]} {sh2[0]} {sh2[1]} Q {p(.47,-width*.46)[0]} {p(.47,-width*.46)[1]} {_n(bx)} {_n(by)} Z" fill="#173f35" opacity=".12" stroke="none"/>'
+    hl1,hl2=p(.18,width*.15),p(.70,width*.10)
+    out+=_path(f'M {hl1[0]} {hl1[1]} Q {p(.45,width*.22)[0]} {p(.45,width*.22)[1]} {hl2[0]} {hl2[1]}',"#e2edc0",.8,extra='opacity=".32"')
     if veins:
-        out+=_path(f'M {_n(bx)} {_n(by)} Q {_n(bx+dx*.48)} {_n(by+dy*.48)} {_n(tx)} {_n(ty)}',"#d5e4bb",1.15)
-        for t in (.34,.53,.70):
-            qx=bx+dx*t; qy=by+dy*t; spread=width*(1-t)*.76
-            out+=_path(f'M {_n(qx)} {_n(qy)} L {_n(qx+nx*spread)} {_n(qy+ny*spread)} M {_n(qx)} {_n(qy)} L {_n(qx-nx*spread)} {_n(qy-ny*spread)}',"#c2d9a5",.8)
+        out+=_path(f'M {_n(bx)} {_n(by)} Q {_n(bx+dx*.48+nx*width*.04)} {_n(by+dy*.48+ny*width*.04)} {_n(tx)} {_n(ty)}',"#dce8b8",1.05)
+        # Alternating secondary veins arc toward the margin, like a living leaf lamina.
+        for t in (.22,.36,.50,.64,.76):
+            qx=bx+dx*t; qy=by+dy*t; spread=width*(1-t)*.82
+            for side in (-1,1):
+                mid=p(t+.075,side*spread*.62); end=p(min(.94,t+.16),side*spread)
+                out+=_path(f'M {_n(qx)} {_n(qy)} Q {mid[0]} {mid[1]} {end[0]} {end[1]}',"#c8dba7",.72)
     return out
 
 def petal(cx,cy,angle,length=31,width=12,fill="#bd817b"):
     tx=cx+math.cos(angle)*length; ty=cy+math.sin(angle)*length
-    return leaf(cx,cy,tx,ty,width,fill,False)
+    return leaf(cx,cy,tx,ty,width,fill,True)
 
 def flower(cx,cy,count=5,size=28,palette=None):
+    """A face-on flower with overlapping petals, sepals and a pollen-rich center."""
     palette=palette or ["#c97875","#e4b575","#b77e92","#e0c47e","#9d899c"]
     out=""
     for j in range(count):
+        a=2*math.pi*j/count+math.pi/count
+        out+=leaf(cx,cy+2,cx+math.cos(a)*size*.36,cy+2+math.sin(a)*size*.36,3.2,LEAF_DARK,False)
+    for j in range(count):
         out+=petal(cx,cy,2*math.pi*j/count,size,11,palette[j%len(palette)])
-    out+=_circle(cx,cy,7,"#e8c47b",INK,1.5)
-    for j in range(6):
-        a=j*math.pi/3; out+=_circle(cx+math.cos(a)*3.2,cy+math.sin(a)*3.2,1.1,"#f3df9f","none",0)
+    out+=_circle(cx,cy,7.2,"#dba85d",INK,1.35)
+    out+=_circle(cx,cy,4.8,"#f0d27c","#f5e2ad",.75)
+    for j in range(10):
+        a=2*math.pi*j/10; r=2.9+(j%2)*.7
+        out+=_circle(cx+math.cos(a)*r,cy+math.sin(a)*r,1.05,"#fff0b6","none",0)
+    out+=_circle(cx,cy,1.5,"#a96a4e","none",0)
     return out
 
 def roots(x,y,scale=1,branches=5,color="#c7a078"):
@@ -60,6 +79,10 @@ def roots(x,y,scale=1,branches=5,color="#c7a078"):
         ex=sx+side*(14+3*j)*scale; ey=sy+(9+3*j)*scale
         out+=_path(f'M {_n(sx)} {_n(sy)} Q {_n(sx+side*6*scale)} {_n(sy+4*scale)} {_n(ex)} {_n(ey)}',color,1.7)
         out+=_path(f'M {_n(ex)} {_n(ey)} Q {_n(ex+side*4*scale)} {_n(ey+5*scale)} {_n(ex+side*5*scale)} {_n(ey+10*scale)}',color,1.1)
+        rx,ry=ex-sx,ey-sy; rlen=max(1,math.hypot(rx,ry)); nx,ny=-ry/rlen,rx/rlen
+        for k,t in enumerate((.36,.68)):
+            hx=sx+rx*t; hy=sy+ry*t; hs=1 if (j+k)%2 else -1
+            out+=_path(f'M {_n(hx)} {_n(hy)} q {_n(nx*hs*3*scale)} {_n(ny*hs*3*scale-2*scale)} {_n(nx*hs*5*scale)} {_n(ny*hs*5*scale-4*scale)}',color,.72)
     return out
 
 def sprig(x,y,scale=1,leaves=4,stem_color=LEAF_DARK):
@@ -86,7 +109,7 @@ def fern_frond(x0,y0,scale=1):
     for j in range(7):
         t=.14+j*.105; bx=x0+8*scale+2*scale*math.sin(j); by=y0-122*scale+122*scale*t
         side=-1 if j%2==0 else 1
-        out+=leaf(bx,by,bx+side*(26-1.2*j)*scale,by-10*scale,8*scale,"#79ad79",False)
+        out+=leaf(bx,by,bx+side*(26-1.2*j)*scale,by-10*scale,8*scale,"#79ad79",True)
     return out
 
 def soil_surface(y=201):
@@ -328,8 +351,11 @@ def draw_scene(kind,index=0):
             art+=_path(f'M {x} {y}Q 300 {y-10} {x+w} {y}Q 300 {y+13} {x} {y}Z',"#b28a5b",1.3,"#806345")
         art+=_path('M300 97Q325 80 340 92M299 96Q272 78 257 91',"#d7b875",1.5)+_ellipse(365,174,15,7,"#b59668",INK,1.2)+_path('M354 174h22m-12-5 12 5-12 5',GOLD,1.8)
     elif kind=='angiosperm':
-        art+=whole_plant(194,204,.68,5,True)+flower(194,130,5,17)+_path('M316 114Q360 101 372 143Q371 179 336 183Q305 169 316 114Z',INK,2,"#bd7258")+_path('M342 112Q328 99 326 91',LEAF_DARK,4)
-        for x,y in [(332,142),(349,153),(361,139)]: art+=_ellipse(x,y,3,5,"#e3c886",INK,1)
+        art+=whole_plant(194,204,.68,5,True)+flower(194,130,5,17)
+        art+=_path('M316 114Q360 101 372 143Q371 179 336 183Q305 169 316 114Z',INK,2,"#bd7258")+_path('M342 112Q328 99 326 91',LEAF_DARK,3.5)
+        art+=leaf(330,98,349,89,7,"#7ea36b",False)
+        art+=_path('M322 129Q329 120 341 119M323 135Q327 130 331 128',"#f1c08c",1.7,extra='opacity=".62"')
+        for x,y in [(332,142),(349,153),(361,139),(326,158),(340,167),(353,132)]: art+=_ellipse(x,y,2.2,3.6,"#e3c886","#a95d4e",.6)
     elif kind=='flower':
         art+=_path('M240 201V120M240 154Q212 139 194 127M240 164Q270 143 293 131',LEAF_DARK,4)+leaf(194,127,171,108,13)+leaf(293,131,316,112,13)+roots(240,201,.48,4)
         art+=flower(240,96,6,31,["#c87778","#e5b680","#ce8c80","#dbbd75"])
