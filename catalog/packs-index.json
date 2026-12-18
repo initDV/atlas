@@ -23,8 +23,8 @@
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-001-processeur.zip",
-        "size_bytes": 519316,
-        "sha256": "a38d02cbb9dc7125d1aac730a819b8c12709c28dbe5e69d838a94af86e0c43f4"
+        "size_bytes": 519324,
+        "sha256": "da76ea7ca47bd452310784e28946999dec3e9a034dc77a0edbc7e59092381da4"
       },
       "access": "free",
       "price_label": ""
@@ -260,8 +260,8 @@
       "version": "0.1.0",
       "file": "010-plantes-v0.1.0.zip",
       "url": "https://github.com/initDV/atlas/releases/latest/download/010-plantes-latest.zip",
-      "size_bytes": 99088,
-      "sha256": "140e401f4b3061c9df6c88aa393fe132cdb12a0352b3fd4c9cd52967cf244576",
+      "size_bytes": 185156,
+      "sha256": "82b9a1cdef34943a8da3d42481e4ff5e7ad797dac99b26f0c3cae96d193aa7d9",
       "hologram_count": 50,
       "icon": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/icon-010-plantes.svg",
@@ -275,8 +275,8 @@
       },
       "miniatures": {
         "url": "https://github.com/initDV/atlas/releases/latest/download/miniatures-010-plantes.zip",
-        "size_bytes": 153466,
-        "sha256": "c4af94654fa69fb08144c726df9647461627b00f33c1db84635658c4f579b4a1"
+        "size_bytes": 161877,
+        "sha256": "10027b32a9aae7a3a5d24fca57821b4dd959d90d08145aa20494e11fa7ae72ea"
       },
       "access": "free",
       "price_label": ""
