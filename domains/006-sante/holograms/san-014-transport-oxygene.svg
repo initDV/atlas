@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="8" data-isometric-scene="true">
+<svg data-domain-atmosphere="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="8" data-isometric-scene="true">
 <title>SAN-014 — Transport de l’oxygène</title><desc>Les globules rouges transportent principalement l’oxygène lié de façon réversible aux groupes hème de l’hémoglobine, des poumons vers les tissus.</desc><style>@keyframes flow{to{stroke-dashoffset:-24}}.atlas-motion{animation:flow 6s linear infinite}.atlas-motion-off .atlas-motion{animation:none !important}</style><defs>
  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1" data-volume-tone-count="3"><stop stop-color="#e1ffff"/><stop offset=".48" stop-color="#55c9cf"/><stop offset="1" stop-color="#14566f"/></linearGradient>
  <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1" data-volume-tone-count="3"><stop stop-color="#72d9e1"/><stop offset=".48" stop-color="#286f8c"/><stop offset="1" stop-color="#10273d"/></linearGradient>
@@ -12,7 +12,18 @@
  <radialGradient id="alveolus"><stop stop-color="#f4fdff"/><stop offset=".72" stop-color="#bcecff"/><stop offset="1" stop-color="#5fa8c4"/></radialGradient>
  <radialGradient id="cell"><stop stop-color="#ffe2e9"/><stop offset="1" stop-color="#ca7297"/></radialGradient>
  <radialGradient id="rbc"><stop stop-color="#ffb6ae"/><stop offset=".42" stop-color="#d75563"/><stop offset=".72" stop-color="#a92d4e"/><stop offset="1" stop-color="#ff9e91"/></radialGradient>
+<radialGradient id="atlas-domain-aura" cx="50%" cy="48%" r="72%">
+  <stop offset="0%" stop-color="#ffad98" stop-opacity=".025" />
+  <stop offset="32%" stop-color="#ffad98" stop-opacity=".018" />
+  <stop offset="62%" stop-color="#48b9c7" stop-opacity=".008" />
+  <stop offset="86%" stop-color="#48b9c7" stop-opacity=".002" />
+  <stop offset="100%" stop-color="#48b9c7" stop-opacity="0" />
+</radialGradient>
+
+
 </defs>
+<ellipse class="atlas-domain-aura" cx="240" cy="151" rx="176" ry="100" fill="url(#atlas-domain-aura)" pointer-events="none" />
+
 <g class="depth-scene" data-safe-bounds="40 24 400 252">
 <text x="240" y="43" text-anchor="middle" fill="#effcff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">SAN-014 — Transport de l’oxygène</text>
 <ellipse class="depth-ground-shadow" cx="240" cy="236" rx="190" ry="2.4" fill="#01070c" opacity=".9"/>

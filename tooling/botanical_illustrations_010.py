@@ -260,7 +260,7 @@ def draw_scene(kind,index=0):
             art+=_ellipse(x,y,9,7,"#c58a65",INK,1.4)+_circle(x-2,y,1.8,"#563e38","none",0)+_circle(x+2,y-1,1.4,"#563e38","none",0)
     elif kind=='meristem':
         art+=sprig(177,205,.73,4)+sprig(316,205,.73,5)+_ellipse(246,106,40,40,"#d0ae83",INK,2,"" )
-        for x,y in [(232,92),(246,88),(259,94),(232,106),(246,106),(260,108),(239,121),(252,121)]: art+=_circle(x,y,5,["#d9c69d","#d2b580"][int(x+y)%2],"#795d4b",1)
+        for x,y in [(232,92),(246,88),(259,94),(232,106),(246,106),(260,108),(239,121),(252,121)]: art+=_circle(x,y,5,["#d9c69d","#d2b580"][int(x+y)%2],"#865b40",1)
         art+=_path('M246 66v-14m-6 8 6-8 6 8M247 148v15',GOLD,2.4)
     elif kind=='rings':
         art+=sprig(152,198,.62,4)+_ellipse(276,143,76,64,"#76553d",INK,2)+_ellipse(276,143,63,53,"#bb8d5f","#e0bf84",2)+_ellipse(276,143,49,41,"#78583e","#cbaa76",2)+_ellipse(276,143,34,29,"#b8885a","#e4cb90",2)+_ellipse(276,143,17,15,"#76553d",INK,1.5)
@@ -370,7 +370,7 @@ def draw_scene(kind,index=0):
         art+=flower(152,153,6,28,["#ce8880","#ddb978"])+flower(328,147,5,28,["#aa8db0","#dfbe7a"])
         art+=_path('M176 144Q226 91 282 126',GOLD,2,extra='stroke-dasharray="4 4"')+_path('M273 122l9 4-7 6',GOLD,2)
         art+=_ellipse(235,115,18,10,"#e4bd5e",INK,1.5)+_circle(219,114,7,"#625446",INK,1.2)+_ellipse(251,115,9,7,"#8b674b",INK,1.2)
-        art+=_path('M228 106Q216 89 208 94M238 105Q239 88 248 85M251 110Q266 99 271 104',"#66584b",1.5)+_path('M225 121l-8 10m18-10-2 12m12-11 5 9',"#5e5143",1.2)
+        art+=_path('M228 106Q216 89 208 94M238 105Q239 88 248 85M251 110Q266 99 271 104',"#805e3e",1.5)+_path('M225 121l-8 10m18-10-2 12m12-11 5 9',"#7e5f3d",1.2)
         for x,y in [(224,140),(229,137),(234,134)]: art+=_circle(x,y,2,GOLD,"none",0)
     elif kind=='fertilization':
         art+='<path d="M220 82Q177 106 194 173Q211 207 244 204Q278 195 287 169Q301 106 258 82Z" fill="#537c61" stroke="#f1ead4" stroke-width="2.4"/><path d="M210 91Q192 121 206 167Q221 193 243 192Q266 187 276 162Q286 120 267 91Z" fill="#739767" stroke="#c3d29c" stroke-width="1.4"/>'
@@ -393,16 +393,16 @@ def draw_scene(kind,index=0):
         art+=_circle(345,101,13,"#52617a",INK,1.4)+_path('M345 92v10l7 4',INK,1.5)
     elif kind=='fruit':
         # A fruiting twig plus a cut berry reveals seeds and fleshy pericarp.
-        art+=_path('M91 110Q158 130 222 106T382 105',"#795b42",5)
+        art+=_path('M91 110Q158 130 222 106T382 105',"#825d3e",5)
         art+=leaf(134,121,108,96,12,"#83ab70")+leaf(208,110,229,84,13,"#8db576")+leaf(321,109,345,84,13,"#7da66e")
         art+=_path('M165 117Q125 103 116 134Q109 164 144 184Q166 195 180 180Q204 193 221 175Q242 147 218 125Q199 109 165 117Z',INK,2.2,"#b85e4e")
-        art+=_path('M125 132Q116 148 132 169',"#f0b18c",2,extra='opacity=".72"')+_path('M127 151Q128 166 142 175',"#793d3d",1,extra='opacity=".4"')
+        art+=_path('M125 132Q116 148 132 169',"#f0b18c",2,extra='opacity=".72"')+_path('M127 151Q128 166 142 175',"#9e4c4c",1,extra='opacity=".4"')
         art+=_path('M171 118Q167 103 179 91M174 102Q189 90 199 95Q187 107 174 106Z',LEAF_DARK,2,"#78a66d")
         for x,y,r in [(148,127,1.3),(158,139,1),(173,128,1.1),(191,139,1.2),(207,158,1),(190,169,1.2),(152,163,1)]: art+=_circle(x,y,r,"#e5ab7b","none",0,extra='opacity=".75"')
         art+=_path('M292 120Q269 105 259 128Q251 149 273 170Q289 183 302 169Q321 152 313 132Q309 122 292 120Z',INK,2,"#d27b53")
         art+=_path('M266 131Q260 146 275 162',"#f4c08c",1.7,extra='opacity=".7"')+_ellipse(291,130,4,2,"#f0b783","none",0,extra='opacity=".8"')
         art+=_ellipse(358,150,28,31,"#a65748",INK,2)+_ellipse(358,150,20,23,"#db9866","#f0d3a1",1.3)
-        for x,y in [(353,140),(364,140),(358,151),(365,159),(352,160)]: art+=_ellipse(x,y,2.4,4,"#f6dfa6","#84573f",.8)
+        for x,y in [(353,140),(364,140),(358,151),(365,159),(352,160)]: art+=_ellipse(x,y,2.4,4,"#f6dfa6","#885a41",.8)
     elif kind=='dispersal':
         art+=_path('M154 204Q156 159 153 113',LEAF_DARK,3)+_circle(153,105,9,"#a98662",INK,1.2)
         for j in range(12):
