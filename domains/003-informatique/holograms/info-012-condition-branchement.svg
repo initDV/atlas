@@ -4,16 +4,17 @@
 <linearGradient id="info-012-front" x1="0%" y1="0%" x2="0%" y2="100%" data-volume-tone-count="3"><stop offset="0%" stop-color="#62c39e"/><stop offset="48%" stop-color="#12453e"/><stop offset="100%" stop-color="#0b302c"/></linearGradient>
 <linearGradient id="info-012-top" x1="0%" y1="0%" x2="100%" y2="100%" data-volume-tone-count="3"><stop offset="0%" stop-color="#eafaff"/><stop offset="48%" stop-color="#62c39e"/><stop offset="100%" stop-color="#88efbd"/></linearGradient>
 <linearGradient id="info-012-side" x1="0%" y1="0%" x2="0%" y2="100%" data-volume-tone-count="3"><stop offset="0%" stop-color="#62c39e"/><stop offset="48%" stop-color="#12453e"/><stop offset="100%" stop-color="#0b302c"/></linearGradient>
-
 <radialGradient id="atlas-domain-aura" cx="50%" cy="48%" r="72%">
-  <stop offset="0%" stop-color="#73aaff" stop-opacity=".05" />
-  <stop offset="32%" stop-color="#73aaff" stop-opacity=".038" />
-  <stop offset="62%" stop-color="#3868bd" stop-opacity=".018" />
-  <stop offset="86%" stop-color="#3868bd" stop-opacity=".006" />
+  <stop offset="0%" stop-color="#73aaff" stop-opacity=".025" />
+  <stop offset="32%" stop-color="#73aaff" stop-opacity=".018" />
+  <stop offset="62%" stop-color="#3868bd" stop-opacity=".008" />
+  <stop offset="86%" stop-color="#3868bd" stop-opacity=".002" />
   <stop offset="100%" stop-color="#3868bd" stop-opacity="0" />
 </radialGradient>
+
+
 </defs>
-<ellipse class="atlas-domain-aura" cx="240" cy="151" rx="198" ry="119" fill="url(#atlas-domain-aura)" pointer-events="none" />
+<ellipse class="atlas-domain-aura" cx="240" cy="151" rx="176" ry="100" fill="url(#atlas-domain-aura)" pointer-events="none" />
 
 <style>@keyframes flow{to{stroke-dashoffset:-22}}.atlas-motion{animation:flow 2.4s linear infinite}.atlas-motion-off .atlas-motion{animation:none!important}</style>
 <g class="depth-scene" data-safe-bounds="55 60 370 185">

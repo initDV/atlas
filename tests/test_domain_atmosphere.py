@@ -30,7 +30,7 @@ class DomainAtmosphereTests(unittest.TestCase):
             self.assertTrue(update_svg(path, *DOMAINS["007-histoire"]))
             rendered = path.read_text(encoding="utf-8")
             self.assertIn('data-domain-atmosphere="1"', rendered)
-            self.assertIn('stop-opacity=".05"', rendered)
+            self.assertIn('stop-opacity=".025"', rendered)
             self.assertIn('pointer-events="none"', rendered)
             root = ET.parse(path).getroot()
             ns = "{http://www.w3.org/2000/svg}"

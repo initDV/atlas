@@ -25,27 +25,39 @@ DOMAINS = {
     "010-plantes": ("#a9d785", "#5d9e67"),
 }
 
-GRADIENT_TEMPLATE = '''\n<radialGradient id="atlas-domain-aura" cx="50%" cy="48%" r="72%">
-  <stop offset="0%" stop-color="{inner}" stop-opacity=".05" />
-  <stop offset="32%" stop-color="{inner}" stop-opacity=".038" />
-  <stop offset="62%" stop-color="{outer}" stop-opacity=".018" />
-  <stop offset="86%" stop-color="{outer}" stop-opacity=".006" />
+GRADIENT_TEMPLATE = '''<radialGradient id="atlas-domain-aura" cx="50%" cy="48%" r="72%">
+  <stop offset="0%" stop-color="{inner}" stop-opacity=".025" />
+  <stop offset="32%" stop-color="{inner}" stop-opacity=".018" />
+  <stop offset="62%" stop-color="{outer}" stop-opacity=".008" />
+  <stop offset="86%" stop-color="{outer}" stop-opacity=".002" />
   <stop offset="100%" stop-color="{outer}" stop-opacity="0" />
-</radialGradient>\n'''
-AURA = '<ellipse class="atlas-domain-aura" cx="240" cy="151" rx="198" ry="119" fill="url(#atlas-domain-aura)" pointer-events="none" />\n'
+</radialGradient>'''
+AURA = '<ellipse class="atlas-domain-aura" cx="240" cy="151" rx="176" ry="100" fill="url(#atlas-domain-aura)" pointer-events="none" />\n'
 
 
 def update_svg(path: Path, inner: str, outer: str, dry_run: bool = False) -> bool:
     source = path.read_text(encoding="utf-8")
+    gradient = GRADIENT_TEMPLATE.format(inner=inner, outer=outer)
     if 'data-domain-atmosphere="1"' in source:
-        return False
+        updated, gradient_count = re.subn(
+            r'\s*<radialGradient id="atlas-domain-aura".*?</radialGradient>', "\n" + gradient, source, count=1, flags=re.DOTALL
+        )
+        if gradient_count != 1:
+            raise ValueError(f"{path}: dégradé atmosphérique introuvable")
+        updated, aura_count = re.subn(
+            r'<ellipse class="atlas-domain-aura"[^>]*/>', AURA.rstrip(), updated, count=1
+        )
+        if aura_count != 1:
+            raise ValueError(f"{path}: ellipse atmosphérique introuvable")
+        if updated != source and not dry_run:
+            path.write_text(updated, encoding="utf-8")
+        return updated != source
     if "atlas-domain-aura" in source:
         raise ValueError(f"{path}: identifiant atlas-domain-aura déjà utilisé")
     root, root_count = re.subn(r"<svg\b", '<svg data-domain-atmosphere="1"', source, count=1)
     if root_count != 1:
         raise ValueError(f"{path}: racine SVG introuvable")
-    gradient = GRADIENT_TEMPLATE.format(inner=inner, outer=outer)
-    updated, defs_count = re.subn(r"</defs\s*>", lambda match: gradient + match.group(0) + "\n" + AURA, root, count=1)
+    updated, defs_count = re.subn(r"</defs\s*>", lambda match: "\n" + gradient + "\n" + match.group(0) + "\n" + AURA, root, count=1)
     if defs_count != 1:
         raise ValueError(f"{path}: bloc defs absent ou mal formé")
     if not dry_run:

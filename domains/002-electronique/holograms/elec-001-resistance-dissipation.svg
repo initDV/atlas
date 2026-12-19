@@ -9,14 +9,16 @@
  <linearGradient id="dielectric" x1="0" y1="0" x2="1" y2="0" data-volume-tone-count="3"><stop stop-color="#226e7f" /><stop offset=".5" stop-color="#2f8790" /><stop offset="1" stop-color="#153b49" /></linearGradient>
 <filter id="elec-001-resistance-dissipation-soft-shadow" x="-10%" y="-35%" width="120%" height="190%"><feGaussianBlur stdDeviation="2.4" /></filter><filter id="elec-001-resistance-dissipation-edge-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceGraphic" stdDeviation=".48" result="soft" /><feMerge><feMergeNode in="soft" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
 <radialGradient id="atlas-domain-aura" cx="50%" cy="48%" r="72%">
-  <stop offset="0%" stop-color="#53d8c4" stop-opacity=".05" />
-  <stop offset="32%" stop-color="#53d8c4" stop-opacity=".038" />
-  <stop offset="62%" stop-color="#168d78" stop-opacity=".018" />
-  <stop offset="86%" stop-color="#168d78" stop-opacity=".006" />
+  <stop offset="0%" stop-color="#53d8c4" stop-opacity=".025" />
+  <stop offset="32%" stop-color="#53d8c4" stop-opacity=".018" />
+  <stop offset="62%" stop-color="#168d78" stop-opacity=".008" />
+  <stop offset="86%" stop-color="#168d78" stop-opacity=".002" />
   <stop offset="100%" stop-color="#168d78" stop-opacity="0" />
 </radialGradient>
+
+
 </defs>
-<ellipse class="atlas-domain-aura" cx="240" cy="151" rx="198" ry="119" fill="url(#atlas-domain-aura)" pointer-events="none" />
+<ellipse class="atlas-domain-aura" cx="240" cy="151" rx="176" ry="100" fill="url(#atlas-domain-aura)" pointer-events="none" />
 
 <style>
 @keyframes current-flow{to{stroke-dashoffset:-28}} .atlas-motion{animation:current-flow 1.8s linear infinite}
