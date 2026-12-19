@@ -63,7 +63,10 @@ def flower(cx,cy,count=5,size=28,palette=None):
         a=2*math.pi*j/count+math.pi/count
         out+=leaf(cx,cy+2,cx+math.cos(a)*size*.36,cy+2+math.sin(a)*size*.36,3.2,LEAF_DARK,False)
     for j in range(count):
-        out+=petal(cx,cy,2*math.pi*j/count,size,11,palette[j%len(palette)])
+        angle=2*math.pi*j/count + .045*math.sin(j*2.13)
+        petal_length=size*(.94+.055*math.sin(j*1.71))
+        petal_width=11*(.94+.12*math.cos(j*2.37))
+        out+=petal(cx,cy,angle,petal_length,petal_width,palette[j%len(palette)])
     out+=_circle(cx,cy,7.2,"#dba85d",INK,1.35)
     out+=_circle(cx,cy,4.8,"#f0d27c","#f5e2ad",.75)
     for j in range(10):
@@ -86,7 +89,8 @@ def roots(x,y,scale=1,branches=5,color="#c7a078"):
     return out
 
 def sprig(x,y,scale=1,leaves=4,stem_color=LEAF_DARK):
-    out=_path(f'M {_n(x)} {_n(y)} C {_n(x+4*scale)} {_n(y-25*scale)} {_n(x-5*scale)} {_n(y-54*scale)} {_n(x+2*scale)} {_n(y-90*scale)}',stem_color,3)
+    stem=f'M {_n(x)} {_n(y)} C {_n(x+4*scale)} {_n(y-25*scale)} {_n(x-5*scale)} {_n(y-54*scale)} {_n(x+2*scale)} {_n(y-90*scale)}'
+    out=_path(stem,stem_color,3*scale)+_path(stem,"#a3bc80",.78*scale)
     for j in range(leaves):
         t=.20+j*(.58/max(1,leaves-1)); bx=x+2*scale+2*scale*math.sin(j); by=y-90*scale+90*scale*(1-t)
         side=-1 if j%2==0 else 1
@@ -95,7 +99,8 @@ def sprig(x,y,scale=1,leaves=4,stem_color=LEAF_DARK):
 
 def whole_plant(x=240,ground=202,scale=1,leaves=5,blossoms=False):
     h=107*scale; top=ground-h
-    out=_path(f'M {_n(x)} {_n(ground)} C {_n(x-5*scale)} {_n(ground-28*scale)} {_n(x+6*scale)} {_n(ground-73*scale)} {_n(x)} {_n(top)}',LEAF_DARK,4*scale)
+    stem=f'M {_n(x)} {_n(ground)} C {_n(x-5*scale)} {_n(ground-28*scale)} {_n(x+6*scale)} {_n(ground-73*scale)} {_n(x)} {_n(top)}'
+    out=_path(stem,LEAF_DARK,4*scale)+_path(stem,"#9fba7c",.82*scale)
     for j in range(leaves):
         t=.2+j*(.62/max(1,leaves-1)); bx=x+math.sin(j*.7)*3*scale; by=ground-h*t
         side=-1 if j%2==0 else 1
@@ -105,7 +110,8 @@ def whole_plant(x=240,ground=202,scale=1,leaves=5,blossoms=False):
     return out
 
 def fern_frond(x0,y0,scale=1):
-    out=_path(f'M {_n(x0)} {_n(y0)} C {_n(x0+10*scale)} {_n(y0-28*scale)} {_n(x0-6*scale)} {_n(y0-72*scale)} {_n(x0+8*scale)} {_n(y0-122*scale)}',LEAF_DARK,3)
+    rachis=f'M {_n(x0)} {_n(y0)} C {_n(x0+10*scale)} {_n(y0-28*scale)} {_n(x0-6*scale)} {_n(y0-72*scale)} {_n(x0+8*scale)} {_n(y0-122*scale)}'
+    out=_path(rachis,LEAF_DARK,3*scale)+_path(rachis,"#9fba7c",.78*scale)
     for j in range(7):
         t=.14+j*.105; bx=x0+8*scale+2*scale*math.sin(j); by=y0-122*scale+122*scale*t
         side=-1 if j%2==0 else 1
@@ -372,8 +378,10 @@ def draw_scene(kind,index=0):
         art+=_circle(240,74,7,"#e8c47b",INK,1.3)
     elif kind=='seed':
         art+='<path d="M240 81Q312 77 323 137Q329 184 274 205Q224 217 175 185Q144 164 162 123Q178 91 240 81Z" fill="#8d633f" stroke="#f1ead4" stroke-width="3"/><path d="M240 90Q290 91 301 132Q308 166 269 187Q236 201 196 178Q169 160 181 129Q194 99 240 90Z" fill="#d3b77d" stroke="#e6d19e" stroke-width="1.5"/>'
+        art+=_path('M179 131Q174 153 193 171M188 116Q204 100 222 99M270 98Q292 108 296 126',"#efd49a",1.25,extra='opacity=".55"')
+        for x,y,r in [(181,116,1.4),(190,105,1),(278,101,1.3),(306,139,1.2),(291,174,1),(205,186,1.2)]: art+=_circle(x,y,r,"#c39b65","none",0,extra='opacity=".72"')
         art+=_path('M231 177Q201 160 214 129Q225 106 247 111Q267 117 264 141Q260 159 239 165L224 184',"#789d68",3)+_path('M239 163Q254 157 266 162',LEAF_DARK,2)+_path('M226 181Q215 193 211 202',"#c5a06e",2)
-        art+=_ellipse(248,118,8,13,"#718b58",INK,1.1)
+        art+=_path('M220 133Q231 119 249 123M218 146Q232 137 255 144',"#a4b77a",1.1)+_ellipse(248,118,8,13,"#718b58",INK,1.1)+_ellipse(178,157,2.4,4,"#6b4938",INK,.7)
     elif kind=='germination':
         art+=soil_surface(178)
         art+=_ellipse(132,169,14,9,"#a57b4f",INK,1.5)+_ellipse(240,169,14,9,"#a57b4f",INK,1.5)+_path('M240 168Q237 145 246 127Q257 108 254 89',LEAF_DARK,3)+leaf(253,96,236,83,9)+leaf(252,111,270,101,9)+_path('M240 169Q229 184 236 204',"#c19b6d",2.1)
@@ -388,8 +396,11 @@ def draw_scene(kind,index=0):
         art+=_path('M91 110Q158 130 222 106T382 105',"#795b42",5)
         art+=leaf(134,121,108,96,12,"#83ab70")+leaf(208,110,229,84,13,"#8db576")+leaf(321,109,345,84,13,"#7da66e")
         art+=_path('M165 117Q125 103 116 134Q109 164 144 184Q166 195 180 180Q204 193 221 175Q242 147 218 125Q199 109 165 117Z',INK,2.2,"#b85e4e")
+        art+=_path('M125 132Q116 148 132 169',"#f0b18c",2,extra='opacity=".72"')+_path('M127 151Q128 166 142 175',"#793d3d",1,extra='opacity=".4"')
         art+=_path('M171 118Q167 103 179 91M174 102Q189 90 199 95Q187 107 174 106Z',LEAF_DARK,2,"#78a66d")
+        for x,y,r in [(148,127,1.3),(158,139,1),(173,128,1.1),(191,139,1.2),(207,158,1),(190,169,1.2),(152,163,1)]: art+=_circle(x,y,r,"#e5ab7b","none",0,extra='opacity=".75"')
         art+=_path('M292 120Q269 105 259 128Q251 149 273 170Q289 183 302 169Q321 152 313 132Q309 122 292 120Z',INK,2,"#d27b53")
+        art+=_path('M266 131Q260 146 275 162',"#f4c08c",1.7,extra='opacity=".7"')+_ellipse(291,130,4,2,"#f0b783","none",0,extra='opacity=".8"')
         art+=_ellipse(358,150,28,31,"#a65748",INK,2)+_ellipse(358,150,20,23,"#db9866","#f0d3a1",1.3)
         for x,y in [(353,140),(364,140),(358,151),(365,159),(352,160)]: art+=_ellipse(x,y,2.4,4,"#f6dfa6","#84573f",.8)
     elif kind=='dispersal':
