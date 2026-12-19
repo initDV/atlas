@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="7" data-isometric-scene="true">
+<svg data-domain-atmosphere="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet" data-safe-margin="8%" data-depth-pass="1" data-depth-gradient-count="7" data-isometric-scene="true">
 <title>SAN-001 — Niveaux d’organisation du corps</title>
 <desc>Une chaîne anatomique en perspective relie une cellule musculaire lisse, son tissu, une vessie, l’appareil urinaire et un organisme humain.</desc>
 <style>@keyframes slow-guide{to{stroke-dashoffset:-18}}.atlas-motion{animation:slow-guide 5.4s linear infinite}.atlas-motion-off .atlas-motion{animation:none !important}</style>
@@ -12,7 +12,17 @@
  <linearGradient id="organ-fill" data-volume-tone-count="3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc9a3"/><stop offset=".45" stop-color="#db716c"/><stop offset="1" stop-color="#6c3658"/></linearGradient>
  <linearGradient id="body-fill" data-volume-tone-count="3" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#567b9b"/><stop offset=".48" stop-color="#b3d5d6"/><stop offset="1" stop-color="#355b7a"/></linearGradient>
  <radialGradient id="lumen"><stop stop-color="#221e37"/><stop offset="1" stop-color="#522b4e"/></radialGradient>
+
+<radialGradient id="atlas-domain-aura" cx="50%" cy="48%" r="72%">
+  <stop offset="0%" stop-color="#ffad98" stop-opacity=".05" />
+  <stop offset="32%" stop-color="#ffad98" stop-opacity=".038" />
+  <stop offset="62%" stop-color="#48b9c7" stop-opacity=".018" />
+  <stop offset="86%" stop-color="#48b9c7" stop-opacity=".006" />
+  <stop offset="100%" stop-color="#48b9c7" stop-opacity="0" />
+</radialGradient>
 </defs>
+<ellipse class="atlas-domain-aura" cx="240" cy="151" rx="198" ry="119" fill="url(#atlas-domain-aura)" pointer-events="none" />
+
 <g class="depth-scene" data-safe-bounds="40 24 401 243">
 <!-- Quiet header; the anatomical progression carries the meaning. -->
 <ellipse class="depth-ground-shadow" cx="238" cy="238" rx="194" ry="2.3" fill="#01070c" opacity=".9"/>

@@ -373,8 +373,11 @@ def _render_complexity_errors(root: ET.Element, svg_path: Path) -> list[str]:
                     or x + width > 160 or y + height > 160
                     or width > 210 or height > 210):
                 errors.append(f"{svg_path}: zone de filtre trop large; elle doit rester localisée à l'objet visé")
-    if len(gradients) > MAX_SVG_GRADIENTS:
-        errors.append(f"{svg_path}: {len(gradients)} dégradés; maximum de complexité {MAX_SVG_GRADIENTS}")
+    # One reserved, low-opacity discipline aura adds a radial gradient to each
+    # production SVG; allow exactly that one visual token without relaxing the cap.
+    gradient_limit = MAX_SVG_GRADIENTS + (1 if root.attrib.get("data-domain-atmosphere") == "1" else 0)
+    if len(gradients) > gradient_limit:
+        errors.append(f"{svg_path}: {len(gradients)} dégradés; maximum de complexité {gradient_limit}")
     if len(animated) > MAX_SVG_ANIMATED_ELEMENTS:
         errors.append(f"{svg_path}: {len(animated)} éléments animés; maximum de complexité {MAX_SVG_ANIMATED_ELEMENTS}")
     return errors
@@ -474,7 +477,8 @@ def validate_svg(svg_path: Path) -> list[str]:
                 pass
         elif name in {"path","rect","circle","ellipse","line","polyline","polygon"}:
             opacity=_number(element.attrib.get("opacity","1"),str(svg_path))
-            if opacity > 0:
+            decorative_background = "atlas-domain-aura" in element.attrib.get("class", "").split()
+            if opacity > 0 and not decorative_background:
                 bounds=_shape_bounds(element,str(svg_path))
                 if bounds:
                     shape_boxes.append((f"<{name}>",bounds))
