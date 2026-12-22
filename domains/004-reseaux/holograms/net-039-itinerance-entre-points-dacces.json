@@ -1,6 +1,6 @@
 {
   "id": "net-039-itinerance-entre-points-dacces",
-  "title_fr": "NET-039 — Itinérance entre points d’accès",
+  "title_fr": "Itinérance entre points d’accès",
   "domain_id": "networking",
   "description_fr": "un client peut changer de point d’accès; le moment et la fluidité dépendent du client, du réseau et des mécanismes utilisés.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/net-039-itinerance-entre-points-dacces.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le client réassocie son lien radio à un autre point d’accès du réseau."
+  "animation_description_fr": "Le client réassocie son lien radio à un autre point d’accès du réseau.",
+  "image": {
+    "asset_id": "net-039-itinerance-entre-points-dacces",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "un client peut changer de point d’accès; le moment et la fluidité dépendent du client, du réseau et des mécanismes utilisés.",
+  "when_to_use": "Quand une question porte sur « Itinérance entre points d’accès » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Itinérance entre points d’accès” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le moment et la fluidité dépendent du client, du réseau et des mécanismes utilisés."
+  ],
+  "search_terms": [
+    "Itinérance entre points d’accès",
+    "itinerance entre points dacces",
+    "itinerance",
+    "entre",
+    "points",
+    "dacces"
+  ]
 }

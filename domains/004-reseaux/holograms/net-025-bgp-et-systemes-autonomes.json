@@ -1,6 +1,6 @@
 {
   "id": "net-025-bgp-et-systemes-autonomes",
-  "title_fr": "NET-025 — BGP et systèmes autonomes",
+  "title_fr": "BGP et systèmes autonomes",
   "domain_id": "networking",
   "description_fr": "BGP échange des routes entre systèmes autonomes selon des politiques; il ne choisit pas nécessairement le chemin géographiquement le plus court.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-025-bgp-et-systemes-autonomes.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les systèmes autonomes échangent un préfixe selon une politique de routage."
+  "animation_description_fr": "Les systèmes autonomes échangent un préfixe selon une politique de routage.",
+  "image": {
+    "asset_id": "net-025-bgp-et-systemes-autonomes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "BGP échange des routes entre systèmes autonomes selon des politiques; il ne choisit pas nécessairement le chemin géographiquement le plus court.",
+  "when_to_use": "Quand une question porte sur « BGP et systèmes autonomes » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “BGP et systèmes autonomes” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : il ne choisit pas nécessairement le chemin géographiquement le plus court."
+  ],
+  "search_terms": [
+    "BGP et systèmes autonomes",
+    "bgp et systemes autonomes",
+    "bgp",
+    "systemes",
+    "autonomes"
+  ]
 }

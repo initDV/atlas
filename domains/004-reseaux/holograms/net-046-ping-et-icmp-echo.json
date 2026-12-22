@@ -1,6 +1,6 @@
 {
   "id": "net-046-ping-et-icmp-echo",
-  "title_fr": "NET-046 — Ping et ICMP Echo",
+  "title_fr": "Ping et ICMP Echo",
   "domain_id": "networking",
   "description_fr": "un échange ICMP Echo teste une réponse sur un chemin, mais ne prouve pas la disponibilité d’une application.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-046-ping-et-icmp-echo.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une requête Echo traverse le réseau et une réponse revient vers la source."
+  "animation_description_fr": "Une requête Echo traverse le réseau et une réponse revient vers la source.",
+  "image": {
+    "asset_id": "net-046-ping-et-icmp-echo",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "un échange ICMP Echo teste une réponse sur un chemin, mais ne prouve pas la disponibilité d’une application.",
+  "when_to_use": "Quand une question porte sur « Ping et ICMP Echo » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Ping et ICMP Echo” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : mais ne prouve pas la disponibilité d’une application."
+  ],
+  "search_terms": [
+    "Ping et ICMP Echo",
+    "ping",
+    "icmp",
+    "echo"
+  ]
 }

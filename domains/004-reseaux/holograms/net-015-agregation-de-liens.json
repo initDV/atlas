@@ -1,6 +1,6 @@
 {
   "id": "net-015-agregation-de-liens",
-  "title_fr": "NET-015 — Agrégation de liens",
+  "title_fr": "Agrégation de liens",
   "domain_id": "networking",
   "description_fr": "plusieurs liens physiques peuvent être regroupés logiquement; répartition et résilience dépendent du protocole et du hachage.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-015-agregation-de-liens.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Plusieurs liaisons physiques forment un groupe logique redondant."
+  "animation_description_fr": "Plusieurs liaisons physiques forment un groupe logique redondant.",
+  "image": {
+    "asset_id": "net-015-agregation-de-liens",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "plusieurs liens physiques peuvent être regroupés logiquement; répartition et résilience dépendent du protocole et du hachage.",
+  "when_to_use": "Quand une question porte sur « Agrégation de liens » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Agrégation de liens” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : répartition et résilience dépendent du protocole et du hachage."
+  ],
+  "search_terms": [
+    "Agrégation de liens",
+    "agregation de liens",
+    "agregation",
+    "liens"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "net-032-resolveur-recursif-et-serveur-faisant-autorite",
-  "title_fr": "NET-032 — Résolveur récursif et serveur faisant autorité",
+  "title_fr": "Résolveur récursif et serveur faisant autorité",
   "domain_id": "networking",
   "description_fr": "le résolveur recherche une réponse pour un client; le serveur autoritaire publie les données d’une zone.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/net-032-resolveur-recursif-et-serveur-faisant-autorite.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le résolveur récursif consulte la hiérarchie DNS puis répond au client avec des données obtenues de la zone faisant autorité."
+  "animation_description_fr": "Le résolveur récursif consulte la hiérarchie DNS puis répond au client avec des données obtenues de la zone faisant autorité.",
+  "image": {
+    "asset_id": "net-032-resolveur-recursif-et-serveur-faisant-autorite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "le résolveur recherche une réponse pour un client; le serveur autoritaire publie les données d’une zone.",
+  "when_to_use": "Quand une question porte sur « Résolveur récursif et serveur faisant autorité » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Résolveur récursif et serveur faisant autorité” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le serveur autoritaire publie les données d’une zone."
+  ],
+  "search_terms": [
+    "Résolveur récursif et serveur faisant autorité",
+    "resolveur recursif et serveur faisant autorite",
+    "resolveur",
+    "recursif",
+    "serveur",
+    "faisant",
+    "autorite"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "net-005-debit-bande-passante-latence-et-gigue",
-  "title_fr": "NET-005 — Débit, bande passante, latence et gigue",
+  "title_fr": "Débit, bande passante, latence et gigue",
   "domain_id": "networking",
   "description_fr": "ces mesures décrivent des propriétés différentes et ne doivent pas être confondues.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/net-005-debit-bande-passante-latence-et-gigue.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les repères temporels montrent un délai moyen et des variations entre paquets."
+  "animation_description_fr": "Les repères temporels montrent un délai moyen et des variations entre paquets.",
+  "image": {
+    "asset_id": "net-005-debit-bande-passante-latence-et-gigue",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "ces mesures décrivent des propriétés différentes et ne doivent pas être confondues.",
+  "when_to_use": "Quand une question porte sur « Débit, bande passante, latence et gigue » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Débit, bande passante, latence et gigue” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : ces mesures décrivent des propriétés différentes et ne doivent pas être confondues."
+  ],
+  "search_terms": [
+    "Débit, bande passante, latence et gigue",
+    "debit bande passante latence et gigue",
+    "debit",
+    "bande",
+    "passante",
+    "latence",
+    "gigue"
+  ]
 }

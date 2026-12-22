@@ -1,6 +1,6 @@
 {
   "id": "net-050-temps-de-convergence-reseau",
-  "title_fr": "NET-050 — Temps de convergence réseau",
+  "title_fr": "Temps de convergence réseau",
   "domain_id": "networking",
   "description_fr": "après un changement ou une panne, les protocoles et équipements mettent un délai à stabiliser les chemins; ce délai varie selon la configuration.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-050-temps-de-convergence-reseau.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Après une panne, le chemin de secours devient actif au terme de la convergence."
+  "animation_description_fr": "Après une panne, le chemin de secours devient actif au terme de la convergence.",
+  "image": {
+    "asset_id": "net-050-temps-de-convergence-reseau",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "après un changement ou une panne, les protocoles et équipements mettent un délai à stabiliser les chemins; ce délai varie selon la configuration.",
+  "when_to_use": "Quand une question porte sur « Temps de convergence réseau » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Temps de convergence réseau” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : ce délai varie selon la configuration."
+  ],
+  "search_terms": [
+    "Temps de convergence réseau",
+    "temps de convergence reseau",
+    "temps",
+    "convergence",
+    "reseau"
+  ]
 }

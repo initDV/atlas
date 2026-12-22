@@ -1,6 +1,6 @@
 {
   "id": "net-027-connexion-tcp-et-poignee-de-main",
-  "title_fr": "NET-027 — Connexion TCP et poignée de main",
+  "title_fr": "Connexion TCP et poignée de main",
   "domain_id": "networking",
   "description_fr": "l’établissement TCP synchronise des états et numéros de séquence; ce n’est pas une preuve d’identité applicative.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/net-027-connexion-tcp-et-poignee-de-main.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les trois messages échangent des numéros de séquence pour établir TCP."
+  "animation_description_fr": "Les trois messages échangent des numéros de séquence pour établir TCP.",
+  "image": {
+    "asset_id": "net-027-connexion-tcp-et-poignee-de-main",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "l’établissement TCP synchronise des états et numéros de séquence; ce n’est pas une preuve d’identité applicative.",
+  "when_to_use": "Quand une question porte sur « Connexion TCP et poignée de main » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Connexion TCP et poignée de main” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : ce n’est pas une preuve d’identité applicative."
+  ],
+  "search_terms": [
+    "Connexion TCP et poignée de main",
+    "connexion tcp et poignee de main",
+    "connexion",
+    "tcp",
+    "poignee",
+    "main"
+  ]
 }

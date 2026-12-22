@@ -1,6 +1,6 @@
 {
   "id": "net-010-emetteur-recepteur-optique",
-  "title_fr": "NET-010 — Émetteur-récepteur optique",
+  "title_fr": "Émetteur-récepteur optique",
   "domain_id": "networking",
   "description_fr": "un module convertit des signaux électriques et optiques selon une interface et des caractéristiques spécifiées.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-010-emetteur-recepteur-optique.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le module convertit le signal électrique en lumière puis réalise la conversion inverse."
+  "animation_description_fr": "Le module convertit le signal électrique en lumière puis réalise la conversion inverse.",
+  "image": {
+    "asset_id": "net-010-emetteur-recepteur-optique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "un module convertit des signaux électriques et optiques selon une interface et des caractéristiques spécifiées.",
+  "when_to_use": "Quand une question porte sur « Émetteur-récepteur optique » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Émetteur-récepteur optique” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : un module convertit des signaux électriques et optiques selon une interface et des caractéristiques spécifiées."
+  ],
+  "search_terms": [
+    "Émetteur-récepteur optique",
+    "emetteur recepteur optique",
+    "emetteur",
+    "recepteur",
+    "optique"
+  ]
 }

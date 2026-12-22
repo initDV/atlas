@@ -1,6 +1,6 @@
 {
   "id": "net-044-segmentation-reseau",
-  "title_fr": "NET-044 — Segmentation réseau",
+  "title_fr": "Segmentation réseau",
   "domain_id": "networking",
   "description_fr": "séparer des zones limite certains chemins et réduit la portée d’un incident, sans remplacer l’authentification.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-044-segmentation-reseau.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Le trafic entre zones ne passe que par le point de contrôle prévu."
+  "animation_description_fr": "Le trafic entre zones ne passe que par le point de contrôle prévu.",
+  "image": {
+    "asset_id": "net-044-segmentation-reseau",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "séparer des zones limite certains chemins et réduit la portée d’un incident, sans remplacer l’authentification.",
+  "when_to_use": "Quand une question porte sur « Segmentation réseau » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Segmentation réseau” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : séparer des zones limite certains chemins et réduit la portée d’un incident, sans remplacer l’authentification."
+  ],
+  "search_terms": [
+    "Segmentation réseau",
+    "segmentation reseau",
+    "segmentation",
+    "reseau"
+  ]
 }

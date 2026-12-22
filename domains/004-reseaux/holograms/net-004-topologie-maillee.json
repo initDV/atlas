@@ -1,6 +1,6 @@
 {
   "id": "net-004-topologie-maillee",
-  "title_fr": "NET-004 — Topologie maillée",
+  "title_fr": "Topologie maillée",
   "domain_id": "networking",
   "description_fr": "des liaisons entre plusieurs nœuds offrent des chemins alternatifs, avec un coût et une complexité propres au maillage.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-004-topologie-maillee.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un chemin de secours s’allume entre des nœuds interconnectés."
+  "animation_description_fr": "Un chemin de secours s’allume entre des nœuds interconnectés.",
+  "image": {
+    "asset_id": "net-004-topologie-maillee",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "des liaisons entre plusieurs nœuds offrent des chemins alternatifs, avec un coût et une complexité propres au maillage.",
+  "when_to_use": "Quand une question porte sur « Topologie maillée » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Topologie maillée” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : avec un coût et une complexité propres au maillage."
+  ],
+  "search_terms": [
+    "Topologie maillée",
+    "topologie maillee",
+    "topologie",
+    "maillee"
+  ]
 }

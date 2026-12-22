@@ -1,6 +1,6 @@
 {
   "id": "net-028-controle-de-congestion-tcp",
-  "title_fr": "NET-028 — Contrôle de congestion TCP",
+  "title_fr": "Contrôle de congestion TCP",
   "domain_id": "networking",
   "description_fr": "l’émetteur adapte sa charge en fonction des signaux de congestion; cela ne remplace pas le contrôle de flux.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-028-controle-de-congestion-tcp.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "La fenêtre de congestion évolue avec les acquittements et les pertes détectées."
+  "animation_description_fr": "La fenêtre de congestion évolue avec les acquittements et les pertes détectées.",
+  "image": {
+    "asset_id": "net-028-controle-de-congestion-tcp",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "l’émetteur adapte sa charge en fonction des signaux de congestion; cela ne remplace pas le contrôle de flux.",
+  "when_to_use": "Quand une question porte sur « Contrôle de congestion TCP » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Contrôle de congestion TCP” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : cela ne remplace pas le contrôle de flux."
+  ],
+  "search_terms": [
+    "Contrôle de congestion TCP",
+    "controle de congestion tcp",
+    "controle",
+    "congestion",
+    "tcp"
+  ]
 }

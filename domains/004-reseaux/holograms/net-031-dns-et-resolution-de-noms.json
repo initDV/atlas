@@ -1,6 +1,6 @@
 {
   "id": "net-031-dns-et-resolution-de-noms",
-  "title_fr": "NET-031 — DNS et résolution de noms",
+  "title_fr": "DNS et résolution de noms",
   "domain_id": "networking",
   "description_fr": "le DNS associe des noms à des données publiées dans une hiérarchie distribuée, avec cache et durée de vie.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-031-dns-et-resolution-de-noms.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le résolveur suit la hiérarchie DNS jusqu’à une réponse autoritaire."
+  "animation_description_fr": "Le résolveur suit la hiérarchie DNS jusqu’à une réponse autoritaire.",
+  "image": {
+    "asset_id": "net-031-dns-et-resolution-de-noms",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "le DNS associe des noms à des données publiées dans une hiérarchie distribuée, avec cache et durée de vie.",
+  "when_to_use": "Quand une question porte sur « DNS et résolution de noms » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “DNS et résolution de noms” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : avec cache et durée de vie."
+  ],
+  "search_terms": [
+    "DNS et résolution de noms",
+    "dns et resolution de noms",
+    "dns",
+    "resolution",
+    "noms"
+  ]
 }

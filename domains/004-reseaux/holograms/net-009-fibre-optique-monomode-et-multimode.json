@@ -1,6 +1,6 @@
 {
   "id": "net-009-fibre-optique-monomode-et-multimode",
-  "title_fr": "NET-009 — Fibre optique monomode et multimode",
+  "title_fr": "Fibre optique monomode et multimode",
   "domain_id": "networking",
   "description_fr": "les types de fibre guident la lumière différemment et s’emploient avec des optiques compatibles.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-009-fibre-optique-monomode-et-multimode.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "La fibre monomode guide un mode spatial principal, tandis que la multimode autorise plusieurs modes."
+  "animation_description_fr": "La fibre monomode guide un mode spatial principal, tandis que la multimode autorise plusieurs modes.",
+  "image": {
+    "asset_id": "net-009-fibre-optique-monomode-et-multimode",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "les types de fibre guident la lumière différemment et s’emploient avec des optiques compatibles.",
+  "when_to_use": "Quand une question porte sur « Fibre optique monomode et multimode » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Fibre optique monomode et multimode” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Fibre optique monomode et multimode",
+    "fibre",
+    "optique",
+    "monomode",
+    "multimode"
+  ]
 }

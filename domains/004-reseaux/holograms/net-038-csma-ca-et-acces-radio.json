@@ -1,6 +1,6 @@
 {
   "id": "net-038-csma-ca-et-acces-radio",
-  "title_fr": "NET-038 — CSMA/CA et accès radio",
+  "title_fr": "CSMA/CA et accès radio",
   "domain_id": "networking",
   "description_fr": "Wi-Fi coordonne l’accès au médium partagé par écoute et évitement de collisions, sans garantir l’absence de collisions.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-038-csma-ca-et-acces-radio.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Une station écoute le médium et attend un délai aléatoire avant de transmettre."
+  "animation_description_fr": "Une station écoute le médium et attend un délai aléatoire avant de transmettre.",
+  "image": {
+    "asset_id": "net-038-csma-ca-et-acces-radio",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Wi-Fi coordonne l’accès au médium partagé par écoute et évitement de collisions, sans garantir l’absence de collisions.",
+  "when_to_use": "Quand une question porte sur « CSMA/CA et accès radio » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “CSMA/CA et accès radio” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : Wi-Fi coordonne l’accès au médium partagé par écoute et évitement de collisions, sans garantir l’absence de collisions."
+  ],
+  "search_terms": [
+    "CSMA/CA et accès radio",
+    "csma ca et acces radio",
+    "csma",
+    "acces",
+    "radio"
+  ]
 }

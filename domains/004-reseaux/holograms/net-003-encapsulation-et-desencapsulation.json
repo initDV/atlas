@@ -1,6 +1,6 @@
 {
   "id": "net-003-encapsulation-et-desencapsulation",
-  "title_fr": "NET-003 — Encapsulation et désencapsulation",
+  "title_fr": "Encapsulation et désencapsulation",
   "domain_id": "networking",
   "description_fr": "chaque couche ajoute ou retire des informations de contrôle autour des données selon le protocole.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-003-encapsulation-et-desencapsulation.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les en-têtes s’ajoutent autour des données puis se retirent à l’arrivée."
+  "animation_description_fr": "Les en-têtes s’ajoutent autour des données puis se retirent à l’arrivée.",
+  "image": {
+    "asset_id": "net-003-encapsulation-et-desencapsulation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "chaque couche ajoute ou retire des informations de contrôle autour des données selon le protocole.",
+  "when_to_use": "Quand une question porte sur « Encapsulation et désencapsulation » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Encapsulation et désencapsulation” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : chaque couche ajoute ou retire des informations de contrôle autour des données selon le protocole."
+  ],
+  "search_terms": [
+    "Encapsulation et désencapsulation",
+    "encapsulation et desencapsulation",
+    "encapsulation",
+    "desencapsulation"
+  ]
 }

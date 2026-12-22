@@ -1,6 +1,6 @@
 {
   "id": "net-043-pare-feu-a-etats",
-  "title_fr": "NET-043 — Pare-feu à états",
+  "title_fr": "Pare-feu à états",
   "domain_id": "networking",
   "description_fr": "un pare-feu applique des règles et peut suivre l’état de connexions; sa couverture dépend du placement et de la politique.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-043-pare-feu-a-etats.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Le filtre laisse passer le flux conforme à la règle et bloque l’autre."
+  "animation_description_fr": "Le filtre laisse passer le flux conforme à la règle et bloque l’autre.",
+  "image": {
+    "asset_id": "net-043-pare-feu-a-etats",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "un pare-feu applique des règles et peut suivre l’état de connexions; sa couverture dépend du placement et de la politique.",
+  "when_to_use": "Quand une question porte sur « Pare-feu à états » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Pare-feu à états” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : sa couverture dépend du placement et de la politique."
+  ],
+  "search_terms": [
+    "Pare-feu à états",
+    "pare feu a etats",
+    "pare",
+    "feu",
+    "etats"
+  ]
 }

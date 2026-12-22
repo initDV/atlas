@@ -1,6 +1,6 @@
 {
   "id": "net-013-vlan-802-1q",
-  "title_fr": "NET-013 — VLAN 802.1Q",
+  "title_fr": "VLAN 802.1Q",
   "domain_id": "networking",
   "description_fr": "une étiquette associe une trame à un VLAN sur les liens configurés pour transporter plusieurs VLAN.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-013-vlan-802-1q.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Deux domaines VLAN restent séparés sur le lien étiqueté."
+  "animation_description_fr": "Deux domaines VLAN restent séparés sur le lien étiqueté.",
+  "image": {
+    "asset_id": "net-013-vlan-802-1q",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "une étiquette associe une trame à un VLAN sur les liens configurés pour transporter plusieurs VLAN.",
+  "when_to_use": "Quand une question porte sur « VLAN 802.1Q » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “VLAN 802.1Q” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "VLAN 802.1Q",
+    "vlan 802 1q",
+    "vlan",
+    "802"
+  ]
 }

@@ -30,7 +30,7 @@
       "slug": "004-reseaux",
       "title_fr": "Réseaux et télécommunications",
       "manifest": "../domains/004-reseaux/manifest.json",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "hologram_count": 50
     },
     {

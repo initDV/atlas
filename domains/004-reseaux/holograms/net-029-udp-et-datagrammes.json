@@ -1,6 +1,6 @@
 {
   "id": "net-029-udp-et-datagrammes",
-  "title_fr": "NET-029 — UDP et datagrammes",
+  "title_fr": "UDP et datagrammes",
   "domain_id": "networking",
   "description_fr": "UDP transporte des datagrammes sans établir les garanties d’ordre et de retransmission de TCP.",
   "triggers": [
@@ -8,5 +8,19 @@
   ],
   "svg": "holograms/net-029-udp-et-datagrammes.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Des datagrammes UDP indépendants rejoignent l’application sans établissement préalable."
+  "animation_description_fr": "Des datagrammes UDP indépendants rejoignent l’application sans établissement préalable.",
+  "image": {
+    "asset_id": "net-029-udp-et-datagrammes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "UDP transporte des datagrammes sans établir les garanties d’ordre et de retransmission de TCP.",
+  "when_to_use": "Quand une question porte sur « UDP et datagrammes » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “UDP et datagrammes” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : UDP transporte des datagrammes sans établir les garanties d’ordre et de retransmission de TCP."
+  ],
+  "search_terms": [
+    "UDP et datagrammes",
+    "udp",
+    "datagrammes"
+  ]
 }

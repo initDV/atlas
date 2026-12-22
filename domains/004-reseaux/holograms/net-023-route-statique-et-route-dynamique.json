@@ -1,6 +1,6 @@
 {
   "id": "net-023-route-statique-et-route-dynamique",
-  "title_fr": "NET-023 — Route statique et route dynamique",
+  "title_fr": "Route statique et route dynamique",
   "domain_id": "networking",
   "description_fr": "une route peut être configurée manuellement ou apprise par un protocole, avec des compromis opérationnels.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-023-route-statique-et-route-dynamique.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Une route configurée et une route apprise convergent vers la table de transfert."
+  "animation_description_fr": "Une route configurée et une route apprise convergent vers la table de transfert.",
+  "image": {
+    "asset_id": "net-023-route-statique-et-route-dynamique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "une route peut être configurée manuellement ou apprise par un protocole, avec des compromis opérationnels.",
+  "when_to_use": "Quand une question porte sur « Route statique et route dynamique » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Route statique et route dynamique” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : avec des compromis opérationnels."
+  ],
+  "search_terms": [
+    "Route statique et route dynamique",
+    "route",
+    "statique",
+    "dynamique"
+  ]
 }

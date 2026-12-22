@@ -1,6 +1,6 @@
 {
   "id": "net-019-paquet-ipv6",
-  "title_fr": "NET-019 — Paquet IPv6",
+  "title_fr": "Paquet IPv6",
   "domain_id": "networking",
   "description_fr": "IPv6 utilise des adresses de 128 bits et un en-tête de base avec des extensions définies séparément.",
   "triggers": [
@@ -8,5 +8,19 @@
   ],
   "svg": "holograms/net-019-paquet-ipv6.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un paquet IPv6 transporte des adresses de 128 bits et peut être suivi d’en-têtes d’extension."
+  "animation_description_fr": "Un paquet IPv6 transporte des adresses de 128 bits et peut être suivi d’en-têtes d’extension.",
+  "image": {
+    "asset_id": "net-019-paquet-ipv6",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "IPv6 utilise des adresses de 128 bits et un en-tête de base avec des extensions définies séparément.",
+  "when_to_use": "Quand une question porte sur « Paquet IPv6 » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Paquet IPv6” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Paquet IPv6",
+    "paquet",
+    "ipv6"
+  ]
 }

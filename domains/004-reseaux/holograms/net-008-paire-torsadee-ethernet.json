@@ -1,6 +1,6 @@
 {
   "id": "net-008-paire-torsadee-ethernet",
-  "title_fr": "NET-008 — Paire torsadée Ethernet",
+  "title_fr": "Paire torsadée Ethernet",
   "domain_id": "networking",
   "description_fr": "des conducteurs torsadés transportent des signaux différentiels; catégorie, longueur et environnement influencent les performances.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-008-paire-torsadee-ethernet.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les paires torsadées conduisent le signal différentiel vers le port distant."
+  "animation_description_fr": "Les paires torsadées conduisent le signal différentiel vers le port distant.",
+  "image": {
+    "asset_id": "net-008-paire-torsadee-ethernet",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "des conducteurs torsadés transportent des signaux différentiels; catégorie, longueur et environnement influencent les performances.",
+  "when_to_use": "Quand une question porte sur « Paire torsadée Ethernet » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Paire torsadée Ethernet” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : catégorie, longueur et environnement influencent les performances."
+  ],
+  "search_terms": [
+    "Paire torsadée Ethernet",
+    "paire torsadee ethernet",
+    "paire",
+    "torsadee",
+    "ethernet"
+  ]
 }

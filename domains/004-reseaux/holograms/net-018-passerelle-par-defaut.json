@@ -1,6 +1,6 @@
 {
   "id": "net-018-passerelle-par-defaut",
-  "title_fr": "NET-018 — Passerelle par défaut",
+  "title_fr": "Passerelle par défaut",
   "domain_id": "networking",
   "description_fr": "un hôte envoie à son routeur les paquets destinés à des réseaux qu’il ne connaît pas localement.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-018-passerelle-par-defaut.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un paquet destiné au réseau extérieur traverse la passerelle par défaut."
+  "animation_description_fr": "Un paquet destiné au réseau extérieur traverse la passerelle par défaut.",
+  "image": {
+    "asset_id": "net-018-passerelle-par-defaut",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "un hôte envoie à son routeur les paquets destinés à des réseaux qu’il ne connaît pas localement.",
+  "when_to_use": "Quand une question porte sur « Passerelle par défaut » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Passerelle par défaut” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Passerelle par défaut",
+    "passerelle par defaut",
+    "passerelle",
+    "par",
+    "defaut"
+  ]
 }

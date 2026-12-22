@@ -1,6 +1,6 @@
 {
   "id": "net-001-reseau-de-paquets",
-  "title_fr": "NET-001 — Réseau de paquets",
+  "title_fr": "Réseau de paquets",
   "domain_id": "networking",
   "description_fr": "des données sont découpées en unités transmises entre hôtes à travers un réseau partagé.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-001-reseau-de-paquets.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les paquets traversent plusieurs routeurs vers un hôte de destination."
+  "animation_description_fr": "Les paquets traversent plusieurs routeurs vers un hôte de destination.",
+  "image": {
+    "asset_id": "net-001-reseau-de-paquets",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "des données sont découpées en unités transmises entre appareils à travers un réseau partagé.",
+  "when_to_use": "Quand une question porte sur « Réseau de paquets » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Réseau de paquets” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Réseau de paquets",
+    "reseau de paquets",
+    "reseau",
+    "paquets"
+  ]
 }

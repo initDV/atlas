@@ -1,6 +1,6 @@
 {
   "id": "net-045-ddos-et-saturation-de-capacite",
-  "title_fr": "NET-045 — DDoS et saturation de capacité",
+  "title_fr": "DDoS et saturation de capacité",
   "domain_id": "networking",
   "description_fr": "un déni de service distribué peut épuiser des ressources réseau ou applicatives; les mitigations dépendent de la couche visée.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-045-ddos-et-saturation-de-capacite.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Le filtrage réduit le flux abusif avant les ressources du service."
+  "animation_description_fr": "Le filtrage réduit le flux abusif avant les ressources du service.",
+  "image": {
+    "asset_id": "net-045-ddos-et-saturation-de-capacite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "un déni de service distribué peut épuiser des ressources réseau ou applicatives; les mitigations dépendent de la couche visée.",
+  "when_to_use": "Quand une question porte sur « DDoS et saturation de capacité » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “DDoS et saturation de capacité” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les mitigations dépendent de la couche visée."
+  ],
+  "search_terms": [
+    "DDoS et saturation de capacité",
+    "ddos et saturation",
+    "ddos",
+    "saturation"
+  ]
 }

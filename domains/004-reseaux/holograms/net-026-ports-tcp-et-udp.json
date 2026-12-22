@@ -1,6 +1,6 @@
 {
   "id": "net-026-ports-tcp-et-udp",
-  "title_fr": "NET-026 — Ports TCP et UDP",
+  "title_fr": "Ports TCP et UDP",
   "domain_id": "networking",
   "description_fr": "les numéros de port distinguent des points de terminaison de transport dans un hôte, selon le protocole.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-026-ports-tcp-et-udp.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les ports distinguent les points de terminaison du transport TCP."
+  "animation_description_fr": "Les ports distinguent les points de terminaison du transport TCP.",
+  "image": {
+    "asset_id": "net-026-ports-tcp-et-udp",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "les numéros de port distinguent des points de terminaison de transport dans un hôte, selon le protocole.",
+  "when_to_use": "Quand une question porte sur « Ports TCP et UDP » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Ports TCP et UDP” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les numéros de port distinguent des points de terminaison de transport dans un hôte, selon le protocole."
+  ],
+  "search_terms": [
+    "Ports TCP et UDP",
+    "ports",
+    "tcp",
+    "udp"
+  ]
 }

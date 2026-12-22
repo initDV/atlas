@@ -1,6 +1,6 @@
 {
   "id": "net-011-trame-ethernet",
-  "title_fr": "NET-011 — Trame Ethernet",
+  "title_fr": "Trame Ethernet",
   "domain_id": "networking",
   "description_fr": "les adresses MAC, le type/longueur et les données structurent une trame locale avec contrôle d’intégrité.",
   "triggers": [
@@ -8,5 +8,19 @@
   ],
   "svg": "holograms/net-011-trame-ethernet.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "La trame passe de l’adresse source au contrôle d’intégrité de fin."
+  "animation_description_fr": "La trame passe de l’adresse source au contrôle d’intégrité de fin.",
+  "image": {
+    "asset_id": "net-011-trame-ethernet",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "les adresses MAC, le type/longueur et les données structurent une trame locale avec contrôle d’intégrité.",
+  "when_to_use": "Quand une question porte sur « Trame Ethernet » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Trame Ethernet” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le type/longueur et les données structurent une trame locale avec contrôle d’intégrité."
+  ],
+  "search_terms": [
+    "Trame Ethernet",
+    "trame",
+    "ethernet"
+  ]
 }

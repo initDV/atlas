@@ -1,6 +1,6 @@
 {
   "id": "net-007-attenuation-et-budget-de-liaison",
-  "title_fr": "NET-007 — Atténuation et budget de liaison",
+  "title_fr": "Atténuation et budget de liaison",
   "domain_id": "networking",
   "description_fr": "la puissance reçue diminue sur un trajet; le budget dépend des émetteurs, pertes, connecteurs et récepteurs.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-007-attenuation-et-budget-de-liaison.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le signal décroît le long du support avant la marge du récepteur."
+  "animation_description_fr": "Le signal décroît le long du support avant la marge du récepteur.",
+  "image": {
+    "asset_id": "net-007-attenuation-et-budget-de-liaison",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "la puissance reçue diminue sur un trajet; le budget dépend des émetteurs, pertes, connecteurs et récepteurs.",
+  "when_to_use": "Quand une question porte sur « Atténuation et budget de liaison » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Atténuation et budget de liaison” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le budget dépend des émetteurs, pertes, connecteurs et récepteurs."
+  ],
+  "search_terms": [
+    "Atténuation et budget de liaison",
+    "attenuation et budget de liaison",
+    "attenuation",
+    "budget",
+    "liaison"
+  ]
 }

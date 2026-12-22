@@ -1,6 +1,6 @@
 {
   "id": "net-035-http-et-echange-requete-reponse",
-  "title_fr": "NET-035 — HTTP et échange requête-réponse",
+  "title_fr": "HTTP et échange requête-réponse",
   "domain_id": "networking",
   "description_fr": "HTTP structure des requêtes et réponses applicatives; son transport sous-jacent dépend de la version.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/net-035-http-et-echange-requete-reponse.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le client envoie une requête HTTP et le serveur renvoie une réponse structurée."
+  "animation_description_fr": "Le client envoie une requête HTTP et le serveur renvoie une réponse structurée.",
+  "image": {
+    "asset_id": "net-035-http-et-echange-requete-reponse",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "HTTP structure des requêtes et réponses applicatives; son transport sous-jacent dépend de la version.",
+  "when_to_use": "Quand une question porte sur « HTTP et échange requête-réponse » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “HTTP et échange requête-réponse” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : son transport sous-jacent dépend de la version."
+  ],
+  "search_terms": [
+    "HTTP et échange requête-réponse",
+    "http et echange requete reponse",
+    "http",
+    "echange",
+    "requete",
+    "reponse"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "net-037-canaux-et-largeur-de-canal-wi-fi",
-  "title_fr": "NET-037 — Canaux et largeur de canal Wi-Fi",
+  "title_fr": "Canaux et largeur de canal Wi-Fi",
   "domain_id": "networking",
   "description_fr": "les canaux occupent des bandes qui se chevauchent ou non selon la région, la bande et la norme.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-037-canaux-et-largeur-de-canal-wi-fi.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les canaux occupent le spectre selon leur largeur et leur recouvrement."
+  "animation_description_fr": "Les canaux occupent le spectre selon leur largeur et leur recouvrement.",
+  "image": {
+    "asset_id": "net-037-canaux-et-largeur-de-canal-wi-fi",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "les canaux occupent des bandes qui se chevauchent ou non selon la région, la bande et la norme.",
+  "when_to_use": "Quand une question porte sur « Canaux et largeur de canal Wi-Fi » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Canaux et largeur de canal Wi-Fi” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les canaux occupent des bandes qui se chevauchent ou non selon la région, la bande et la norme."
+  ],
+  "search_terms": [
+    "Canaux et largeur de canal Wi-Fi",
+    "canaux et largeur de canal wi fi",
+    "canaux",
+    "largeur",
+    "canal"
+  ]
 }

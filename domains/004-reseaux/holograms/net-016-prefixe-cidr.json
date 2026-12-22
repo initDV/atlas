@@ -1,6 +1,6 @@
 {
   "id": "net-016-prefixe-cidr",
-  "title_fr": "NET-016 — Préfixe CIDR",
+  "title_fr": "Préfixe CIDR",
   "domain_id": "networking",
   "description_fr": "la longueur de préfixe distingue les bits réseau des bits hôte sans dépendre de classes historiques.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-016-prefixe-cidr.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le préfixe sépare les bits réseau des bits hôte dans le sous-réseau."
+  "animation_description_fr": "Le préfixe sépare les bits réseau des bits hôte dans le sous-réseau.",
+  "image": {
+    "asset_id": "net-016-prefixe-cidr",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "la longueur de préfixe distingue les bits réseau des bits hôte sans dépendre de classes historiques.",
+  "when_to_use": "Quand une question porte sur « Préfixe CIDR » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Préfixe CIDR” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la longueur de préfixe distingue les bits réseau des bits hôte sans dépendre de classes historiques."
+  ],
+  "search_terms": [
+    "Préfixe CIDR",
+    "prefixe cidr",
+    "prefixe",
+    "cidr"
+  ]
 }

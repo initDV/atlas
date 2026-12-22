@@ -1,6 +1,6 @@
 {
   "id": "net-022-plus-long-prefixe-correspondant",
-  "title_fr": "NET-022 — Plus long préfixe correspondant",
+  "title_fr": "Plus long préfixe correspondant",
   "domain_id": "networking",
   "description_fr": "un routeur choisit généralement la route correspondante la plus spécifique parmi les routes disponibles.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/net-022-plus-long-prefixe-correspondant.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "La route la plus spécifique correspondante est sélectionnée."
+  "animation_description_fr": "La route la plus spécifique correspondante est sélectionnée.",
+  "image": {
+    "asset_id": "net-022-plus-long-prefixe-correspondant",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "un routeur choisit généralement la route correspondante la plus spécifique parmi les routes disponibles.",
+  "when_to_use": "Quand une question porte sur « Plus long préfixe correspondant » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Plus long préfixe correspondant” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Plus long préfixe correspondant",
+    "plus long prefixe correspondant",
+    "plus",
+    "long",
+    "prefixe",
+    "correspondant"
+  ]
 }

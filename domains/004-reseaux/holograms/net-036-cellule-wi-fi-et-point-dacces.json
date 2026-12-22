@@ -1,6 +1,6 @@
 {
   "id": "net-036-cellule-wi-fi-et-point-dacces",
-  "title_fr": "NET-036 — Cellule Wi-Fi et point d’accès",
+  "title_fr": "Cellule Wi-Fi et point d’accès",
   "domain_id": "networking",
   "description_fr": "un point d’accès relie des stations au réseau local en mode infrastructure; les échanges et fonctions dépendent du standard et de la configuration.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-036-cellule-wi-fi-et-point-dacces.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les stations échangent avec le point d’accès sur un canal radio partagé."
+  "animation_description_fr": "Les stations échangent avec le point d’accès sur un canal radio partagé.",
+  "image": {
+    "asset_id": "net-036-cellule-wi-fi-et-point-dacces",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "un point d’accès relie des stations au réseau local en mode infrastructure; les échanges et fonctions dépendent du standard et de la configuration.",
+  "when_to_use": "Quand une question porte sur « Cellule Wi-Fi et point d’accès » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Cellule Wi-Fi et point d’accès” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les échanges et fonctions dépendent du standard et de la configuration."
+  ],
+  "search_terms": [
+    "Cellule Wi-Fi et point d’accès",
+    "cellule wi fi et point dacces",
+    "cellule",
+    "point",
+    "dacces"
+  ]
 }

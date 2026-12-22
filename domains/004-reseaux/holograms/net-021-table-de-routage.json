@@ -1,6 +1,6 @@
 {
   "id": "net-021-table-de-routage",
-  "title_fr": "NET-021 — Table de routage",
+  "title_fr": "Table de routage",
   "domain_id": "networking",
   "description_fr": "les routes associent des préfixes à des prochaines étapes ou interfaces selon des règles de sélection.",
   "triggers": [
@@ -8,5 +8,19 @@
   ],
   "svg": "holograms/net-021-table-de-routage.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Le routeur consulte sa table puis transmet vers l’interface de sortie."
+  "animation_description_fr": "Le routeur consulte sa table puis transmet vers l’interface de sortie.",
+  "image": {
+    "asset_id": "net-021-table-de-routage",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "les routes associent des préfixes à des prochaines étapes ou interfaces selon des règles de sélection.",
+  "when_to_use": "Quand une question porte sur « Table de routage » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Table de routage” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les routes associent des préfixes à des prochaines étapes ou interfaces selon des règles de sélection."
+  ],
+  "search_terms": [
+    "Table de routage",
+    "table",
+    "routage"
+  ]
 }

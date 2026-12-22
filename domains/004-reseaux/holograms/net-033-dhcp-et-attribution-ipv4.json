@@ -1,6 +1,6 @@
 {
   "id": "net-033-dhcp-et-attribution-ipv4",
-  "title_fr": "NET-033 — DHCP et attribution IPv4",
+  "title_fr": "DHCP et attribution IPv4",
   "domain_id": "networking",
   "description_fr": "DHCP peut fournir adresse et paramètres réseau via un échange de messages avec durée de bail.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-033-dhcp-et-attribution-ipv4.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Discover, Offer, Request et Acknowledge illustrent l’attribution initiale d’un bail DHCPv4."
+  "animation_description_fr": "Discover, Offer, Request et Acknowledge illustrent l’attribution initiale d’un bail DHCPv4.",
+  "image": {
+    "asset_id": "net-033-dhcp-et-attribution-ipv4",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "DHCP peut fournir adresse et paramètres réseau via un échange de messages avec durée de bail.",
+  "when_to_use": "Quand une question porte sur « DHCP et attribution IPv4 » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “DHCP et attribution IPv4” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "DHCP et attribution IPv4",
+    "dhcp",
+    "attribution",
+    "ipv4"
+  ]
 }

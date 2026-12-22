@@ -1,6 +1,6 @@
 {
   "id": "net-006-debit-binaire-et-debit-symbole",
-  "title_fr": "NET-006 — Débit binaire et débit symbole",
+  "title_fr": "Débit binaire et débit symbole",
   "domain_id": "networking",
   "description_fr": "les bits par seconde et symboles par seconde diffèrent selon le nombre de bits représentés par symbole.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-006-debit-binaire-et-debit-symbole.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les bits se regroupent en symboles distincts sur la ligne de transmission."
+  "animation_description_fr": "Les bits se regroupent en symboles distincts sur la ligne de transmission.",
+  "image": {
+    "asset_id": "net-006-debit-binaire-et-debit-symbole",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "les bits par seconde et symboles par seconde diffèrent selon le nombre de bits représentés par symbole.",
+  "when_to_use": "Quand une question porte sur « Débit binaire et débit symbole » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Débit binaire et débit symbole” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les bits par seconde et symboles par seconde diffèrent selon le nombre de bits représentés par symbole."
+  ],
+  "search_terms": [
+    "Débit binaire et débit symbole",
+    "debit binaire et debit symbole",
+    "debit",
+    "binaire",
+    "symbole"
+  ]
 }

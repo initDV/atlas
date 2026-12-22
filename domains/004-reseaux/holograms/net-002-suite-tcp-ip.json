@@ -1,6 +1,6 @@
 {
   "id": "net-002-suite-tcp-ip",
-  "title_fr": "NET-002 — Suite TCP/IP",
+  "title_fr": "Suite TCP/IP",
   "domain_id": "networking",
   "description_fr": "les protocoles Internet sont souvent regroupés en couches liaison, Internet, transport et application.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/net-002-suite-tcp-ip.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les couches d’une suite TCP/IP s’illuminent de bas en haut."
+  "animation_description_fr": "Les couches d’une suite TCP/IP s’illuminent de bas en haut.",
+  "image": {
+    "asset_id": "net-002-suite-tcp-ip",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "les protocoles Internet sont souvent regroupés en couches liaison, Internet, transport et application.",
+  "when_to_use": "Quand une question porte sur « Suite TCP/IP » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “Suite TCP/IP” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Suite TCP/IP",
+    "suite tcp ip",
+    "suite",
+    "tcp"
+  ]
 }

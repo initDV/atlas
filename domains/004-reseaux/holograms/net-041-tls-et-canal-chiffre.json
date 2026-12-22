@@ -1,6 +1,6 @@
 {
   "id": "net-041-tls-et-canal-chiffre",
-  "title_fr": "NET-041 — TLS et canal chiffré",
+  "title_fr": "TLS et canal chiffré",
   "domain_id": "networking",
   "description_fr": "TLS protège une connexion contre certaines menaces si la négociation, les certificats et les points d’extrémité sont correctement vérifiés.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/net-041-tls-et-canal-chiffre.svg",
   "research_report": "../../docs/reports/DOMAIN-4-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Le tunnel protège les données applicatives après l’établissement TLS."
+  "animation_description_fr": "Le tunnel protège les données applicatives après l’établissement TLS.",
+  "image": {
+    "asset_id": "net-041-tls-et-canal-chiffre",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "TLS protège une connexion contre certaines menaces si la négociation, les certificats et les points d’extrémité sont correctement vérifiés.",
+  "when_to_use": "Quand une question porte sur « TLS et canal chiffré » dans un échange entre appareils. Exemple : « Que faut-il savoir sur “TLS et canal chiffré” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "TLS et canal chiffré",
+    "tls et canal chiffre",
+    "tls",
+    "canal",
+    "chiffre"
+  ]
 }
