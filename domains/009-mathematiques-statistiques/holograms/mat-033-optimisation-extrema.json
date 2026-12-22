@@ -1,6 +1,6 @@
 {
   "id": "mat-033-optimisation-extrema",
-  "title_fr": "MAT-033 — Optimisation et extrema",
+  "title_fr": "Optimisation et extrema",
   "domain_id": "mathematics",
   "description_fr": "Un problème d’optimisation cherche des extrêmes sur un domaine; les contraintes déterminent les candidats pertinents.",
   "triggers": [
@@ -10,5 +10,23 @@
   ],
   "svg": "holograms/mat-033-optimisation-extrema.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le sommet candidat s’allume dans l’intervalle autorisé."
+  "animation_description_fr": "Le sommet candidat s’allume dans l’intervalle autorisé.",
+  "image": {
+    "asset_id": "mat-033-optimisation-extrema",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un problème d’optimisation cherche des extrêmes sur un domaine; les contraintes déterminent les candidats pertinents.",
+  "when_to_use": "Quand une question porte sur « Optimisation et extrema » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Optimisation et extrema” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les contraintes déterminent les candidats pertinents."
+  ],
+  "search_terms": [
+    "Optimisation et extrema",
+    "optimisation",
+    "extrema",
+    "optimisation et extrema mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "optimisation extrema"
+  ]
 }

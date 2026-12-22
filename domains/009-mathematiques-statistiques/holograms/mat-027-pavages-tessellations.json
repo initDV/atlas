@@ -1,6 +1,6 @@
 {
   "id": "mat-027-pavages-tessellations",
-  "title_fr": "MAT-027 — Pavages du plan",
+  "title_fr": "Pavages du plan",
   "domain_id": "mathematics",
   "description_fr": "Un pavage du plan couvre la surface sans lacunes ni recouvrements par répétition de formes.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-027-pavages-tessellations.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Le motif se répète pour couvrir la grille sans laisser d’espace."
+  "animation_description_fr": "Le motif se répète pour couvrir la grille sans laisser d’espace.",
+  "image": {
+    "asset_id": "mat-027-pavages-tessellations",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un pavage du plan couvre la surface sans lacunes ni recouvrements par répétition de formes.",
+  "when_to_use": "Quand une question porte sur « Pavages du plan » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Pavages du plan” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : un pavage du plan couvre la surface sans lacunes ni recouvrements par répétition de formes."
+  ],
+  "search_terms": [
+    "Pavages du plan",
+    "pavages",
+    "plan",
+    "pavages du plan mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "pavages tessellations",
+    "tessellations"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "mat-010-infini-denombrable",
-  "title_fr": "MAT-010 — Infini dénombrable",
+  "title_fr": "Infini dénombrable",
   "domain_id": "mathematics",
   "description_fr": "Les naturels et certaines sous-collections infinies se correspondent terme à terme; l’infini peut avoir différentes tailles.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-010-infini-denombrable.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les flèches associent des éléments de deux suites sans fin."
+  "animation_description_fr": "Les flèches associent des éléments de deux suites sans fin.",
+  "image": {
+    "asset_id": "mat-010-infini-denombrable",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les naturels et certaines sous-collections infinies se correspondent terme à terme; l’infini peut avoir différentes tailles.",
+  "when_to_use": "Quand une question porte sur « Infini dénombrable » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Infini dénombrable” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l’infini peut avoir différentes tailles."
+  ],
+  "search_terms": [
+    "Infini dénombrable",
+    "infini",
+    "dénombrable",
+    "infini dénombrable mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "infini denombrable",
+    "denombrable"
+  ]
 }

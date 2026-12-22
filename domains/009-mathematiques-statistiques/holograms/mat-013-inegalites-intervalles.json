@@ -1,6 +1,6 @@
 {
   "id": "mat-013-inegalites-intervalles",
-  "title_fr": "MAT-013 — Inégalités et intervalles",
+  "title_fr": "Inégalités et intervalles",
   "domain_id": "mathematics",
   "description_fr": "Un intervalle encode ses bornes et indique si chacune est incluse ou exclue.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-013-inegalites-intervalles.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le segment s’illumine entre une borne ouverte et une borne fermée."
+  "animation_description_fr": "Le segment s’illumine entre une borne ouverte et une borne fermée.",
+  "image": {
+    "asset_id": "mat-013-inegalites-intervalles",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un intervalle encode ses bornes et indique si chacune est incluse ou exclue.",
+  "when_to_use": "Quand une question porte sur « Inégalités et intervalles » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Inégalités et intervalles” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Inégalités et intervalles",
+    "inégalités",
+    "intervalles",
+    "inégalités et intervalles mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "inegalites intervalles",
+    "inegalites"
+  ]
 }

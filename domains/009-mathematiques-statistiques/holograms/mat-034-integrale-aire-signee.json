@@ -1,6 +1,6 @@
 {
   "id": "mat-034-integrale-aire-signee",
-  "title_fr": "MAT-034 — Intégrale et aire signée",
+  "title_fr": "Intégrale et aire signée",
   "domain_id": "mathematics",
   "description_fr": "L’intégrale définie est une limite de sommes; les régions sous l’axe contribuent négativement à l’aire signée.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/mat-034-integrale-aire-signee.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les rectangles se resserrent pour approcher l’accumulation sous la courbe."
+  "animation_description_fr": "Les rectangles se resserrent pour approcher l’accumulation sous la courbe.",
+  "image": {
+    "asset_id": "mat-034-integrale-aire-signee",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’intégrale définie est une limite de sommes; les régions sous l’axe contribuent négativement à l’aire signée.",
+  "when_to_use": "Quand une question porte sur « Intégrale et aire signée » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Intégrale et aire signée” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les régions sous l’axe contribuent négativement à l’aire signée."
+  ],
+  "search_terms": [
+    "Intégrale et aire signée",
+    "intégrale",
+    "aire",
+    "signée",
+    "intégrale et aire signée mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "integrale aire signee",
+    "integrale",
+    "signee"
+  ]
 }

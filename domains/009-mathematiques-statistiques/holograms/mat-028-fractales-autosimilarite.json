@@ -1,6 +1,6 @@
 {
   "id": "mat-028-fractales-autosimilarite",
-  "title_fr": "MAT-028 — Fractales et échelles",
+  "title_fr": "Fractales et échelles",
   "domain_id": "mathematics",
   "description_fr": "Une fractale idéale peut reproduire un motif à plusieurs échelles par une règle répétée.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-028-fractales-autosimilarite.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les branches suivent une même règle à des tailles différentes."
+  "animation_description_fr": "Les branches suivent une même règle à des tailles différentes.",
+  "image": {
+    "asset_id": "mat-028-fractales-autosimilarite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une fractale idéale peut reproduire un motif à plusieurs échelles par une règle répétée.",
+  "when_to_use": "Quand une question porte sur « Fractales et échelles » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Fractales et échelles” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Fractales et échelles",
+    "fractales",
+    "échelles",
+    "fractales et échelles mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "fractales autosimilarite",
+    "autosimilarite"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "mat-025-sections-coniques",
-  "title_fr": "MAT-025 — Sections coniques",
+  "title_fr": "Sections coniques",
   "domain_id": "mathematics",
   "description_fr": "Cercle, ellipse, parabole et hyperbole sont des sections possibles d’un cône double.",
   "triggers": [
@@ -9,5 +9,22 @@
   ],
   "svg": "holograms/mat-025-sections-coniques.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Le plan se déplace et fait apparaître différentes sections."
+  "animation_description_fr": "Le plan se déplace et fait apparaître différentes sections.",
+  "image": {
+    "asset_id": "mat-025-sections-coniques",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Cercle, ellipse, parabole et hyperbole sont des sections possibles d’un cône double.",
+  "when_to_use": "Quand une question porte sur « Sections coniques » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Sections coniques” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Sections coniques",
+    "sections",
+    "coniques",
+    "sections coniques mathématiques statistiques",
+    "mathématiques",
+    "statistiques"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "mat-024-cercle-pi",
-  "title_fr": "MAT-024 — Cercle et pi",
+  "title_fr": "Cercle et pi",
   "domain_id": "mathematics",
   "description_fr": "Le rapport entre circonférence et diamètre d’un cercle est π; l’aire dépend du carré du rayon.",
   "triggers": [
@@ -10,5 +10,22 @@
   ],
   "svg": "holograms/mat-024-cercle-pi.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un repère parcourt le contour pour comparer longueur et diamètre."
+  "animation_description_fr": "Un repère parcourt le contour pour comparer longueur et diamètre.",
+  "image": {
+    "asset_id": "mat-024-cercle-pi",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le rapport entre circonférence et diamètre d’un cercle est π; l’aire dépend du carré du rayon.",
+  "when_to_use": "Quand une question porte sur « Cercle et pi » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Cercle et pi” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l’aire dépend du carré du rayon."
+  ],
+  "search_terms": [
+    "Cercle et pi",
+    "cercle",
+    "cercle et pi mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "cercle pi"
+  ]
 }

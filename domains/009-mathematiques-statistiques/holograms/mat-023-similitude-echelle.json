@@ -1,6 +1,6 @@
 {
   "id": "mat-023-similitude-echelle",
-  "title_fr": "MAT-023 — Similitude et échelle",
+  "title_fr": "Similitude et échelle",
   "domain_id": "mathematics",
   "description_fr": "Sous un agrandissement de facteur k, les longueurs sont multipliées par k et les aires par k au carré.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-023-similitude-echelle.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Le petit triangle se dilate en conservant ses proportions."
+  "animation_description_fr": "Le petit triangle se dilate en conservant ses proportions.",
+  "image": {
+    "asset_id": "mat-023-similitude-echelle",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Sous un agrandissement de facteur k, les longueurs sont multipliées par k et les aires par k au carré.",
+  "when_to_use": "Quand une question porte sur « Similitude et échelle » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Similitude et échelle” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Similitude et échelle",
+    "similitude",
+    "échelle",
+    "similitude et échelle mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "similitude echelle",
+    "echelle"
+  ]
 }

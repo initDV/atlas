@@ -1,6 +1,6 @@
 {
   "id": "mat-018-exponentielle-logarithme",
-  "title_fr": "MAT-018 — Exponentielle et logarithme",
+  "title_fr": "Exponentielle et logarithme",
   "domain_id": "mathematics",
   "description_fr": "Les fonctions exponentielle et logarithme sont inverses sur leurs domaines respectifs.",
   "triggers": [
@@ -10,5 +10,23 @@
   ],
   "svg": "holograms/mat-018-exponentielle-logarithme.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les deux courbes se reflètent autour de la droite y égale x."
+  "animation_description_fr": "Les deux courbes se reflètent autour de la droite y égale x.",
+  "image": {
+    "asset_id": "mat-018-exponentielle-logarithme",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les fonctions exponentielle et logarithme sont inverses sur leurs domaines respectifs.",
+  "when_to_use": "Quand une question porte sur « Exponentielle et logarithme » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Exponentielle et logarithme” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Exponentielle et logarithme",
+    "exponentielle",
+    "logarithme",
+    "exponentielle et logarithme mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "exponentielle logarithme"
+  ]
 }

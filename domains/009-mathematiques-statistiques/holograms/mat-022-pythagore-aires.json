@@ -1,6 +1,6 @@
 {
   "id": "mat-022-pythagore-aires",
-  "title_fr": "MAT-022 — Théorème de Pythagore",
+  "title_fr": "Théorème de Pythagore",
   "domain_id": "mathematics",
   "description_fr": "Dans un triangle rectangle, les aires des carrés sur les deux côtés courts égalent celle du carré sur l’hypoténuse.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-022-pythagore-aires.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les aires des trois carrés se mettent en relation."
+  "animation_description_fr": "Les aires des trois carrés se mettent en relation.",
+  "image": {
+    "asset_id": "mat-022-pythagore-aires",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Dans un triangle rectangle, les aires des carrés sur les deux côtés courts égalent celle du carré sur l’hypoténuse.",
+  "when_to_use": "Quand une question porte sur « Théorème de Pythagore » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Théorème de Pythagore” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Théorème de Pythagore",
+    "théorème",
+    "pythagore",
+    "théorème de pythagore mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "pythagore aires",
+    "aires"
+  ]
 }

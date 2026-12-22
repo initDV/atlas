@@ -1,6 +1,6 @@
 {
   "id": "mat-046-conditionnelle-independance",
-  "title_fr": "MAT-046 — Conditionnelle et indépendance",
+  "title_fr": "Conditionnelle et indépendance",
   "domain_id": "mathematics",
   "description_fr": "Une probabilité conditionnelle utilise une information donnée; deux événements indépendants ne modifient pas leurs probabilités mutuelles.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-046-conditionnelle-independance.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Le chemin conditionnel suit une branche, sans confondre exclusion et indépendance."
+  "animation_description_fr": "Le chemin conditionnel suit une branche, sans confondre exclusion et indépendance.",
+  "image": {
+    "asset_id": "mat-046-conditionnelle-independance",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une probabilité conditionnelle utilise une information donnée; deux événements indépendants ne modifient pas leurs probabilités mutuelles.",
+  "when_to_use": "Quand une question porte sur « Conditionnelle et indépendance » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Conditionnelle et indépendance” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : deux événements indépendants ne modifient pas leurs probabilités mutuelles."
+  ],
+  "search_terms": [
+    "Conditionnelle et indépendance",
+    "conditionnelle",
+    "indépendance",
+    "conditionnelle et indépendance mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "conditionnelle independance",
+    "independance"
+  ]
 }

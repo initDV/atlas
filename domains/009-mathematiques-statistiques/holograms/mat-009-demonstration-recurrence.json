@@ -1,6 +1,6 @@
 {
   "id": "mat-009-demonstration-recurrence",
-  "title_fr": "MAT-009 — Preuve par récurrence",
+  "title_fr": "Preuve par récurrence",
   "domain_id": "mathematics",
   "description_fr": "Une démonstration par récurrence requiert un cas initial et une étape qui établit l’implication suivante.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/mat-009-demonstration-recurrence.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "La progression relie cas initial, implication et conclusion."
+  "animation_description_fr": "La progression relie cas initial, implication et conclusion.",
+  "image": {
+    "asset_id": "mat-009-demonstration-recurrence",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une démonstration par récurrence requiert un cas initial et une étape qui établit l’implication suivante.",
+  "when_to_use": "Quand une question porte sur « Preuve par récurrence » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Preuve par récurrence” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Preuve par récurrence",
+    "preuve",
+    "par",
+    "récurrence",
+    "preuve par récurrence mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "demonstration recurrence",
+    "demonstration",
+    "recurrence"
+  ]
 }

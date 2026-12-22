@@ -1,6 +1,6 @@
 {
   "id": "mat-049-intervalle-confiance-incertitude",
-  "title_fr": "MAT-049 — Intervalle de confiance",
+  "title_fr": "Intervalle de confiance",
   "domain_id": "mathematics",
   "description_fr": "Un intervalle de confiance fréquentiste est une procédure dont la couverture se décrit sur des répétitions sous hypothèses données.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-049-intervalle-confiance-incertitude.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Plusieurs intervalles d’échantillons différents illustrent la couverture à long terme."
+  "animation_description_fr": "Plusieurs intervalles d’échantillons différents illustrent la couverture à long terme.",
+  "image": {
+    "asset_id": "mat-049-intervalle-confiance-incertitude",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un intervalle de confiance fréquentiste est une procédure dont la couverture se décrit sur des répétitions sous hypothèses données.",
+  "when_to_use": "Quand une question porte sur « Intervalle de confiance » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Intervalle de confiance” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Intervalle de confiance",
+    "intervalle",
+    "confiance",
+    "intervalle de confiance mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "intervalle confiance incertitude",
+    "incertitude"
+  ]
 }

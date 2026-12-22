@@ -1,6 +1,6 @@
 {
   "id": "mat-020-nombres-complexes-plan",
-  "title_fr": "MAT-020 — Plan des complexes",
+  "title_fr": "Plan des complexes",
   "domain_id": "mathematics",
   "description_fr": "Un nombre complexe a+bi se représente par un point (a,b) dans le plan complexe.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/mat-020-nombres-complexes-plan.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le point complexe tourne sur un cercle centré à l’origine."
+  "animation_description_fr": "Le point complexe tourne sur un cercle centré à l’origine.",
+  "image": {
+    "asset_id": "mat-020-nombres-complexes-plan",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un nombre complexe a+bi se représente par un point (a,b) dans le plan complexe.",
+  "when_to_use": "Quand une question porte sur « Plan des complexes » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Plan des complexes” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Plan des complexes",
+    "plan",
+    "des",
+    "complexes",
+    "plan des complexes mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "nombres complexes plan",
+    "nombres"
+  ]
 }

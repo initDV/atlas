@@ -1,6 +1,6 @@
 {
   "id": "mat-035-theoreme-fondamental",
-  "title_fr": "MAT-035 — Théorème fondamental du calcul",
+  "title_fr": "Théorème fondamental du calcul",
   "domain_id": "mathematics",
   "description_fr": "Le théorème fondamental relie intégrale accumulée et dérivée lorsque les conditions requises sont satisfaites.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/mat-035-theoreme-fondamental.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "L’aire accumulée et sa pente locale sont montrées côte à côte."
+  "animation_description_fr": "L’aire accumulée et sa pente locale sont montrées côte à côte.",
+  "image": {
+    "asset_id": "mat-035-theoreme-fondamental",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le théorème fondamental relie intégrale accumulée et dérivée lorsque les conditions requises sont satisfaites.",
+  "when_to_use": "Quand une question porte sur « Théorème fondamental du calcul » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Théorème fondamental du calcul” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Théorème fondamental du calcul",
+    "théorème",
+    "fondamental",
+    "calcul",
+    "théorème fondamental du calcul mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "theoreme fondamental",
+    "theoreme"
+  ]
 }

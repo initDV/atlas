@@ -1,6 +1,6 @@
 {
   "id": "mat-005-arithmetique-modulaire",
-  "title_fr": "MAT-005 — Arithmétique modulo",
+  "title_fr": "Arithmétique modulo",
   "domain_id": "mathematics",
   "description_fr": "L’arithmétique modulo n classe les entiers selon le reste de leur division par n.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/mat-005-arithmetique-modulaire.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un repère effectue lentement un tour dans le cycle des restes."
+  "animation_description_fr": "Un repère effectue lentement un tour dans le cycle des restes.",
+  "image": {
+    "asset_id": "mat-005-arithmetique-modulaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’arithmétique modulo n classe les entiers selon le reste de leur division par n.",
+  "when_to_use": "Quand une question porte sur « Arithmétique modulo » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Arithmétique modulo” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l’arithmétique modulo n classe les entiers selon le reste de leur division par n."
+  ],
+  "search_terms": [
+    "Arithmétique modulo",
+    "arithmétique",
+    "modulo",
+    "arithmétique modulo mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "arithmetique modulaire",
+    "arithmetique",
+    "modulaire"
+  ]
 }

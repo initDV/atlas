@@ -1,6 +1,6 @@
 {
   "id": "mat-041-population-echantillon",
-  "title_fr": "MAT-041 — Population et échantillon",
+  "title_fr": "Population et échantillon",
   "domain_id": "mathematics",
   "description_fr": "Un échantillon vise à informer sur une population; sa sélection et sa couverture influencent les conclusions.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-041-population-echantillon.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Quelques unités sont tirées de la population pour former un échantillon."
+  "animation_description_fr": "Quelques unités sont tirées de la population pour former un échantillon.",
+  "image": {
+    "asset_id": "mat-041-population-echantillon",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un échantillon vise à informer sur une population; sa sélection et sa couverture influencent les conclusions.",
+  "when_to_use": "Quand une question porte sur « Population et échantillon » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Population et échantillon” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : sa sélection et sa couverture influencent les conclusions."
+  ],
+  "search_terms": [
+    "Population et échantillon",
+    "population",
+    "échantillon",
+    "population et échantillon mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "population echantillon",
+    "echantillon"
+  ]
 }

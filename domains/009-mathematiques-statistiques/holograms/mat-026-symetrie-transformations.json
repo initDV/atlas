@@ -1,6 +1,6 @@
 {
   "id": "mat-026-symetrie-transformations",
-  "title_fr": "MAT-026 — Symétrie et transformations",
+  "title_fr": "Symétrie et transformations",
   "domain_id": "mathematics",
   "description_fr": "Les isométries du plan préservent les distances tout en changeant position ou orientation.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-026-symetrie-transformations.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "La figure réfléchie apparaît de l’autre côté de l’axe."
+  "animation_description_fr": "La figure réfléchie apparaît de l’autre côté de l’axe.",
+  "image": {
+    "asset_id": "mat-026-symetrie-transformations",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les isométries du plan préservent les distances tout en changeant position ou orientation.",
+  "when_to_use": "Quand une question porte sur « Symétrie et transformations » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Symétrie et transformations” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Symétrie et transformations",
+    "symétrie",
+    "transformations",
+    "symétrie et transformations mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "symetrie transformations",
+    "symetrie"
+  ]
 }

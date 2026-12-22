@@ -1,6 +1,6 @@
 {
   "id": "mat-006-suites-recurrence",
-  "title_fr": "MAT-006 — Suites récurrentes",
+  "title_fr": "Suites récurrentes",
   "domain_id": "mathematics",
   "description_fr": "Une suite récurrente est définie par un ou plusieurs termes initiaux et une règle de passage.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/mat-006-suites-recurrence.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les termes apparaissent suivant la règle de récurrence."
+  "animation_description_fr": "Les termes apparaissent suivant la règle de récurrence.",
+  "image": {
+    "asset_id": "mat-006-suites-recurrence",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une suite récurrente est définie par un ou plusieurs termes initiaux et une règle de passage.",
+  "when_to_use": "Quand une question porte sur « Suites récurrentes » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Suites récurrentes” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Suites récurrentes",
+    "suites",
+    "récurrentes",
+    "suites récurrentes mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "suites recurrence",
+    "recurrence"
+  ]
 }

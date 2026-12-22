@@ -1,6 +1,6 @@
 {
   "id": "mat-044-histogramme-distribution",
-  "title_fr": "MAT-044 — Histogrammes et classes",
+  "title_fr": "Histogrammes et classes",
   "domain_id": "mathematics",
   "description_fr": "Un histogramme regroupe des observations par intervalles; les choix de classes influencent la forme perçue.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/mat-044-histogramme-distribution.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Les classes se remplissent et dessinent la distribution fictive."
+  "animation_description_fr": "Les classes se remplissent et dessinent la distribution fictive.",
+  "image": {
+    "asset_id": "mat-044-histogramme-distribution",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un histogramme regroupe des observations par intervalles; les choix de classes influencent la forme perçue.",
+  "when_to_use": "Quand une question porte sur « Histogrammes et classes » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Histogrammes et classes” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les choix de classes influencent la forme perçue."
+  ],
+  "search_terms": [
+    "Histogrammes et classes",
+    "histogrammes",
+    "classes",
+    "histogrammes et classes mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "histogramme distribution",
+    "histogramme",
+    "distribution"
+  ]
 }

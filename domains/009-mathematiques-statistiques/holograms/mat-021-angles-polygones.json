@@ -1,6 +1,6 @@
 {
   "id": "mat-021-angles-polygones",
-  "title_fr": "MAT-021 — Angles et polygones",
+  "title_fr": "Angles et polygones",
   "domain_id": "mathematics",
   "description_fr": "Un polygone simple possède des côtés et des sommets; la somme intérieure dépend du nombre de côtés.",
   "triggers": [
@@ -10,5 +10,23 @@
   ],
   "svg": "holograms/mat-021-angles-polygones.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les sommets s’allument successivement autour du polygone."
+  "animation_description_fr": "Les sommets s’allument successivement autour du polygone.",
+  "image": {
+    "asset_id": "mat-021-angles-polygones",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un polygone simple possède des côtés et des sommets; la somme intérieure dépend du nombre de côtés.",
+  "when_to_use": "Quand une question porte sur « Angles et polygones » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Angles et polygones” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la somme intérieure dépend du nombre de côtés."
+  ],
+  "search_terms": [
+    "Angles et polygones",
+    "angles",
+    "polygones",
+    "angles et polygones mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "angles polygones"
+  ]
 }

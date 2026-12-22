@@ -1,6 +1,6 @@
 {
   "id": "mat-008-denombrement-regle-produit",
-  "title_fr": "MAT-008 — Dénombrement de choix",
+  "title_fr": "Dénombrement de choix",
   "domain_id": "mathematics",
   "description_fr": "La règle du produit compte les combinaisons de choix successifs; un arbre explicite les issues possibles.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/mat-008-denombrement-regle-produit.svg",
   "research_report": "../../docs/reports/DOMAIN-9-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un chemin lumineux parcourt les choix de la première étape."
+  "animation_description_fr": "Un chemin lumineux parcourt les choix de la première étape.",
+  "image": {
+    "asset_id": "mat-008-denombrement-regle-produit",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La règle du produit compte les combinaisons de choix successifs; un arbre explicite les issues possibles.",
+  "when_to_use": "Quand une question porte sur « Dénombrement de choix » pour résoudre un exercice. Exemple : « Que faut-il savoir sur “Dénombrement de choix” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : un arbre explicite les issues possibles."
+  ],
+  "search_terms": [
+    "Dénombrement de choix",
+    "dénombrement",
+    "choix",
+    "dénombrement de choix mathématiques statistiques",
+    "mathématiques",
+    "statistiques",
+    "denombrement regle produit",
+    "denombrement",
+    "regle",
+    "produit"
+  ]
 }
