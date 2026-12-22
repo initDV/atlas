@@ -1,6 +1,6 @@
 {
   "id": "elec-020-mosfet-enrichissement-vgs",
-  "title_fr": "ELEC-020 — MOSFET d’enrichissement — commande VGS",
+  "title_fr": "Transistor MOSFET d’enrichissement — commande tension grille-source",
   "domain_id": "electronics",
   "description_fr": "La tension grille-source commande un canal sous l’oxyde isolant; la tension de seuil est spécifiée à faible courant et ne garantit pas un faible RDS(on). Un MOSFET discret possède souvent une diode de corps.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-020-mosfet-enrichissement-vgs.svg",
   "animation_description_fr": "Le canal conducteur se forme sous la grille quand la tension grille-source atteint les conditions de commande du composant.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-020-mosfet-enrichissement-vgs",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La tension grille-source commande un canal sous l’oxyde isolant; la tension de seuil est spécifiée à faible courant et ne garantit pas un faible RDS(on). Un MOSFET discret possède souvent une diode de corps.",
+  "when_to_use": "Quand une question porte sur « Transistor MOSFET d’enrichissement — commande tension grille-source » dans un circuit. Exemple : « Que faut-il savoir sur “Transistor MOSFET d’enrichissement — commande tension grille-source” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : Un MOSFET discret possède souvent une diode de corps."
+  ],
+  "search_terms": [
+    "Transistor MOSFET d’enrichissement — commande tension grille-source",
+    "MOSFET enrichissement VGS grille isolée source drain canal diode corps seuil",
+    "MOSFET",
+    "enrichissement",
+    "VGS",
+    "grille",
+    "isolée",
+    "source",
+    "drain",
+    "canal",
+    "diode",
+    "corps"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-064-capteur-hall",
-  "title_fr": "ELEC-064 — Capteur à effet Hall",
+  "title_fr": "Capteur à effet Hall",
   "domain_id": "electronics",
   "description_fr": "Un capteur Hall détecte un champ magnétique; la sortie peut être analogique ou à seuil selon la variante.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-064-capteur-hall.svg",
   "animation_description_fr": "Le signal circule dans la chaîne capteur à effet hall.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md",
+  "image": {
+    "asset_id": "elec-064-capteur-hall",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un capteur Hall détecte un champ magnétique; la sortie peut être analogique ou à seuil selon la variante.",
+  "when_to_use": "Quand une question porte sur « Capteur à effet Hall » dans un circuit. Exemple : « Que faut-il savoir sur “Capteur à effet Hall” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : la sortie peut être analogique ou à seuil selon la variante."
+  ],
+  "search_terms": [
+    "Capteur à effet Hall",
+    "Capteur à effet Hall capteur signal analogique ADC électronique",
+    "Capteur",
+    "effet",
+    "Hall",
+    "signal",
+    "analogique",
+    "ADC",
+    "électronique"
+  ]
 }

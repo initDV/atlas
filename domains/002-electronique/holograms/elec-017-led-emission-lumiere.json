@@ -1,6 +1,6 @@
 {
   "id": "elec-017-led-emission-lumiere",
-  "title_fr": "ELEC-017 — DEL — émission de lumière",
+  "title_fr": "Diode qui émet de la lumière",
   "domain_id": "electronics",
   "description_fr": "En polarisation directe, une LED injecte des porteurs qui peuvent se recombiner radiativement; le matériau fixe la bande d’émission et le circuit externe doit limiter le courant.",
   "triggers": [
@@ -8,5 +8,27 @@
   ],
   "svg": "holograms/elec-017-led-emission-lumiere.svg",
   "animation_description_fr": "Des photons sont émis depuis la jonction active de la LED lors de la recombinaison radiative.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-017-led-emission-lumiere",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Quand elle est branchée dans le bon sens, une LED peut produire de la lumière; le matériau détermine la couleur de la lumière émise et le circuit externe doit limiter le courant.",
+  "when_to_use": "Quand une question porte sur « Diode qui émet de la lumière » dans un circuit. Exemple : « Que faut-il savoir sur “Diode qui émet de la lumière” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le matériau détermine la couleur de la lumière émise et le circuit externe doit limiter le courant."
+  ],
+  "search_terms": [
+    "Diode qui émet de la lumière",
+    "LED DEL diode électroluminescente recombinaison radiative photons résistance série",
+    "LED",
+    "DEL",
+    "diode",
+    "électroluminescente",
+    "recombinaison",
+    "radiative",
+    "photons",
+    "résistance",
+    "série"
+  ]
 }

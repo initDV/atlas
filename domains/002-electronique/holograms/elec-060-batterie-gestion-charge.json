@@ -1,6 +1,6 @@
 {
   "id": "elec-060-batterie-gestion-charge",
-  "title_fr": "ELEC-060 — Batterie et gestion de charge",
+  "title_fr": "Batterie et gestion de charge",
   "domain_id": "electronics",
   "description_fr": "Une cellule et un pack, leurs protections et le chargeur sont distincts; le profil de charge dépend strictement de la chimie et du fabricant.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-060-batterie-gestion-charge.svg",
   "animation_description_fr": "La surveillance du pack ne remplace pas les limites de charge de la cellule.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md",
+  "image": {
+    "asset_id": "elec-060-batterie-gestion-charge",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une cellule et un pack, leurs protections et le chargeur sont distincts; le profil de charge dépend strictement de la chimie et du fabricant.",
+  "when_to_use": "Quand une question porte sur « Batterie et gestion de charge » dans un circuit. Exemple : « Que faut-il savoir sur “Batterie et gestion de charge” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le profil de charge dépend strictement de la chimie et du fabricant."
+  ],
+  "search_terms": [
+    "Batterie et gestion de charge",
+    "Batterie et gestion de charge électronique alimentation conversion énergie",
+    "Batterie",
+    "gestion",
+    "charge",
+    "électronique",
+    "alimentation",
+    "conversion",
+    "énergie"
+  ]
 }

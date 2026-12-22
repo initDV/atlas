@@ -14,7 +14,7 @@
       "slug": "002-electronique",
       "title_fr": "Matériel électronique",
       "manifest": "../domains/002-electronique/manifest.json",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "hologram_count": 100
     },
     {

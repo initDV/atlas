@@ -1,6 +1,6 @@
 {
   "id": "elec-058-convertisseur-flyback",
-  "title_fr": "ELEC-058 — Convertisseur flyback isolé",
+  "title_fr": "Convertisseur isolé (flyback)",
   "domain_id": "electronics",
   "description_fr": "L’énergie est stockée côté primaire pendant la conduction et transférée au secondaire après commutation; isolement fonctionnel ne signifie pas certification de sécurité.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-058-convertisseur-flyback.svg",
   "animation_description_fr": "Le flux couple les bobinages sans liaison conductrice directe.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md",
+  "image": {
+    "asset_id": "elec-058-convertisseur-flyback",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’énergie est stockée côté primaire pendant la conduction et transférée au secondaire après commutation; isolement fonctionnel ne signifie pas certification de sécurité.",
+  "when_to_use": "Quand une question porte sur « Convertisseur isolé (flyback) » dans un circuit. Exemple : « Que faut-il savoir sur “Convertisseur isolé (flyback)” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : isolement fonctionnel ne signifie pas certification de sécurité."
+  ],
+  "search_terms": [
+    "Convertisseur isolé (flyback)",
+    "Convertisseur flyback isolé électronique alimentation conversion énergie",
+    "Convertisseur",
+    "flyback",
+    "isolé",
+    "électronique",
+    "alimentation",
+    "conversion",
+    "énergie"
+  ]
 }

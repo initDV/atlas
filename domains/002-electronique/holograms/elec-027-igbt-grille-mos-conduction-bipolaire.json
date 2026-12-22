@@ -1,6 +1,6 @@
 {
   "id": "elec-027-igbt-grille-mos-conduction-bipolaire",
-  "title_fr": "ELEC-027 — IGBT — grille MOS et conduction bipolaire",
+  "title_fr": "Grille MOS et conduction bipolaire",
   "domain_id": "electronics",
   "description_fr": "L’IGBT combine une grille isolée de commande MOS et une conduction bipolaire de puissance; ses pertes et sa commutation diffèrent d’un MOSFET.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-027-igbt-grille-mos-conduction-bipolaire.svg",
   "animation_description_fr": "La grille isolée commande l’injection de porteurs dans la structure de conduction bipolaire.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md",
+  "image": {
+    "asset_id": "elec-027-igbt-grille-mos-conduction-bipolaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’IGBT combine une grille isolée de commande MOS et une conduction bipolaire de puissance; ses pertes et sa commutation diffèrent d’un MOSFET.",
+  "when_to_use": "Quand une question porte sur « Grille MOS et conduction bipolaire » dans un circuit. Exemple : « Que faut-il savoir sur “Grille MOS et conduction bipolaire” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : ses pertes et sa commutation diffèrent d’un MOSFET."
+  ],
+  "search_terms": [
+    "Grille MOS et conduction bipolaire",
+    "IGBT insulated gate bipolar transistor grille MOS conduction bipolaire couche drift",
+    "IGBT",
+    "insulated",
+    "gate",
+    "bipolar",
+    "transistor",
+    "grille",
+    "MOS",
+    "conduction",
+    "bipolaire",
+    "couche"
+  ]
 }

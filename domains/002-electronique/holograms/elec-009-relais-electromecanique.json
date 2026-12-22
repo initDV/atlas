@@ -1,6 +1,6 @@
 {
   "id": "elec-009-relais-electromecanique",
-  "title_fr": "ELEC-009 — Relais électromécanique — bobine et contacts",
+  "title_fr": "Relais électromécanique — bobine et contacts",
   "domain_id": "electronics",
   "description_fr": "Une bobine devient un électroaimant et déplace une armature qui commute des contacts; commande et circuit de charge restent isolés mécaniquement.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-009-relais-electromecanique.svg",
   "animation_description_fr": "La bobine attire l'armature et rapproche le contact mobile du contact normalement ouvert.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-009-relais-electromecanique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une bobine devient un électroaimant et déplace une armature qui commute des contacts; commande et circuit de charge restent isolés mécaniquement.",
+  "when_to_use": "Quand une question porte sur « Relais électromécanique — bobine et contacts » dans un circuit. Exemple : « Que faut-il savoir sur “Relais électromécanique — bobine et contacts” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : commande et circuit de charge restent isolés mécaniquement."
+  ],
+  "search_terms": [
+    "Relais électromécanique — bobine et contacts",
+    "relais bobine armature contacts normalement ouvert fermé",
+    "relais",
+    "bobine",
+    "armature",
+    "contacts",
+    "normalement",
+    "ouvert",
+    "fermé"
+  ]
 }

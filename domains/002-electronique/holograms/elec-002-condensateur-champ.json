@@ -1,6 +1,6 @@
 {
   "id": "elec-002-condensateur-champ",
-  "title_fr": "ELEC-002 — Condensateur — charge et champ",
+  "title_fr": "Condensateur — charge et champ",
   "domain_id": "electronics",
   "description_fr": "Deux armatures séparées par un diélectrique stockent de l'énergie dans un champ électrique; les charges ne traversent pas le diélectrique.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-002-condensateur-champ.svg",
   "animation_description_fr": "Les charges s'accumulent sur les armatures tandis que le champ électrique se met en place.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-002-condensateur-champ",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Deux plaques séparées par une couche isolante stockent de l'énergie dans un champ électrique; les charges ne traversent pas le diélectrique.",
+  "when_to_use": "Quand une question porte sur « Condensateur — charge et champ » dans un circuit. Exemple : « Que faut-il savoir sur “Condensateur — charge et champ” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : les charges ne traversent pas le diélectrique."
+  ],
+  "search_terms": [
+    "Condensateur — charge et champ",
+    "condensateur charge champ electrique capacitor dielectric",
+    "condensateur",
+    "charge",
+    "champ",
+    "electrique",
+    "capacitor",
+    "dielectric"
+  ]
 }

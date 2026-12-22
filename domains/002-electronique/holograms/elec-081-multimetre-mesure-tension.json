@@ -1,6 +1,6 @@
 {
   "id": "elec-081-multimetre-mesure-tension",
-  "title_fr": "ELEC-081 — Mesure de tension au multimètre",
+  "title_fr": "Mesure de tension au multimètre",
   "domain_id": "electronics",
   "description_fr": "Le voltmètre se branche en parallèle; impédance d’entrée et gamme influencent la mesure.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/elec-081-multimetre-mesure-tension.svg",
   "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour mesure de tension au multimètre.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md",
+  "image": {
+    "asset_id": "elec-081-multimetre-mesure-tension",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le voltmètre se branche en parallèle; impédance d’entrée et gamme influencent la mesure.",
+  "when_to_use": "Quand une question porte sur « Mesure de tension au multimètre » dans un circuit. Exemple : « Que faut-il savoir sur “Mesure de tension au multimètre” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : impédance d’entrée et gamme influencent la mesure."
+  ],
+  "search_terms": [
+    "Mesure de tension au multimètre",
+    "Mesure de tension au multimètre électronique mesure sécurité multimètre",
+    "Mesure",
+    "tension",
+    "multimètre",
+    "électronique",
+    "sécurité"
+  ]
 }

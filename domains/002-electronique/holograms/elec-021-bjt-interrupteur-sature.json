@@ -1,6 +1,6 @@
 {
   "id": "elec-021-bjt-interrupteur-sature",
-  "title_fr": "ELEC-021 — BJT en interrupteur saturé",
+  "title_fr": "Transistor bipolaire en interrupteur saturé",
   "domain_id": "electronics",
   "description_fr": "Un BJT passe du blocage à la conduction puis à la saturation; la relation IC≈β·IB ne dimensionne pas la région saturée et la commande de base doit être adaptée.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-021-bjt-interrupteur-sature.svg",
   "animation_description_fr": "Le courant de base commande le passage du transistor entre blocage et conduction saturée.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md",
+  "image": {
+    "asset_id": "elec-021-bjt-interrupteur-sature",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un BJT passe du blocage à la conduction puis à la saturation; la relation IC≈β·IB ne dimensionne pas la région saturée et la commande de base doit être adaptée.",
+  "when_to_use": "Quand une question porte sur « Transistor bipolaire en interrupteur saturé » dans un circuit. Exemple : « Que faut-il savoir sur “Transistor bipolaire en interrupteur saturé” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : la relation IC≈β·IB ne dimensionne pas la région saturée et la commande de base doit être adaptée."
+  ],
+  "search_terms": [
+    "Transistor bipolaire en interrupteur saturé",
+    "BJT transistor NPN interrupteur blocage saturation résistance base charge collecteur",
+    "BJT",
+    "transistor",
+    "NPN",
+    "interrupteur",
+    "blocage",
+    "saturation",
+    "résistance",
+    "base",
+    "charge",
+    "collecteur"
+  ]
 }

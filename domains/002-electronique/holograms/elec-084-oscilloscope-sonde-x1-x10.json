@@ -1,6 +1,6 @@
 {
   "id": "elec-084-oscilloscope-sonde-x1-x10",
-  "title_fr": "ELEC-084 — Sonde oscilloscope ×1 et ×10",
+  "title_fr": "Sonde oscilloscope ×1 et ×10",
   "domain_id": "electronics",
   "description_fr": "Le ratio et la capacité d’entrée de la sonde influencent atténuation et charge; réglages instrument et sonde doivent correspondre.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-084-oscilloscope-sonde-x1-x10.svg",
   "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour sonde oscilloscope ×1 et ×10.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md",
+  "image": {
+    "asset_id": "elec-084-oscilloscope-sonde-x1-x10",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le ratio et la capacité d’entrée de la sonde influencent atténuation et charge; réglages instrument et sonde doivent correspondre.",
+  "when_to_use": "Quand une question porte sur « Sonde oscilloscope ×1 et ×10 » dans un circuit. Exemple : « Que faut-il savoir sur “Sonde oscilloscope ×1 et ×10” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : réglages instrument et sonde doivent correspondre."
+  ],
+  "search_terms": [
+    "Sonde oscilloscope ×1 et ×10",
+    "Sonde oscilloscope ×1 et ×10 électronique mesure sécurité multimètre",
+    "Sonde",
+    "oscilloscope",
+    "×10",
+    "électronique",
+    "mesure",
+    "sécurité",
+    "multimètre"
+  ]
 }

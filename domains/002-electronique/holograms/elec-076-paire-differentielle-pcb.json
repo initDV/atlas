@@ -1,6 +1,6 @@
 {
   "id": "elec-076-paire-differentielle-pcb",
-  "title_fr": "ELEC-076 — Paire différentielle PCB",
+  "title_fr": "Paire différentielle carte électronique",
   "domain_id": "electronics",
   "description_fr": "Deux traces forment une paire couplée; impédance, espacement et continuité du plan dépendent du protocole et du stackup.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-076-paire-differentielle-pcb.svg",
   "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour paire différentielle pcb.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md",
+  "image": {
+    "asset_id": "elec-076-paire-differentielle-pcb",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Deux traces forment une paire couplée; impédance, espacement et continuité du plan dépendent du protocole et du stackup.",
+  "when_to_use": "Quand une question porte sur « Paire différentielle carte électronique » dans un circuit. Exemple : « Que faut-il savoir sur “Paire différentielle carte électronique” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : impédance, espacement et continuité du plan dépendent du protocole et du stackup."
+  ],
+  "search_terms": [
+    "Paire différentielle carte électronique",
+    "Paire différentielle PCB PCB circuit imprimé fabrication cuivre",
+    "Paire",
+    "différentielle",
+    "PCB",
+    "circuit",
+    "imprimé",
+    "fabrication",
+    "cuivre"
+  ]
 }

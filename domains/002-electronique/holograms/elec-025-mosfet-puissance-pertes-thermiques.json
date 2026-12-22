@@ -1,6 +1,6 @@
 {
   "id": "elec-025-mosfet-puissance-pertes-thermiques",
-  "title_fr": "ELEC-025 — MOSFET de puissance — pertes et chaleur",
+  "title_fr": "Transistor MOSFET de puissance — pertes et chaleur",
   "domain_id": "electronics",
   "description_fr": "Les pertes de conduction sont approximées par ID²RDS(on) dans le régime résistif; commutation, température, boîtier et évacuation thermique modifient les pertes réelles.",
   "triggers": [
@@ -8,5 +8,27 @@
   ],
   "svg": "holograms/elec-025-mosfet-puissance-pertes-thermiques.svg",
   "animation_description_fr": "La chaleur produite dans la puce se propage vers le boîtier puis le dissipateur.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md",
+  "image": {
+    "asset_id": "elec-025-mosfet-puissance-pertes-thermiques",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les pertes de conduction sont approximées par ID²RDS(on) dans le régime résistif; commutation, température, boîtier et évacuation thermique modifient les pertes réelles.",
+  "when_to_use": "Quand une question porte sur « Transistor MOSFET de puissance — pertes et chaleur » dans un circuit. Exemple : « Que faut-il savoir sur “Transistor MOSFET de puissance — pertes et chaleur” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : commutation, température, boîtier et évacuation thermique modifient les pertes réelles."
+  ],
+  "search_terms": [
+    "Transistor MOSFET de puissance — pertes et chaleur",
+    "MOSFET puissance RDSon pertes conduction échauffement thermique jonction radiateur",
+    "MOSFET",
+    "puissance",
+    "RDSon",
+    "pertes",
+    "conduction",
+    "échauffement",
+    "thermique",
+    "jonction",
+    "radiateur"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-040-reference-tension",
-  "title_fr": "ELEC-040 — Référence de tension",
+  "title_fr": "Référence de tension",
   "domain_id": "electronics",
   "description_fr": "Une référence fournit un point de tension d’appui stable sous conditions spécifiées; elle n’est pas nécessairement un rail de puissance et sa dérive, son bruit et son courant dépendent de la référence.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-040-reference-tension.svg",
   "animation_description_fr": "La référence fixe le nœud VREF tandis qu’un rail distinct alimente la charge.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md",
+  "image": {
+    "asset_id": "elec-040-reference-tension",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une référence fournit un point de tension d’appui stable sous conditions spécifiées; elle n’est pas nécessairement un rail de puissance et sa dérive, son bruit et son courant dépendent de la référence.",
+  "when_to_use": "Quand une question porte sur « Référence de tension » dans un circuit. Exemple : « Que faut-il savoir sur “Référence de tension” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : elle n’est pas nécessairement un rail de puissance et sa dérive, son bruit et son courant dépendent de la référence."
+  ],
+  "search_terms": [
+    "Référence de tension",
+    "référence tension VREF zener shunt précision dérive bruit rail alimentation",
+    "référence",
+    "tension",
+    "VREF",
+    "zener",
+    "shunt",
+    "précision",
+    "dérive",
+    "bruit",
+    "rail",
+    "alimentation"
+  ]
 }

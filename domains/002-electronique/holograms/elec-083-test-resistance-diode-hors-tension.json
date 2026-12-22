@@ -1,6 +1,6 @@
 {
   "id": "elec-083-test-resistance-diode-hors-tension",
-  "title_fr": "ELEC-083 — Résistance et diode hors tension",
+  "title_fr": "Résistance et diode hors tension",
   "domain_id": "electronics",
   "description_fr": "L’ohmmètre injecte son propre stimulus; isoler le circuit et vérifier l’absence d’énergie selon une procédure adaptée.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-083-test-resistance-diode-hors-tension.svg",
   "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour résistance et diode hors tension.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md",
+  "image": {
+    "asset_id": "elec-083-test-resistance-diode-hors-tension",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’ohmmètre injecte son propre stimulus; isoler le circuit et vérifier l’absence d’énergie selon une procédure adaptée.",
+  "when_to_use": "Quand une question porte sur « Résistance et diode hors tension » dans un circuit. Exemple : « Que faut-il savoir sur “Résistance et diode hors tension” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : isoler le circuit et vérifier l’absence d’énergie selon une procédure adaptée."
+  ],
+  "search_terms": [
+    "Résistance et diode hors tension",
+    "Résistance et diode hors tension électronique mesure sécurité multimètre",
+    "Résistance",
+    "diode",
+    "hors",
+    "tension",
+    "électronique",
+    "mesure",
+    "sécurité",
+    "multimètre"
+  ]
 }

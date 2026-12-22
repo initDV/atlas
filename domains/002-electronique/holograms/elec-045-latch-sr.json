@@ -1,6 +1,6 @@
 {
   "id": "elec-045-latch-sr",
-  "title_fr": "ELEC-045 — Latch SR",
+  "title_fr": "Mémoire SR",
   "domain_id": "electronics",
   "description_fr": "Deux portes croisées mémorisent un état; la combinaison interdite dépend des portes choisies et de leurs entrées actives-hautes ou actives-basses.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-045-latch-sr.svg",
   "animation_description_fr": "Les boucles de rétroaction conservent Q et Q barre.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md",
+  "image": {
+    "asset_id": "elec-045-latch-sr",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Deux portes croisées mémorisent un état; la combinaison interdite dépend des portes choisies et de leurs entrées actives-hautes ou actives-basses.",
+  "when_to_use": "Quand une question porte sur « Mémoire SR » dans un circuit. Exemple : « Que faut-il savoir sur “Mémoire SR” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : la combinaison interdite dépend des portes choisies et de leurs entrées actives-hautes ou actives-basses."
+  ],
+  "search_terms": [
+    "Mémoire SR",
+    "Latch SR électronique logique numérique composant matériel",
+    "Latch",
+    "électronique",
+    "logique",
+    "numérique",
+    "composant",
+    "matériel"
+  ]
 }

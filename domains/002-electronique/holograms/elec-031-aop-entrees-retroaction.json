@@ -1,6 +1,6 @@
 {
   "id": "elec-031-aop-entrees-retroaction",
-  "title_fr": "ELEC-031 — Amplificateur opérationnel et rétroaction",
+  "title_fr": "Amplificateur opérationnel et rétroaction",
   "domain_id": "electronics",
   "description_fr": "L’AOP amplifie la différence de ses entrées; la contre-réaction négative fixe le comportement tant que mode commun, sortie et stabilité restent dans leurs limites.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-031-aop-entrees-retroaction.svg",
   "animation_description_fr": "La rétroaction ramène une partie de la sortie vers l’entrée inverseuse.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md",
+  "image": {
+    "asset_id": "elec-031-aop-entrees-retroaction",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’AOP amplifie la différence de ses entrées; la contre-réaction négative fixe le comportement tant que mode commun, sortie et stabilité restent dans leurs limites.",
+  "when_to_use": "Quand une question porte sur « Amplificateur opérationnel et rétroaction » dans un circuit. Exemple : « Que faut-il savoir sur “Amplificateur opérationnel et rétroaction” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : la contre-réaction négative fixe le comportement tant que mode commun, sortie et stabilité restent dans leurs limites."
+  ],
+  "search_terms": [
+    "Amplificateur opérationnel et rétroaction",
+    "AOP amplificateur opérationnel entrées inverseuse non-inverseuse rétroaction feedback",
+    "AOP",
+    "amplificateur",
+    "opérationnel",
+    "entrées",
+    "inverseuse",
+    "non-inverseuse",
+    "rétroaction",
+    "feedback"
+  ]
 }

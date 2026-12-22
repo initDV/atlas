@@ -1,6 +1,6 @@
 {
   "id": "elec-057-convertisseur-buck-boost",
-  "title_fr": "ELEC-057 — Buck-boost inverseur",
+  "title_fr": "Convertisseur inversant la tension",
   "domain_id": "electronics",
   "description_fr": "La topologie buck-boost inverseuse classique stocke puis transfère l’énergie avec polarité de sortie opposée; d’autres architectures buck-boost diffèrent.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-057-convertisseur-buck-boost.svg",
   "animation_description_fr": "Le schéma représente une variante inverseuse et non toutes les architectures buck-boost.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md",
+  "image": {
+    "asset_id": "elec-057-convertisseur-buck-boost",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La topologie buck-boost inverseuse classique stocke puis transfère l’énergie avec polarité de sortie opposée; d’autres architectures buck-boost diffèrent.",
+  "when_to_use": "Quand une question porte sur « Convertisseur inversant la tension » dans un circuit. Exemple : « Que faut-il savoir sur “Convertisseur inversant la tension” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : d’autres architectures buck-boost diffèrent."
+  ],
+  "search_terms": [
+    "Convertisseur inversant la tension",
+    "Buck-boost inverseur électronique alimentation conversion énergie",
+    "Buck-boost",
+    "inverseur",
+    "électronique",
+    "alimentation",
+    "conversion",
+    "énergie"
+  ]
 }

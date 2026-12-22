@@ -1,6 +1,6 @@
 {
   "id": "elec-008-fusible-coupure",
-  "title_fr": "ELEC-008 — Fusible — surintensité et coupure",
+  "title_fr": "Fusible — surintensité et coupure",
   "domain_id": "electronics",
   "description_fr": "L'élément fusible s'échauffe et s'ouvre sous une surintensité prolongée; le temps et le pouvoir de coupure dépendent du type choisi.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/elec-008-fusible-coupure.svg",
   "animation_description_fr": "Le courant traverse l'élément fusible puis s'arrête lorsque le lien est rompu.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-008-fusible-coupure",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un fil de sécurité chauffe puis se coupe si un courant trop élevé dure trop longtemps; le temps et le pouvoir de coupure dépendent du type choisi.",
+  "when_to_use": "Quand une question porte sur « Fusible — surintensité et coupure » dans un circuit. Exemple : « Que faut-il savoir sur “Fusible — surintensité et coupure” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le temps et le pouvoir de coupure dépendent du type choisi."
+  ],
+  "search_terms": [
+    "Fusible — surintensité et coupure",
+    "fusible surintensité coupure élément fusible ampérage",
+    "fusible",
+    "surintensité",
+    "coupure",
+    "élément",
+    "ampérage"
+  ]
 }

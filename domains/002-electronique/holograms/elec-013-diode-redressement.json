@@ -1,6 +1,6 @@
 {
   "id": "elec-013-diode-redressement",
-  "title_fr": "ELEC-013 — Diode de redressement",
+  "title_fr": "Diode de redressement",
   "domain_id": "electronics",
   "description_fr": "Une diode PN conduit principalement en polarisation directe et bloque en inverse jusqu’à ses limites; sa caractéristique courant-tension est non linéaire et dépend du composant.",
   "triggers": [
@@ -8,5 +8,27 @@
   ],
   "svg": "holograms/elec-013-diode-redressement.svg",
   "animation_description_fr": "Le courant conventionnel circule de l’anode vers la cathode lorsque la diode est polarisée en direct.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-013-diode-redressement",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une diode laisse passer le courant dans un sens et le bloque dans l’autre, dans les limites prévues pour le composant; sa caractéristique courant-tension est non linéaire et dépend du composant.",
+  "when_to_use": "Quand une question porte sur « Diode de redressement » dans un circuit. Exemple : « Que faut-il savoir sur “Diode de redressement” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : sa caractéristique courant-tension est non linéaire et dépend du composant."
+  ],
+  "search_terms": [
+    "Diode de redressement",
+    "diode redressement anode cathode polarisation directe inverse courant tension",
+    "diode",
+    "redressement",
+    "anode",
+    "cathode",
+    "polarisation",
+    "directe",
+    "inverse",
+    "courant",
+    "tension"
+  ]
 }

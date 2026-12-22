@@ -1,6 +1,6 @@
 {
   "id": "elec-001-resistance-dissipation",
-  "title_fr": "ELEC-001 — Résistance — valeur et dissipation",
+  "title_fr": "Résistance — valeur et chaleur produite",
   "domain_id": "electronics",
   "description_fr": "Une résistance transforme une partie de l'énergie électrique en chaleur; sa valeur, sa tolérance et sa puissance admissible sont des caractéristiques distinctes.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-001-resistance-dissipation.svg",
   "animation_description_fr": "Le courant traverse la piste résistive tandis que la chaleur se diffuse vers l’air.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-001-resistance-dissipation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une résistance transforme une partie de l'énergie électrique en chaleur; sa valeur, la marge de variation prévue et la puissance maximale prévue sont des caractéristiques distinctes.",
+  "when_to_use": "Quand une question porte sur « Résistance — valeur et chaleur produite » dans un circuit. Exemple : « Que faut-il savoir sur “Résistance — valeur et chaleur produite” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : sa valeur, la marge de variation prévue et la puissance maximale prévue sont des caractéristiques distinctes."
+  ],
+  "search_terms": [
+    "Résistance — valeur et chaleur produite",
+    "résistance ohm résistance électrique resistor dissipation ohms",
+    "résistance",
+    "ohm",
+    "électrique",
+    "resistor",
+    "dissipation",
+    "ohms"
+  ]
 }

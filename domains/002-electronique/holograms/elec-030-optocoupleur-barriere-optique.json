@@ -1,6 +1,6 @@
 {
   "id": "elec-030-optocoupleur-barriere-optique",
-  "title_fr": "ELEC-030 — Optocoupleur et barrière d’isolation",
+  "title_fr": "Transmetteur optique (optocoupleur) et barrière d’isolation",
   "domain_id": "electronics",
   "description_fr": "Une LED transmet un signal lumineux à un photodétecteur de l’autre côté d’une barrière sans liaison conductrice directe; isolation réglementaire et CTR dépendent de la référence.",
   "triggers": [
@@ -8,5 +8,27 @@
   ],
   "svg": "holograms/elec-030-optocoupleur-barriere-optique.svg",
   "animation_description_fr": "La lumière transmet l’information entre la LED d’entrée et le photodétecteur isolé.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md",
+  "image": {
+    "asset_id": "elec-030-optocoupleur-barriere-optique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une LED transmet un signal lumineux à un photodétecteur de l’autre côté d’une barrière sans liaison conductrice directe; isolation réglementaire et CTR dépendent de la référence.",
+  "when_to_use": "Quand une question porte sur « Transmetteur optique (optocoupleur) et barrière d’isolation » dans un circuit. Exemple : « Que faut-il savoir sur “Transmetteur optique (optocoupleur) et barrière d’isolation” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : isolation réglementaire et CTR dépendent de la référence."
+  ],
+  "search_terms": [
+    "Transmetteur optique (optocoupleur) et barrière d’isolation",
+    "optocoupleur optoisolateur LED phototransistor barrière optique isolation galvanique CTR",
+    "optocoupleur",
+    "optoisolateur",
+    "LED",
+    "phototransistor",
+    "barrière",
+    "optique",
+    "isolation",
+    "galvanique",
+    "CTR"
+  ]
 }

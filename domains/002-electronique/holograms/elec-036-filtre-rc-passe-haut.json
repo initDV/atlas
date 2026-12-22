@@ -1,6 +1,6 @@
 {
   "id": "elec-036-filtre-rc-passe-haut",
-  "title_fr": "ELEC-036 — Filtre RC passe-haut",
+  "title_fr": "Filtre RC passe-haut",
   "domain_id": "electronics",
   "description_fr": "Un condensateur en série et une résistance au retour transmettent davantage les variations rapides que le continu; le comportement dépend de la source et de la charge.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-036-filtre-rc-passe-haut.svg",
   "animation_description_fr": "Les variations rapides traversent le réseau RC passe-haut plus facilement que le continu.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md",
+  "image": {
+    "asset_id": "elec-036-filtre-rc-passe-haut",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un condensateur en série et une résistance au retour transmettent davantage les variations rapides que le continu; le comportement dépend de la source et de la charge.",
+  "when_to_use": "Quand une question porte sur « Filtre RC passe-haut » dans un circuit. Exemple : « Que faut-il savoir sur “Filtre RC passe-haut” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le comportement dépend de la source et de la charge."
+  ],
+  "search_terms": [
+    "Filtre RC passe-haut",
+    "filtre RC passe-haut condensateur série résistance shunt fréquence",
+    "filtre",
+    "passe-haut",
+    "condensateur",
+    "série",
+    "résistance",
+    "shunt",
+    "fréquence"
+  ]
 }

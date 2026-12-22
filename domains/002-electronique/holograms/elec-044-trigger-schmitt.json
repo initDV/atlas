@@ -1,6 +1,6 @@
 {
   "id": "elec-044-trigger-schmitt",
-  "title_fr": "ELEC-044 — Trigger de Schmitt logique",
+  "title_fr": "Circuit à seuil de Schmitt logique",
   "domain_id": "electronics",
   "description_fr": "L’hystérésis crée des seuils distincts pour fronts montants et descendants, améliorant l’immunité au bruit; seuils et polarité dépendent de la référence.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-044-trigger-schmitt.svg",
   "animation_description_fr": "La rétroaction positive définit les deux seuils de commutation.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md",
+  "image": {
+    "asset_id": "elec-044-trigger-schmitt",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’hystérésis crée des seuils distincts pour fronts montants et descendants, améliorant l’immunité au bruit; seuils et polarité dépendent de la référence.",
+  "when_to_use": "Quand une question porte sur « Circuit à seuil de Schmitt logique » dans un circuit. Exemple : « Que faut-il savoir sur “Circuit à seuil de Schmitt logique” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : seuils et polarité dépendent de la référence."
+  ],
+  "search_terms": [
+    "Circuit à seuil de Schmitt logique",
+    "Trigger de Schmitt logique électronique logique numérique composant matériel",
+    "Trigger",
+    "Schmitt",
+    "logique",
+    "électronique",
+    "numérique",
+    "composant",
+    "matériel"
+  ]
 }

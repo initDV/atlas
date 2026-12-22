@@ -1,6 +1,6 @@
 {
   "id": "elec-093-adaptation-niveau-logique",
-  "title_fr": "ELEC-093 — Adaptation de niveau logique",
+  "title_fr": "Adaptation de niveau logique",
   "domain_id": "electronics",
   "description_fr": "Un traducteur doit convenir aux types de sortie, directions, tensions, tolérances et fréquence; un exemple MOSFET n’est pas universel.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-093-adaptation-niveau-logique.svg",
   "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour adaptation de niveau logique.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md",
+  "image": {
+    "asset_id": "elec-093-adaptation-niveau-logique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un traducteur doit convenir aux types de sortie, directions, tensions, tolérances et fréquence; un exemple MOSFET n’est pas universel.",
+  "when_to_use": "Quand une question porte sur « Adaptation de niveau logique » dans un circuit. Exemple : « Que faut-il savoir sur “Adaptation de niveau logique” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : un exemple MOSFET n’est pas universel."
+  ],
+  "search_terms": [
+    "Adaptation de niveau logique",
+    "Adaptation de niveau logique électronique interface protection actionneur",
+    "Adaptation",
+    "niveau",
+    "logique",
+    "électronique",
+    "interface",
+    "protection",
+    "actionneur"
+  ]
 }

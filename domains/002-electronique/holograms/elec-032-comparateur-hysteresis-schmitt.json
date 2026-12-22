@@ -1,6 +1,6 @@
 {
   "id": "elec-032-comparateur-hysteresis-schmitt",
-  "title_fr": "ELEC-032 — Comparateur et hystérésis de Schmitt",
+  "title_fr": "Comparateur et seuils différents de Schmitt",
   "domain_id": "electronics",
   "description_fr": "Un comparateur bascule selon ses entrées; une rétroaction positive crée des seuils de commutation différents à la montée et à la descente du signal.",
   "triggers": [
@@ -8,5 +8,27 @@
   ],
   "svg": "holograms/elec-032-comparateur-hysteresis-schmitt.svg",
   "animation_description_fr": "La sortie bascule au seuil haut à la montée puis au seuil bas à la descente.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md",
+  "image": {
+    "asset_id": "elec-032-comparateur-hysteresis-schmitt",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un comparateur bascule selon ses entrées; une rétroaction positive crée des seuils de commutation différents à la montée et à la descente du signal.",
+  "when_to_use": "Quand une question porte sur « Comparateur et seuils différents de Schmitt » dans un circuit. Exemple : « Que faut-il savoir sur “Comparateur et seuils différents de Schmitt” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : une rétroaction positive crée des seuils de commutation différents à la montée et à la descente du signal."
+  ],
+  "search_terms": [
+    "Comparateur et seuils différents de Schmitt",
+    "comparateur Schmitt trigger hystérésis seuil haut bas rétroaction positive",
+    "comparateur",
+    "Schmitt",
+    "trigger",
+    "hystérésis",
+    "seuil",
+    "haut",
+    "bas",
+    "rétroaction",
+    "positive"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-015-diode-zener-regulation",
-  "title_fr": "ELEC-015 — Diode Zener en régulation",
+  "title_fr": "Diode Zener pour stabiliser une tension",
   "domain_id": "electronics",
   "description_fr": "En polarisation inverse, une diode Zener peut fonctionner dans sa zone de rupture; une résistance série ou un autre élément doit limiter le courant et dissiper la puissance.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-015-diode-zener-regulation.svg",
   "animation_description_fr": "Le courant excédentaire se dérive dans la branche Zener pendant que la résistance série en borne l’amplitude.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-015-diode-zener-regulation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "En polarisation inverse, une diode Zener peut fonctionner dans sa zone de rupture; une résistance série ou un autre élément doit limiter le courant et dissiper la puissance.",
+  "when_to_use": "Quand une question porte sur « Diode Zener pour stabiliser une tension » dans un circuit. Exemple : « Que faut-il savoir sur “Diode Zener pour stabiliser une tension” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : une résistance série ou un autre élément doit limiter le courant et dissiper la puissance."
+  ],
+  "search_terms": [
+    "Diode Zener pour stabiliser une tension",
+    "diode Zener régulateur shunt résistance série claquage inverse courant limité",
+    "diode",
+    "Zener",
+    "régulateur",
+    "shunt",
+    "résistance",
+    "série",
+    "claquage",
+    "inverse",
+    "courant",
+    "limité"
+  ]
 }

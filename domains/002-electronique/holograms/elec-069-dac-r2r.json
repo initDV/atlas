@@ -1,6 +1,6 @@
 {
   "id": "elec-069-dac-r2r",
-  "title_fr": "ELEC-069 — DAC en échelle R-2R",
+  "title_fr": "Convertisseur numérique-analogique en échelle R-2R",
   "domain_id": "electronics",
   "description_fr": "Le réseau R-2R combine des bits pondérés pour produire une sortie analogique; tolérance, charge et référence affectent l’exactitude.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-069-dac-r2r.svg",
   "animation_description_fr": "Le signal circule dans la chaîne dac en échelle r-2r.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md",
+  "image": {
+    "asset_id": "elec-069-dac-r2r",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le réseau R-2R combine des bits pondérés pour produire une sortie analogique; tolérance, charge et référence affectent l’exactitude.",
+  "when_to_use": "Quand une question porte sur « Convertisseur numérique-analogique en échelle R-2R » dans un circuit. Exemple : « Que faut-il savoir sur “Convertisseur numérique-analogique en échelle R-2R” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : tolérance, charge et référence affectent l’exactitude."
+  ],
+  "search_terms": [
+    "Convertisseur numérique-analogique en échelle R-2R",
+    "DAC en échelle R-2R capteur signal analogique ADC électronique",
+    "DAC",
+    "échelle",
+    "R-2R",
+    "capteur",
+    "signal",
+    "analogique",
+    "ADC",
+    "électronique"
+  ]
 }

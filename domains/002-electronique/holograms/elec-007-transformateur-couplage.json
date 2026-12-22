@@ -1,6 +1,6 @@
 {
   "id": "elec-007-transformateur-couplage",
-  "title_fr": "ELEC-007 — Transformateur — couplage magnétique",
+  "title_fr": "Transformateur — couplage magnétique",
   "domain_id": "electronics",
   "description_fr": "Deux enroulements séparés transfèrent l'énergie par un flux variable dans un noyau; le rapport de spires décrit le modèle idéal, pas une création de puissance.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-007-transformateur-couplage.svg",
   "animation_description_fr": "Le flux alternatif du primaire traverse le noyau et induit une tension au secondaire.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-007-transformateur-couplage",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Deux enroulements séparés transfèrent l'énergie par un flux variable dans un noyau; le rapport de spires décrit le modèle idéal, pas une création de puissance.",
+  "when_to_use": "Quand une question porte sur « Transformateur — couplage magnétique » dans un circuit. Exemple : « Que faut-il savoir sur “Transformateur — couplage magnétique” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le rapport de spires décrit le modèle idéal, pas une création de puissance."
+  ],
+  "search_terms": [
+    "Transformateur — couplage magnétique",
+    "transformateur primaire secondaire spires flux isolation",
+    "transformateur",
+    "primaire",
+    "secondaire",
+    "spires",
+    "flux",
+    "isolation"
+  ]
 }

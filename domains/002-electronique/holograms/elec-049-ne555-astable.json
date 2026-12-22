@@ -1,6 +1,6 @@
 {
   "id": "elec-049-ne555-astable",
-  "title_fr": "ELEC-049 — NE555 en astable",
+  "title_fr": "Générateur d’impulsions NE555",
   "domain_id": "electronics",
   "description_fr": "Le timer commute périodiquement pendant la charge et décharge d’un condensateur; fréquence et rapport cyclique dépendent du schéma, des composants et de leurs tolérances.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-049-ne555-astable.svg",
   "animation_description_fr": "Le condensateur se charge et se décharge entre seuils internes.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md",
+  "image": {
+    "asset_id": "elec-049-ne555-astable",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le timer commute périodiquement pendant la charge et décharge d’un condensateur; fréquence et rapport cyclique dépendent du schéma, des composants et de leurs tolérances.",
+  "when_to_use": "Quand une question porte sur « Générateur d’impulsions NE555 » dans un circuit. Exemple : « Que faut-il savoir sur “Générateur d’impulsions NE555” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : fréquence et rapport cyclique dépendent du schéma, des composants et de leurs tolérances."
+  ],
+  "search_terms": [
+    "Générateur d’impulsions NE555",
+    "NE555 en astable électronique logique numérique composant matériel",
+    "NE555",
+    "astable",
+    "électronique",
+    "logique",
+    "numérique",
+    "composant",
+    "matériel"
+  ]
 }

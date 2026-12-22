@@ -1,6 +1,6 @@
 {
   "id": "elec-065-phototransistor",
-  "title_fr": "ELEC-065 — Phototransistor",
+  "title_fr": "Phototransistor",
   "domain_id": "electronics",
   "description_fr": "La lumière incident augmente le courant photo; une charge convertit ce courant en tension vers l’ADC.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/elec-065-phototransistor.svg",
   "animation_description_fr": "Le signal circule dans la chaîne phototransistor.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md",
+  "image": {
+    "asset_id": "elec-065-phototransistor",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La lumière incident augmente le courant photo; une charge convertit ce courant en tension vers l’ADC.",
+  "when_to_use": "Quand une question porte sur « Phototransistor » dans un circuit. Exemple : « Que faut-il savoir sur “Phototransistor” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : une charge convertit ce courant en tension vers l’ADC."
+  ],
+  "search_terms": [
+    "Phototransistor",
+    "Phototransistor capteur signal analogique ADC électronique",
+    "capteur",
+    "signal",
+    "analogique",
+    "ADC",
+    "électronique"
+  ]
 }

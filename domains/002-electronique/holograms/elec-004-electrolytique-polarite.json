@@ -1,6 +1,6 @@
 {
   "id": "elec-004-electrolytique-polarite",
-  "title_fr": "ELEC-004 — Électrolytique — polarité et ondulation",
+  "title_fr": "Condensateur électrolytique — polarité et ondulation",
   "domain_id": "electronics",
   "description_fr": "Le condensateur électrolytique aluminium classique est polarisé; sa tension, son courant d'ondulation et sa température admissibles dépendent de sa référence.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/elec-004-electrolytique-polarite.svg",
   "animation_description_fr": "Le condensateur se recharge à chaque crête et l'ondulation restante diminue sur la charge.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-004-electrolytique-polarite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le condensateur électrolytique en aluminium doit être branché dans le bon sens; sa tension, son courant d'ondulation et sa température admissibles dépendent de sa référence.",
+  "when_to_use": "Quand une question porte sur « Condensateur électrolytique — polarité et ondulation » dans un circuit. Exemple : « Que faut-il savoir sur “Condensateur électrolytique — polarité et ondulation” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : sa tension, son courant d'ondulation et sa température admissibles dépendent de sa référence."
+  ],
+  "search_terms": [
+    "Condensateur électrolytique — polarité et ondulation",
+    "condensateur électrolytique polarité aluminium ondulation",
+    "condensateur",
+    "électrolytique",
+    "polarité",
+    "aluminium",
+    "ondulation"
+  ]
 }

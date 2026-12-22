@@ -1,6 +1,6 @@
 {
   "id": "elec-087-alimentation-laboratoire-cc-cv",
-  "title_fr": "ELEC-087 — Alimentation de laboratoire CC/CV",
+  "title_fr": "Alimentation de laboratoire CC/CV",
   "domain_id": "electronics",
   "description_fr": "Les modes tension constante et limitation de courant dépendent de la charge et des réglages propres à l’alimentation.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-087-alimentation-laboratoire-cc-cv.svg",
   "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour alimentation de laboratoire cc/cv.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md",
+  "image": {
+    "asset_id": "elec-087-alimentation-laboratoire-cc-cv",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les modes tension constante et limitation de courant dépendent de la charge et des réglages propres à l’alimentation.",
+  "when_to_use": "Quand une question porte sur « Alimentation de laboratoire CC/CV » dans un circuit. Exemple : « Que faut-il savoir sur “Alimentation de laboratoire CC/CV” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : Les modes tension constante et limitation de courant dépendent de la charge et des réglages propres à l’alimentation."
+  ],
+  "search_terms": [
+    "Alimentation de laboratoire CC/CV",
+    "Alimentation de laboratoire CC/CV électronique mesure sécurité multimètre",
+    "Alimentation",
+    "laboratoire",
+    "électronique",
+    "mesure",
+    "sécurité",
+    "multimètre"
+  ]
 }

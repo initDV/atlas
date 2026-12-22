@@ -1,6 +1,6 @@
 {
   "id": "elec-086-analyseur-logique-echantillonnage",
-  "title_fr": "ELEC-086 — Analyseur logique et seuils",
+  "title_fr": "Analyseur logique et seuils",
   "domain_id": "electronics",
   "description_fr": "Seuils d’entrée et paramètres d’échantillonnage conditionnent la capture numérique et son décodage.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-086-analyseur-logique-echantillonnage.svg",
   "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour analyseur logique et seuils.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md",
+  "image": {
+    "asset_id": "elec-086-analyseur-logique-echantillonnage",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Seuils d’entrée et paramètres d’échantillonnage conditionnent la capture numérique et son décodage.",
+  "when_to_use": "Quand une question porte sur « Analyseur logique et seuils » dans un circuit. Exemple : « Que faut-il savoir sur “Analyseur logique et seuils” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Analyseur logique et seuils",
+    "Analyseur logique et seuils électronique mesure sécurité multimètre",
+    "Analyseur",
+    "logique",
+    "seuils",
+    "électronique",
+    "mesure",
+    "sécurité",
+    "multimètre"
+  ]
 }

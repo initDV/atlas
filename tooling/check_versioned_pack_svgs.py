@@ -18,22 +18,35 @@ def svg_fingerprints(manifest: dict, read_svg: Callable[[str], bytes]) -> tuple[
     return tuple(sorted(hashlib.sha256(read_svg(path)).hexdigest() for path in paths))
 
 
+def metadata_fingerprints(manifest: dict, read_metadata: Callable[[str], bytes]) -> tuple[str, ...]:
+    paths = [item["metadata"] for item in manifest["holograms"]]
+    return tuple(sorted(hashlib.sha256(read_metadata(path)).hexdigest() for path in paths))
+
+
 def assert_version_bump_changes_svgs(
     slug: str,
     base_manifest: dict,
     head_manifest: dict,
     read_base_svg: Callable[[str], bytes],
     read_head_svg: Callable[[str], bytes],
+    read_base_metadata: Callable[[str], bytes] | None = None,
+    read_head_metadata: Callable[[str], bytes] | None = None,
 ) -> bool:
-    """Return whether the version changed; fail if all SVG byte hashes stayed the same."""
+    """A version bump must change artwork or published metadata in the pack."""
     if base_manifest["version"] == head_manifest["version"]:
         return False
     old_hashes = svg_fingerprints(base_manifest, read_base_svg)
     new_hashes = svg_fingerprints(head_manifest, read_head_svg)
-    if old_hashes == new_hashes:
+    artwork_changed = old_hashes != new_hashes
+    metadata_changed = False
+    if read_base_metadata is not None and read_head_metadata is not None:
+        metadata_changed = metadata_fingerprints(base_manifest, read_base_metadata) != metadata_fingerprints(
+            head_manifest, read_head_metadata
+        )
+    if not artwork_changed and not metadata_changed:
         raise ValueError(
             f"{slug}: version {base_manifest['version']} → {head_manifest['version']} changed, "
-            "but the complete multiset of SVG SHA-256 hashes is identical"
+            "but neither the complete multiset of SVG nor metadata SHA-256 hashes changed"
         )
     return True
 
@@ -68,13 +81,15 @@ def check_repository(base_ref: str, head_ref: str) -> int:
                 head_manifest,
                 lambda svg: git_file(base_ref, f"domains/{slug}/{svg}"),
                 lambda svg: git_file(head_ref, f"domains/{slug}/{svg}"),
+                lambda metadata: git_file(base_ref, f"domains/{slug}/{metadata}"),
+                lambda metadata: git_file(head_ref, f"domains/{slug}/{metadata}"),
             )
         except (KeyError, OSError, subprocess.CalledProcessError, ValueError) as exc:
             print(f"ÉCHEC — contrôle version/SVG : {exc}", file=sys.stderr)
             return 1
         if changed:
             changed_versions += 1
-            print(f"OK {slug}: version {base_manifest['version']} → {head_manifest['version']} avec SVG modifiés")
+            print(f"OK {slug}: version {base_manifest['version']} → {head_manifest['version']} avec contenu du pack modifié")
     print(f"OK — {changed_versions} bump(s) de version contrôlé(s)")
     return 0
 

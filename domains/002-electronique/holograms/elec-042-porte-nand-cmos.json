@@ -1,6 +1,6 @@
 {
   "id": "elec-042-porte-nand-cmos",
-  "title_fr": "ELEC-042 — Porte NAND CMOS",
+  "title_fr": "Porte NAND CMOS",
   "domain_id": "electronics",
   "description_fr": "La NAND à deux entrées utilise des NMOS en série pour le tirage bas et des PMOS en parallèle pour le tirage haut; Y = non(A et B).",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-042-porte-nand-cmos.svg",
   "animation_description_fr": "Les deux entrées basses sont réunies par des transistors complémentaires.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md",
+  "image": {
+    "asset_id": "elec-042-porte-nand-cmos",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La NAND à deux entrées utilise des NMOS en série pour le tirage bas et des PMOS en parallèle pour le tirage haut; Y = non(A et B).",
+  "when_to_use": "Quand une question porte sur « Porte NAND CMOS » dans un circuit. Exemple : « Que faut-il savoir sur “Porte NAND CMOS” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : Y = non(A et B)."
+  ],
+  "search_terms": [
+    "Porte NAND CMOS",
+    "Porte NAND CMOS électronique logique numérique composant matériel",
+    "Porte",
+    "NAND",
+    "CMOS",
+    "électronique",
+    "logique",
+    "numérique",
+    "composant",
+    "matériel"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-046-bascule-d-front",
-  "title_fr": "ELEC-046 — Bascule D sur front",
+  "title_fr": "Mémoire D sur front",
   "domain_id": "electronics",
   "description_fr": "La bascule capture D au front actif d’horloge puis conserve Q; les exigences de setup, hold et propagation sont propres au composant.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-046-bascule-d-front.svg",
   "animation_description_fr": "Le symbole de front actif marque l’instant d’échantillonnage.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md",
+  "image": {
+    "asset_id": "elec-046-bascule-d-front",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La bascule capture D au front actif d’horloge puis conserve Q; les exigences de setup, hold et propagation sont propres au composant.",
+  "when_to_use": "Quand une question porte sur « Mémoire D sur front » dans un circuit. Exemple : « Que faut-il savoir sur “Mémoire D sur front” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : les exigences de setup, hold et propagation sont propres au composant."
+  ],
+  "search_terms": [
+    "Mémoire D sur front",
+    "Bascule D sur front électronique logique numérique composant matériel",
+    "Bascule",
+    "sur",
+    "front",
+    "électronique",
+    "logique",
+    "numérique",
+    "composant",
+    "matériel"
+  ]
 }

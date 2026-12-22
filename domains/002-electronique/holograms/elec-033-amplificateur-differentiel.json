@@ -1,6 +1,6 @@
 {
   "id": "elec-033-amplificateur-differentiel",
-  "title_fr": "ELEC-033 — Amplificateur différentiel",
+  "title_fr": "Amplificateur différentiel",
   "domain_id": "electronics",
   "description_fr": "Un étage différentiel amplifie la différence des signaux et rejette une partie de leur mode commun; l’appariement des résistances et les limites réelles contrôlent ce rejet.",
   "triggers": [
@@ -8,5 +8,27 @@
   ],
   "svg": "holograms/elec-033-amplificateur-differentiel.svg",
   "animation_description_fr": "Les deux signaux d’entrée convergent vers un étage qui amplifie leur différence.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md",
+  "image": {
+    "asset_id": "elec-033-amplificateur-differentiel",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un étage différentiel amplifie la différence des signaux et rejette une partie de leur mode commun; l’appariement des résistances et les limites réelles contrôlent ce rejet.",
+  "when_to_use": "Quand une question porte sur « Amplificateur différentiel » dans un circuit. Exemple : « Que faut-il savoir sur “Amplificateur différentiel” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : l’appariement des résistances et les limites réelles contrôlent ce rejet."
+  ],
+  "search_terms": [
+    "Amplificateur différentiel",
+    "amplificateur différentiel mode commun rejet résistances entrée différence AOP",
+    "amplificateur",
+    "différentiel",
+    "mode",
+    "commun",
+    "rejet",
+    "résistances",
+    "entrée",
+    "différence",
+    "AOP"
+  ]
 }

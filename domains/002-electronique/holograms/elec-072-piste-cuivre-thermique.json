@@ -1,6 +1,6 @@
 {
   "id": "elec-072-piste-cuivre-thermique",
-  "title_fr": "ELEC-072 — Piste cuivre et échauffement",
+  "title_fr": "Piste cuivre et échauffement",
   "domain_id": "electronics",
   "description_fr": "La résistance de piste et l’échauffement dépendent de sa géométrie, du cuivre et de l’environnement; aucun ampérage universel.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-072-piste-cuivre-thermique.svg",
   "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour piste cuivre et échauffement.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md",
+  "image": {
+    "asset_id": "elec-072-piste-cuivre-thermique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La résistance de piste et l’échauffement dépendent de sa géométrie, du cuivre et de l’environnement; aucun ampérage universel.",
+  "when_to_use": "Quand une question porte sur « Piste cuivre et échauffement » dans un circuit. Exemple : « Que faut-il savoir sur “Piste cuivre et échauffement” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : aucun ampérage universel."
+  ],
+  "search_terms": [
+    "Piste cuivre et échauffement",
+    "Piste cuivre et échauffement PCB circuit imprimé fabrication cuivre",
+    "Piste",
+    "cuivre",
+    "échauffement",
+    "PCB",
+    "circuit",
+    "imprimé",
+    "fabrication"
+  ]
 }

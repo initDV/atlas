@@ -1,6 +1,6 @@
 {
   "id": "elec-051-pont-redresseur",
-  "title_fr": "ELEC-051 — Pont redresseur",
+  "title_fr": "Pont redresseur",
   "domain_id": "electronics",
   "description_fr": "Un pont quatre diodes redresse les deux alternances; le courant dans la charge garde le même sens, mais la sortie reste pulsée.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-051-pont-redresseur.svg",
   "animation_description_fr": "Deux paires diagonales conduisent lors des alternances opposées.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md",
+  "image": {
+    "asset_id": "elec-051-pont-redresseur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un pont quatre diodes redresse les deux alternances; le courant dans la charge garde le même sens, mais la sortie reste pulsée.",
+  "when_to_use": "Quand une question porte sur « Pont redresseur » dans un circuit. Exemple : « Que faut-il savoir sur “Pont redresseur” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le courant dans la charge garde le même sens, mais la sortie reste pulsée."
+  ],
+  "search_terms": [
+    "Pont redresseur",
+    "Pont redresseur électronique alimentation conversion énergie",
+    "Pont",
+    "redresseur",
+    "électronique",
+    "alimentation",
+    "conversion",
+    "énergie"
+  ]
 }

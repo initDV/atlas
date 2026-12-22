@@ -1,6 +1,6 @@
 {
   "id": "elec-050-niveaux-logiques-marges-bruit",
-  "title_fr": "ELEC-050 — Niveaux logiques et marges de bruit",
+  "title_fr": "Niveaux logiques et marges de bruit",
   "domain_id": "electronics",
   "description_fr": "Les plages garanties VIL/VIH et VOL/VOH définissent l’interfaçage; les marges de bruit et la compatibilité dépendent des familles, alimentations et charges.",
   "triggers": [
@@ -8,5 +8,27 @@
   ],
   "svg": "holograms/elec-050-niveaux-logiques-marges-bruit.svg",
   "animation_description_fr": "La fenêtre de sortie d’un circuit doit rester dans la fenêtre garantie du récepteur.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md",
+  "image": {
+    "asset_id": "elec-050-niveaux-logiques-marges-bruit",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les plages garanties VIL/VIH et VOL/VOH définissent l’interfaçage; les marges de bruit et la compatibilité dépendent des familles, alimentations et charges.",
+  "when_to_use": "Quand une question porte sur « Niveaux logiques et marges de bruit » dans un circuit. Exemple : « Que faut-il savoir sur “Niveaux logiques et marges de bruit” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : les marges de bruit et la compatibilité dépendent des familles, alimentations et charges."
+  ],
+  "search_terms": [
+    "Niveaux logiques et marges de bruit",
+    "Niveaux logiques et marges de bruit électronique logique numérique composant matériel",
+    "Niveaux",
+    "logiques",
+    "marges",
+    "bruit",
+    "électronique",
+    "logique",
+    "numérique",
+    "composant",
+    "matériel"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-022-bjt-emetteur-commun",
-  "title_fr": "ELEC-022 — BJT amplificateur à émetteur commun",
+  "title_fr": "Transistor bipolaire amplificateur à émetteur commun",
   "domain_id": "electronics",
   "description_fr": "Autour d’un point de repos en région active, l’étage à émetteur commun fournit une sortie inversée; son gain dépend du transistor, de la polarisation, des résistances et de la charge.",
   "triggers": [
@@ -8,5 +8,27 @@
   ],
   "svg": "holograms/elec-022-bjt-emetteur-commun.svg",
   "animation_description_fr": "Une petite variation d’entrée produit une variation inversée de la tension de sortie.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md",
+  "image": {
+    "asset_id": "elec-022-bjt-emetteur-commun",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Autour d’un point de repos en région active, l’étage à émetteur commun fournit une sortie inversée; son gain dépend du transistor, de la polarisation, des résistances et de la charge.",
+  "when_to_use": "Quand une question porte sur « Transistor bipolaire amplificateur à émetteur commun » dans un circuit. Exemple : « Que faut-il savoir sur “Transistor bipolaire amplificateur à émetteur commun” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : son gain dépend du transistor, de la polarisation, des résistances et de la charge."
+  ],
+  "search_terms": [
+    "Transistor bipolaire amplificateur à émetteur commun",
+    "amplificateur BJT émetteur commun polarisation sortie inversée condensateur couplage",
+    "amplificateur",
+    "BJT",
+    "émetteur",
+    "commun",
+    "polarisation",
+    "sortie",
+    "inversée",
+    "condensateur",
+    "couplage"
+  ]
 }

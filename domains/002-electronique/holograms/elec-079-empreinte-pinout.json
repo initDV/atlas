@@ -1,6 +1,6 @@
 {
   "id": "elec-079-empreinte-pinout",
-  "title_fr": "ELEC-079 — Empreinte PCB et pin 1",
+  "title_fr": "Empreinte carte électronique et pin 1",
   "domain_id": "electronics",
   "description_fr": "L’empreinte relie pads numérotés et orientation mécanique au pinout exact de la fiche technique.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-079-empreinte-pinout.svg",
   "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour empreinte pcb et pin 1.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md",
+  "image": {
+    "asset_id": "elec-079-empreinte-pinout",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’empreinte relie pads numérotés et orientation mécanique au pinout exact de la fiche technique.",
+  "when_to_use": "Quand une question porte sur « Empreinte carte électronique et pin 1 » dans un circuit. Exemple : « Que faut-il savoir sur “Empreinte carte électronique et pin 1” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Empreinte carte électronique et pin 1",
+    "Empreinte PCB et pin 1 PCB circuit imprimé fabrication cuivre",
+    "Empreinte",
+    "PCB",
+    "pin",
+    "circuit",
+    "imprimé",
+    "fabrication",
+    "cuivre"
+  ]
 }

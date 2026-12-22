@@ -1,6 +1,6 @@
 {
   "id": "elec-006-potentiometre-curseur",
-  "title_fr": "ELEC-006 — Potentiomètre — piste et curseur",
+  "title_fr": "Bouton de réglage — piste et curseur",
   "domain_id": "electronics",
   "description_fr": "Une piste résistive et un curseur mobile donnent un diviseur à trois bornes ou une résistance variable à deux bornes; la charge influe sur la sortie.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-006-potentiometre-curseur.svg",
   "animation_description_fr": "Le curseur glisse sur la piste et fait varier le rapport de tension en sortie.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-006-potentiometre-curseur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une piste résistive et un curseur mobile donnent un diviseur à trois bornes ou une résistance variable à deux bornes; la charge influe sur la sortie.",
+  "when_to_use": "Quand une question porte sur « Bouton de réglage — piste et curseur » dans un circuit. Exemple : « Que faut-il savoir sur “Bouton de réglage — piste et curseur” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : la charge influe sur la sortie."
+  ],
+  "search_terms": [
+    "Bouton de réglage — piste et curseur",
+    "potentiomètre curseur résistance variable diviseur rhéostat",
+    "potentiomètre",
+    "curseur",
+    "résistance",
+    "variable",
+    "diviseur",
+    "rhéostat"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-014-diode-schottky",
-  "title_fr": "ELEC-014 — Diode Schottky",
+  "title_fr": "Diode à faible chute de tension (Schottky)",
   "domain_id": "electronics",
   "description_fr": "La jonction redresseuse métal-semiconducteur diffère d’une jonction PN; les compromis de tension directe, fuite et tenue inverse dépendent de la technologie et de la référence.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-014-diode-schottky.svg",
   "animation_description_fr": "Les porteurs majoritaires franchissent la barrière métal-semiconducteur sous polarisation directe.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-014-diode-schottky",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La jonction redresseuse métal-semiconducteur diffère d’une jonction PN; les compromis de tension directe, fuite et tenue inverse dépendent de la technologie et de la référence.",
+  "when_to_use": "Quand une question porte sur « Diode à faible chute de tension (Schottky) » dans un circuit. Exemple : « Que faut-il savoir sur “Diode à faible chute de tension (Schottky)” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : les compromis de tension directe, fuite et tenue inverse dépendent de la technologie et de la référence."
+  ],
+  "search_terms": [
+    "Diode à faible chute de tension (Schottky)",
+    "diode Schottky contact métal semi-conducteur barrière porteurs majoritaires",
+    "diode",
+    "Schottky",
+    "contact",
+    "métal",
+    "semi-conducteur",
+    "barrière",
+    "porteurs",
+    "majoritaires"
+  ]
 }

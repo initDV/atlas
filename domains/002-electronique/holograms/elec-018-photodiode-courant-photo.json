@@ -1,6 +1,6 @@
 {
   "id": "elec-018-photodiode-courant-photo",
-  "title_fr": "ELEC-018 — Photodiode et photocourant",
+  "title_fr": "Capteur de lumière par diode et courant produit par la lumière",
   "domain_id": "electronics",
   "description_fr": "La lumière absorbée dans une photodiode génère des paires électron-trou que le champ de jonction sépare; le photocourant est mesuré en mode photovoltaïque ou sous polarisation inverse photoconductive.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-018-photodiode-courant-photo.svg",
   "animation_description_fr": "La lumière incidente produit des charges séparées qui deviennent un photocourant mesurable.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-018-photodiode-courant-photo",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La lumière absorbée dans une photodiode génère des paires électron-trou que le champ de jonction sépare; le photocourant est mesuré en mode photovoltaïque ou sous polarisation inverse photoconductive.",
+  "when_to_use": "Quand une question porte sur « Capteur de lumière par diode et courant produit par la lumière » dans un circuit. Exemple : « Que faut-il savoir sur “Capteur de lumière par diode et courant produit par la lumière” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le photocourant est mesuré en mode photovoltaïque ou sous polarisation inverse photoconductive."
+  ],
+  "search_terms": [
+    "Capteur de lumière par diode et courant produit par la lumière",
+    "photodiode photocourant photodétecteur mode photovoltaïque photoconductif photons",
+    "photodiode",
+    "photocourant",
+    "photodétecteur",
+    "mode",
+    "photovoltaïque",
+    "photoconductif",
+    "photons"
+  ]
 }

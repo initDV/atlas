@@ -1,6 +1,6 @@
 {
   "id": "elec-089-protection-esd-plan-bracelet",
-  "title_fr": "ELEC-089 — Protection ESD au poste de travail",
+  "title_fr": "Protection ESD au poste de travail",
   "domain_id": "electronics",
   "description_fr": "Tapis, bracelet et emballage adaptés aident à limiter les décharges vers des composants sensibles; ESD ne protège pas des chocs électriques.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-089-protection-esd-plan-bracelet.svg",
   "animation_description_fr": "Le trajet de mesure ou de protection est mis en évidence pour protection esd au poste de travail.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-09.md",
+  "image": {
+    "asset_id": "elec-089-protection-esd-plan-bracelet",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Tapis, bracelet et emballage adaptés aident à limiter les décharges vers des composants sensibles; ESD ne protège pas des chocs électriques.",
+  "when_to_use": "Quand une question porte sur « Protection ESD au poste de travail » dans un circuit. Exemple : « Que faut-il savoir sur “Protection ESD au poste de travail” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : ESD ne protège pas des chocs électriques."
+  ],
+  "search_terms": [
+    "Protection ESD au poste de travail",
+    "Protection ESD au poste de travail électronique mesure sécurité multimètre",
+    "Protection",
+    "ESD",
+    "poste",
+    "travail",
+    "électronique",
+    "mesure",
+    "sécurité",
+    "multimètre"
+  ]
 }

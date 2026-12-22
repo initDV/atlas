@@ -1,6 +1,6 @@
 {
   "id": "elec-016-tvs-protection-transitoire",
-  "title_fr": "ELEC-016 — Diode TVS de protection transitoire",
+  "title_fr": "Diode de protection contre les surtensions",
   "domain_id": "electronics",
   "description_fr": "La TVS se monte en dérivation et détourne une impulsion vers le retour lorsqu’elle entre en conduction; la tension de clamp et l’énergie admissible sont propres à la référence et au circuit.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-016-tvs-protection-transitoire.svg",
   "animation_description_fr": "Une pointe transitoire est déviée par la TVS vers le retour au lieu de poursuivre vers la charge.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-016-tvs-protection-transitoire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La TVS se monte en dérivation et détourne une impulsion vers le retour lorsqu’elle entre en conduction; la tension de clamp et l’énergie admissible sont propres à la référence et au circuit.",
+  "when_to_use": "Quand une question porte sur « Diode de protection contre les surtensions » dans un circuit. Exemple : « Que faut-il savoir sur “Diode de protection contre les surtensions” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : la tension de clamp et l’énergie admissible sont propres à la référence et au circuit."
+  ],
+  "search_terms": [
+    "Diode de protection contre les surtensions",
+    "TVS transitoire surtension dérivation ligne retour protection clamp",
+    "TVS",
+    "transitoire",
+    "surtension",
+    "dérivation",
+    "ligne",
+    "retour",
+    "protection",
+    "clamp"
+  ]
 }

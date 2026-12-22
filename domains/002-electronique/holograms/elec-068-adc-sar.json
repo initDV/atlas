@@ -1,6 +1,6 @@
 {
   "id": "elec-068-adc-sar",
-  "title_fr": "ELEC-068 — ADC à approximation successive",
+  "title_fr": "Convertisseur analogique-numérique à approximation successive",
   "domain_id": "electronics",
   "description_fr": "Le SAR essaie les bits du MSB au LSB avec comparateur et DAC interne pour converger vers un code numérique.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-068-adc-sar.svg",
   "animation_description_fr": "Le signal circule dans la chaîne adc à approximation successive.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md",
+  "image": {
+    "asset_id": "elec-068-adc-sar",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le SAR essaie les bits du MSB au LSB avec comparateur et DAC interne pour converger vers un code numérique.",
+  "when_to_use": "Quand une question porte sur « Convertisseur analogique-numérique à approximation successive » dans un circuit. Exemple : « Que faut-il savoir sur “Convertisseur analogique-numérique à approximation successive” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Convertisseur analogique-numérique à approximation successive",
+    "ADC à approximation successive capteur signal analogique ADC électronique",
+    "ADC",
+    "approximation",
+    "successive",
+    "capteur",
+    "signal",
+    "analogique",
+    "électronique"
+  ]
 }

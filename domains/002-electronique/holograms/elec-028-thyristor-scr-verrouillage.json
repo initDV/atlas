@@ -1,6 +1,6 @@
 {
   "id": "elec-028-thyristor-scr-verrouillage",
-  "title_fr": "ELEC-028 — Thyristor SCR et verrouillage",
+  "title_fr": "Thyristor SCR et verrouillage",
   "domain_id": "electronics",
   "description_fr": "Le SCR est une structure PNPN déclenchée par une impulsion de gâchette; il reste conducteur jusqu’à ce que le courant principal retombe sous le courant de maintien du dispositif.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-028-thyristor-scr-verrouillage.svg",
   "animation_description_fr": "Une impulsion de gâchette amorce le SCR, qui reste conducteur après le retrait de l’impulsion.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md",
+  "image": {
+    "asset_id": "elec-028-thyristor-scr-verrouillage",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le SCR est une structure PNPN déclenchée par une impulsion de gâchette; il reste conducteur jusqu’à ce que le courant principal retombe sous le courant de maintien du dispositif.",
+  "when_to_use": "Quand une question porte sur « Thyristor SCR et verrouillage » dans un circuit. Exemple : « Que faut-il savoir sur “Thyristor SCR et verrouillage” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : il reste conducteur jusqu’à ce que le courant principal retombe sous le courant de maintien du dispositif."
+  ],
+  "search_terms": [
+    "Thyristor SCR et verrouillage",
+    "thyristor SCR PNPN gâchette amorçage verrouillage courant maintien anode cathode",
+    "thyristor",
+    "SCR",
+    "PNPN",
+    "gâchette",
+    "amorçage",
+    "verrouillage",
+    "courant",
+    "maintien",
+    "anode",
+    "cathode"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-099-compatibilite-electromagnetique-carte",
-  "title_fr": "ELEC-099 — Compatibilité électromagnétique PCB",
+  "title_fr": "Compatibilité électromagnétique carte électronique",
   "domain_id": "electronics",
   "description_fr": "La maîtrise CEM lie source de bruit, boucles de courant, retour, filtre et câbles; analyse communautaire ne garantit pas la conformité.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-099-compatibilite-electromagnetique-carte.svg",
   "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour compatibilité électromagnétique pcb.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md",
+  "image": {
+    "asset_id": "elec-099-compatibilite-electromagnetique-carte",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La maîtrise CEM lie source de bruit, boucles de courant, retour, filtre et câbles; analyse communautaire ne garantit pas la conformité.",
+  "when_to_use": "Quand une question porte sur « Compatibilité électromagnétique carte électronique » dans un circuit. Exemple : « Que faut-il savoir sur “Compatibilité électromagnétique carte électronique” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : analyse communautaire ne garantit pas la conformité."
+  ],
+  "search_terms": [
+    "Compatibilité électromagnétique carte électronique",
+    "Compatibilité électromagnétique PCB électronique interface protection actionneur",
+    "Compatibilité",
+    "électromagnétique",
+    "PCB",
+    "électronique",
+    "interface",
+    "protection",
+    "actionneur"
+  ]
 }

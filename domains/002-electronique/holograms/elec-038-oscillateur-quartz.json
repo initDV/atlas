@@ -1,6 +1,6 @@
 {
   "id": "elec-038-oscillateur-quartz",
-  "title_fr": "ELEC-038 — Oscillateur à quartz",
+  "title_fr": "Oscillateur à quartz",
   "domain_id": "electronics",
   "description_fr": "Le quartz est un résonateur passif; un amplificateur et son réseau de charge entretiennent l’oscillation près d’un mode propre. Les conditions de démarrage et la fréquence dépendent du circuit et du quartz.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-038-oscillateur-quartz.svg",
   "animation_description_fr": "L’amplificateur entretient l’oscillation autour du résonateur quartz.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-04.md",
+  "image": {
+    "asset_id": "elec-038-oscillateur-quartz",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le quartz est un résonateur passif; un amplificateur et son réseau de charge entretiennent l’oscillation près d’un mode propre. Les conditions de démarrage et la fréquence dépendent du circuit et du quartz.",
+  "when_to_use": "Quand une question porte sur « Oscillateur à quartz » dans un circuit. Exemple : « Que faut-il savoir sur “Oscillateur à quartz” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : Les conditions de démarrage et la fréquence dépendent du circuit et du quartz."
+  ],
+  "search_terms": [
+    "Oscillateur à quartz",
+    "quartz résonateur passif oscillateur amplificateur charge fréquence circuit",
+    "quartz",
+    "résonateur",
+    "passif",
+    "oscillateur",
+    "amplificateur",
+    "charge",
+    "fréquence",
+    "circuit"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-055-convertisseur-buck",
-  "title_fr": "ELEC-055 — Convertisseur abaisseur buck",
+  "title_fr": "Convertisseur qui abaisse la tension (buck)",
   "domain_id": "electronics",
   "description_fr": "L’interrupteur hache l’entrée; inductance et chemin de roue libre transfèrent l’énergie vers le condensateur et la charge.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-055-convertisseur-buck.svg",
   "animation_description_fr": "Le nœud commuté alimente l’inductance pendant des phases alternées.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md",
+  "image": {
+    "asset_id": "elec-055-convertisseur-buck",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’interrupteur hache l’entrée; inductance et chemin de roue libre transfèrent l’énergie vers le condensateur et la charge.",
+  "when_to_use": "Quand une question porte sur « Convertisseur qui abaisse la tension (buck) » dans un circuit. Exemple : « Que faut-il savoir sur “Convertisseur qui abaisse la tension (buck)” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : inductance et chemin de roue libre transfèrent l’énergie vers le condensateur et la charge."
+  ],
+  "search_terms": [
+    "Convertisseur qui abaisse la tension (buck)",
+    "Convertisseur abaisseur buck électronique alimentation conversion énergie",
+    "Convertisseur",
+    "abaisseur",
+    "buck",
+    "électronique",
+    "alimentation",
+    "conversion",
+    "énergie"
+  ]
 }

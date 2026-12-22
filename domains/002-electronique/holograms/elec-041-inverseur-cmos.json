@@ -1,6 +1,6 @@
 {
   "id": "elec-041-inverseur-cmos",
-  "title_fr": "ELEC-041 — Inverseur CMOS",
+  "title_fr": "Inverseur CMOS",
   "domain_id": "electronics",
   "description_fr": "Une paire PMOS/NMOS complémentaire relie la sortie au rail haut ou au retour selon l’entrée; les pertes réelles dépendent de la charge et des transitions.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-041-inverseur-cmos.svg",
   "animation_description_fr": "Entrée basse commande le PMOS; entrée haute commande le NMOS.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md",
+  "image": {
+    "asset_id": "elec-041-inverseur-cmos",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une paire PMOS/NMOS complémentaire relie la sortie au rail haut ou au retour selon l’entrée; les pertes réelles dépendent de la charge et des transitions.",
+  "when_to_use": "Quand une question porte sur « Inverseur CMOS » dans un circuit. Exemple : « Que faut-il savoir sur “Inverseur CMOS” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : les pertes réelles dépendent de la charge et des transitions."
+  ],
+  "search_terms": [
+    "Inverseur CMOS",
+    "Inverseur CMOS électronique logique numérique composant matériel",
+    "Inverseur",
+    "CMOS",
+    "électronique",
+    "logique",
+    "numérique",
+    "composant",
+    "matériel"
+  ]
 }

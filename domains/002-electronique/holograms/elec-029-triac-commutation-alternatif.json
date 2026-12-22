@@ -1,6 +1,6 @@
 {
   "id": "elec-029-triac-commutation-alternatif",
-  "title_fr": "ELEC-029 — TRIAC pour charge alternative",
+  "title_fr": "Interrupteur TRIAC pour charge alternative",
   "domain_id": "electronics",
   "description_fr": "Le TRIAC conduit dans les deux directions de courant après déclenchement de gâchette; l’extinction dépend du courant et peut être délicate avec une charge inductive.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-029-triac-commutation-alternatif.svg",
   "animation_description_fr": "Le courant alternatif conduit alternativement dans les deux directions lorsque le TRIAC est amorcé.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md",
+  "image": {
+    "asset_id": "elec-029-triac-commutation-alternatif",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le TRIAC conduit dans les deux directions de courant après déclenchement de gâchette; l’extinction dépend du courant et peut être délicate avec une charge inductive.",
+  "when_to_use": "Quand une question porte sur « Interrupteur TRIAC pour charge alternative » dans un circuit. Exemple : « Que faut-il savoir sur “Interrupteur TRIAC pour charge alternative” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : l’extinction dépend du courant et peut être délicate avec une charge inductive."
+  ],
+  "search_terms": [
+    "Interrupteur TRIAC pour charge alternative",
+    "TRIAC courant bidirectionnel alternance charge AC gâchette commutation inductive",
+    "TRIAC",
+    "courant",
+    "bidirectionnel",
+    "alternance",
+    "charge",
+    "gâchette",
+    "commutation",
+    "inductive"
+  ]
 }

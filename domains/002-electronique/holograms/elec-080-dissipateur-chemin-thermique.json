@@ -1,6 +1,6 @@
 {
   "id": "elec-080-dissipateur-chemin-thermique",
-  "title_fr": "ELEC-080 — Dissipateur et chemin thermique",
+  "title_fr": "Dissipateur et chemin thermique",
   "domain_id": "electronics",
   "description_fr": "La chaleur suit jonction, boîtier, interface, dissipateur puis air; dimensionnement exige puissance et conditions réelles.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-080-dissipateur-chemin-thermique.svg",
   "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour dissipateur et chemin thermique.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md",
+  "image": {
+    "asset_id": "elec-080-dissipateur-chemin-thermique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La chaleur suit jonction, boîtier, interface, dissipateur puis air; dimensionnement exige puissance et conditions réelles.",
+  "when_to_use": "Quand une question porte sur « Dissipateur et chemin thermique » dans un circuit. Exemple : « Que faut-il savoir sur “Dissipateur et chemin thermique” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : dimensionnement exige puissance et conditions réelles."
+  ],
+  "search_terms": [
+    "Dissipateur et chemin thermique",
+    "Dissipateur et chemin thermique PCB circuit imprimé fabrication cuivre",
+    "Dissipateur",
+    "chemin",
+    "thermique",
+    "PCB",
+    "circuit",
+    "imprimé",
+    "fabrication",
+    "cuivre"
+  ]
 }

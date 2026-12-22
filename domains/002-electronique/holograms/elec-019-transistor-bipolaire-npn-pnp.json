@@ -1,6 +1,6 @@
 {
   "id": "elec-019-transistor-bipolaire-npn-pnp",
-  "title_fr": "ELEC-019 — Transistor bipolaire NPN et PNP",
+  "title_fr": "Transistor bipolaire NPN et PNP",
   "domain_id": "electronics",
   "description_fr": "Un BJT comprend émetteur, base mince et collecteur; sa région active diffère de la saturation et le gain en courant varie selon le composant et son point de fonctionnement.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-019-transistor-bipolaire-npn-pnp.svg",
   "animation_description_fr": "La commande de base module le courant de collecteur dans le transistor bipolaire.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-019-transistor-bipolaire-npn-pnp",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un BJT comprend émetteur, base mince et collecteur; sa région active diffère de la saturation et le gain en courant varie selon le composant et son point de fonctionnement.",
+  "when_to_use": "Quand une question porte sur « Transistor bipolaire NPN et PNP » dans un circuit. Exemple : « Que faut-il savoir sur “Transistor bipolaire NPN et PNP” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : sa région active diffère de la saturation et le gain en courant varie selon le composant et son point de fonctionnement."
+  ],
+  "search_terms": [
+    "Transistor bipolaire NPN et PNP",
+    "transistor BJT bipolaire NPN PNP base collecteur émetteur gain courant",
+    "transistor",
+    "BJT",
+    "bipolaire",
+    "NPN",
+    "PNP",
+    "base",
+    "collecteur",
+    "émetteur",
+    "gain",
+    "courant"
+  ]
 }

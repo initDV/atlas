@@ -1,6 +1,6 @@
 {
   "id": "elec-010-interrupteur-rebond",
-  "title_fr": "ELEC-010 — Interrupteur — contact et rebond",
+  "title_fr": "Interrupteur — contact et rebond",
   "domain_id": "electronics",
   "description_fr": "Les contacts mécaniques basculent entre circuit ouvert et fermé; lors d'une transition, le rebond peut produire plusieurs fronts avant stabilisation.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/elec-010-interrupteur-rebond.svg",
   "animation_description_fr": "Le contact bascule une fois puis se stabilise après quelques rebonds mécaniques.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-010-interrupteur-rebond",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les contacts mécaniques basculent entre circuit ouvert et fermé; lors d'une transition, le rebond peut produire plusieurs fronts avant stabilisation.",
+  "when_to_use": "Quand une question porte sur « Interrupteur — contact et rebond » dans un circuit. Exemple : « Que faut-il savoir sur “Interrupteur — contact et rebond” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : lors d'une transition, le rebond peut produire plusieurs fronts avant stabilisation."
+  ],
+  "search_terms": [
+    "Interrupteur — contact et rebond",
+    "interrupteur contact rebond commutation bouton",
+    "interrupteur",
+    "contact",
+    "rebond",
+    "commutation",
+    "bouton"
+  ]
 }

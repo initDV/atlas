@@ -1,6 +1,6 @@
 {
   "id": "elec-012-jonction-pn-equilibre",
-  "title_fr": "ELEC-012 — Jonction PN à l’équilibre",
+  "title_fr": "Contact entre régions P et N à l’équilibre",
   "domain_id": "electronics",
   "description_fr": "Près de la jonction, diffusion et recombinaison laissent une zone appauvrie en porteurs mobiles; les dopants ionisés fixes créent un champ interne opposé à la diffusion nette.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-012-jonction-pn-equilibre.svg",
   "animation_description_fr": "Le champ interne s’oppose au déplacement diffusif des porteurs à la jonction.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-02.md",
+  "image": {
+    "asset_id": "elec-012-jonction-pn-equilibre",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Près de la jonction, diffusion et recombinaison laissent une zone appauvrie en porteurs mobiles; les dopants ionisés fixes créent un champ interne opposé à la diffusion nette.",
+  "when_to_use": "Quand une question porte sur « Contact entre régions P et N à l’équilibre » dans un circuit. Exemple : « Que faut-il savoir sur “Contact entre régions P et N à l’équilibre” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : les dopants ionisés fixes créent un champ interne opposé à la diffusion nette."
+  ],
+  "search_terms": [
+    "Contact entre régions P et N à l’équilibre",
+    "jonction PN équilibre déplétion zone charge espace champ interne diffusion recombinaison",
+    "jonction",
+    "équilibre",
+    "déplétion",
+    "zone",
+    "charge",
+    "espace",
+    "champ",
+    "interne",
+    "diffusion",
+    "recombinaison"
+  ]
 }

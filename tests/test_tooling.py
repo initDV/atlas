@@ -123,8 +123,16 @@ class AtlasToolingTests(unittest.TestCase):
         new = {"version": "0.7.1", "holograms": [{"svg": "renamed.svg"}, {"svg": "two.svg"}]}
         old_svgs = {"one.svg": b"same drawing A", "two.svg": b"same drawing B"}
         new_svgs = {"renamed.svg": b"same drawing A", "two.svg": b"same drawing B"}
-        with self.assertRaisesRegex(ValueError, "multiset of SVG SHA-256 hashes is identical"):
+        with self.assertRaisesRegex(ValueError, "neither the complete multiset of SVG nor metadata SHA-256 hashes changed"):
             assert_version_bump_changes_svgs("001-processeur", old, new, old_svgs.__getitem__, new_svgs.__getitem__)
+
+    def test_metadata_only_version_bump_is_allowed(self) -> None:
+        old = {"version": "0.1.0", "holograms": [{"metadata": "one.json", "svg": "one.svg"}]}
+        new = {"version": "0.2.0", "holograms": [{"metadata": "one.json", "svg": "one.svg"}]}
+        self.assertTrue(assert_version_bump_changes_svgs(
+            "002-electronique", old, new, lambda _: b"same drawing",
+            lambda _: b"same drawing", lambda _: b"old description", lambda _: b"new description",
+        ))
 
     def test_version_bump_passes_when_svg_artwork_changes(self) -> None:
         old = {"version": "0.7.1", "holograms": [{"svg": "one.svg"}]}
@@ -149,7 +157,7 @@ class AtlasToolingTests(unittest.TestCase):
         self.assertEqual(len(catalog["holograms"]), 100)
         self.assertEqual(catalog["holograms"][0], {
             "id": "cpu-001-system-overview",
-            "title_fr": "Processeur dans un ordinateur",
+            "title_fr": "Les composants d’un ordinateur",
             "thumb": "cpu-001-system-overview.png",
             "weight": 1,
         })

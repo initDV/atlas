@@ -1,6 +1,6 @@
 {
   "id": "elec-026-driver-charge-grille-mosfet",
-  "title_fr": "ELEC-026 — Charge de grille et driver MOSFET",
+  "title_fr": "Charge de grille et driver transistor MOSFET",
   "domain_id": "electronics",
   "description_fr": "La grille MOSFET isolée demande un courant transitoire pour déplacer sa charge; le driver doit charger et décharger la grille dans les conditions du composant et de la vitesse visée.",
   "triggers": [
@@ -8,5 +8,28 @@
   ],
   "svg": "holograms/elec-026-driver-charge-grille-mosfet.svg",
   "animation_description_fr": "Le driver déplace une impulsion de charge vers la grille puis la retire à l’extinction.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-03.md",
+  "image": {
+    "asset_id": "elec-026-driver-charge-grille-mosfet",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La grille MOSFET isolée demande un courant transitoire pour déplacer sa charge; le driver doit charger et décharger la grille dans les conditions du composant et de la vitesse visée.",
+  "when_to_use": "Quand une question porte sur « Charge de grille et driver transistor MOSFET » dans un circuit. Exemple : « Que faut-il savoir sur “Charge de grille et driver transistor MOSFET” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le driver doit charger et décharger la grille dans les conditions du composant et de la vitesse visée."
+  ],
+  "search_terms": [
+    "Charge de grille et driver transistor MOSFET",
+    "driver MOSFET charge grille gate charge courant source sink résistance commutation",
+    "driver",
+    "MOSFET",
+    "charge",
+    "grille",
+    "gate",
+    "courant",
+    "source",
+    "sink",
+    "résistance",
+    "commutation"
+  ]
 }

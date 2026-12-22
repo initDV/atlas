@@ -4,7 +4,7 @@
   "holograms": [
     {
       "id": "elec-001-resistance-dissipation",
-      "title_fr": "Résistance — valeur et dissipation",
+      "title_fr": "Résistance — valeur et chaleur produite",
       "thumb": "elec-001-resistance-dissipation.png",
       "weight": 1
     },
@@ -16,25 +16,25 @@
     },
     {
       "id": "elec-003-mlcc-multicouche",
-      "title_fr": "MLCC — condensateur céramique multicouche",
+      "title_fr": "Condensateur céramique multicouche",
       "thumb": "elec-003-mlcc-multicouche.png",
       "weight": 1
     },
     {
       "id": "elec-004-electrolytique-polarite",
-      "title_fr": "Électrolytique — polarité et ondulation",
+      "title_fr": "Condensateur électrolytique — polarité et ondulation",
       "thumb": "elec-004-electrolytique-polarite.png",
       "weight": 1
     },
     {
       "id": "elec-005-inductance-noyau",
-      "title_fr": "Inductance — bobinage et saturation",
+      "title_fr": "Bobine — bobinage et saturation",
       "thumb": "elec-005-inductance-noyau.png",
       "weight": 1
     },
     {
       "id": "elec-006-potentiometre-curseur",
-      "title_fr": "Potentiomètre — piste et curseur",
+      "title_fr": "Bouton de réglage — piste et curseur",
       "thumb": "elec-006-potentiometre-curseur.png",
       "weight": 1
     },
@@ -64,13 +64,13 @@
     },
     {
       "id": "elec-011-dopage-pn-porteurs",
-      "title_fr": "Dopage P/N et porteurs",
+      "title_fr": "Silicium de type P et N",
       "thumb": "elec-011-dopage-pn-porteurs.png",
       "weight": 1
     },
     {
       "id": "elec-012-jonction-pn-equilibre",
-      "title_fr": "Jonction PN à l’équilibre",
+      "title_fr": "Contact entre régions P et N à l’équilibre",
       "thumb": "elec-012-jonction-pn-equilibre.png",
       "weight": 1
     },
@@ -82,31 +82,31 @@
     },
     {
       "id": "elec-014-diode-schottky",
-      "title_fr": "Diode Schottky",
+      "title_fr": "Diode à faible chute de tension (Schottky)",
       "thumb": "elec-014-diode-schottky.png",
       "weight": 1
     },
     {
       "id": "elec-015-diode-zener-regulation",
-      "title_fr": "Diode Zener en régulation",
+      "title_fr": "Diode Zener pour stabiliser une tension",
       "thumb": "elec-015-diode-zener-regulation.png",
       "weight": 1
     },
     {
       "id": "elec-016-tvs-protection-transitoire",
-      "title_fr": "Diode TVS de protection transitoire",
+      "title_fr": "Diode de protection contre les surtensions",
       "thumb": "elec-016-tvs-protection-transitoire.png",
       "weight": 1
     },
     {
       "id": "elec-017-led-emission-lumiere",
-      "title_fr": "DEL — émission de lumière",
+      "title_fr": "Diode qui émet de la lumière",
       "thumb": "elec-017-led-emission-lumiere.png",
       "weight": 1
     },
     {
       "id": "elec-018-photodiode-courant-photo",
-      "title_fr": "Photodiode et photocourant",
+      "title_fr": "Capteur de lumière par diode et courant produit par la lumière",
       "thumb": "elec-018-photodiode-courant-photo.png",
       "weight": 1
     },
@@ -118,49 +118,49 @@
     },
     {
       "id": "elec-020-mosfet-enrichissement-vgs",
-      "title_fr": "MOSFET d’enrichissement — commande VGS",
+      "title_fr": "Transistor MOSFET d’enrichissement — commande tension grille-source",
       "thumb": "elec-020-mosfet-enrichissement-vgs.png",
       "weight": 1
     },
     {
       "id": "elec-021-bjt-interrupteur-sature",
-      "title_fr": "BJT en interrupteur saturé",
+      "title_fr": "Transistor bipolaire en interrupteur saturé",
       "thumb": "elec-021-bjt-interrupteur-sature.png",
       "weight": 1
     },
     {
       "id": "elec-022-bjt-emetteur-commun",
-      "title_fr": "BJT amplificateur à émetteur commun",
+      "title_fr": "Transistor bipolaire amplificateur à émetteur commun",
       "thumb": "elec-022-bjt-emetteur-commun.png",
       "weight": 1
     },
     {
       "id": "elec-023-mosfet-n-cote-bas",
-      "title_fr": "MOSFET canal N côté bas",
+      "title_fr": "Transistor MOSFET canal N côté bas",
       "thumb": "elec-023-mosfet-n-cote-bas.png",
       "weight": 1
     },
     {
       "id": "elec-024-mosfet-p-cote-haut",
-      "title_fr": "MOSFET canal P côté haut",
+      "title_fr": "Transistor MOSFET canal P côté haut",
       "thumb": "elec-024-mosfet-p-cote-haut.png",
       "weight": 1
     },
     {
       "id": "elec-025-mosfet-puissance-pertes-thermiques",
-      "title_fr": "MOSFET de puissance — pertes et chaleur",
+      "title_fr": "Transistor MOSFET de puissance — pertes et chaleur",
       "thumb": "elec-025-mosfet-puissance-pertes-thermiques.png",
       "weight": 1
     },
     {
       "id": "elec-026-driver-charge-grille-mosfet",
-      "title_fr": "Charge de grille et driver MOSFET",
+      "title_fr": "Charge de grille et driver transistor MOSFET",
       "thumb": "elec-026-driver-charge-grille-mosfet.png",
       "weight": 1
     },
     {
       "id": "elec-027-igbt-grille-mos-conduction-bipolaire",
-      "title_fr": "IGBT — grille MOS et conduction bipolaire",
+      "title_fr": "Grille MOS et conduction bipolaire",
       "thumb": "elec-027-igbt-grille-mos-conduction-bipolaire.png",
       "weight": 1
     },
@@ -172,13 +172,13 @@
     },
     {
       "id": "elec-029-triac-commutation-alternatif",
-      "title_fr": "TRIAC pour charge alternative",
+      "title_fr": "Interrupteur TRIAC pour charge alternative",
       "thumb": "elec-029-triac-commutation-alternatif.png",
       "weight": 1
     },
     {
       "id": "elec-030-optocoupleur-barriere-optique",
-      "title_fr": "Optocoupleur et barrière d’isolation",
+      "title_fr": "Transmetteur optique (optocoupleur) et barrière d’isolation",
       "thumb": "elec-030-optocoupleur-barriere-optique.png",
       "weight": 1
     },
@@ -190,7 +190,7 @@
     },
     {
       "id": "elec-032-comparateur-hysteresis-schmitt",
-      "title_fr": "Comparateur et hystérésis de Schmitt",
+      "title_fr": "Comparateur et seuils différents de Schmitt",
       "thumb": "elec-032-comparateur-hysteresis-schmitt.png",
       "weight": 1
     },
@@ -262,19 +262,19 @@
     },
     {
       "id": "elec-044-trigger-schmitt",
-      "title_fr": "Trigger de Schmitt logique",
+      "title_fr": "Circuit à seuil de Schmitt logique",
       "thumb": "elec-044-trigger-schmitt.png",
       "weight": 1
     },
     {
       "id": "elec-045-latch-sr",
-      "title_fr": "Latch SR",
+      "title_fr": "Mémoire SR",
       "thumb": "elec-045-latch-sr.png",
       "weight": 1
     },
     {
       "id": "elec-046-bascule-d-front",
-      "title_fr": "Bascule D sur front",
+      "title_fr": "Mémoire D sur front",
       "thumb": "elec-046-bascule-d-front.png",
       "weight": 1
     },
@@ -292,7 +292,7 @@
     },
     {
       "id": "elec-049-ne555-astable",
-      "title_fr": "NE555 en astable",
+      "title_fr": "Générateur d’impulsions NE555",
       "thumb": "elec-049-ne555-astable.png",
       "weight": 1
     },
@@ -328,31 +328,31 @@
     },
     {
       "id": "elec-055-convertisseur-buck",
-      "title_fr": "Convertisseur abaisseur buck",
+      "title_fr": "Convertisseur qui abaisse la tension (buck)",
       "thumb": "elec-055-convertisseur-buck.png",
       "weight": 1
     },
     {
       "id": "elec-056-convertisseur-boost",
-      "title_fr": "Convertisseur élévateur boost",
+      "title_fr": "Convertisseur qui augmente la tension (boost)",
       "thumb": "elec-056-convertisseur-boost.png",
       "weight": 1
     },
     {
       "id": "elec-057-convertisseur-buck-boost",
-      "title_fr": "Buck-boost inverseur",
+      "title_fr": "Convertisseur inversant la tension",
       "thumb": "elec-057-convertisseur-buck-boost.png",
       "weight": 1
     },
     {
       "id": "elec-058-convertisseur-flyback",
-      "title_fr": "Convertisseur flyback isolé",
+      "title_fr": "Convertisseur isolé (flyback)",
       "thumb": "elec-058-convertisseur-flyback.png",
       "weight": 1
     },
     {
       "id": "elec-059-charge-pump",
-      "title_fr": "Charge pump capacitive",
+      "title_fr": "Pompe de charge à condensateurs",
       "thumb": "elec-059-charge-pump.png",
       "weight": 1
     },
@@ -364,13 +364,13 @@
     },
     {
       "id": "elec-061-ntc-diviseur",
-      "title_fr": "Thermistance NTC",
+      "title_fr": "Capteur de température NTC",
       "thumb": "elec-061-ntc-diviseur.png",
       "weight": 1
     },
     {
       "id": "elec-062-rtd-mesure",
-      "title_fr": "Mesure RTD",
+      "title_fr": "Capteur de température RTD",
       "thumb": "elec-062-rtd-mesure.png",
       "weight": 1
     },
@@ -406,25 +406,25 @@
     },
     {
       "id": "elec-068-adc-sar",
-      "title_fr": "ADC à approximation successive",
+      "title_fr": "Convertisseur analogique-numérique à approximation successive",
       "thumb": "elec-068-adc-sar.png",
       "weight": 1
     },
     {
       "id": "elec-069-dac-r2r",
-      "title_fr": "DAC en échelle R-2R",
+      "title_fr": "Convertisseur numérique-analogique en échelle R-2R",
       "thumb": "elec-069-dac-r2r.png",
       "weight": 1
     },
     {
       "id": "elec-070-quantification-bruit-adc",
-      "title_fr": "Quantification et bruit ADC",
+      "title_fr": "Quantification et bruit convertisseur analogique-numérique",
       "thumb": "elec-070-quantification-bruit-adc.png",
       "weight": 1
     },
     {
       "id": "elec-071-pcb-multicouche",
-      "title_fr": "Carte PCB multicouche",
+      "title_fr": "Carte électronique multicouche",
       "thumb": "elec-071-pcb-multicouche.png",
       "weight": 1
     },
@@ -436,7 +436,7 @@
     },
     {
       "id": "elec-073-vias-pcb",
-      "title_fr": "Vias traversant, borgne, enterré",
+      "title_fr": "Connexions entre couches traversant, borgne, enterré",
       "thumb": "elec-073-vias-pcb.png",
       "weight": 1
     },
@@ -454,13 +454,13 @@
     },
     {
       "id": "elec-076-paire-differentielle-pcb",
-      "title_fr": "Paire différentielle PCB",
+      "title_fr": "Paire différentielle carte électronique",
       "thumb": "elec-076-paire-differentielle-pcb.png",
       "weight": 1
     },
     {
       "id": "elec-077-boitiers-tht-smd",
-      "title_fr": "Traversant et montage SMD",
+      "title_fr": "Traversant et montage composants montés en surface",
       "thumb": "elec-077-boitiers-tht-smd.png",
       "weight": 1
     },
@@ -472,7 +472,7 @@
     },
     {
       "id": "elec-079-empreinte-pinout",
-      "title_fr": "Empreinte PCB et pin 1",
+      "title_fr": "Empreinte carte électronique et pin 1",
       "thumb": "elec-079-empreinte-pinout.png",
       "weight": 1
     },
@@ -592,7 +592,7 @@
     },
     {
       "id": "elec-099-compatibilite-electromagnetique-carte",
-      "title_fr": "Compatibilité électromagnétique PCB",
+      "title_fr": "Compatibilité électromagnétique carte électronique",
       "thumb": "elec-099-compatibilite-electromagnetique-carte.png",
       "weight": 1
     },

@@ -1,6 +1,6 @@
 {
   "id": "elec-077-boitiers-tht-smd",
-  "title_fr": "ELEC-077 — Traversant et montage SMD",
+  "title_fr": "Traversant et montage composants montés en surface",
   "domain_id": "electronics",
   "description_fr": "Le boîtier traversant traverse le PCB; le composant SMD se soude sur pads de surface. Montage ne préjuge pas de fiabilité.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-077-boitiers-tht-smd.svg",
   "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour traversant et montage smd.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md",
+  "image": {
+    "asset_id": "elec-077-boitiers-tht-smd",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le boîtier traversant traverse le PCB; le composant SMD se soude sur pads de surface. Montage ne préjuge pas de fiabilité.",
+  "when_to_use": "Quand une question porte sur « Traversant et montage composants montés en surface » dans un circuit. Exemple : « Que faut-il savoir sur “Traversant et montage composants montés en surface” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : Montage ne préjuge pas de fiabilité."
+  ],
+  "search_terms": [
+    "Traversant et montage composants montés en surface",
+    "Traversant et montage SMD PCB circuit imprimé fabrication cuivre",
+    "Traversant",
+    "montage",
+    "SMD",
+    "PCB",
+    "circuit",
+    "imprimé",
+    "fabrication",
+    "cuivre"
+  ]
 }

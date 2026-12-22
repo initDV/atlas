@@ -1,6 +1,6 @@
 {
   "id": "elec-056-convertisseur-boost",
-  "title_fr": "ELEC-056 — Convertisseur élévateur boost",
+  "title_fr": "Convertisseur qui augmente la tension (boost)",
   "domain_id": "electronics",
   "description_fr": "L’inductance stocke l’énergie lorsque l’interrupteur conduit; à l’ouverture, elle transfère l’énergie vers la sortie via le redressement.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-056-convertisseur-boost.svg",
   "animation_description_fr": "Les phases de stockage et de transfert alternent au nœud de commutation.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-06.md",
+  "image": {
+    "asset_id": "elec-056-convertisseur-boost",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’inductance stocke l’énergie lorsque l’interrupteur conduit; à l’ouverture, elle transfère l’énergie vers la sortie via le redressement.",
+  "when_to_use": "Quand une question porte sur « Convertisseur qui augmente la tension (boost) » dans un circuit. Exemple : « Que faut-il savoir sur “Convertisseur qui augmente la tension (boost)” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : à l’ouverture, elle transfère l’énergie vers la sortie via le redressement."
+  ],
+  "search_terms": [
+    "Convertisseur qui augmente la tension (boost)",
+    "Convertisseur élévateur boost électronique alimentation conversion énergie",
+    "Convertisseur",
+    "élévateur",
+    "boost",
+    "électronique",
+    "alimentation",
+    "conversion",
+    "énergie"
+  ]
 }

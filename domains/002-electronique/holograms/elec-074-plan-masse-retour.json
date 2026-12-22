@@ -1,6 +1,6 @@
 {
   "id": "elec-074-plan-masse-retour",
-  "title_fr": "ELEC-074 — Plan de masse et retour",
+  "title_fr": "Plan de masse et retour",
   "domain_id": "electronics",
   "description_fr": "Le retour suit le chemin d’impédance disponible; une fente de référence peut détourner le courant et agrandir sa boucle.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-074-plan-masse-retour.svg",
   "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour plan de masse et retour.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md",
+  "image": {
+    "asset_id": "elec-074-plan-masse-retour",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le retour suit le chemin d’impédance disponible; une fente de référence peut détourner le courant et agrandir sa boucle.",
+  "when_to_use": "Quand une question porte sur « Plan de masse et retour » dans un circuit. Exemple : « Que faut-il savoir sur “Plan de masse et retour” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : une fente de référence peut détourner le courant et agrandir sa boucle."
+  ],
+  "search_terms": [
+    "Plan de masse et retour",
+    "Plan de masse et retour PCB circuit imprimé fabrication cuivre",
+    "Plan",
+    "masse",
+    "retour",
+    "PCB",
+    "circuit",
+    "imprimé",
+    "fabrication",
+    "cuivre"
+  ]
 }

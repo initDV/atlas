@@ -1,6 +1,6 @@
 {
   "id": "elec-048-multiplexeur-numerique",
-  "title_fr": "ELEC-048 — Multiplexeur numérique",
+  "title_fr": "Multiplexeur numérique",
   "domain_id": "electronics",
   "description_fr": "Un multiplexeur dirige un signal parmi plusieurs entrées vers une sortie selon ses lignes de sélection; il ne doit pas être confondu avec un démultiplexeur.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/elec-048-multiplexeur-numerique.svg",
   "animation_description_fr": "Les lignes de sélection commandent l’arbre de commutation logique.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-05.md",
+  "image": {
+    "asset_id": "elec-048-multiplexeur-numerique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un multiplexeur dirige un signal parmi plusieurs entrées vers une sortie selon ses lignes de sélection; il ne doit pas être confondu avec un démultiplexeur.",
+  "when_to_use": "Quand une question porte sur « Multiplexeur numérique » dans un circuit. Exemple : « Que faut-il savoir sur “Multiplexeur numérique” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : il ne doit pas être confondu avec un démultiplexeur."
+  ],
+  "search_terms": [
+    "Multiplexeur numérique",
+    "Multiplexeur numérique électronique logique numérique composant matériel",
+    "Multiplexeur",
+    "numérique",
+    "électronique",
+    "logique",
+    "composant",
+    "matériel"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "elec-075-condensateur-decouplage-pcb",
-  "title_fr": "ELEC-075 — Découplage au plus près",
+  "title_fr": "Découplage au plus près",
   "domain_id": "electronics",
   "description_fr": "Un condensateur local forme une boucle de courant transitoire compacte entre alimentation, broches et retour.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-075-condensateur-decouplage-pcb.svg",
   "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour découplage au plus près.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md",
+  "image": {
+    "asset_id": "elec-075-condensateur-decouplage-pcb",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un condensateur local forme une boucle de courant transitoire compacte entre alimentation, broches et retour.",
+  "when_to_use": "Quand une question porte sur « Découplage au plus près » dans un circuit. Exemple : « Que faut-il savoir sur “Découplage au plus près” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Découplage au plus près",
+    "Découplage au plus près PCB circuit imprimé fabrication cuivre",
+    "Découplage",
+    "plus",
+    "près",
+    "PCB",
+    "circuit",
+    "imprimé",
+    "fabrication",
+    "cuivre"
+  ]
 }

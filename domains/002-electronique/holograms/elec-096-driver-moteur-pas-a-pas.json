@@ -1,6 +1,6 @@
 {
   "id": "elec-096-driver-moteur-pas-a-pas",
-  "title_fr": "ELEC-096 — Driver de moteur pas à pas",
+  "title_fr": "Driver de moteur pas à pas",
   "domain_id": "electronics",
   "description_fr": "Le pilote commute deux phases et peut réguler le courant; séquence, micro-pas et dissipation dépendent du moteur et du circuit intégré.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-096-driver-moteur-pas-a-pas.svg",
   "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour driver de moteur pas à pas.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md",
+  "image": {
+    "asset_id": "elec-096-driver-moteur-pas-a-pas",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le pilote commute deux phases et peut réguler le courant; séquence, micro-pas et dissipation dépendent du moteur et du circuit intégré.",
+  "when_to_use": "Quand une question porte sur « Driver de moteur pas à pas » dans un circuit. Exemple : « Que faut-il savoir sur “Driver de moteur pas à pas” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : séquence, micro-pas et dissipation dépendent du moteur et du circuit intégré."
+  ],
+  "search_terms": [
+    "Driver de moteur pas à pas",
+    "Driver de moteur pas à pas électronique interface protection actionneur",
+    "Driver",
+    "moteur",
+    "pas",
+    "électronique",
+    "interface",
+    "protection",
+    "actionneur"
+  ]
 }

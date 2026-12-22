@@ -1,6 +1,6 @@
 {
   "id": "elec-071-pcb-multicouche",
-  "title_fr": "ELEC-071 — Carte PCB multicouche",
+  "title_fr": "Carte électronique multicouche",
   "domain_id": "electronics",
   "description_fr": "Les couches cuivre sont séparées par diélectriques; masque, sérigraphie et vias remplissent des fonctions différentes.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-071-pcb-multicouche.svg",
   "animation_description_fr": "Le parcours électrique/thermique est mis en évidence pour carte pcb multicouche.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-08.md",
+  "image": {
+    "asset_id": "elec-071-pcb-multicouche",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les couches cuivre sont séparées par diélectriques; masque, sérigraphie et vias remplissent des fonctions différentes.",
+  "when_to_use": "Quand une question porte sur « Carte électronique multicouche » dans un circuit. Exemple : « Que faut-il savoir sur “Carte électronique multicouche” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : masque, sérigraphie et vias remplissent des fonctions différentes."
+  ],
+  "search_terms": [
+    "Carte électronique multicouche",
+    "Carte PCB multicouche PCB circuit imprimé fabrication cuivre",
+    "Carte",
+    "PCB",
+    "multicouche",
+    "circuit",
+    "imprimé",
+    "fabrication",
+    "cuivre"
+  ]
 }

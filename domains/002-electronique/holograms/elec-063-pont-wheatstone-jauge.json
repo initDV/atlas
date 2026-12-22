@@ -1,6 +1,6 @@
 {
   "id": "elec-063-pont-wheatstone-jauge",
-  "title_fr": "ELEC-063 — Pont de Wheatstone et jauge",
+  "title_fr": "Pont de Wheatstone et jauge",
   "domain_id": "electronics",
   "description_fr": "Une variation résistive déséquilibre le pont et crée un faible signal différentiel; le montage mécanique et la température comptent.",
   "triggers": [
@@ -8,5 +8,26 @@
   ],
   "svg": "holograms/elec-063-pont-wheatstone-jauge.svg",
   "animation_description_fr": "Le signal circule dans la chaîne pont de wheatstone et jauge.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-07.md",
+  "image": {
+    "asset_id": "elec-063-pont-wheatstone-jauge",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une variation résistive déséquilibre le pont et crée un faible signal différentiel; le montage mécanique et la température comptent.",
+  "when_to_use": "Quand une question porte sur « Pont de Wheatstone et jauge » dans un circuit. Exemple : « Que faut-il savoir sur “Pont de Wheatstone et jauge” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : le montage mécanique et la température comptent."
+  ],
+  "search_terms": [
+    "Pont de Wheatstone et jauge",
+    "Pont de Wheatstone et jauge capteur signal analogique ADC électronique",
+    "Pont",
+    "Wheatstone",
+    "jauge",
+    "capteur",
+    "signal",
+    "analogique",
+    "ADC",
+    "électronique"
+  ]
 }

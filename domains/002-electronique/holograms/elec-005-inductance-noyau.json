@@ -1,6 +1,6 @@
 {
   "id": "elec-005-inductance-noyau",
-  "title_fr": "ELEC-005 — Inductance — bobinage et saturation",
+  "title_fr": "Bobine — bobinage et saturation",
   "domain_id": "electronics",
   "description_fr": "Le courant du bobinage crée un flux magnétique; l'inductance s'oppose aux variations de courant et un noyau réel peut saturer.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/elec-005-inductance-noyau.svg",
   "animation_description_fr": "Le flux magnétique se renforce pendant que le courant de la bobine augmente.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-01.md",
+  "image": {
+    "asset_id": "elec-005-inductance-noyau",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le courant dans la bobine crée un champ magnétique; la bobine freine les changements rapides du courant et un noyau réel peut saturer.",
+  "when_to_use": "Quand une question porte sur « Bobine — bobinage et saturation » dans un circuit. Exemple : « Que faut-il savoir sur “Bobine — bobinage et saturation” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : la bobine freine les changements rapides du courant et un noyau réel peut saturer."
+  ],
+  "search_terms": [
+    "Bobine — bobinage et saturation",
+    "inductance bobine noyau saturation magnétique",
+    "inductance",
+    "bobine",
+    "noyau",
+    "saturation",
+    "magnétique"
+  ]
 }

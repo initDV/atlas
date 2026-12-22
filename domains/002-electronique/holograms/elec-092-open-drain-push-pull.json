@@ -1,6 +1,6 @@
 {
   "id": "elec-092-open-drain-push-pull",
-  "title_fr": "ELEC-092 — Sorties open-drain et push-pull",
+  "title_fr": "Sorties open-drain et push-pull",
   "domain_id": "electronics",
   "description_fr": "Une sortie open-drain relâche un état qui dépend du tirage; push-pull commande activement les deux niveaux.",
   "triggers": [
@@ -8,5 +8,25 @@
   ],
   "svg": "holograms/elec-092-open-drain-push-pull.svg",
   "animation_description_fr": "Le trajet d’interface ou d’énergie est mis en évidence pour sorties open-drain et push-pull.",
-  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md"
+  "research_report": "../../docs/reports/DOMAIN-2-RESEARCH-BATCH-10.md",
+  "image": {
+    "asset_id": "elec-092-open-drain-push-pull",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une sortie open-drain relâche un état qui dépend du tirage; push-pull commande activement les deux niveaux.",
+  "when_to_use": "Quand une question porte sur « Sorties open-drain et push-pull » dans un circuit. Exemple : « Que faut-il savoir sur “Sorties open-drain et push-pull” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : push-pull commande activement les deux niveaux."
+  ],
+  "search_terms": [
+    "Sorties open-drain et push-pull",
+    "Sorties open-drain et push-pull électronique interface protection actionneur",
+    "Sorties",
+    "open-drain",
+    "push-pull",
+    "électronique",
+    "interface",
+    "protection",
+    "actionneur"
+  ]
 }
