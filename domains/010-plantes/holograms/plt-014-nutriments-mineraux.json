@@ -1,6 +1,6 @@
 {
   "id": "plt-014-nutriments-mineraux",
-  "title_fr": "PLT-014 — Nutrition minérale",
+  "title_fr": "Nutrition minérale",
   "domain_id": "plants",
   "description_fr": "Les plantes ont besoin d’éléments essentiels en quantités différentes; macronutriments et micronutriments sont tous nécessaires.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/plt-014-nutriments-mineraux.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans nutrition minérale."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans nutrition minérale.",
+  "image": {
+    "asset_id": "plt-014-nutriments-mineraux",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les plantes ont besoin d’éléments essentiels en quantités différentes; macronutriments et micronutriments sont tous nécessaires.",
+  "when_to_use": "Quand une question porte sur « Nutrition minérale » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Nutrition minérale” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : macronutriments et micronutriments sont tous nécessaires."
+  ],
+  "search_terms": [
+    "Nutrition minérale",
+    "nutrition",
+    "minérale",
+    "nutrition minérale plantes botanique",
+    "plantes",
+    "botanique",
+    "nutriments mineraux",
+    "nutriments",
+    "mineraux"
+  ]
 }

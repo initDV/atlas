@@ -1,6 +1,6 @@
 {
   "id": "plt-035-gymnospermes-cones",
-  "title_fr": "PLT-035 — Gymnospermes et cônes",
+  "title_fr": "Gymnospermes et cônes",
   "domain_id": "plants",
   "description_fr": "Les graines des gymnospermes ne sont pas enfermées dans un ovaire; leurs structures reproductrices varient selon les lignées.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/plt-035-gymnospermes-cones.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans gymnospermes et cônes."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans gymnospermes et cônes.",
+  "image": {
+    "asset_id": "plt-035-gymnospermes-cones",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les graines des gymnospermes ne sont pas enfermées dans un ovaire; leurs structures reproductrices varient selon les lignées.",
+  "when_to_use": "Quand une question porte sur « Gymnospermes et cônes » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Gymnospermes et cônes” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : leurs structures reproductrices varient selon les lignées."
+  ],
+  "search_terms": [
+    "Gymnospermes et cônes",
+    "gymnospermes",
+    "cônes",
+    "gymnospermes et cônes plantes botanique",
+    "plantes",
+    "botanique",
+    "gymnospermes cones",
+    "cones"
+  ]
 }

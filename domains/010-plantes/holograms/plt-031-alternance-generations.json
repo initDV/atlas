@@ -1,6 +1,6 @@
 {
   "id": "plt-031-alternance-generations",
-  "title_fr": "PLT-031 — Alternance des générations",
+  "title_fr": "Alternance des générations",
   "domain_id": "plants",
   "description_fr": "Le cycle végétal alterne gamétophyte haploïde et sporophyte diploïde; méiose et fécondation relient ces phases.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/plt-031-alternance-generations.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans alternance des générations."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans alternance des générations.",
+  "image": {
+    "asset_id": "plt-031-alternance-generations",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le cycle végétal alterne gamétophyte haploïde et sporophyte diploïde; méiose et fécondation relient ces phases.",
+  "when_to_use": "Quand une question porte sur « Alternance des générations » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Alternance des générations” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : méiose et fécondation relient ces phases."
+  ],
+  "search_terms": [
+    "Alternance des générations",
+    "alternance",
+    "des",
+    "générations",
+    "alternance des générations plantes botanique",
+    "plantes",
+    "botanique",
+    "alternance generations",
+    "generations"
+  ]
 }

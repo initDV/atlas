@@ -1,6 +1,6 @@
 {
   "id": "plt-047-senescence-abscission",
-  "title_fr": "PLT-047 — Sénescence et abscission",
+  "title_fr": "Sénescence et abscission",
   "domain_id": "plants",
   "description_fr": "La sénescence et la chute des feuilles sont des processus régulés qui varient avec l’âge et l’environnement.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/plt-047-senescence-abscission.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans sénescence et abscission."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans sénescence et abscission.",
+  "image": {
+    "asset_id": "plt-047-senescence-abscission",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La sénescence et la chute des feuilles sont des processus régulés qui varient avec l’âge et l’environnement.",
+  "when_to_use": "Quand une question porte sur « Sénescence et abscission » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Sénescence et abscission” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la sénescence et la chute des feuilles sont des processus régulés qui varient avec l’âge et l’environnement."
+  ],
+  "search_terms": [
+    "Sénescence et abscission",
+    "sénescence",
+    "abscission",
+    "sénescence et abscission plantes botanique",
+    "plantes",
+    "botanique",
+    "senescence abscission",
+    "senescence"
+  ]
 }

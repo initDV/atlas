@@ -1,6 +1,6 @@
 {
   "id": "plt-025-defenses-herbivorie",
-  "title_fr": "PLT-025 — Défenses végétales",
+  "title_fr": "Défenses végétales",
   "domain_id": "plants",
   "description_fr": "Les plantes combinent barrières physiques et réponses chimiques; les réponses à l’herbivorie diffèrent selon les espèces.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/plt-025-defenses-herbivorie.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans défenses végétales."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans défenses végétales.",
+  "image": {
+    "asset_id": "plt-025-defenses-herbivorie",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les plantes combinent barrières physiques et réponses chimiques; les réponses à l’herbivorie diffèrent selon les espèces.",
+  "when_to_use": "Quand une question porte sur « Défenses végétales » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Défenses végétales” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les réponses à l’herbivorie diffèrent selon les espèces."
+  ],
+  "search_terms": [
+    "Défenses végétales",
+    "défenses",
+    "végétales",
+    "défenses végétales plantes botanique",
+    "plantes",
+    "botanique",
+    "defenses herbivorie",
+    "defenses",
+    "herbivorie"
+  ]
 }

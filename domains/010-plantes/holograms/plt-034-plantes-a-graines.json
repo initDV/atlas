@@ -1,6 +1,6 @@
 {
   "id": "plt-034-plantes-a-graines",
-  "title_fr": "PLT-034 — Plantes à graines",
+  "title_fr": "Plantes à graines",
   "domain_id": "plants",
   "description_fr": "Le pollen et les graines ont contribué à réduire la dépendance de la reproduction à l’eau libre chez les plantes à graines.",
   "triggers": [
@@ -10,5 +10,22 @@
   ],
   "svg": "holograms/plt-034-plantes-a-graines.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans plantes à graines."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans plantes à graines.",
+  "image": {
+    "asset_id": "plt-034-plantes-a-graines",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le pollen et les graines ont contribué à réduire la dépendance de la reproduction à l’eau libre chez les plantes à graines.",
+  "when_to_use": "Quand une question porte sur « Plantes à graines » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Plantes à graines” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Plantes à graines",
+    "plantes",
+    "graines",
+    "plantes à graines plantes botanique",
+    "botanique",
+    "plantes a graines"
+  ]
 }

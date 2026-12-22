@@ -1,6 +1,6 @@
 {
   "id": "plt-028-epiphytes-support",
-  "title_fr": "PLT-028 — Plantes épiphytes",
+  "title_fr": "Plantes épiphytes",
   "domain_id": "plants",
   "description_fr": "Une épiphyte pousse sur une autre plante comme support sans nécessairement prélever ses ressources nutritives.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/plt-028-epiphytes-support.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans plantes épiphytes."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans plantes épiphytes.",
+  "image": {
+    "asset_id": "plt-028-epiphytes-support",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une épiphyte pousse sur une autre plante comme support sans nécessairement prélever ses ressources nutritives.",
+  "when_to_use": "Quand une question porte sur « Plantes épiphytes » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Plantes épiphytes” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : une épiphyte pousse sur une autre plante comme support sans nécessairement prélever ses ressources nutritives."
+  ],
+  "search_terms": [
+    "Plantes épiphytes",
+    "plantes",
+    "épiphytes",
+    "plantes épiphytes plantes botanique",
+    "botanique",
+    "epiphytes support",
+    "epiphytes",
+    "support"
+  ]
 }

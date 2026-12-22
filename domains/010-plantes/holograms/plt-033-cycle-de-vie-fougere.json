@@ -1,6 +1,6 @@
 {
   "id": "plt-033-cycle-de-vie-fougere",
-  "title_fr": "PLT-033 — Cycle de vie des fougères",
+  "title_fr": "Cycle de vie des fougères",
   "domain_id": "plants",
   "description_fr": "La fougère adulte est un sporophyte qui forme des spores; le gamétophyte est un prothalle distinct.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/plt-033-cycle-de-vie-fougere.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans cycle de vie des fougères."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans cycle de vie des fougères.",
+  "image": {
+    "asset_id": "plt-033-cycle-de-vie-fougere",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La fougère adulte est un sporophyte qui forme des spores; le gamétophyte est un prothalle distinct.",
+  "when_to_use": "Quand une question porte sur « Cycle de vie des fougères » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Cycle de vie des fougères” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le gamétophyte est un prothalle distinct."
+  ],
+  "search_terms": [
+    "Cycle de vie des fougères",
+    "cycle",
+    "vie",
+    "des",
+    "fougères",
+    "cycle de vie des fougères plantes botanique",
+    "plantes",
+    "botanique",
+    "cycle de vie fougere",
+    "fougere"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "plt-001-cellule-vegetale",
-  "title_fr": "PLT-001 — Cellule végétale",
+  "title_fr": "Cellule végétale",
   "domain_id": "plants",
   "description_fr": "La cellule végétale possède notamment une paroi, une membrane, une grande vacuole et des plastes; toutes ses cellules ne sont pas photosynthétiques.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/plt-001-cellule-vegetale.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans cellule végétale."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans cellule végétale.",
+  "image": {
+    "asset_id": "plt-001-cellule-vegetale",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La cellule végétale possède notamment une paroi, une membrane, une grande vacuole et des plastes; toutes ses cellules ne sont pas photosynthétiques.",
+  "when_to_use": "Quand une question porte sur « Cellule végétale » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Cellule végétale” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : toutes ses cellules ne sont pas photosynthétiques."
+  ],
+  "search_terms": [
+    "Cellule végétale",
+    "cellule",
+    "végétale",
+    "cellule végétale plantes botanique",
+    "plantes",
+    "botanique",
+    "cellule vegetale",
+    "vegetale"
+  ]
 }

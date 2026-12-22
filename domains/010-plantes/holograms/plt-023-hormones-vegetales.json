@@ -1,6 +1,6 @@
 {
   "id": "plt-023-hormones-vegetales",
-  "title_fr": "PLT-023 — Hormones végétales",
+  "title_fr": "Hormones végétales",
   "domain_id": "plants",
   "description_fr": "Les hormones végétales régulent croissance et développement; leurs effets peuvent interagir et dépendent des tissus et conditions.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/plt-023-hormones-vegetales.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans hormones végétales."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans hormones végétales.",
+  "image": {
+    "asset_id": "plt-023-hormones-vegetales",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les hormones végétales régulent croissance et développement; leurs effets peuvent interagir et dépendent des tissus et conditions.",
+  "when_to_use": "Quand une question porte sur « Hormones végétales » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Hormones végétales” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : leurs effets peuvent interagir et dépendent des tissus et conditions."
+  ],
+  "search_terms": [
+    "Hormones végétales",
+    "hormones",
+    "végétales",
+    "hormones végétales plantes botanique",
+    "plantes",
+    "botanique",
+    "hormones vegetales",
+    "vegetales"
+  ]
 }

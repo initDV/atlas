@@ -78,7 +78,7 @@
       "slug": "010-plantes",
       "title_fr": "Plantes et botanique",
       "manifest": "../domains/010-plantes/manifest.json",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "hologram_count": 50
     }
   ]

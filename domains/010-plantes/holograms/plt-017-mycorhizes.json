@@ -1,6 +1,6 @@
 {
   "id": "plt-017-mycorhizes",
-  "title_fr": "PLT-017 — Mycorhizes",
+  "title_fr": "Mycorhizes",
   "domain_id": "plants",
   "description_fr": "Les mycorhizes associent racines et champignons; des échanges de ressources peuvent bénéficier aux deux partenaires selon le contexte.",
   "triggers": [
@@ -9,5 +9,20 @@
   ],
   "svg": "holograms/plt-017-mycorhizes.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans mycorhizes."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans mycorhizes.",
+  "image": {
+    "asset_id": "plt-017-mycorhizes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les mycorhizes associent racines et champignons; des échanges de ressources peuvent bénéficier aux deux partenaires selon le contexte.",
+  "when_to_use": "Quand une question porte sur « Mycorhizes » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Mycorhizes” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : des échanges de ressources peuvent bénéficier aux deux partenaires selon le contexte."
+  ],
+  "search_terms": [
+    "Mycorhizes",
+    "mycorhizes plantes botanique",
+    "plantes",
+    "botanique"
+  ]
 }

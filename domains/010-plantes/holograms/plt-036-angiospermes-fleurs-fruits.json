@@ -1,6 +1,6 @@
 {
   "id": "plt-036-angiospermes-fleurs-fruits",
-  "title_fr": "PLT-036 — Angiospermes",
+  "title_fr": "Angiospermes",
   "domain_id": "plants",
   "description_fr": "Les angiospermes portent des fleurs; leurs ovules se développent dans un ovaire qui contribue souvent au fruit.",
   "triggers": [
@@ -10,5 +10,23 @@
   ],
   "svg": "holograms/plt-036-angiospermes-fleurs-fruits.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans angiospermes."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans angiospermes.",
+  "image": {
+    "asset_id": "plt-036-angiospermes-fleurs-fruits",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les angiospermes portent des fleurs; leurs ovules se développent dans un ovaire qui contribue souvent au fruit.",
+  "when_to_use": "Quand une question porte sur « Angiospermes » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Angiospermes” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : leurs ovules se développent dans un ovaire qui contribue souvent au fruit."
+  ],
+  "search_terms": [
+    "Angiospermes",
+    "angiospermes plantes botanique",
+    "plantes",
+    "botanique",
+    "angiospermes fleurs fruits",
+    "fleurs",
+    "fruits"
+  ]
 }

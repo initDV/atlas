@@ -1,6 +1,6 @@
 {
   "id": "plt-041-germination",
-  "title_fr": "PLT-041 — Germination",
+  "title_fr": "Germination",
   "domain_id": "plants",
   "description_fr": "La germination reprend lorsque les conditions nécessaires à une espèce donnée sont réunies.",
   "triggers": [
@@ -9,5 +9,20 @@
   ],
   "svg": "holograms/plt-041-germination.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans germination."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans germination.",
+  "image": {
+    "asset_id": "plt-041-germination",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La germination reprend lorsque les conditions nécessaires à une espèce donnée sont réunies.",
+  "when_to_use": "Quand une question porte sur « Germination » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Germination” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Germination",
+    "germination plantes botanique",
+    "plantes",
+    "botanique"
+  ]
 }

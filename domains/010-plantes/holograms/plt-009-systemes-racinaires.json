@@ -1,6 +1,6 @@
 {
   "id": "plt-009-systemes-racinaires",
-  "title_fr": "PLT-009 — Systèmes racinaires",
+  "title_fr": "Systèmes racinaires",
   "domain_id": "plants",
   "description_fr": "Les racines pivotantes et fasciculées sont des architectures communes, mais leur distribution n’est pas une règle sans exception.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/plt-009-systemes-racinaires.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans systèmes racinaires."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans systèmes racinaires.",
+  "image": {
+    "asset_id": "plt-009-systemes-racinaires",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les racines pivotantes et fasciculées sont des architectures communes, mais leur distribution n’est pas une règle sans exception.",
+  "when_to_use": "Quand une question porte sur « Systèmes racinaires » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Systèmes racinaires” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les racines pivotantes et fasciculées sont des architectures communes, mais leur distribution n’est pas une règle sans exception."
+  ],
+  "search_terms": [
+    "Systèmes racinaires",
+    "systèmes",
+    "racinaires",
+    "systèmes racinaires plantes botanique",
+    "plantes",
+    "botanique",
+    "systemes racinaires",
+    "systemes"
+  ]
 }

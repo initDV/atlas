@@ -1,6 +1,6 @@
 {
   "id": "plt-027-plantes-aquatiques",
-  "title_fr": "PLT-027 — Plantes aquatiques",
+  "title_fr": "Plantes aquatiques",
   "domain_id": "plants",
   "description_fr": "Les adaptations aux milieux aquatiques ou saturés en eau varient; certaines plantes développent des espaces aériens internes.",
   "triggers": [
@@ -9,5 +9,21 @@
   ],
   "svg": "holograms/plt-027-plantes-aquatiques.svg",
   "research_report": "../../docs/reports/DOMAIN-10-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans plantes aquatiques."
+  "animation_description_fr": "Un trait animé suit la structure botanique présentée dans plantes aquatiques.",
+  "image": {
+    "asset_id": "plt-027-plantes-aquatiques",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les adaptations aux milieux aquatiques ou saturés en eau varient; certaines plantes développent des espaces aériens internes.",
+  "when_to_use": "Quand une question porte sur « Plantes aquatiques » pour comprendre la vie d’une plante. Exemple : « Que faut-il savoir sur “Plantes aquatiques” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : certaines plantes développent des espaces aériens internes."
+  ],
+  "search_terms": [
+    "Plantes aquatiques",
+    "plantes",
+    "aquatiques",
+    "plantes aquatiques plantes botanique",
+    "botanique"
+  ]
 }
