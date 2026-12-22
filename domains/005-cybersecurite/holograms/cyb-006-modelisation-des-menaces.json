@@ -1,6 +1,6 @@
 {
   "id": "cyb-006-modelisation-des-menaces",
-  "title_fr": "CYB-006 — Modélisation des menaces",
+  "title_fr": "Modélisation des menaces",
   "domain_id": "cybersecurity",
   "description_fr": "Une équipe décrit les actifs, frontières de confiance, adversaires et scénarios d’abus afin de prioriser les mesures de sécurité.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-006-modelisation-des-menaces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "La frontière de confiance encadre un service tandis qu’un adversaire reste à l’extérieur."
+  "animation_description_fr": "La frontière de confiance encadre un service tandis qu’un adversaire reste à l’extérieur.",
+  "image": {
+    "asset_id": "cyb-006-modelisation-des-menaces",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une équipe décrit les actifs, frontières de confiance, adversaires et scénarios d’abus afin de prioriser les mesures de sécurité.",
+  "when_to_use": "Quand une question porte sur « Modélisation des menaces » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Modélisation des menaces” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Modélisation des menaces",
+    "modelisation des menaces",
+    "modelisation",
+    "des",
+    "menaces"
+  ]
 }

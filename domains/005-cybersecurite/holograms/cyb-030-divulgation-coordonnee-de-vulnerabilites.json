@@ -1,6 +1,6 @@
 {
   "id": "cyb-030-divulgation-coordonnee-de-vulnerabilites",
-  "title_fr": "CYB-030 — Divulgation coordonnée de vulnérabilités",
+  "title_fr": "Divulgation coordonnée de vulnérabilités",
   "domain_id": "cybersecurity",
   "description_fr": "Un processus de divulgation facilite le signalement, la coordination avec les mainteneurs et la publication d’informations exploitables au bon moment.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-030-divulgation-coordonnee-de-vulnerabilites.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un signalement reste coordonné et confidentiel pendant que le mainteneur prépare un correctif."
+  "animation_description_fr": "Un signalement reste coordonné et confidentiel pendant que le mainteneur prépare un correctif.",
+  "image": {
+    "asset_id": "cyb-030-divulgation-coordonnee-de-vulnerabilites",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un processus de divulgation facilite le signalement, la coordination avec les mainteneurs et la publication d’informations exploitables au bon moment.",
+  "when_to_use": "Quand une question porte sur « Divulgation coordonnée de vulnérabilités » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Divulgation coordonnée de vulnérabilités” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la coordination avec les mainteneurs et la publication d’informations exploitables au bon moment."
+  ],
+  "search_terms": [
+    "Divulgation coordonnée de vulnérabilités",
+    "divulgation coordonnee de vulnerabilites",
+    "divulgation",
+    "coordonnee",
+    "vulnerabilites"
+  ]
 }

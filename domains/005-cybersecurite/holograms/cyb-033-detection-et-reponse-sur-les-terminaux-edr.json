@@ -1,6 +1,6 @@
 {
   "id": "cyb-033-detection-et-reponse-sur-les-terminaux-edr",
-  "title_fr": "CYB-033 — Détection et réponse sur les terminaux (EDR)",
+  "title_fr": "Détection et réponse sur les terminaux (EDR)",
   "domain_id": "cybersecurity",
   "description_fr": "Un EDR collecte des signaux d’activité et peut soutenir l’investigation ou la réponse; ses capacités dépendent du produit et de son déploiement.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/cyb-033-detection-et-reponse-sur-les-terminaux-edr.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un signal d’activité sur un terminal déclenche son isolement du réseau."
+  "animation_description_fr": "Un signal d’activité sur un terminal déclenche son isolement du réseau.",
+  "image": {
+    "asset_id": "cyb-033-detection-et-reponse-sur-les-terminaux-edr",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un EDR collecte des signaux d’activité et peut soutenir l’investigation ou la réponse; ses capacités dépendent du produit et de son déploiement.",
+  "when_to_use": "Quand une question porte sur « Détection et réponse sur les terminaux (EDR) » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Détection et réponse sur les terminaux (EDR)” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : ses capacités dépendent du produit et de son déploiement."
+  ],
+  "search_terms": [
+    "Détection et réponse sur les terminaux (EDR)",
+    "detection et reponse sur les terminaux edr",
+    "detection",
+    "reponse",
+    "sur",
+    "les",
+    "terminaux",
+    "edr"
+  ]
 }

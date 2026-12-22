@@ -40,7 +40,7 @@
     },
     {
       "id": "cyb-007-surface-dattaque",
-      "title_fr": "Surface d’attaque",
+      "title_fr": "Points d’entrée possibles d’un système",
       "thumb": "cyb-007-surface-dattaque.png",
       "weight": 1
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "cyb-012-authentification-multifacteur",
-      "title_fr": "Authentification multifacteur",
+      "title_fr": "Vérification de l’identité multifacteur",
       "thumb": "cyb-012-authentification-multifacteur.png",
       "weight": 1
     },

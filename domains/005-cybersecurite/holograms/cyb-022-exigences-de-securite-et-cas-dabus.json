@@ -1,6 +1,6 @@
 {
   "id": "cyb-022-exigences-de-securite-et-cas-dabus",
-  "title_fr": "CYB-022 — Exigences de sécurité et cas d’abus",
+  "title_fr": "Exigences de sécurité et cas d’abus",
   "domain_id": "cybersecurity",
   "description_fr": "Les exigences décrivent les comportements sûrs attendus et les scénarios d’utilisation malveillante à prévenir ou détecter.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-022-exigences-de-securite-et-cas-dabus.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Le parcours nominal et son embranchement malveillant aboutissent à des contrôles différents."
+  "animation_description_fr": "Le parcours nominal et son embranchement malveillant aboutissent à des contrôles différents.",
+  "image": {
+    "asset_id": "cyb-022-exigences-de-securite-et-cas-dabus",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les exigences décrivent les comportements sûrs attendus et les scénarios d’utilisation malveillante à prévenir ou détecter.",
+  "when_to_use": "Quand une question porte sur « Exigences de sécurité et cas d’abus » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Exigences de sécurité et cas d’abus” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Exigences de sécurité et cas d’abus",
+    "exigences de securite et cas dabus",
+    "exigences",
+    "securite",
+    "cas",
+    "dabus"
+  ]
 }

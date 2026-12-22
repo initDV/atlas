@@ -1,6 +1,6 @@
 {
   "id": "cyb-040-sauvegardes-isolees-et-immuables",
-  "title_fr": "CYB-040 — Sauvegardes isolées et immuables",
+  "title_fr": "Sauvegardes isolées et immuables",
   "domain_id": "cybersecurity",
   "description_fr": "Des copies séparées et protégées contre la modification facilitent la reprise, à condition que restauration et intégrité soient testées.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-040-sauvegardes-isolees-et-immuables.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Une sauvegarde isolée reçoit une copie contrôlée et fournit un chemin de restauration distinct."
+  "animation_description_fr": "Une sauvegarde isolée reçoit une copie contrôlée et fournit un chemin de restauration distinct.",
+  "image": {
+    "asset_id": "cyb-040-sauvegardes-isolees-et-immuables",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des copies séparées et protégées contre la modification facilitent la reprise, à condition que restauration et intégrité soient testées.",
+  "when_to_use": "Quand une question porte sur « Sauvegardes isolées et immuables » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Sauvegardes isolées et immuables” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Sauvegardes isolées et immuables",
+    "sauvegardes isolees et immuables",
+    "sauvegardes",
+    "isolees",
+    "immuables"
+  ]
 }

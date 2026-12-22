@@ -1,6 +1,6 @@
 {
   "id": "cyb-018-identites-de-service-et-de-charge-de-travail",
-  "title_fr": "CYB-018 — Identités de service et de charge de travail",
+  "title_fr": "Identités de service et de charge de travail",
   "domain_id": "cybersecurity",
   "description_fr": "Les services utilisent des identités dédiées, limitées et renouvelables plutôt que des comptes humains partagés.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-018-identites-de-service-et-de-charge-de-travail.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Chaque charge de travail reçoit une identité et un jeton propres, sans compte humain partagé."
+  "animation_description_fr": "Chaque charge de travail reçoit une identité et un jeton propres, sans compte humain partagé.",
+  "image": {
+    "asset_id": "cyb-018-identites-de-service-et-de-charge-de-travail",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les services utilisent des identités dédiées, limitées et renouvelables plutôt que des comptes humains partagés.",
+  "when_to_use": "Quand une question porte sur « Identités de service et de charge de travail » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Identités de service et de charge de travail” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Identités de service et de charge de travail",
+    "identites de service et de charge de travail",
+    "identites",
+    "service",
+    "charge",
+    "travail"
+  ]
 }

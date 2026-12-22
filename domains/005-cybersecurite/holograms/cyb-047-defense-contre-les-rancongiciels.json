@@ -1,6 +1,6 @@
 {
   "id": "cyb-047-defense-contre-les-rancongiciels",
-  "title_fr": "CYB-047 — Défense contre les rançongiciels",
+  "title_fr": "Défense contre les rançongiciels",
   "domain_id": "cybersecurity",
   "description_fr": "La réduction du risque combine prévention, limitation des privilèges, détection, sauvegardes testées et procédures de reprise.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-047-defense-contre-les-rancongiciels.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une branche infectée est isolée pendant qu’une copie saine sert à la restauration."
+  "animation_description_fr": "Une branche infectée est isolée pendant qu’une copie saine sert à la restauration.",
+  "image": {
+    "asset_id": "cyb-047-defense-contre-les-rancongiciels",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La réduction du risque combine prévention, limitation des privilèges, détection, sauvegardes testées et procédures de reprise.",
+  "when_to_use": "Quand une question porte sur « Défense contre les rançongiciels » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Défense contre les rançongiciels” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Défense contre les rançongiciels",
+    "defense contre les rancongiciels",
+    "defense",
+    "contre",
+    "les",
+    "rancongiciels"
+  ]
 }

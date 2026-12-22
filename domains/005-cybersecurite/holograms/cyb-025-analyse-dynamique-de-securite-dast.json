@@ -1,6 +1,6 @@
 {
   "id": "cyb-025-analyse-dynamique-de-securite-dast",
-  "title_fr": "CYB-025 — Analyse dynamique de sécurité (DAST)",
+  "title_fr": "Analyse dynamique de sécurité (DAST)",
   "domain_id": "cybersecurity",
   "description_fr": "L’analyse dynamique teste une application en fonctionnement depuis des entrées observables; sa couverture dépend des scénarios exécutés.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-025-analyse-dynamique-de-securite-dast.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Des requêtes de test entrent dans une application en fonctionnement et produisent des réponses observables."
+  "animation_description_fr": "Des requêtes de test entrent dans une application en fonctionnement et produisent des réponses observables.",
+  "image": {
+    "asset_id": "cyb-025-analyse-dynamique-de-securite-dast",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’analyse dynamique teste une application en fonctionnement depuis des entrées observables; sa couverture dépend des scénarios exécutés.",
+  "when_to_use": "Quand une question porte sur « Analyse dynamique de sécurité (DAST) » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Analyse dynamique de sécurité (DAST)” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : sa couverture dépend des scénarios exécutés."
+  ],
+  "search_terms": [
+    "Analyse dynamique de sécurité (DAST)",
+    "analyse dynamique de securite dast",
+    "analyse",
+    "dynamique",
+    "securite",
+    "dast"
+  ]
 }

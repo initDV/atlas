@@ -1,6 +1,6 @@
 {
   "id": "cyb-028-protection-de-la-chaine-ci-cd",
-  "title_fr": "CYB-028 — Protection de la chaîne CI/CD",
+  "title_fr": "Protection de la chaîne CI/CD",
   "domain_id": "cybersecurity",
   "description_fr": "Les identités, permissions, secrets et agents de construction sont protégés car une chaîne compromise peut produire des artefacts malveillants.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/cyb-028-protection-de-la-chaine-ci-cd.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les étapes CI/CD passent par des barrières d’identité et de livraison distinctes."
+  "animation_description_fr": "Les étapes CI/CD passent par des barrières d’identité et de livraison distinctes.",
+  "image": {
+    "asset_id": "cyb-028-protection-de-la-chaine-ci-cd",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les identités, permissions, secrets et agents de construction sont protégés car une chaîne compromise peut produire des artefacts malveillants.",
+  "when_to_use": "Quand une question porte sur « Protection de la chaîne CI/CD » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Protection de la chaîne CI/CD” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Protection de la chaîne CI/CD",
+    "protection de la chaine ci cd",
+    "protection",
+    "chaine"
+  ]
 }

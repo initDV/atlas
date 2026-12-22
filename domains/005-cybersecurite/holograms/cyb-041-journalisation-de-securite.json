@@ -1,6 +1,6 @@
 {
   "id": "cyb-041-journalisation-de-securite",
-  "title_fr": "CYB-041 — Journalisation de sécurité",
+  "title_fr": "Journalisation de sécurité",
   "domain_id": "cybersecurity",
   "description_fr": "Les journaux utiles à l’investigation nécessitent des événements pertinents, horodatage cohérent, protection contre l’altération et règles de conservation.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/cyb-041-journalisation-de-securite.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Des événements issus de plusieurs sources sont transmis à un registre protégé."
+  "animation_description_fr": "Des événements issus de plusieurs sources sont transmis à un registre protégé.",
+  "image": {
+    "asset_id": "cyb-041-journalisation-de-securite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les journaux utiles à l’investigation nécessitent des événements pertinents, horodatage cohérent, protection contre l’altération et règles de conservation.",
+  "when_to_use": "Quand une question porte sur « Journalisation de sécurité » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Journalisation de sécurité” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Journalisation de sécurité",
+    "journalisation de securite",
+    "journalisation",
+    "securite"
+  ]
 }

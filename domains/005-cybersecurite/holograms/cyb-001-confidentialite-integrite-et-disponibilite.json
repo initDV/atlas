@@ -1,6 +1,6 @@
 {
   "id": "cyb-001-confidentialite-integrite-et-disponibilite",
-  "title_fr": "CYB-001 — Confidentialité, intégrité et disponibilité",
+  "title_fr": "Confidentialité, intégrité et disponibilité",
   "domain_id": "cybersecurity",
   "description_fr": "Le modèle CIA présente trois objectifs de sécurité qui peuvent entrer en tension selon les besoins du système.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-001-confidentialite-integrite-et-disponibilite.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "La triade CIA entoure un actif : confidentialité, intégrité et disponibilité restent des objectifs distincts à équilibrer."
+  "animation_description_fr": "La triade CIA entoure un actif : confidentialité, intégrité et disponibilité restent des objectifs distincts à équilibrer.",
+  "image": {
+    "asset_id": "cyb-001-confidentialite-integrite-et-disponibilite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le modèle CIA présente trois objectifs de sécurité qui peuvent entrer en tension selon les besoins du système.",
+  "when_to_use": "Quand une question porte sur « Confidentialité, intégrité et disponibilité » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Confidentialité, intégrité et disponibilité” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le modèle CIA présente trois objectifs de sécurité qui peuvent entrer en tension selon les besoins du système."
+  ],
+  "search_terms": [
+    "Confidentialité, intégrité et disponibilité",
+    "confidentialite integrite et disponibilite",
+    "confidentialite",
+    "integrite",
+    "disponibilite"
+  ]
 }

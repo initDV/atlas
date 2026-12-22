@@ -38,7 +38,7 @@
       "slug": "005-cybersecurite",
       "title_fr": "Cybersécurité et protection des systèmes",
       "manifest": "../domains/005-cybersecurite/manifest.json",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "hologram_count": 50
     },
     {

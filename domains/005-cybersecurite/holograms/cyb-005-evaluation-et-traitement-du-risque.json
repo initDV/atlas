@@ -1,6 +1,6 @@
 {
   "id": "cyb-005-evaluation-et-traitement-du-risque",
-  "title_fr": "CYB-005 — Évaluation et traitement du risque",
+  "title_fr": "Évaluation et traitement du risque",
   "domain_id": "cybersecurity",
   "description_fr": "L’évaluation estime les scénarios et leurs impacts, puis aide à choisir réduction, transfert, acceptation ou évitement du risque.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-005-evaluation-et-traitement-du-risque.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Une évaluation se ramifie vers quatre options de traitement, plutôt qu’un score isolé."
+  "animation_description_fr": "Une évaluation se ramifie vers quatre options de traitement, plutôt qu’un score isolé.",
+  "image": {
+    "asset_id": "cyb-005-evaluation-et-traitement-du-risque",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’évaluation estime les scénarios et leurs impacts, puis aide à choisir réduction, transfert, acceptation ou évitement du risque.",
+  "when_to_use": "Quand une question porte sur « Évaluation et traitement du risque » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Évaluation et traitement du risque” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Évaluation et traitement du risque",
+    "evaluation et traitement du risque",
+    "evaluation",
+    "traitement",
+    "risque"
+  ]
 }

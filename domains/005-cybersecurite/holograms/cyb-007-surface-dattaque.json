@@ -1,6 +1,6 @@
 {
   "id": "cyb-007-surface-dattaque",
-  "title_fr": "CYB-007 — Surface d’attaque",
+  "title_fr": "Points d’entrée possibles d’un système",
   "domain_id": "cybersecurity",
   "description_fr": "La surface d’attaque regroupe les interfaces, privilèges et dépendances qu’un adversaire pourrait tenter d’exploiter.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/cyb-007-surface-dattaque.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un balayage radar révèle des points d’exposition autour du système."
+  "animation_description_fr": "Un balayage radar révèle des points d’exposition autour du système.",
+  "image": {
+    "asset_id": "cyb-007-surface-dattaque",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’ensemble des points d’entrée possibles regroupe les interfaces, privilèges et dépendances qu’un adversaire pourrait tenter d’exploiter.",
+  "when_to_use": "Quand une question porte sur « Points d’entrée possibles d’un système » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Points d’entrée possibles d’un système” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Points d’entrée possibles d’un système",
+    "surface dattaque",
+    "surface",
+    "dattaque"
+  ]
 }

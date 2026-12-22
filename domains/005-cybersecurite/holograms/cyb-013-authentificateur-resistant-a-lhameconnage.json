@@ -1,6 +1,6 @@
 {
   "id": "cyb-013-authentificateur-resistant-a-lhameconnage",
-  "title_fr": "CYB-013 — Authentificateur résistant à l’hameçonnage",
+  "title_fr": "Authentificateur résistant à l’hameçonnage",
   "domain_id": "cybersecurity",
   "description_fr": "Des mécanismes liés au contexte du site ou du service réduisent le risque de réutilisation d’un code volé, sans supprimer toutes les attaques.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-013-authentificateur-resistant-a-lhameconnage.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un défi lié à l’origine est répondu par une clé d’authentification résistante à l’hameçonnage."
+  "animation_description_fr": "Un défi lié à l’origine est répondu par une clé d’authentification résistante à l’hameçonnage.",
+  "image": {
+    "asset_id": "cyb-013-authentificateur-resistant-a-lhameconnage",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des mécanismes liés au contexte du site ou du service réduisent le risque de réutilisation d’un code volé, sans supprimer toutes les attaques.",
+  "when_to_use": "Quand une question porte sur « Authentificateur résistant à l’hameçonnage » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Authentificateur résistant à l’hameçonnage” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : des mécanismes liés au contexte du site ou du service réduisent le risque de réutilisation d’un code volé, sans supprimer toutes les attaques."
+  ],
+  "search_terms": [
+    "Authentificateur résistant à l’hameçonnage",
+    "authentificateur resistant a lhameconnage",
+    "authentificateur",
+    "resistant",
+    "lhameconnage"
+  ]
 }

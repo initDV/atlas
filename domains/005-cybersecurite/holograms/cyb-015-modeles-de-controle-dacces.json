@@ -1,6 +1,6 @@
 {
   "id": "cyb-015-modeles-de-controle-dacces",
-  "title_fr": "CYB-015 — Modèles de contrôle d’accès",
+  "title_fr": "Modèles de contrôle d’accès",
   "domain_id": "cybersecurity",
   "description_fr": "RBAC associe des permissions à des rôles et ABAC évalue des attributs; leur adéquation dépend de la politique et de son administration.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-015-modeles-de-controle-dacces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Une matrice d’autorisations et des attributs alimentent une décision de contrôle d’accès."
+  "animation_description_fr": "Une matrice d’autorisations et des attributs alimentent une décision de contrôle d’accès.",
+  "image": {
+    "asset_id": "cyb-015-modeles-de-controle-dacces",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "RBAC associe des permissions à des rôles et ABAC évalue des attributs; leur adéquation dépend de la politique et de son administration.",
+  "when_to_use": "Quand une question porte sur « Modèles de contrôle d’accès » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Modèles de contrôle d’accès” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : leur adéquation dépend de la politique et de son administration."
+  ],
+  "search_terms": [
+    "Modèles de contrôle d’accès",
+    "modeles de controle dacces",
+    "modeles",
+    "controle",
+    "dacces"
+  ]
 }

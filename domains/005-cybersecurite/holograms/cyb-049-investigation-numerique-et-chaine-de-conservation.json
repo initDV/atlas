@@ -1,6 +1,6 @@
 {
   "id": "cyb-049-investigation-numerique-et-chaine-de-conservation",
-  "title_fr": "CYB-049 — Investigation numérique et chaîne de conservation",
+  "title_fr": "Investigation numérique et chaîne de conservation",
   "domain_id": "cybersecurity",
   "description_fr": "La collecte préserve l’intégrité, la provenance et la traçabilité des éléments selon les exigences légales et opérationnelles applicables.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-049-investigation-numerique-et-chaine-de-conservation.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une pièce est scellée puis transférée entre responsables avec une trace de garde."
+  "animation_description_fr": "Une pièce est scellée puis transférée entre responsables avec une trace de garde.",
+  "image": {
+    "asset_id": "cyb-049-investigation-numerique-et-chaine-de-conservation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La collecte préserve l’intégrité, la provenance et la traçabilité des éléments selon les exigences légales et opérationnelles applicables.",
+  "when_to_use": "Quand une question porte sur « Investigation numérique et chaîne de conservation » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Investigation numérique et chaîne de conservation” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la collecte préserve l’intégrité, la provenance et la traçabilité des éléments selon les exigences légales et opérationnelles applicables."
+  ],
+  "search_terms": [
+    "Investigation numérique et chaîne de conservation",
+    "investigation numerique et chaine de conservation",
+    "investigation",
+    "numerique",
+    "chaine",
+    "conservation"
+  ]
 }

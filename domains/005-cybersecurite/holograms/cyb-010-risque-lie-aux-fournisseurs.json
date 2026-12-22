@@ -1,6 +1,6 @@
 {
   "id": "cyb-010-risque-lie-aux-fournisseurs",
-  "title_fr": "CYB-010 — Risque lié aux fournisseurs",
+  "title_fr": "Risque lié aux fournisseurs",
   "domain_id": "cybersecurity",
   "description_fr": "L’évaluation d’un fournisseur examine les accès, dépendances, données et obligations partagées, puis prévoit une surveillance adaptée.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-010-risque-lie-aux-fournisseurs.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Des fournisseurs de plusieurs niveaux convergent vers un produit et rendent visible la chaîne de dépendance."
+  "animation_description_fr": "Des fournisseurs de plusieurs niveaux convergent vers un produit et rendent visible la chaîne de dépendance.",
+  "image": {
+    "asset_id": "cyb-010-risque-lie-aux-fournisseurs",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’évaluation d’un fournisseur examine les accès, dépendances, données et obligations partagées, puis prévoit une surveillance adaptée.",
+  "when_to_use": "Quand une question porte sur « Risque lié aux fournisseurs » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Risque lié aux fournisseurs” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Risque lié aux fournisseurs",
+    "risque lie aux fournisseurs",
+    "risque",
+    "lie",
+    "aux",
+    "fournisseurs"
+  ]
 }

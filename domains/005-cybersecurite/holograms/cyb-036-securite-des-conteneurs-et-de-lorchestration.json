@@ -1,6 +1,6 @@
 {
   "id": "cyb-036-securite-des-conteneurs-et-de-lorchestration",
-  "title_fr": "CYB-036 — Sécurité des conteneurs et de l’orchestration",
+  "title_fr": "Sécurité des conteneurs et de l’orchestration",
   "domain_id": "cybersecurity",
   "description_fr": "Images, privilèges, secrets, isolation et plan de contrôle demandent des mesures distinctes selon l’environnement.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-036-securite-des-conteneurs-et-de-lorchestration.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Des conteneurs isolés reposent sur un même hôte et son noyau partagé."
+  "animation_description_fr": "Des conteneurs isolés reposent sur un même hôte et son noyau partagé.",
+  "image": {
+    "asset_id": "cyb-036-securite-des-conteneurs-et-de-lorchestration",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Images, privilèges, secrets, isolation et plan de contrôle demandent des mesures distinctes selon l’environnement.",
+  "when_to_use": "Quand une question porte sur « Sécurité des conteneurs et de l’orchestration » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Sécurité des conteneurs et de l’orchestration” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : images, privilèges, secrets, isolation et plan de contrôle demandent des mesures distinctes selon l’environnement."
+  ],
+  "search_terms": [
+    "Sécurité des conteneurs et de l’orchestration",
+    "securite des conteneurs et de lorchestration",
+    "securite",
+    "des",
+    "conteneurs",
+    "lorchestration"
+  ]
 }

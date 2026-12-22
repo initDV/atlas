@@ -1,6 +1,6 @@
 {
   "id": "cyb-020-revue-periodique-des-acces",
-  "title_fr": "CYB-020 — Revue périodique des accès",
+  "title_fr": "Revue périodique des accès",
   "domain_id": "cybersecurity",
   "description_fr": "Les responsables vérifient que les droits restent nécessaires et retirent les autorisations devenues excessives ou obsolètes.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-020-revue-periodique-des-acces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Une revue d’accès coche les droits valides et met en évidence celui à retirer."
+  "animation_description_fr": "Une revue d’accès coche les droits valides et met en évidence celui à retirer.",
+  "image": {
+    "asset_id": "cyb-020-revue-periodique-des-acces",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les responsables vérifient que les droits restent nécessaires et retirent les autorisations devenues excessives ou obsolètes.",
+  "when_to_use": "Quand une question porte sur « Revue périodique des accès » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Revue périodique des accès” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les responsables vérifient que les droits restent nécessaires et retirent les autorisations devenues excessives ou obsolètes."
+  ],
+  "search_terms": [
+    "Revue périodique des accès",
+    "revue periodique des acces",
+    "revue",
+    "periodique",
+    "des",
+    "acces"
+  ]
 }

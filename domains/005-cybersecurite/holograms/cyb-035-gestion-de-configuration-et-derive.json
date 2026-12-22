@@ -1,6 +1,6 @@
 {
   "id": "cyb-035-gestion-de-configuration-et-derive",
-  "title_fr": "CYB-035 — Gestion de configuration et dérive",
+  "title_fr": "Gestion de configuration et dérive",
   "domain_id": "cybersecurity",
   "description_fr": "La comparaison à une configuration approuvée révèle des changements inattendus, mais une base incorrecte peut automatiser un état non sûr.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-035-gestion-de-configuration-et-derive.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "La comparaison côte à côte révèle un écart entre la configuration approuvée et l’état réel."
+  "animation_description_fr": "La comparaison côte à côte révèle un écart entre la configuration approuvée et l’état réel.",
+  "image": {
+    "asset_id": "cyb-035-gestion-de-configuration-et-derive",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La comparaison à une configuration approuvée révèle des changements inattendus, mais une base incorrecte peut automatiser un état non sûr.",
+  "when_to_use": "Quand une question porte sur « Gestion de configuration et dérive » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Gestion de configuration et dérive” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : mais une base incorrecte peut automatiser un état non sûr."
+  ],
+  "search_terms": [
+    "Gestion de configuration et dérive",
+    "gestion de configuration et derive",
+    "gestion",
+    "configuration",
+    "derive"
+  ]
 }

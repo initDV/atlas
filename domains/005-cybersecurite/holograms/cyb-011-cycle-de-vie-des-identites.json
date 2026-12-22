@@ -1,6 +1,6 @@
 {
   "id": "cyb-011-cycle-de-vie-des-identites",
-  "title_fr": "CYB-011 — Cycle de vie des identités",
+  "title_fr": "Cycle de vie des identités",
   "domain_id": "cybersecurity",
   "description_fr": "La création, modification, suspension et suppression des identités doivent suivre les événements de travail et les responsabilités réelles.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-011-cycle-de-vie-des-identites.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Une ligne de vie distingue arrivée, changement de droits, suspension et retrait de l’identité."
+  "animation_description_fr": "Une ligne de vie distingue arrivée, changement de droits, suspension et retrait de l’identité.",
+  "image": {
+    "asset_id": "cyb-011-cycle-de-vie-des-identites",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La création, modification, suspension et suppression des identités doivent suivre les événements de travail et les responsabilités réelles.",
+  "when_to_use": "Quand une question porte sur « Cycle de vie des identités » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Cycle de vie des identités” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Cycle de vie des identités",
+    "cycle de vie des identites",
+    "cycle",
+    "vie",
+    "des",
+    "identites"
+  ]
 }

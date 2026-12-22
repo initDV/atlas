@@ -1,6 +1,6 @@
 {
   "id": "cyb-009-securite-des-la-conception",
-  "title_fr": "CYB-009 — Sécurité dès la conception",
+  "title_fr": "Sécurité dès la conception",
   "domain_id": "cybersecurity",
   "description_fr": "Les exigences, contrôles et hypothèses de sécurité sont intégrés dès la conception puis réévalués au fil du cycle de vie.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-009-securite-des-la-conception.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Une roue de cycle de vie place un plan de sécurité au centre des étapes du système."
+  "animation_description_fr": "Une roue de cycle de vie place un plan de sécurité au centre des étapes du système.",
+  "image": {
+    "asset_id": "cyb-009-securite-des-la-conception",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les exigences, contrôles et hypothèses de sécurité sont intégrés dès la conception puis réévalués au fil du cycle de vie.",
+  "when_to_use": "Quand une question porte sur « Sécurité dès la conception » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Sécurité dès la conception” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Sécurité dès la conception",
+    "securite des la conception",
+    "securite",
+    "des",
+    "conception"
+  ]
 }

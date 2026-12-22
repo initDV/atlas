@@ -1,6 +1,6 @@
 {
   "id": "cyb-037-modele-de-responsabilite-partagee-du-cloud",
-  "title_fr": "CYB-037 — Modèle de responsabilité partagée du cloud",
+  "title_fr": "Modèle de responsabilité partagée du cloud",
   "domain_id": "cybersecurity",
   "description_fr": "Le fournisseur et le client se répartissent des responsabilités qui varient selon le service, le contrat et la configuration.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-037-modele-de-responsabilite-partagee-du-cloud.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "La couche client et la fondation du fournisseur sont séparées pour clarifier le partage des responsabilités."
+  "animation_description_fr": "La couche client et la fondation du fournisseur sont séparées pour clarifier le partage des responsabilités.",
+  "image": {
+    "asset_id": "cyb-037-modele-de-responsabilite-partagee-du-cloud",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le fournisseur et le client se répartissent des responsabilités qui varient selon le service, le contrat et la configuration.",
+  "when_to_use": "Quand une question porte sur « Modèle de responsabilité partagée du cloud » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Modèle de responsabilité partagée du cloud” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le fournisseur et le client se répartissent des responsabilités qui varient selon le service, le contrat et la configuration."
+  ],
+  "search_terms": [
+    "Modèle de responsabilité partagée du cloud",
+    "modele de responsabilite partagee du cloud",
+    "modele",
+    "responsabilite",
+    "partagee",
+    "cloud"
+  ]
 }

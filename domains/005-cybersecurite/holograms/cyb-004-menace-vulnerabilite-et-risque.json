@@ -1,6 +1,6 @@
 {
   "id": "cyb-004-menace-vulnerabilite-et-risque",
-  "title_fr": "CYB-004 — Menace, vulnérabilité et risque",
+  "title_fr": "Menace, vulnérabilité et risque",
   "domain_id": "cybersecurity",
   "description_fr": "Une menace peut exploiter une vulnérabilité; le risque exprime les conséquences possibles dans un contexte donné.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-004-menace-vulnerabilite-et-risque.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un scénario de menace traverse une matrice probabilité-impact et aboutit à une zone de risque élevée."
+  "animation_description_fr": "Un scénario de menace traverse une matrice probabilité-impact et aboutit à une zone de risque élevée.",
+  "image": {
+    "asset_id": "cyb-004-menace-vulnerabilite-et-risque",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une menace peut exploiter une vulnérabilité; le risque exprime les conséquences possibles dans un contexte donné.",
+  "when_to_use": "Quand une question porte sur « Menace, vulnérabilité et risque » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Menace, vulnérabilité et risque” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le risque exprime les conséquences possibles dans un contexte donné."
+  ],
+  "search_terms": [
+    "Menace, vulnérabilité et risque",
+    "menace vulnerabilite et risque",
+    "menace",
+    "vulnerabilite",
+    "risque"
+  ]
 }

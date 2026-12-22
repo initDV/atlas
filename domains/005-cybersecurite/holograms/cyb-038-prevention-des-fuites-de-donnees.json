@@ -1,6 +1,6 @@
 {
   "id": "cyb-038-prevention-des-fuites-de-donnees",
-  "title_fr": "CYB-038 — Prévention des fuites de données",
+  "title_fr": "Prévention des fuites de données",
   "domain_id": "cybersecurity",
   "description_fr": "Des règles peuvent détecter ou limiter des transferts sensibles, avec un risque de faux positifs et des enjeux de confidentialité.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-038-prevention-des-fuites-de-donnees.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un flux sensible est inspecté puis bloqué lorsqu’il tente de franchir le périmètre."
+  "animation_description_fr": "Un flux sensible est inspecté puis bloqué lorsqu’il tente de franchir le périmètre.",
+  "image": {
+    "asset_id": "cyb-038-prevention-des-fuites-de-donnees",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des règles peuvent détecter ou limiter des transferts sensibles, avec un risque de faux positifs et des enjeux de confidentialité.",
+  "when_to_use": "Quand une question porte sur « Prévention des fuites de données » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Prévention des fuites de données” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : avec un risque de faux positifs et des enjeux de confidentialité."
+  ],
+  "search_terms": [
+    "Prévention des fuites de données",
+    "prevention des fuites de donnees",
+    "prevention",
+    "des",
+    "fuites",
+    "donnees"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cyb-029-signature-et-provenance-des-artefacts",
-  "title_fr": "CYB-029 — Signature et provenance des artefacts",
+  "title_fr": "Signature et provenance des artefacts",
   "domain_id": "cybersecurity",
   "description_fr": "Les signatures et attestations peuvent aider à vérifier l’origine et l’intégrité d’un artefact si les clés et la chaîne de confiance sont gérées correctement.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-029-signature-et-provenance-des-artefacts.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un artefact scellé est relié à sa provenance et à une vérification de signature."
+  "animation_description_fr": "Un artefact scellé est relié à sa provenance et à une vérification de signature.",
+  "image": {
+    "asset_id": "cyb-029-signature-et-provenance-des-artefacts",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les signatures et attestations peuvent aider à vérifier l’origine et l’intégrité d’un artefact si les clés et la chaîne de confiance sont gérées correctement.",
+  "when_to_use": "Quand une question porte sur « Signature et provenance des artefacts » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Signature et provenance des artefacts” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Signature et provenance des artefacts",
+    "signature",
+    "provenance",
+    "des",
+    "artefacts"
+  ]
 }

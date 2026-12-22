@@ -1,6 +1,6 @@
 {
   "id": "cyb-014-federation-didentites-et-sso",
-  "title_fr": "CYB-014 — Fédération d’identités et SSO",
+  "title_fr": "Fédération d’identités et SSO",
   "domain_id": "cybersecurity",
   "description_fr": "La fédération permet à un service de s’appuyer sur une identité fournie par un autre domaine selon des règles de confiance explicites.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-014-federation-didentites-et-sso.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Une assertion traverse un pont de confiance entre fournisseur d’identité et service destinataire."
+  "animation_description_fr": "Une assertion traverse un pont de confiance entre fournisseur d’identité et service destinataire.",
+  "image": {
+    "asset_id": "cyb-014-federation-didentites-et-sso",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La fédération permet à un service de s’appuyer sur une identité fournie par un autre domaine selon des règles de confiance explicites.",
+  "when_to_use": "Quand une question porte sur « Fédération d’identités et SSO » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Fédération d’identités et SSO” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la fédération permet à un service de s’appuyer sur une identité fournie par un autre domaine selon des règles de confiance explicites."
+  ],
+  "search_terms": [
+    "Fédération d’identités et SSO",
+    "federation didentites et sso",
+    "federation",
+    "didentites",
+    "sso"
+  ]
 }

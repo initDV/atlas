@@ -1,6 +1,6 @@
 {
   "id": "cyb-045-recherche-proactive-de-menaces",
-  "title_fr": "CYB-045 — Recherche proactive de menaces",
+  "title_fr": "Recherche proactive de menaces",
   "domain_id": "cybersecurity",
   "description_fr": "Le threat hunting teste des hypothèses dans les données disponibles pour rechercher des activités non détectées par les alertes existantes.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/cyb-045-recherche-proactive-de-menaces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une loupe explore des traces dispersées pour tester une hypothèse de menace."
+  "animation_description_fr": "Une loupe explore des traces dispersées pour tester une hypothèse de menace.",
+  "image": {
+    "asset_id": "cyb-045-recherche-proactive-de-menaces",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le threat hunting teste des hypothèses dans les données disponibles pour rechercher des activités non détectées par les alertes existantes.",
+  "when_to_use": "Quand une question porte sur « Recherche proactive de menaces » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Recherche proactive de menaces” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Recherche proactive de menaces",
+    "recherche",
+    "proactive",
+    "menaces"
+  ]
 }

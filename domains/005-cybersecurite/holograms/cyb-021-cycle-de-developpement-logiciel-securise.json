@@ -1,6 +1,6 @@
 {
   "id": "cyb-021-cycle-de-developpement-logiciel-securise",
-  "title_fr": "CYB-021 — Cycle de développement logiciel sécurisé",
+  "title_fr": "Cycle de développement logiciel sécurisé",
   "domain_id": "cybersecurity",
   "description_fr": "Des activités de sécurité sont planifiées à la conception, au développement, aux tests, à la livraison et à la maintenance.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-021-cycle-de-developpement-logiciel-securise.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Six jalons de développement intègrent des points de contrôle de sécurité."
+  "animation_description_fr": "Six jalons de développement intègrent des points de contrôle de sécurité.",
+  "image": {
+    "asset_id": "cyb-021-cycle-de-developpement-logiciel-securise",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des activités de sécurité sont planifiées à la conception, au développement, aux tests, à la livraison et à la maintenance.",
+  "when_to_use": "Quand une question porte sur « Cycle de développement logiciel sécurisé » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Cycle de développement logiciel sécurisé” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Cycle de développement logiciel sécurisé",
+    "cycle de developpement logiciel securise",
+    "cycle",
+    "developpement",
+    "logiciel",
+    "securise"
+  ]
 }

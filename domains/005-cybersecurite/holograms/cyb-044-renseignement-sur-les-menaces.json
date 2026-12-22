@@ -1,6 +1,6 @@
 {
   "id": "cyb-044-renseignement-sur-les-menaces",
-  "title_fr": "CYB-044 — Renseignement sur les menaces",
+  "title_fr": "Renseignement sur les menaces",
   "domain_id": "cybersecurity",
   "description_fr": "Les indicateurs et analyses de menace doivent être contextualisés, datés et évalués avant d’être utilisés comme décision de blocage.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-044-renseignement-sur-les-menaces.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Des renseignements de sources différentes passent par un filtre de confiance avant l’action."
+  "animation_description_fr": "Des renseignements de sources différentes passent par un filtre de confiance avant l’action.",
+  "image": {
+    "asset_id": "cyb-044-renseignement-sur-les-menaces",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les indicateurs et analyses de menace doivent être contextualisés, datés et évalués avant d’être utilisés comme décision de blocage.",
+  "when_to_use": "Quand une question porte sur « Renseignement sur les menaces » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Renseignement sur les menaces” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Renseignement sur les menaces",
+    "renseignement",
+    "sur",
+    "les",
+    "menaces"
+  ]
 }

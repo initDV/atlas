@@ -1,6 +1,6 @@
 {
   "id": "cyb-031-gestion-des-vulnerabilites-et-correctifs",
-  "title_fr": "CYB-031 — Gestion des vulnérabilités et correctifs",
+  "title_fr": "Gestion des vulnérabilités et correctifs",
   "domain_id": "cybersecurity",
   "description_fr": "Le cycle comprend découverte, priorisation, correction ou mesure compensatoire, vérification et suivi des exceptions.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cyb-031-gestion-des-vulnerabilites-et-correctifs.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un signal de vulnérabilité est trié, corrigé puis retesté dans une boucle de vérification."
+  "animation_description_fr": "Un signal de vulnérabilité est trié, corrigé puis retesté dans une boucle de vérification.",
+  "image": {
+    "asset_id": "cyb-031-gestion-des-vulnerabilites-et-correctifs",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le cycle comprend découverte, priorisation, correction ou mesure compensatoire, vérification et suivi des exceptions.",
+  "when_to_use": "Quand une question porte sur « Gestion des vulnérabilités et correctifs » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Gestion des vulnérabilités et correctifs” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Gestion des vulnérabilités et correctifs",
+    "gestion des vulnerabilites et correctifs",
+    "gestion",
+    "des",
+    "vulnerabilites",
+    "correctifs"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cyb-046-hameconnage-et-ingenierie-sociale",
-  "title_fr": "CYB-046 — Hameçonnage et ingénierie sociale",
+  "title_fr": "Hameçonnage et ingénierie sociale",
   "domain_id": "cybersecurity",
   "description_fr": "La prévention combine vérification des demandes, signalement simple et contrôles techniques; la sensibilisation seule ne suffit pas.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-046-hameconnage-et-ingenierie-sociale.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Un courriel suspect est identifié puis envoyé vers un canal de signalement."
+  "animation_description_fr": "Un courriel suspect est identifié puis envoyé vers un canal de signalement.",
+  "image": {
+    "asset_id": "cyb-046-hameconnage-et-ingenierie-sociale",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La prévention combine vérification des demandes, signalement simple et contrôles techniques; la sensibilisation seule ne suffit pas.",
+  "when_to_use": "Quand une question porte sur « Hameçonnage et ingénierie sociale » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Hameçonnage et ingénierie sociale” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la sensibilisation seule ne suffit pas."
+  ],
+  "search_terms": [
+    "Hameçonnage et ingénierie sociale",
+    "hameconnage et ingenierie sociale",
+    "hameconnage",
+    "ingenierie",
+    "sociale"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cyb-003-classification-de-linformation",
-  "title_fr": "CYB-003 — Classification de l’information",
+  "title_fr": "Classification de l’information",
   "domain_id": "cybersecurity",
   "description_fr": "Une classification attribue des niveaux de sensibilité et guide les règles de traitement, d’accès et de conservation.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/cyb-003-classification-de-linformation.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Des enveloppes imbriquées illustrent des niveaux croissants de sensibilité, sans prétendre imposer une politique unique."
+  "animation_description_fr": "Des enveloppes imbriquées illustrent des niveaux croissants de sensibilité, sans prétendre imposer une politique unique.",
+  "image": {
+    "asset_id": "cyb-003-classification-de-linformation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une classification attribue des niveaux de sensibilité et guide les règles de traitement, d’accès et de conservation.",
+  "when_to_use": "Quand une question porte sur « Classification de l’information » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Classification de l’information” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Classification de l’information",
+    "classification de linformation",
+    "classification",
+    "linformation"
+  ]
 }

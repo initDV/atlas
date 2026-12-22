@@ -1,6 +1,6 @@
 {
   "id": "cyb-008-defense-en-profondeur",
-  "title_fr": "CYB-008 — Défense en profondeur",
+  "title_fr": "Défense en profondeur",
   "domain_id": "cybersecurity",
   "description_fr": "Plusieurs contrôles complémentaires réduisent la dépendance à une unique barrière, sans garantir à eux seuls l’absence d’incident.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/cyb-008-defense-en-profondeur.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Trois enceintes concentriques imposent plusieurs contrôles avant d’atteindre l’actif central."
+  "animation_description_fr": "Trois enceintes concentriques imposent plusieurs contrôles avant d’atteindre l’actif central.",
+  "image": {
+    "asset_id": "cyb-008-defense-en-profondeur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Plusieurs contrôles complémentaires réduisent la dépendance à une unique barrière, sans garantir à eux seuls l’absence d’incident.",
+  "when_to_use": "Quand une question porte sur « Défense en profondeur » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Défense en profondeur” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : plusieurs contrôles complémentaires réduisent la dépendance à une unique barrière, sans garantir à eux seuls l’absence d’incident."
+  ],
+  "search_terms": [
+    "Défense en profondeur",
+    "defense en profondeur",
+    "defense",
+    "profondeur"
+  ]
 }

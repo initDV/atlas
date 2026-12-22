@@ -1,6 +1,6 @@
 {
   "id": "cyb-016-gestion-des-acces-privilegies-pam",
-  "title_fr": "CYB-016 — Gestion des accès privilégiés (PAM)",
+  "title_fr": "Gestion des accès privilégiés (PAM)",
   "domain_id": "cybersecurity",
   "description_fr": "Les comptes à privilèges sont isolés, surveillés et administrés avec des contrôles renforcés et des sessions traçables.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/cyb-016-gestion-des-acces-privilegies-pam.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un administrateur franchit un coffre PAM avant d’atteindre la ressource privilégiée."
+  "animation_description_fr": "Un administrateur franchit un coffre PAM avant d’atteindre la ressource privilégiée.",
+  "image": {
+    "asset_id": "cyb-016-gestion-des-acces-privilegies-pam",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les comptes à privilèges sont isolés, surveillés et administrés avec des contrôles renforcés et des sessions traçables.",
+  "when_to_use": "Quand une question porte sur « Gestion des accès privilégiés (PAM) » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Gestion des accès privilégiés (PAM)” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : surveillés et administrés avec des contrôles renforcés et des sessions traçables."
+  ],
+  "search_terms": [
+    "Gestion des accès privilégiés (PAM)",
+    "gestion des acces privilegies pam",
+    "gestion",
+    "des",
+    "acces",
+    "privilegies",
+    "pam"
+  ]
 }

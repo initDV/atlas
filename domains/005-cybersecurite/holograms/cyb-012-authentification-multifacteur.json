@@ -1,6 +1,6 @@
 {
   "id": "cyb-012-authentification-multifacteur",
-  "title_fr": "CYB-012 — Authentification multifacteur",
+  "title_fr": "Vérification de l’identité multifacteur",
   "domain_id": "cybersecurity",
   "description_fr": "L’authentification multifacteur combine des facteurs distincts; plusieurs secrets du même type ne constituent pas nécessairement plusieurs facteurs.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/cyb-012-authentification-multifacteur.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un appareil et une clé matérielle apportent deux facteurs distincts à l’ouverture du compte."
+  "animation_description_fr": "Un appareil et une clé matérielle apportent deux facteurs distincts à l’ouverture du compte.",
+  "image": {
+    "asset_id": "cyb-012-authentification-multifacteur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’authentification multifacteur combine des facteurs distincts; plusieurs secrets du même type ne constituent pas nécessairement plusieurs facteurs.",
+  "when_to_use": "Quand une question porte sur « Vérification de l’identité multifacteur » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Vérification de l’identité multifacteur” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : plusieurs secrets du même type ne constituent pas nécessairement plusieurs facteurs."
+  ],
+  "search_terms": [
+    "Vérification de l’identité multifacteur",
+    "authentification multifacteur",
+    "authentification",
+    "multifacteur"
+  ]
 }

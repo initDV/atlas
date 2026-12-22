@@ -1,6 +1,6 @@
 {
   "id": "cyb-050-continuite-reprise-et-exercices",
-  "title_fr": "CYB-050 — Continuité, reprise et exercices",
+  "title_fr": "Continuité, reprise et exercices",
   "domain_id": "cybersecurity",
   "description_fr": "Des objectifs de reprise et des exercices vérifient que les personnes, procédures et systèmes peuvent maintenir ou restaurer les activités essentielles.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/cyb-050-continuite-reprise-et-exercices.svg",
   "research_report": "../../docs/reports/DOMAIN-5-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Un service bascule vers un site secondaire pour maintenir les fonctions essentielles."
+  "animation_description_fr": "Un service bascule vers un site secondaire pour maintenir les fonctions essentielles.",
+  "image": {
+    "asset_id": "cyb-050-continuite-reprise-et-exercices",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des objectifs de reprise et des exercices vérifient que les personnes, procédures et systèmes peuvent maintenir ou restaurer les activités essentielles.",
+  "when_to_use": "Quand une question porte sur « Continuité, reprise et exercices » dans une situation de sécurité. Exemple : « Que faut-il savoir sur “Continuité, reprise et exercices” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Continuité, reprise et exercices",
+    "continuite reprise et exercices",
+    "continuite",
+    "reprise",
+    "exercices"
+  ]
 }
