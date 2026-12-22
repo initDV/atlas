@@ -1,6 +1,6 @@
 {
   "id": "cpu-049-atomiques-barrieres-memoire",
-  "title_fr": "CPU-049 — Atomique et barrière",
+  "title_fr": "Mise à jour atomique et ordre mémoire",
   "domain_id": "processor",
   "description_fr": "Une mise à jour atomique apparaît comme un seul changement; une barrière impose séparément l'ordre des accès mémoire.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-049-atomiques-barrieres-memoire.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "La capsule de mise à jour se soulève d'un seul mouvement; les trois marqueurs franchissent ensuite le seuil un par un."
+  "animation_description_fr": "La capsule de mise à jour se soulève d'un seul mouvement; les trois marqueurs franchissent ensuite le seuil un par un.",
+  "image": {
+    "asset_id": "cpu-049-atomiques-barrieres-memoire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une opération atomique évite une mise à jour partielle; une barrière règle l’ordre des accès mémoire.",
+  "when_to_use": "« Quelle différence entre une opération atomique et une barrière mémoire ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Mise à jour atomique et ordre mémoire",
+    "opération atomique",
+    "barrière mémoire",
+    "ordre des accès mémoire"
+  ]
 }

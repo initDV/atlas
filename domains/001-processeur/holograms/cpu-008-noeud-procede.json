@@ -1,6 +1,6 @@
 {
   "id": "cpu-008-noeud-procede",
-  "title_fr": "CPU-008 — Nœud de procédé et nanomètres",
+  "title_fr": "La taille de fabrication des puces",
   "domain_id": "processor",
   "description_fr": "Un nom de génération ne correspond pas à une unique dimension physique du transistor.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cpu-008-noeud-procede.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les noms de générations défilent au-dessus de transistors de tailles différentes pour dissocier nom et mesure."
+  "animation_description_fr": "Les noms de générations défilent au-dessus de transistors de tailles différentes pour dissocier nom et mesure.",
+  "image": {
+    "asset_id": "cpu-008-noeud-procede",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le nombre de nanomètres désigne une génération de fabrication; il ne mesure pas une seule partie de la puce.",
+  "when_to_use": "« Que signifie la mention “3 nanomètres” dans le nom d’un processeur ? »",
+  "pitfalls": [
+    "Ne pas l’utiliser pour une longueur ordinaire en nanomètres ou la taille physique du processeur."
+  ],
+  "search_terms": [
+    "nanomètres",
+    "taille de fabrication",
+    "génération de puce",
+    "procédé de fabrication",
+    "nœud technologique",
+    "3 nm"
+  ]
 }

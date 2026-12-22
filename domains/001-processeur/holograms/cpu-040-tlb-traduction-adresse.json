@@ -1,6 +1,6 @@
 {
   "id": "cpu-040-tlb-traduction-adresse",
-  "title_fr": "CPU-040 — TLB et traduction d'adresse",
+  "title_fr": "Traduire les adresses avec le TLB",
   "domain_id": "processor",
   "description_fr": "Le TLB peut fournir une traduction virtuelle-physique déjà mémorisée; sur un défaut, un parcours des tables de pages fournit une traduction, selon l'architecture.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-040-tlb-traduction-adresse.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le TLB renvoie le cadre sur un hit ou lance la marche de tables après un défaut."
+  "animation_description_fr": "Le TLB renvoie le cadre sur un hit ou lance la marche de tables après un défaut.",
+  "image": {
+    "asset_id": "cpu-040-tlb-traduction-adresse",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le TLB garde des traductions récentes entre adresses virtuelles et adresses physiques.",
+  "when_to_use": "« Comment le processeur traduit-il une adresse virtuelle ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Traduire les adresses avec le TLB",
+    "TLB · adresse virtuelle · table de pages · cadre physique"
+  ]
 }

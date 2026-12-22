@@ -1,6 +1,6 @@
 {
   "id": "cpu-057-intel-core-amd-ryzen",
-  "title_fr": "CPU-057 — Familles Intel et AMD",
+  "title_fr": "Les familles Intel Core et AMD Ryzen",
   "domain_id": "processor",
   "description_fr": "Intel Core et AMD Ryzen regroupent des générations et modèles différents; leurs caractéristiques varient selon le produit.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-057-intel-core-amd-ryzen.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Les silhouettes des familles Intel et AMD s'agrandissent à tour de rôle pour comparer leurs générations."
+  "animation_description_fr": "Les silhouettes des familles Intel et AMD s'agrandissent à tour de rôle pour comparer leurs générations.",
+  "image": {
+    "asset_id": "cpu-057-intel-core-amd-ryzen",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Intel Core et AMD Ryzen sont des familles de processeurs déclinées en plusieurs modèles.",
+  "when_to_use": "« Comment comparer les familles Intel Core et AMD Ryzen ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Les familles Intel Core et AMD Ryzen",
+    "processeur Intel Core",
+    "processeur AMD Ryzen",
+    "familles x86"
+  ]
 }

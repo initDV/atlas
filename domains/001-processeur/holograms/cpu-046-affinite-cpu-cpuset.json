@@ -1,6 +1,6 @@
 {
   "id": "cpu-046-affinite-cpu-cpuset",
-  "title_fr": "CPU-046 — Affinité CPU et cpuset",
+  "title_fr": "Limiter les cœurs autorisés",
   "domain_id": "processor",
   "description_fr": "L'affinité limite les processeurs admissibles d'un thread; les contraintes effectives dépendent aussi des processeurs disponibles et du cpuset.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-046-affinite-cpu-cpuset.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le masque filtre les processeurs interdits et ne laisse actifs que les cœurs admissibles."
+  "animation_description_fr": "Le masque filtre les processeurs interdits et ne laisse actifs que les cœurs admissibles.",
+  "image": {
+    "asset_id": "cpu-046-affinite-cpu-cpuset",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’affinité limite les cœurs sur lesquels un fil est autorisé à s’exécuter.",
+  "when_to_use": "« Comment limiter un fil à certains cœurs ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Limiter les cœurs autorisés",
+    "thread autorisé",
+    "masque processeur",
+    "cœurs disponibles"
+  ]
 }

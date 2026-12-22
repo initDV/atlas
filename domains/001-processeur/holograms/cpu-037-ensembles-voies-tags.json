@@ -1,6 +1,6 @@
 {
   "id": "cpu-037-ensembles-voies-tags",
-  "title_fr": "CPU-037 — Ensembles, voies et étiquettes",
+  "title_fr": "Organiser un cache en ensembles",
   "domain_id": "processor",
   "description_fr": "Modèle set-associative : l'index choisit un ensemble, plusieurs tags de voies sont comparés et un hit sélectionne la ligne.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-037-ensembles-voies-tags.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "L’index sélectionne un ensemble, les tags des voies sont comparés et la voie gagnante s’ouvre."
+  "animation_description_fr": "L’index sélectionne un ensemble, les tags des voies sont comparés et la voie gagnante s’ouvre.",
+  "image": {
+    "asset_id": "cpu-037-ensembles-voies-tags",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un cache associatif répartit les données en ensembles et compare plusieurs étiquettes.",
+  "when_to_use": "« Comment un cache choisit-il l’endroit où ranger une donnée ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Organiser un cache en ensembles",
+    "cache set associative ensembles voies tags index offset"
+  ]
 }

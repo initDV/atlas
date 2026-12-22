@@ -1,6 +1,6 @@
 {
   "id": "cpu-041-travail-parallele-coeurs",
-  "title_fr": "CPU-041 — Travail parallèle sur plusieurs cœurs",
+  "title_fr": "Partager le travail entre cœurs",
   "domain_id": "processor",
   "description_fr": "Une région de travail parallèle peut être répartie entre plusieurs threads et cœurs, puis rejoindre une étape de synchronisation.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-041-travail-parallele-coeurs.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le travail se divise entre threads, s’exécute en parallèle puis se rejoint à la barrière."
+  "animation_description_fr": "Le travail se divise entre threads, s’exécute en parallèle puis se rejoint à la barrière.",
+  "image": {
+    "asset_id": "cpu-041-travail-parallele-coeurs",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Plusieurs cœurs peuvent exécuter différentes parties d’un travail en parallèle.",
+  "when_to_use": "« Comment répartir un travail sur plusieurs cœurs ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Partager le travail entre cœurs",
+    "Travail · threads · cœurs · synchronisation"
+  ]
 }

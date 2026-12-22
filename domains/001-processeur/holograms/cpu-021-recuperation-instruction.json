@@ -1,6 +1,6 @@
 {
   "id": "cpu-021-recuperation-instruction",
-  "title_fr": "CPU-021 — Récupération d'instruction",
+  "title_fr": "Lire une instruction",
   "domain_id": "processor",
   "description_fr": "Le fetch présente le PC à l'interface d'instructions, reçoit un mot valide ou attend, puis continue ou redirige le flot.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-021-recuperation-instruction.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le fetch demande l’instruction au PC, attend la réponse valide ou repart vers la cible du saut."
+  "animation_description_fr": "Le fetch demande l’instruction au PC, attend la réponse valide ou repart vers la cible du saut.",
+  "image": {
+    "asset_id": "cpu-021-recuperation-instruction",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le processeur va chercher l’instruction située à l’adresse indiquée par le PC.",
+  "when_to_use": "« Que se passe-t-il quand le processeur va chercher une instruction ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Lire une instruction",
+    "instruction fetch PC mémoire cache réponse"
+  ]
 }

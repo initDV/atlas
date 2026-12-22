@@ -1,6 +1,6 @@
 {
   "id": "cpu-062-ring-mesh-fabric",
-  "title_fr": "CPU-062 — Anneau, mesh ou fabric",
+  "title_fr": "Relier les blocs du processeur",
   "domain_id": "processor",
   "description_fr": "Des topologies différentes relient les cœurs et les autres blocs d’un processeur.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-062-ring-mesh-fabric.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-02.md",
-  "animation_description_fr": "Un marqueur se déplace entre des nœuds pour comparer les chemins en boucle, grille et fabric."
+  "animation_description_fr": "Un marqueur se déplace entre des nœuds pour comparer les chemins en boucle, grille et fabric.",
+  "image": {
+    "asset_id": "cpu-062-ring-mesh-fabric",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un anneau, un maillage ou un fabric relie les cœurs et les blocs d’un processeur.",
+  "when_to_use": "« Comment les cœurs communiquent-ils dans un processeur ? »",
+  "pitfalls": [
+    "La connexion ou la compatibilité dépend de la plateforme et du modèle exact des composants."
+  ],
+  "search_terms": [
+    "Relier les blocs du processeur",
+    "interconnexion anneau mesh réseau sur puce"
+  ]
 }

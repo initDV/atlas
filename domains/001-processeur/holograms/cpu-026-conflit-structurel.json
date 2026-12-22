@@ -1,6 +1,6 @@
 {
   "id": "cpu-026-conflit-structurel",
-  "title_fr": "CPU-026 — Conflit structurel",
+  "title_fr": "Une ressource déjà occupée",
   "domain_id": "processor",
   "description_fr": "Deux opérations réclament la même ressource au même instant; l'arbitre fait attendre une requête.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-026-conflit-structurel.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Une requête attend dans la file puis avance quand l'arbitre libère l'unique port."
+  "animation_description_fr": "Une requête attend dans la file puis avance quand l'arbitre libère l'unique port.",
+  "image": {
+    "asset_id": "cpu-026-conflit-structurel",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un conflit survient lorsque plusieurs opérations demandent la même ressource au même moment.",
+  "when_to_use": "« Pourquoi une opération doit-elle parfois attendre une ressource occupée ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Une ressource déjà occupée",
+    "ressource processeur occupée",
+    "deux requêtes simultanées",
+    "attente du pipeline"
+  ]
 }

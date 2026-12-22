@@ -1,6 +1,6 @@
 {
   "id": "cpu-051-isa-microarchitecture",
-  "title_fr": "CPU-051 — Jeu d'instructions et microarchitecture",
+  "title_fr": "Instructions et organisation interne",
   "domain_id": "processor",
   "description_fr": "L'ISA définit le contrat visible par le logiciel; chaque microarchitecture peut l'implémenter avec une organisation interne différente.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-051-isa-microarchitecture.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une instruction de l’ISA se traduit en chemins internes différents selon la microarchitecture."
+  "animation_description_fr": "Une instruction de l’ISA se traduit en chemins internes différents selon la microarchitecture.",
+  "image": {
+    "asset_id": "cpu-051-isa-microarchitecture",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’ISA décrit les instructions visibles par les logiciels; la microarchitecture explique comment la puce les réalise.",
+  "when_to_use": "« Quelle différence entre les instructions d’un processeur et sa conception interne ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Instructions et organisation interne",
+    "ISA · registres · décodage · unités d'exécution"
+  ]
 }

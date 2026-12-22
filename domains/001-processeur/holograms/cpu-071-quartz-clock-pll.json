@@ -1,6 +1,6 @@
 {
   "id": "cpu-071-quartz-clock-pll",
-  "title_fr": "CPU-071 — Quartz, horloge et PLL",
+  "title_fr": "Créer et régler l’horloge",
   "domain_id": "processor",
   "description_fr": "Une référence stable pilote une boucle PLL qui ajuste et verrouille une horloge plus rapide.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-071-quartz-clock-pll.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-03.md",
-  "animation_description_fr": "La boucle de retour compare le signal à la référence tandis que le PLL verrouille une horloge de sortie."
+  "animation_description_fr": "La boucle de retour compare le signal à la référence tandis que le PLL verrouille une horloge de sortie.",
+  "image": {
+    "asset_id": "cpu-071-quartz-clock-pll",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un quartz fournit une référence d’horloge qu’une PLL peut multiplier et stabiliser.",
+  "when_to_use": "« Comment une horloge de processeur obtient-elle sa fréquence ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Créer et régler l’horloge",
+    "quartz oscillateur horloge PLL référence fréquence CPU"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cpu-014-unite-controle",
-  "title_fr": "CPU-014 — Unité de contrôle",
+  "title_fr": "Commander les opérations",
   "domain_id": "processor",
   "description_fr": "Le décodeur interprète une instruction et pilote les sélections, opérations et autorisations d'écriture d'un cœur pédagogique.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-014-unite-controle.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le décodeur sélectionne une opération puis active les commandes correspondantes du cœur."
+  "animation_description_fr": "Le décodeur sélectionne une opération puis active les commandes correspondantes du cœur.",
+  "image": {
+    "asset_id": "cpu-014-unite-controle",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’unité de contrôle lit une instruction et commande les opérations du cœur.",
+  "when_to_use": "« Comment une instruction commande-t-elle les autres blocs du processeur ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Commander les opérations",
+    "unité contrôle decoder signaux chemin données RISC-V"
+  ]
 }

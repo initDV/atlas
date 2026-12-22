@@ -1,6 +1,6 @@
 {
   "id": "cpu-023-format-instruction-binaire",
-  "title_fr": "CPU-023 — Champs d'instruction",
+  "title_fr": "Les parties d’une instruction",
   "domain_id": "processor",
   "description_fr": "Un encodage RISC-V R-type répartit 32 bits entre opcode, destination, fonction et registres source; les champs dépendent du format.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-023-format-instruction-binaire.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les champs de l'instruction se soulèvent l'un après l'autre, révélant les limites et les largeurs du format R."
+  "animation_description_fr": "Les champs de l'instruction se soulèvent l'un après l'autre, révélant les limites et les largeurs du format R.",
+  "image": {
+    "asset_id": "cpu-023-format-instruction-binaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une instruction binaire est composée de champs qui indiquent l’opération et les registres concernés.",
+  "when_to_use": "« Quelles informations sont encodées dans une instruction ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Les parties d’une instruction",
+    "champs d'instruction",
+    "format RISC-V R-type",
+    "opcode et registres"
+  ]
 }

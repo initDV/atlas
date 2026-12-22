@@ -1,6 +1,6 @@
 {
   "id": "cpu-043-coeurs-performance-efficacite",
-  "title_fr": "CPU-043 — Cœurs de performance et d'efficacité",
+  "title_fr": "Cœurs rapides et cœurs économes",
   "domain_id": "processor",
   "description_fr": "Sur une plateforme hétérogène, des cœurs de capacités différentes peuvent recevoir des tâches selon les besoins et les politiques de l'ordonnanceur.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-043-coeurs-performance-efficacite.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "La charge sélectionnée rejoint le cœur dont la capacité disponible convient au travail."
+  "animation_description_fr": "La charge sélectionnée rejoint le cœur dont la capacité disponible convient au travail.",
+  "image": {
+    "asset_id": "cpu-043-coeurs-performance-efficacite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Certains processeurs combinent des cœurs rapides et des cœurs plus économes en énergie.",
+  "when_to_use": "« Pourquoi certains processeurs combinent-ils des cœurs rapides et économes ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Cœurs rapides et cœurs économes",
+    "cœur rapide",
+    "cœur économe",
+    "charge du processeur"
+  ]
 }

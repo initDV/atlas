@@ -1,6 +1,6 @@
 {
   "id": "cpu-035-cache-miss-isometrique",
-  "title_fr": "CPU-035 — Parcours d'un défaut de cache",
+  "title_fr": "Chercher une donnée absente du cache",
   "domain_id": "processor",
   "description_fr": "La requête manquante progresse de L1 vers les niveaux lointains et la RAM.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-035-cache-miss-isometrique.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "La requête manquée descend les niveaux de cache jusqu’à la mémoire puis remonte avec la ligne."
+  "animation_description_fr": "La requête manquée descend les niveaux de cache jusqu’à la mémoire puis remonte avec la ligne.",
+  "image": {
+    "asset_id": "cpu-035-cache-miss-isometrique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Lors d’un défaut de cache, le processeur cherche la donnée dans des niveaux de mémoire plus éloignés.",
+  "when_to_use": "« Où le processeur cherche-t-il une donnée absente du cache ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Chercher une donnée absente du cache",
+    "donnée absente du cache",
+    "recherche dans la mémoire",
+    "cache introuvable"
+  ]
 }

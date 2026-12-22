@@ -1,6 +1,6 @@
 {
   "id": "cpu-001-system-overview",
-  "title_fr": "CPU-001 — Processeur dans un ordinateur",
+  "title_fr": "Les composants d’un ordinateur",
   "domain_id": "processor",
   "description_fr": "Package CPU, DIMM, carte graphique à ventilateurs, SSD M.2 et carte mère reliés par leurs chemins de données.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/cpu-001-system-overview.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "Les signaux quittent le processeur vers la mémoire, le GPU et le stockage pour montrer leurs échanges."
+  "animation_description_fr": "Les signaux quittent le processeur vers la mémoire, le GPU et le stockage pour montrer leurs échanges.",
+  "image": {
+    "asset_id": "cpu-001-system-overview",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un ordinateur rassemble un processeur, de la mémoire, une carte graphique et un disque qui échangent des informations.",
+  "when_to_use": "« Comment les composants d’un ordinateur travaillent-ils ensemble ? »",
+  "pitfalls": [
+    "Ne pas l’utiliser si le texte ne parle que d’un composant isolé, comme le disque ou la carte graphique."
+  ],
+  "search_terms": [
+    "ordinateur",
+    "processeur",
+    "mémoire",
+    "carte graphique",
+    "disque",
+    "carte mère",
+    "composants"
+  ]
 }

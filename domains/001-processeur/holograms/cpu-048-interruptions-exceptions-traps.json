@@ -1,6 +1,6 @@
 {
   "id": "cpu-048-interruptions-exceptions-traps",
-  "title_fr": "CPU-048 — Interruptions et exceptions",
+  "title_fr": "Réagir aux interruptions et exceptions",
   "domain_id": "processor",
   "description_fr": "Une exception liée à l'instruction et une interruption externe suivent des voies distinctes vers le gestionnaire de traps.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-048-interruptions-exceptions-traps.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le sélecteur pivote entre la cause liée à l'instruction et l'événement externe avant de diriger chacun vers le gestionnaire."
+  "animation_description_fr": "Le sélecteur pivote entre la cause liée à l'instruction et l'événement externe avant de diriger chacun vers le gestionnaire.",
+  "image": {
+    "asset_id": "cpu-048-interruptions-exceptions-traps",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une interruption ou une exception détourne le processeur vers un gestionnaire adapté.",
+  "when_to_use": "« Quelle différence entre une interruption et une exception ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Réagir aux interruptions et exceptions",
+    "interruption processeur",
+    "exception synchrone",
+    "gestionnaire de traps"
+  ]
 }

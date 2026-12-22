@@ -1,6 +1,6 @@
 {
   "id": "cpu-092-choose-by-workload",
-  "title_fr": "CPU-092 — Choisir un CPU selon l’usage",
+  "title_fr": "Choisir un processeur selon ses besoins",
   "domain_id": "processor",
   "description_fr": "Comparer des processeurs avec des charges et des mesures qui ressemblent au travail réellement prévu.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-092-choose-by-workload.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-07.md",
-  "animation_description_fr": "Des profils d’usage différents mettent en évidence des métriques distinctes plutôt qu’un score global unique."
+  "animation_description_fr": "Des profils d’usage différents mettent en évidence des métriques distinctes plutôt qu’un score global unique.",
+  "image": {
+    "asset_id": "cpu-092-choose-by-workload",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le meilleur processeur dépend des tâches réelles et des critères de choix.",
+  "when_to_use": "« Quel processeur choisir pour les tâches que l’on fait vraiment ? »",
+  "pitfalls": [
+    "Un seul score ne détermine pas le meilleur choix pour tous les usages."
+  ],
+  "search_terms": [
+    "Choisir un processeur selon ses besoins",
+    "choisir CPU processeur usage jeu compilation création bureautique serveur benchmarks"
+  ]
 }

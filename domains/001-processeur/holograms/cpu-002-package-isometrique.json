@@ -1,6 +1,6 @@
 {
   "id": "cpu-002-package-isometrique",
-  "title_fr": "CPU-002 — Boîtier et couches internes",
+  "title_fr": "Les couches d’un processeur",
   "domain_id": "processor",
   "description_fr": "Vue éclatée isométrique du capot thermique, du die, du substrat et des contacts.",
   "triggers": [
@@ -10,5 +10,23 @@
   ],
   "svg": "holograms/cpu-002-package-isometrique.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "Les couches du boîtier se soulèvent l’une après l’autre pour révéler le die et ses contacts."
+  "animation_description_fr": "Les couches du boîtier se soulèvent l’une après l’autre pour révéler le die et ses contacts.",
+  "image": {
+    "asset_id": "cpu-002-package-isometrique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un processeur réunit une puce de calcul, un support et une plaque qui aide à évacuer la chaleur.",
+  "when_to_use": "« Qu’y a-t-il sous la plaque métallique d’un processeur ? »",
+  "pitfalls": [
+    "Ne pas l’utiliser pour les couches d’un logiciel ou le boîtier d’un appareil sans lien avec un processeur."
+  ],
+  "search_terms": [
+    "processeur",
+    "puce",
+    "support",
+    "couches",
+    "plaque métallique",
+    "dissipateur",
+    "chaleur"
+  ]
 }

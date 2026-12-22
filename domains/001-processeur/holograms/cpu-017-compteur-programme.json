@@ -1,6 +1,6 @@
 {
   "id": "cpu-017-compteur-programme",
-  "title_fr": "CPU-017 — Compteur ordinal et PC",
+  "title_fr": "L’adresse de la prochaine instruction",
   "domain_id": "processor",
   "description_fr": "Dans un modèle RV32I, le PC fournit l'adresse de l'instruction; il avance séquentiellement ou est redirigé par un saut.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-017-compteur-programme.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le compteur avance à l’instruction suivante ou saute vers l’adresse cible."
+  "animation_description_fr": "Le compteur avance à l’instruction suivante ou saute vers l’adresse cible.",
+  "image": {
+    "asset_id": "cpu-017-compteur-programme",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le compteur de programme indique l’adresse de la prochaine instruction à lire.",
+  "when_to_use": "« Comment le processeur sait-il quelle instruction lire ensuite ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "L’adresse de la prochaine instruction",
+    "program counter PC RISC-V fetch branchement saut"
+  ]
 }

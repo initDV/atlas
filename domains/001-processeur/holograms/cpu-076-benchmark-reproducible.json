@@ -1,6 +1,6 @@
 {
   "id": "cpu-076-benchmark-reproducible",
-  "title_fr": "CPU-076 — Benchmark juste et reproductible",
+  "title_fr": "Comparer des processeurs équitablement",
   "domain_id": "processor",
   "description_fr": "Comparer une même charge, une configuration documentée et plusieurs mesures plutôt qu’un score isolé.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-076-benchmark-reproducible.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
-  "animation_description_fr": "La même charge traverse une configuration notée puis trois répétitions donnent une comparaison plus fiable."
+  "animation_description_fr": "La même charge traverse une configuration notée puis trois répétitions donnent une comparaison plus fiable.",
+  "image": {
+    "asset_id": "cpu-076-benchmark-reproducible",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un benchmark utile compare la même charge dans des conditions décrites et répétables.",
+  "when_to_use": "« Comment comparer deux processeurs avec un benchmark fiable ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Comparer des processeurs équitablement",
+    "benchmark test reproductible performance comparaison score mesures"
+  ]
 }

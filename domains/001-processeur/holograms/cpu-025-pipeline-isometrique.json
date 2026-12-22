@@ -1,6 +1,6 @@
 {
   "id": "cpu-025-pipeline-isometrique",
-  "title_fr": "CPU-025 — Pipeline classique en cinq étapes",
+  "title_fr": "Le travail en pipeline",
   "domain_id": "processor",
   "description_fr": "Modèle pédagogique IF, ID, EX, MEM et WB en projection isométrique.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-025-pipeline-isometrique.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "Les cinq étapes du pipeline prennent leur tour puis se chevauchent avec des instructions différentes."
+  "animation_description_fr": "Les cinq étapes du pipeline prennent leur tour puis se chevauchent avec des instructions différentes.",
+  "image": {
+    "asset_id": "cpu-025-pipeline-isometrique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un pipeline répartit le traitement des instructions en étapes qui peuvent se chevaucher.",
+  "when_to_use": "« Comment plusieurs instructions avancent-elles en même temps dans un pipeline ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Le travail en pipeline",
+    "étapes du processeur",
+    "instructions en chaîne",
+    "travail du pipeline"
+  ]
 }

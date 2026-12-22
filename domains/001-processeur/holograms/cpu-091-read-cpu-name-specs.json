@@ -1,6 +1,6 @@
 {
   "id": "cpu-091-read-cpu-name-specs",
-  "title_fr": "CPU-091 — Lire le nom et la fiche technique",
+  "title_fr": "Lire la référence d’un processeur",
   "domain_id": "processor",
   "description_fr": "Le nom indique une famille et des variantes; la fiche du SKU exact confirme les caractéristiques.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-091-read-cpu-name-specs.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-07.md",
-  "animation_description_fr": "Les parties du nom se séparent puis se relient aux caractéristiques confirmées dans la fiche du modèle."
+  "animation_description_fr": "Les parties du nom se séparent puis se relient aux caractéristiques confirmées dans la fiche du modèle.",
+  "image": {
+    "asset_id": "cpu-091-read-cpu-name-specs",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le nom du processeur donne des indices; la fiche du modèle exact confirme ses caractéristiques.",
+  "when_to_use": "« Comment vérifier les caractéristiques exactes d’un processeur ? »",
+  "pitfalls": [
+    "Les noms commerciaux ne suffisent pas : vérifier la fiche du SKU exact."
+  ],
+  "search_terms": [
+    "Lire la référence d’un processeur",
+    "lire nom référence SKU processeur CPU suffixe génération fiche technique specs"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cpu-007-wafer-dies-rendement",
-  "title_fr": "CPU-007 — Du wafer aux dies testés",
+  "title_fr": "Fabriquer et tester les puces",
   "domain_id": "processor",
   "description_fr": "Une galette de silicium est découpée en dies; certains sont testés puis classés ou écartés.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/cpu-007-wafer-dies-rendement.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "La galette tourne pendant que les dies se détachent et que le défectueux est écarté."
+  "animation_description_fr": "La galette tourne pendant que les dies se détachent et que le défectueux est écarté.",
+  "image": {
+    "asset_id": "cpu-007-wafer-dies-rendement",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une plaque de silicium est découpée en puces; chaque puce est ensuite testée et classée.",
+  "when_to_use": "« Comment les petites puces sont-elles découpées puis testées en usine ? »",
+  "pitfalls": [
+    "Ne pas l’utiliser pour la fabrication d’un appareil complet ou le test d’un processeur déjà assemblé."
+  ],
+  "search_terms": [
+    "fabrication de puces",
+    "plaque de silicium",
+    "découpe",
+    "test des puces",
+    "rendement",
+    "wafer",
+    "tri"
+  ]
 }

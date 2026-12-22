@@ -1,6 +1,6 @@
 {
   "id": "cpu-045-ordonnanceur-migration-thread",
-  "title_fr": "CPU-045 — Ordonnanceur et migration d'un thread",
+  "title_fr": "Choisir quel fil exécuter",
   "domain_id": "processor",
   "description_fr": "L'ordonnanceur choisit un thread exécutable et peut le déplacer entre processeurs autorisés pour tenir compte de l'équilibrage et de la topologie.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-045-ordonnanceur-migration-thread.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le thread quitte la file, s’exécute sur un CPU permis puis migre quand l’équilibrage le demande."
+  "animation_description_fr": "Le thread quitte la file, s’exécute sur un CPU permis puis migre quand l’équilibrage le demande.",
+  "image": {
+    "asset_id": "cpu-045-ordonnanceur-migration-thread",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’ordonnanceur choisit quel fil exécuter et peut le déplacer vers un autre processeur.",
+  "when_to_use": "« Comment le système choisit-il quel fil exécuter ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Choisir quel fil exécuter",
+    "File · choix · migration · CPU autorisé"
+  ]
 }

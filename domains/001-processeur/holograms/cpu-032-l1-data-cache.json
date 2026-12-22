@@ -1,6 +1,6 @@
 {
   "id": "cpu-032-l1-data-cache",
-  "title_fr": "CPU-032 — Cache L1 de données",
+  "title_fr": "Le cache des données",
   "domain_id": "processor",
   "description_fr": "Le cœur compare une étiquette d'adresse puis lit une ligne dans le tableau de données L1.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-032-l1-data-cache.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "L’étiquette d’adresse est comparée avant que la ligne de données L1 rejoigne le cœur."
+  "animation_description_fr": "L’étiquette d’adresse est comparée avant que la ligne de données L1 rejoigne le cœur.",
+  "image": {
+    "asset_id": "cpu-032-l1-data-cache",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le cache L1 de données garde près du cœur des valeurs récemment lues ou écrites.",
+  "when_to_use": "« Comment le processeur retrouve-t-il rapidement une donnée récente ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Le cache des données",
+    "cache L1 donnees hit ligne"
+  ]
 }

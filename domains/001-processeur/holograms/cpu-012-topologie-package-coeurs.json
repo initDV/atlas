@@ -1,6 +1,6 @@
 {
   "id": "cpu-012-topologie-package-coeurs",
-  "title_fr": "CPU-012 — Package, cœurs et processeurs logiques",
+  "title_fr": "Cœurs et fils matériels",
   "domain_id": "processor",
   "description_fr": "Exemple schématique : un package contient des cœurs physiques; le SMT expose plusieurs threads matériels/logiques par cœur.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-012-topologie-package-coeurs.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les threads se répartissent entre les cœurs du package puis convergent vers leurs ressources partagées."
+  "animation_description_fr": "Les threads se répartissent entre les cœurs du package puis convergent vers leurs ressources partagées.",
+  "image": {
+    "asset_id": "cpu-012-topologie-package-coeurs",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un processeur contient des cœurs physiques; chaque cœur peut exposer plusieurs threads matériels.",
+  "when_to_use": "« Que signifie avoir plusieurs cœurs et plusieurs processeurs logiques ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Cœurs et fils matériels",
+    "package coeur physique thread SMT processeur logique"
+  ]
 }

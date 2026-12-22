@@ -1,6 +1,6 @@
 {
   "id": "cpu-095-cpu-100-percent",
-  "title_fr": "CPU-095 — Comprendre un CPU à 100 %",
+  "title_fr": "Comprendre une utilisation CPU à 100 %",
   "domain_id": "processor",
   "description_fr": "Un cœur saturé, un calcul normal et des tâches bloquées par les entrées-sorties ne signifient pas la même chose.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-095-cpu-100-percent.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-08.md",
-  "animation_description_fr": "Un cœur travaille à pleine capacité tandis que les autres attendent; un indicateur distinct suit les tâches bloquées."
+  "animation_description_fr": "Un cœur travaille à pleine capacité tandis que les autres attendent; un indicateur distinct suit les tâches bloquées.",
+  "image": {
+    "asset_id": "cpu-095-cpu-100-percent",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une utilisation CPU à 100 % peut signaler un cœur saturé, sans expliquer à elle seule la cause.",
+  "when_to_use": "« Que signifie une utilisation CPU à 100 % dans un gestionnaire de tâches ? »",
+  "pitfalls": [
+    "Une valeur à 100 % ne désigne pas à elle seule la cause du ralentissement."
+  ],
+  "search_terms": [
+    "Comprendre une utilisation CPU à 100 %",
+    "CPU processeur 100% charge saturation processus bloqué occupation utilisation cœur"
+  ]
 }

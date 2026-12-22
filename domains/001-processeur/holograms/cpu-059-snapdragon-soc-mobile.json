@@ -1,6 +1,6 @@
 {
   "id": "cpu-059-snapdragon-soc-mobile",
-  "title_fr": "CPU-059 — Snapdragon et SoC mobile",
+  "title_fr": "Les puces Snapdragon",
   "domain_id": "processor",
   "description_fr": "Exemple de plateforme Snapdragon : CPU, GPU, DSP, imageur et connectivité sont intégrés autour d'un SoC; les blocs varient selon la génération.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-059-snapdragon-soc-mobile.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Les blocs CPU, GPU, DSP, imageur et modem échangent des données autour du SoC mobile."
+  "animation_description_fr": "Les blocs CPU, GPU, DSP, imageur et modem échangent des données autour du SoC mobile.",
+  "image": {
+    "asset_id": "cpu-059-snapdragon-soc-mobile",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un SoC mobile peut intégrer le CPU, le GPU et des blocs spécialisés dans une seule puce.",
+  "when_to_use": "« Quels composants peut réunir un SoC Snapdragon ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Les puces Snapdragon",
+    "Snapdragon · CPU · GPU · DSP · ISP · modem"
+  ]
 }

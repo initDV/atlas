@@ -1,6 +1,6 @@
 {
   "id": "cpu-047-changement-contexte",
-  "title_fr": "CPU-047 — Changement de contexte",
+  "title_fr": "Passer d’un fil à un autre",
   "domain_id": "processor",
   "description_fr": "Lors d'un changement de contexte, le système suspend un thread et restaure l'état nécessaire pour reprendre un autre thread.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-047-changement-contexte.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le contexte du thread courant est sauvegardé puis celui du thread suivant est restauré."
+  "animation_description_fr": "Le contexte du thread courant est sauvegardé puis celui du thread suivant est restauré.",
+  "image": {
+    "asset_id": "cpu-047-changement-contexte",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un changement de contexte suspend un fil et restaure l’état d’un autre.",
+  "when_to_use": "« Que doit sauvegarder le système quand il change de fil ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Passer d’un fil à un autre",
+    "Sauvegarder · choisir · restaurer · reprendre"
+  ]
 }

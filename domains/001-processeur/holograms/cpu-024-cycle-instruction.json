@@ -1,6 +1,6 @@
 {
   "id": "cpu-024-cycle-instruction",
-  "title_fr": "CPU-024 — Cycle d'instruction",
+  "title_fr": "Les étapes d’une instruction",
   "domain_id": "processor",
   "description_fr": "Le modèle suit la récupération, le décodage, l'exécution et l'écriture; un détour mémoire dépend de l'instruction.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-024-cycle-instruction.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les cinq stations s'allument à tour de rôle pour distinguer les phases; le trajet en pointillés signale l'accès mémoire facultatif."
+  "animation_description_fr": "Les cinq stations s'allument à tour de rôle pour distinguer les phases; le trajet en pointillés signale l'accès mémoire facultatif.",
+  "image": {
+    "asset_id": "cpu-024-cycle-instruction",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le processeur répète des étapes pour lire, interpréter et exécuter les instructions.",
+  "when_to_use": "« Quelles étapes une instruction traverse-t-elle dans le processeur ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Les étapes d’une instruction",
+    "cycle d'instruction",
+    "boucle de traitement d'une instruction",
+    "fetch et exécution"
+  ]
 }

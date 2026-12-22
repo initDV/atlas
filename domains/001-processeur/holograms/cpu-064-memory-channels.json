@@ -1,6 +1,6 @@
 {
   "id": "cpu-064-memory-channels",
-  "title_fr": "CPU-064 — Contrôleur mémoire et canaux DDR",
+  "title_fr": "Relier le processeur à la mémoire",
   "domain_id": "processor",
   "description_fr": "Un contrôleur mémoire dessert deux canaux distincts allant vers des modules DIMM.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-064-memory-channels.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "Le contrôleur distribue les requêtes sur les deux canaux DDR puis collecte les réponses."
+  "animation_description_fr": "Le contrôleur distribue les requêtes sur les deux canaux DDR puis collecte les réponses.",
+  "image": {
+    "asset_id": "cpu-064-memory-channels",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le contrôleur mémoire échange des données avec la mémoire vive par un ou plusieurs canaux.",
+  "when_to_use": "« Comment le processeur échange-t-il des données avec la RAM ? »",
+  "pitfalls": [
+    "La connexion ou la compatibilité dépend de la plateforme et du modèle exact des composants."
+  ],
+  "search_terms": [
+    "Relier le processeur à la mémoire",
+    "controleur memoire canaux DDR DIMM"
+  ]
 }

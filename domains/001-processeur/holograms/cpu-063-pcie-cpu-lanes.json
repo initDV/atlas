@@ -1,6 +1,6 @@
 {
   "id": "cpu-063-pcie-cpu-lanes",
-  "title_fr": "CPU-063 — Lignes PCIe venant du CPU",
+  "title_fr": "Relier les cartes en PCIe",
   "domain_id": "processor",
   "description_fr": "Les périphériques PCIe peuvent suivre un chemin direct CPU ou passer par le chipset.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-063-pcie-cpu-lanes.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-02.md",
-  "animation_description_fr": "Des paquets animés suivent les liaisons PCIe directes et celles qui passent par le chipset."
+  "animation_description_fr": "Des paquets animés suivent les liaisons PCIe directes et celles qui passent par le chipset.",
+  "image": {
+    "asset_id": "cpu-063-pcie-cpu-lanes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les lignes PCIe relient le processeur à des périphériques comme un GPU ou un SSD.",
+  "when_to_use": "« Comment une carte graphique se relie-t-elle au processeur ? »",
+  "pitfalls": [
+    "La connexion ou la compatibilité dépend de la plateforme et du modèle exact des composants."
+  ],
+  "search_terms": [
+    "Relier les cartes en PCIe",
+    "lignes PCIe processeur GPU SSD NVMe"
+  ]
 }

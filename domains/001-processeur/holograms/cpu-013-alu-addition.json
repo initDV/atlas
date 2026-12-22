@@ -1,6 +1,6 @@
 {
   "id": "cpu-013-alu-addition",
-  "title_fr": "CPU-013 — ALU et addition entière",
+  "title_fr": "Additionner dans le processeur",
   "domain_id": "processor",
   "description_fr": "Deux opérandes binaires traversent un additionneur à quatre colonnes; retenues et résultat apparaissent sur les bus.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-013-alu-addition.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "Les retenues se propagent de colonne en colonne jusqu’au résultat de l’addition."
+  "animation_description_fr": "Les retenues se propagent de colonne en colonne jusqu’au résultat de l’addition.",
+  "image": {
+    "asset_id": "cpu-013-alu-addition",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’ALU effectue des calculs entiers, comme une addition binaire.",
+  "when_to_use": "« Comment le processeur additionne-t-il deux nombres binaires ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Additionner dans le processeur",
+    "ALU addition bits retenue resultat"
+  ]
 }

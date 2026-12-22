@@ -1,6 +1,6 @@
 {
   "id": "cpu-087-thermal-throttling",
-  "title_fr": "CPU-087 — Throttling thermique",
+  "title_fr": "Protéger le processeur de la chaleur",
   "domain_id": "processor",
   "description_fr": "Sonde et dissipateur surveillent la chaleur; la protection peut réduire la fréquence.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-087-thermal-throttling.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "La sonde détecte la chaleur et le processeur ralentit pour revenir sous la limite thermique."
+  "animation_description_fr": "La sonde détecte la chaleur et le processeur ralentit pour revenir sous la limite thermique.",
+  "image": {
+    "asset_id": "cpu-087-thermal-throttling",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le throttling thermique réduit les performances pour limiter la température du processeur.",
+  "when_to_use": "« Pourquoi un processeur réduit-il sa fréquence quand il chauffe trop ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Protéger le processeur de la chaleur",
+    "throttling thermique sonde frequence"
+  ]
 }

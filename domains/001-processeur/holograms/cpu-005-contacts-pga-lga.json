@@ -1,6 +1,6 @@
 {
   "id": "cpu-005-contacts-pga-lga",
-  "title_fr": "CPU-005 — Contacts PGA et LGA",
+  "title_fr": "Les contacts du processeur",
   "domain_id": "processor",
   "description_fr": "Dessous schématique : les broches sont sur le CPU en PGA; les plages sont sur le CPU en LGA.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/cpu-005-contacts-pga-lga.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les broches PGA avancent vers le socket tandis que les plages LGA restent alignées sous le processeur."
+  "animation_description_fr": "Les broches PGA avancent vers le socket tandis que les plages LGA restent alignées sous le processeur.",
+  "image": {
+    "asset_id": "cpu-005-contacts-pga-lga",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des contacts relient le processeur à son support; ils peuvent être des broches ou des surfaces plates.",
+  "when_to_use": "« Comment les contacts d’un processeur le relient-ils à la carte mère ? »",
+  "pitfalls": [
+    "Ne pas l’utiliser pour les contacts d’une prise électrique ou d’un câble sans lien avec un processeur."
+  ],
+  "search_terms": [
+    "contacts du processeur",
+    "broches",
+    "petites pastilles",
+    "connexion",
+    "support du processeur",
+    "PGA",
+    "LGA"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cpu-009-binning",
-  "title_fr": "CPU-009 — Tri et binning des puces",
+  "title_fr": "Classer les puces après les tests",
   "domain_id": "processor",
   "description_fr": "Tests de dies fonctionnels mesurant des caractéristiques électriques et les fonctions disponibles.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/cpu-009-binning.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Chaque puce testée rejoint un bac selon sa fréquence et ses fonctions validées."
+  "animation_description_fr": "Chaque puce testée rejoint un bac selon sa fréquence et ses fonctions validées.",
+  "image": {
+    "asset_id": "cpu-009-binning",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Après fabrication, les puces sont testées et regroupées selon leur vitesse et les fonctions disponibles.",
+  "when_to_use": "« Pourquoi deux puces d’une même famille ne sont-elles pas toujours vendues à la même vitesse ? »",
+  "pitfalls": [
+    "Ne pas l’utiliser pour comparer des processeurs avec un test de performance ordinaire, sans parler de leur tri après fabrication."
+  ],
+  "search_terms": [
+    "tri des puces",
+    "classement",
+    "vitesse",
+    "fréquence",
+    "test en usine",
+    "binning",
+    "cœurs actifs"
+  ]
 }

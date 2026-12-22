@@ -1,6 +1,6 @@
 {
   "id": "cpu-089-undervolting-stability",
-  "title_fr": "CPU-089 — Undervolting et stabilité",
+  "title_fr": "Réduire la tension du processeur",
   "domain_id": "processor",
   "description_fr": "Réduire la tension peut réduire puissance ou température, mais chaque réglage doit être validé pour la stabilité.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-089-undervolting-stability.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-07.md",
-  "animation_description_fr": "Un faible changement de tension est suivi de tests; l’indicateur reste stable ou revient au dernier réglage validé."
+  "animation_description_fr": "Un faible changement de tension est suivi de tests; l’indicateur reste stable ou revient au dernier réglage validé.",
+  "image": {
+    "asset_id": "cpu-089-undervolting-stability",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’undervolting réduit la tension demandée, mais un réglage trop bas peut rendre le système instable.",
+  "when_to_use": "« Quels risques vérifier après une baisse de tension du processeur ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Réduire la tension du processeur",
+    "undervolting sous-tension stabilité offset voltage erreur WHEA test CPU"
+  ]
 }

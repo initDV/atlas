@@ -1,6 +1,6 @@
 {
   "id": "cpu-016-registre-etat-drapeaux",
-  "title_fr": "CPU-016 — Drapeaux x86",
+  "title_fr": "Les indicateurs de résultat",
   "domain_id": "processor",
   "description_fr": "CF, ZF, SF et OF changent selon le résultat et l'instruction exécutée.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-016-registre-etat-drapeaux.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les quatre voyants CF, ZF, SF et OF s'actualisent après le résultat de l'opération."
+  "animation_description_fr": "Les quatre voyants CF, ZF, SF et OF s'actualisent après le résultat de l'opération.",
+  "image": {
+    "asset_id": "cpu-016-registre-etat-drapeaux",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les drapeaux résument certains résultats d’opérations, par exemple zéro ou retenue.",
+  "when_to_use": "« À quoi servent les indicateurs zéro, retenue et signe ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Les indicateurs de résultat",
+    "drapeaux x86",
+    "indicateurs du processeur",
+    "résultat signé"
+  ]
 }

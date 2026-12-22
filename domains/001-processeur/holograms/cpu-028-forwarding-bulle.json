@@ -1,6 +1,6 @@
 {
   "id": "cpu-028-forwarding-bulle",
-  "title_fr": "CPU-028 — Transfert direct et attente du pipeline",
+  "title_fr": "Transmettre un résultat plus vite",
   "domain_id": "processor",
   "description_fr": "Le résultat ALU est contourné vers une opération dépendante; une charge trop tardive impose encore une bulle avant la reprise.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-028-forwarding-bulle.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Le résultat ALU contourne les registres vers son consommateur tandis qu’une charge attend sa donnée."
+  "animation_description_fr": "Le résultat ALU contourne les registres vers son consommateur tandis qu’une charge attend sa donnée.",
+  "image": {
+    "asset_id": "cpu-028-forwarding-bulle",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le transfert direct envoie un résultat vers l’opération suivante sans attendre son retour au registre.",
+  "when_to_use": "« Comment le processeur évite-t-il d’attendre un résultat déjà calculé ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Transmettre un résultat plus vite",
+    "forwarding bypass pipeline bulle load-use hazard"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cpu-006-socket-detrompeur",
-  "title_fr": "CPU-006 — Socket, détrompeur et rétention",
+  "title_fr": "Installer un processeur",
   "domain_id": "processor",
   "description_fr": "Pose à plat d'un processeur orienté par un repère, puis retenu par la plaque de charge et le levier.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/cpu-006-socket-detrompeur.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le levier pivote, la plaque se ferme et le repère maintient l’orientation du processeur."
+  "animation_description_fr": "Le levier pivote, la plaque se ferme et le repère maintient l’orientation du processeur.",
+  "image": {
+    "asset_id": "cpu-006-socket-detrompeur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le processeur s’aligne sur son support, puis un mécanisme le maintient en place.",
+  "when_to_use": "« Comment placer et verrouiller un processeur sur sa carte mère ? »",
+  "pitfalls": [
+    "Ne pas l’utiliser pour installer une barrette mémoire, une carte graphique ou un autre composant."
+  ],
+  "search_terms": [
+    "installer un processeur",
+    "placer le processeur",
+    "support",
+    "levier",
+    "verrouillage",
+    "repère d’angle",
+    "socket"
+  ]
 }

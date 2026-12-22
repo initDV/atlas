@@ -1,6 +1,6 @@
 {
   "id": "cpu-004-monolithique-chiplets",
-  "title_fr": "CPU-004 — Die monolithique ou chiplets",
+  "title_fr": "Une seule puce ou plusieurs",
   "domain_id": "processor",
   "description_fr": "Comparaison d'un die unique et de plusieurs dies reliés dans un package multi-die.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cpu-004-monolithique-chiplets.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le die monolithique reste entier tandis que les chiplets s’écartent puis se reconnectent."
+  "animation_description_fr": "Le die monolithique reste entier tandis que les chiplets s’écartent puis se reconnectent.",
+  "image": {
+    "asset_id": "cpu-004-monolithique-chiplets",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un processeur peut contenir une seule grande puce ou plusieurs petites puces spécialisées.",
+  "when_to_use": "« Compare un processeur construit sur une seule puce à un modèle qui en réunit plusieurs. »",
+  "pitfalls": [
+    "Ne pas l’utiliser pour comparer des processeurs complets entre eux; ici, on compare leur organisation interne."
+  ],
+  "search_terms": [
+    "une puce",
+    "plusieurs puces",
+    "puce unique",
+    "petites puces",
+    "chiplets",
+    "processeur modulaire"
+  ]
 }

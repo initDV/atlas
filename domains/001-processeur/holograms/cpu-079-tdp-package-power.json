@@ -1,6 +1,6 @@
 {
   "id": "cpu-079-tdp-package-power",
-  "title_fr": "CPU-079 — TDP et puissance réelle du package",
+  "title_fr": "TDP et consommation réelle",
   "domain_id": "processor",
   "description_fr": "Le TDP sert de cible de conception thermique; la puissance mesurée varie selon la charge et le boost.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-079-tdp-package-power.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-05.md",
-  "animation_description_fr": "La mesure de puissance fluctue autour de sa cible de conception et un pic de boost bref apparaît à part."
+  "animation_description_fr": "La mesure de puissance fluctue autour de sa cible de conception et un pic de boost bref apparaît à part.",
+  "image": {
+    "asset_id": "cpu-079-tdp-package-power",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le TDP aide à concevoir le refroidissement; la consommation réelle varie avec la charge.",
+  "when_to_use": "« Le TDP correspond-il à la consommation exacte du processeur ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "TDP et consommation réelle",
+    "TDP puissance package consommation processeur thermique watts boost"
+  ]
 }

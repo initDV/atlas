@@ -1,6 +1,6 @@
 {
   "id": "cpu-044-topologie-coeurs-clusters",
-  "title_fr": "CPU-044 — Topologie des cœurs et clusters",
+  "title_fr": "Regrouper les cœurs",
   "domain_id": "processor",
   "description_fr": "Les cœurs peuvent être organisés en groupes ou clusters; certaines implémentations partagent à l'intérieur du cluster des ressources comme un cache de dernier niveau.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-044-topologie-coeurs-clusters.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les cœurs d’un cluster accèdent au cache partagé avant de communiquer avec l’autre groupe."
+  "animation_description_fr": "Les cœurs d’un cluster accèdent au cache partagé avant de communiquer avec l’autre groupe.",
+  "image": {
+    "asset_id": "cpu-044-topologie-coeurs-clusters",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les cœurs peuvent être regroupés en clusters qui partagent certaines connexions ou mémoires.",
+  "when_to_use": "« Comment les cœurs sont-ils regroupés dans une puce ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Regrouper les cœurs",
+    "Cœurs · clusters · interconnexion · partage"
+  ]
 }

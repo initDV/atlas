@@ -1,6 +1,6 @@
 {
   "id": "cpu-042-smt-threads",
-  "title_fr": "CPU-042 — SMT et partage des ressources",
+  "title_fr": "Plusieurs fils sur un cœur",
   "domain_id": "processor",
   "description_fr": "Deux contextes de threads alimentent un cœur physique et partagent des unités d'exécution.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-042-smt-threads.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "Deux contextes alimentent tour à tour les unités d’exécution partagées du cœur SMT."
+  "animation_description_fr": "Deux contextes alimentent tour à tour les unités d’exécution partagées du cœur SMT.",
+  "image": {
+    "asset_id": "cpu-042-smt-threads",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le SMT permet à un cœur physique de faire avancer plusieurs fils d’exécution en partageant ses ressources.",
+  "when_to_use": "« Comment deux fils peuvent-ils partager un même cœur ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Plusieurs fils sur un cœur",
+    "SMT threads coeur ressources partagees"
+  ]
 }

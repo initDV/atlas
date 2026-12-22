@@ -1,6 +1,6 @@
 {
   "id": "cpu-029-branch-prediction",
-  "title_fr": "CPU-029 — Prédiction de branchement",
+  "title_fr": "Prévoir un branchement",
   "domain_id": "processor",
   "description_fr": "Compteurs et table de cibles guident une anticipation; la résolution confirme ou corrige la voie.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-029-branch-prediction.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "La prédiction choisit une voie et la résolution confirme ou corrige la cible."
+  "animation_description_fr": "La prédiction choisit une voie et la résolution confirme ou corrige la cible.",
+  "image": {
+    "asset_id": "cpu-029-branch-prediction",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le processeur prédit le chemin d’un branchement pour continuer à travailler sans attendre.",
+  "when_to_use": "« Pourquoi le processeur prédit-il le résultat d’un branchement ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Prévoir un branchement",
+    "prediction branchement BTB"
+  ]
 }

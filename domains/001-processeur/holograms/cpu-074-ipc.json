@@ -1,6 +1,6 @@
 {
   "id": "cpu-074-ipc",
-  "title_fr": "CPU-074 — IPC",
+  "title_fr": "Les instructions par cycle",
   "domain_id": "processor",
   "description_fr": "L’IPC moyen varie selon le travail exécuté, ses dépendances et les attentes de données.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-074-ipc.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
-  "animation_description_fr": "Les cases d’instructions se retirent à des rythmes différents selon les cycles et la moyenne se stabilise."
+  "animation_description_fr": "Les cases d’instructions se retirent à des rythmes différents selon les cycles et la moyenne se stabilise.",
+  "image": {
+    "asset_id": "cpu-074-ipc",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’IPC indique le nombre moyen d’instructions terminées par cycle pour une charge donnée.",
+  "when_to_use": "« Que signifie l’IPC dans une comparaison de processeurs ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Les instructions par cycle",
+    "IPC instruction par cycle moyenne processeur travail charge"
+  ]
 }

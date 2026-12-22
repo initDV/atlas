@@ -1,6 +1,6 @@
 {
   "id": "cpu-055-risc-cisc",
-  "title_fr": "CPU-055 — RISC et CISC sans raccourci",
+  "title_fr": "RISC et CISC : quelles différences ?",
   "domain_id": "processor",
   "description_fr": "RISC et CISC décrivent des tendances d'ISA et d'encodage, pas une mesure de vitesse; des microarchitectures modernes partagent plusieurs techniques.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-055-risc-cisc.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "L’instruction visible se décompose en opérations internes avant son exécution."
+  "animation_description_fr": "L’instruction visible se décompose en opérations internes avant son exécution.",
+  "image": {
+    "asset_id": "cpu-055-risc-cisc",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "RISC et CISC désignent des styles d’instructions; ces étiquettes ne suffisent pas à comparer la vitesse.",
+  "when_to_use": "« RISC est-il toujours plus rapide que CISC ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "RISC et CISC : quelles différences ?",
+    "RISC · CISC · encodage · décodage · nuance"
+  ]
 }

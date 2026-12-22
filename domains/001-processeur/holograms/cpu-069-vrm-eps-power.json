@@ -1,6 +1,6 @@
 {
   "id": "cpu-069-vrm-eps-power",
-  "title_fr": "CPU-069 — VRM, connecteur EPS et alimentation du CPU",
+  "title_fr": "Alimenter le processeur",
   "domain_id": "processor",
   "description_fr": "Le connecteur EPS apporte le 12 V; le VRM de la carte mère le convertit en alimentation adaptée au processeur.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-069-vrm-eps-power.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-03.md",
-  "animation_description_fr": "Les impulsions de 12 volts passent dans les étages du VRM qui fournissent une tension régulée au processeur."
+  "animation_description_fr": "Les impulsions de 12 volts passent dans les étages du VRM qui fournissent une tension régulée au processeur.",
+  "image": {
+    "asset_id": "cpu-069-vrm-eps-power",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le VRM convertit l’alimentation de la carte mère en tensions adaptées au processeur.",
+  "when_to_use": "« Comment la carte mère fournit-elle la bonne tension au processeur ? »",
+  "pitfalls": [
+    "La connexion ou la compatibilité dépend de la plateforme et du modèle exact des composants."
+  ],
+  "search_terms": [
+    "Alimenter le processeur",
+    "alimentation processeur VRM EPS connecteur régulateur tension"
+  ]
 }

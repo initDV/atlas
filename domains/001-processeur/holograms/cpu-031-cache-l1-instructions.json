@@ -1,6 +1,6 @@
 {
   "id": "cpu-031-cache-l1-instructions",
-  "title_fr": "CPU-031 — Cache L1 d'instructions",
+  "title_fr": "Le cache des instructions",
   "domain_id": "processor",
   "description_fr": "Exemple d'I-cache optionnelle entre le sous-système mémoire et fetch : une demande trouvée répond depuis le cache, un défaut récupère les données.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-031-cache-l1-instructions.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "L’I-cache fournit la ligne d’instructions sur un hit ou la remplit après un défaut."
+  "animation_description_fr": "L’I-cache fournit la ligne d’instructions sur un hit ou la remplit après un défaut.",
+  "image": {
+    "asset_id": "cpu-031-cache-l1-instructions",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le cache d’instructions garde près du cœur des instructions récemment utilisées.",
+  "when_to_use": "« À quoi sert un cache d’instructions ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Le cache des instructions",
+    "instruction cache L1 I-cache fetch hit miss instructions"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cpu-010-histoire-moore",
-  "title_fr": "CPU-010 — Histoire et loi de Moore",
+  "title_fr": "L’évolution des composants dans les puces",
   "domain_id": "processor",
   "description_fr": "Tendance historique du nombre de composants intégrés et ralentissement de la croissance, sans loi physique garantie.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/cpu-010-histoire-moore.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les points de données s’ajoutent à la courbe pour montrer une tendance qui ralentit."
+  "animation_description_fr": "Les points de données s’ajoutent à la courbe pour montrer une tendance qui ralentit.",
+  "image": {
+    "asset_id": "cpu-010-histoire-moore",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Cette tendance historique décrit l’augmentation du nombre de minuscules éléments de calcul dans les puces.",
+  "when_to_use": "« Comment le nombre de composants dans les puces a-t-il évolué au fil du temps ? »",
+  "pitfalls": [
+    "Ne pas l’utiliser pour toute croissance informatique ni présenter cette tendance passée comme une loi garantie pour l’avenir."
+  ],
+  "search_terms": [
+    "loi de Moore",
+    "évolution des puces",
+    "transistors",
+    "nombre de composants",
+    "miniaturisation",
+    "histoire des processeurs"
+  ]
 }

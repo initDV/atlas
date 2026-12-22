@@ -1,6 +1,6 @@
 {
   "id": "cpu-036-ligne-cache-localite",
-  "title_fr": "CPU-036 — Ligne de cache",
+  "title_fr": "Les blocs du cache",
   "domain_id": "processor",
   "description_fr": "Un accès peut remplir une ligne avec des mots voisins de l'adresse demandée; taille et politique dépendent du processeur.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-036-ligne-cache-localite.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Après le mot demandé, les mots voisins s'illuminent en séquence pour expliquer leur arrivée dans une même ligne."
+  "animation_description_fr": "Après le mot demandé, les mots voisins s'illuminent en séquence pour expliquer leur arrivée dans une même ligne.",
+  "image": {
+    "asset_id": "cpu-036-ligne-cache-localite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une ligne de cache est un bloc de données transféré ensemble depuis la mémoire.",
+  "when_to_use": "« Pourquoi les caches transfèrent-ils des blocs de données voisins ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Les blocs du cache",
+    "ligne de cache",
+    "mots voisins en mémoire",
+    "localité des données"
+  ]
 }

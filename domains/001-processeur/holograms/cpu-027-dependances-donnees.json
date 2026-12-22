@@ -1,6 +1,6 @@
 {
   "id": "cpu-027-dependances-donnees",
-  "title_fr": "CPU-027 — Dépendances de données RAW, WAR et WAW",
+  "title_fr": "Les liens entre instructions",
   "domain_id": "processor",
   "description_fr": "RAW exprime un vrai flux producteur-consommateur; WAR et WAW sont des dépendances de nom qui peuvent compter dans des pipelines complexes.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-027-dependances-donnees.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "La valeur produite rejoint le consommateur tandis que les liens WAR et WAW marquent les noms réutilisés."
+  "animation_description_fr": "La valeur produite rejoint le consommateur tandis que les liens WAR et WAW marquent les noms réutilisés.",
+  "image": {
+    "asset_id": "cpu-027-dependances-donnees",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les dépendances décrivent les relations entre les valeurs lues et écrites par des instructions.",
+  "when_to_use": "« Pourquoi une instruction doit-elle attendre le résultat d’une autre ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Les liens entre instructions",
+    "RAW WAR WAW dépendance données registre pipeline"
+  ]
 }

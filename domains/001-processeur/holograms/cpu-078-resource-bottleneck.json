@@ -1,6 +1,6 @@
 {
   "id": "cpu-078-resource-bottleneck",
-  "title_fr": "CPU-078 — Goulot CPU, GPU, RAM ou SSD",
+  "title_fr": "Trouver ce qui ralentit un ordinateur",
   "domain_id": "processor",
   "description_fr": "Le ralentissement vient de la ressource qui retarde réellement cette phase de travail, pas d’un indicateur isolé.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-078-resource-bottleneck.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-05.md",
-  "animation_description_fr": "Les jauges de ressources évoluent séparément pour montrer que le composant limitant dépend de la charge observée."
+  "animation_description_fr": "Les jauges de ressources évoluent séparément pour montrer que le composant limitant dépend de la charge observée.",
+  "image": {
+    "asset_id": "cpu-078-resource-bottleneck",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le goulot d’étranglement est la ressource qui retarde réellement la tâche en cours.",
+  "when_to_use": "« Comment trouver la pièce qui ralentit réellement un ordinateur ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Trouver ce qui ralentit un ordinateur",
+    "goulot étranglement CPU GPU RAM SSD diagnostic performances utilisation ressource"
+  ]
 }

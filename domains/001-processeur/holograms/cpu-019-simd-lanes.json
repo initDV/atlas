@@ -1,6 +1,6 @@
 {
   "id": "cpu-019-simd-lanes",
-  "title_fr": "CPU-019 — Unité vectorielle SIMD",
+  "title_fr": "Calculer sur plusieurs valeurs",
   "domain_id": "processor",
   "description_fr": "Une instruction distribue plusieurs paires de valeurs dans quatre voies parallèles.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-019-simd-lanes.svg",
   "research_report": "../../../docs/reports/PHASE-3-REDESIGN-RESEARCH.md",
-  "animation_description_fr": "Une instruction se diffuse simultanément dans les voies SIMD et chaque voie calcule sa paire."
+  "animation_description_fr": "Une instruction se diffuse simultanément dans les voies SIMD et chaque voie calcule sa paire.",
+  "image": {
+    "asset_id": "cpu-019-simd-lanes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le SIMD applique une même instruction à plusieurs valeurs en parallèle.",
+  "when_to_use": "« Comment une instruction peut-elle traiter plusieurs valeurs à la fois ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Calculer sur plusieurs valeurs",
+    "SIMD instruction voies vectorielles"
+  ]
 }

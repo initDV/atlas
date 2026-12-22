@@ -1,6 +1,6 @@
 {
   "id": "cpu-034-cache-l3-llc-partage",
-  "title_fr": "CPU-034 — Cache L3 ou LLC partagé",
+  "title_fr": "Le cache partagé L3",
   "domain_id": "processor",
   "description_fr": "Exemple de dernier niveau partagé : plusieurs caches proches des cœurs rejoignent un LLC avant l'accès à la mémoire externe.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-034-cache-l3-llc-partage.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les caches des cœurs convergent vers le LLC partagé avant la mémoire."
+  "animation_description_fr": "Les caches des cœurs convergent vers le LLC partagé avant la mémoire.",
+  "image": {
+    "asset_id": "cpu-034-cache-l3-llc-partage",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le cache L3, souvent partagé, conserve des données à proximité de plusieurs cœurs.",
+  "when_to_use": "« Comment un cache partagé peut-il servir plusieurs cœurs ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Le cache partagé L3",
+    "cache L3 LLC partagé cœurs mémoire hiérarchie"
+  ]
 }

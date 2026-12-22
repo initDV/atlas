@@ -1,6 +1,6 @@
 {
   "id": "cpu-052-modes-x86",
-  "title_fr": "CPU-052 — Modes x86",
+  "title_fr": "Les modes des processeurs x86",
   "domain_id": "processor",
   "description_fr": "Legacy, compatibilité et mode 64 bits sont des contextes d'exécution différents; les adresses utiles ne sont pas toutes de 64 bits.",
   "triggers": [
@@ -10,5 +10,20 @@
   ],
   "svg": "holograms/cpu-052-modes-x86.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Le sélecteur pivote entre les modes x86 et met en évidence un seul contexte à la fois."
+  "animation_description_fr": "Le sélecteur pivote entre les modes x86 et met en évidence un seul contexte à la fois.",
+  "image": {
+    "asset_id": "cpu-052-modes-x86",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les modes x86 déterminent le contexte d’exécution et les instructions disponibles.",
+  "when_to_use": "« Que signifient les modes 32 bits et 64 bits sur x86 ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Les modes des processeurs x86",
+    "mode x86 64 bits",
+    "compatibilité 32 bits",
+    "mode legacy"
+  ]
 }

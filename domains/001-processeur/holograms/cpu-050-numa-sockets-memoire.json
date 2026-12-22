@@ -1,6 +1,6 @@
 {
   "id": "cpu-050-numa-sockets-memoire",
-  "title_fr": "CPU-050 — NUMA et processeurs à plusieurs sockets",
+  "title_fr": "Processeurs et mémoire éloignée",
   "domain_id": "processor",
   "description_fr": "Dans une organisation NUMA, la proximité entre processeur et mémoire influe sur le trajet d'accès; les CPU peuvent généralement accéder à plusieurs nœuds mémoire.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-050-numa-sockets-memoire.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "La requête mémoire rejoint d’abord le nœud local puis compare son trajet au nœud distant."
+  "animation_description_fr": "La requête mémoire rejoint d’abord le nœud local puis compare son trajet au nœud distant.",
+  "image": {
+    "asset_id": "cpu-050-numa-sockets-memoire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Dans un système NUMA, le temps d’accès dépend notamment de la proximité entre processeur et mémoire.",
+  "when_to_use": "« Pourquoi la mémoire proche d’un processeur est-elle parfois plus rapide ? »",
+  "pitfalls": [
+    "Les fonctions et leur disponibilité varient selon le modèle, l’architecture et le système utilisé."
+  ],
+  "search_terms": [
+    "Processeurs et mémoire éloignée",
+    "Nœud local · lien distant · mémoire"
+  ]
 }

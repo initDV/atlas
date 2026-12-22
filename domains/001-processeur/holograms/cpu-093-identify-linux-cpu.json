@@ -1,6 +1,6 @@
 {
   "id": "cpu-093-identify-linux-cpu",
-  "title_fr": "CPU-093 — Identifier le processeur sous Linux",
+  "title_fr": "Identifier le processeur sous Linux",
   "domain_id": "processor",
   "description_fr": "`lscpu` résume les informations visibles par Linux; `/proc/cpuinfo` expose les entrées logiques détaillées.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-093-identify-linux-cpu.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-07.md",
-  "animation_description_fr": "Le terminal alterne entre la vue synthétique lscpu et les détails de proc cpuinfo; la VM marque les limites de la vue invitée."
+  "animation_description_fr": "Le terminal alterne entre la vue synthétique lscpu et les détails de proc cpuinfo; la VM marque les limites de la vue invitée.",
+  "image": {
+    "asset_id": "cpu-093-identify-linux-cpu",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Sous Linux, lscpu et /proc/cpuinfo affichent des informations sur le processeur.",
+  "when_to_use": "« Quelles commandes Linux affichent le modèle et les cœurs du processeur ? »",
+  "pitfalls": [
+    "Les informations visibles peuvent varier selon le noyau, les droits et une éventuelle machine virtuelle."
+  ],
+  "search_terms": [
+    "Identifier le processeur sous Linux",
+    "identifier CPU Linux lscpu proc cpuinfo topologie cœurs threads machine virtuelle"
+  ]
 }

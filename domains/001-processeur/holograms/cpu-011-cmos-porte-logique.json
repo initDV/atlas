@@ -1,6 +1,6 @@
 {
   "id": "cpu-011-cmos-porte-logique",
-  "title_fr": "CPU-011 — Transistors CMOS et porte logique",
+  "title_fr": "Les transistors CMOS",
   "domain_id": "processor",
   "description_fr": "Un inverseur associe un pMOS de tirage vers VDD et un nMOS de tirage vers la masse.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-011-cmos-porte-logique.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "La conduction traverse alternativement le transistor haut ou bas selon le signal d’entrée."
+  "animation_description_fr": "La conduction traverse alternativement le transistor haut ou bas selon le signal d’entrée.",
+  "image": {
+    "asset_id": "cpu-011-cmos-porte-logique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un transistor CMOS agit comme un interrupteur; deux transistors peuvent former une porte logique.",
+  "when_to_use": "« Pourquoi deux transistors peuvent-ils former un interrupteur logique ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Les transistors CMOS",
+    "transistor CMOS inverseur pMOS nMOS logique"
+  ]
 }

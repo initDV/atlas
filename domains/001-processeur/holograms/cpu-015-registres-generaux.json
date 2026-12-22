@@ -1,6 +1,6 @@
 {
   "id": "cpu-015-registres-generaux",
-  "title_fr": "CPU-015 — Registres généraux",
+  "title_fr": "Les registres du processeur",
   "domain_id": "processor",
   "description_fr": "Exemple RV32I : trente-deux registres x0–x31; x0 lit toujours zéro, tandis que le nombre de ports dépend du cœur.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-015-registres-generaux.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les ports lisent plusieurs registres et écrivent le résultat dans la rangée choisie."
+  "animation_description_fr": "Les ports lisent plusieurs registres et écrivent le résultat dans la rangée choisie.",
+  "image": {
+    "asset_id": "cpu-015-registres-generaux",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les registres généraux gardent temporairement les valeurs utilisées par les instructions.",
+  "when_to_use": "« Où le processeur garde-t-il temporairement les valeurs qu’il utilise ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Les registres du processeur",
+    "RISC-V registres généraux x0 x31 fichier registres"
+  ]
 }

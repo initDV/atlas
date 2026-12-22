@@ -1,6 +1,6 @@
 {
   "id": "cpu-022-decodage-microcode",
-  "title_fr": "CPU-022 — Décodage et micro-opérations",
+  "title_fr": "Décoder les instructions",
   "domain_id": "processor",
   "description_fr": "Certaines microarchitectures traduisent des instructions en µops et emploient du microcode pour certaines séquences complexes.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-022-decodage-microcode.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "L’instruction décodée se décompose en micro-opérations avant leur émission."
+  "animation_description_fr": "L’instruction décodée se décompose en micro-opérations avant leur émission.",
+  "image": {
+    "asset_id": "cpu-022-decodage-microcode",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le décodeur interprète une instruction; certaines puces la transforment en petites opérations internes.",
+  "when_to_use": "« Comment le processeur interprète-t-il une instruction machine ? »",
+  "pitfalls": [
+    "Le schéma est un modèle simplifié : les détails varient selon l’architecture et le processeur."
+  ],
+  "search_terms": [
+    "Décoder les instructions",
+    "microcode décodeur instruction micro opérations uops x86"
+  ]
 }

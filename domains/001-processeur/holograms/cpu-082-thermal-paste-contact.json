@@ -1,6 +1,6 @@
 {
   "id": "cpu-082-thermal-paste-contact",
-  "title_fr": "CPU-082 — Pâte thermique et qualité du contact",
+  "title_fr": "Améliorer le contact thermique",
   "domain_id": "processor",
   "description_fr": "La pâte thermique remplit les micro-vides entre l’IHS et le refroidisseur pour améliorer le transfert de chaleur.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-082-thermal-paste-contact.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-05.md",
-  "animation_description_fr": "La couche TIM comble les creux microscopiques et les impulsions thermiques franchissent la surface mieux couplée."
+  "animation_description_fr": "La couche TIM comble les creux microscopiques et les impulsions thermiques franchissent la surface mieux couplée.",
+  "image": {
+    "asset_id": "cpu-082-thermal-paste-contact",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La pâte thermique comble de petites irrégularités entre le processeur et le refroidisseur.",
+  "when_to_use": "« À quoi sert la pâte thermique entre le processeur et le refroidisseur ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Améliorer le contact thermique",
+    "pâte thermique TIM contact IHS refroidisseur microvides interface thermique"
+  ]
 }

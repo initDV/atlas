@@ -1,6 +1,6 @@
 {
   "id": "cpu-072-frequency-ghz",
-  "title_fr": "CPU-072 — Fréquence de base et GHz",
+  "title_fr": "Comprendre les GHz",
   "domain_id": "processor",
   "description_fr": "Le GHz compte des cycles par seconde, pas des instructions accomplies automatiquement à chaque cycle.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-072-frequency-ghz.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
-  "animation_description_fr": "L’aiguille suit la cadence des cycles et des impulsions montrent que le travail par cycle peut différer."
+  "animation_description_fr": "L’aiguille suit la cadence des cycles et des impulsions montrent que le travail par cycle peut différer.",
+  "image": {
+    "asset_id": "cpu-072-frequency-ghz",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La fréquence en GHz compte les cycles par seconde; elle ne donne pas directement le nombre d’instructions exécutées.",
+  "when_to_use": "« Que mesure la fréquence d’un processeur en GHz ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Comprendre les GHz",
+    "frequence processeur base GHz cycles par seconde horloge instructions"
+  ]
 }

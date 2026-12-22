@@ -1,6 +1,6 @@
 {
   "id": "cpu-075-latency-throughput",
-  "title_fr": "CPU-075 — Latence et débit",
+  "title_fr": "Délai ou quantité de résultats",
   "domain_id": "processor",
   "description_fr": "La latence mesure l’attente d’un résultat; le débit compte les résultats livrés au fil du temps.",
   "triggers": [
@@ -8,5 +8,18 @@
   ],
   "svg": "holograms/cpu-075-latency-throughput.svg",
   "research_report": "../../../docs/reports/DOMAIN-1-RESEARCH-LOT-04.md",
-  "animation_description_fr": "Un résultat isolé attend sa latence tandis que plusieurs résultats sortent à intervalles réguliers dans le flux."
+  "animation_description_fr": "Un résultat isolé attend sa latence tandis que plusieurs résultats sortent à intervalles réguliers dans le flux.",
+  "image": {
+    "asset_id": "cpu-075-latency-throughput",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La latence mesure le délai d’un résultat; le débit mesure combien de résultats arrivent dans le temps.",
+  "when_to_use": "« Quelle différence entre la latence et le débit ? »",
+  "pitfalls": [
+    "Ne pas comparer une valeur isolée sans tenir compte de la charge, des limites et du modèle testé."
+  ],
+  "search_terms": [
+    "Délai ou quantité de résultats",
+    "latence débit temps résultat opérations par seconde"
+  ]
 }
