@@ -1,6 +1,6 @@
 {
   "id": "his-001-agriculture-et-sedentarisation",
-  "title_fr": "HIS-001 — Agriculture et sédentarité",
+  "title_fr": "Agriculture et sédentarité",
   "domain_id": "history",
   "description_fr": "Faucille, grains, sillons et réserve de céréales montrent un exemple néolithique de culture et de stockage; la chasse et la cueillette coexistent encore.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/his-001-agriculture-et-sedentarisation.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le repère parcourt lentement un sillon jusqu’à la réserve de grains, sans clignotement."
+  "animation_description_fr": "Le repère parcourt lentement un sillon jusqu’à la réserve de grains, sans clignotement.",
+  "image": {
+    "asset_id": "his-001-agriculture-et-sedentarisation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Faucille, grains, sillons et réserve de céréales montrent un exemple néolithique de culture et de stockage; la chasse et la cueillette coexistent encore.",
+  "when_to_use": "Quand une question porte sur « Agriculture et sédentarité » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Agriculture et sédentarité” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la chasse et la cueillette coexistent encore."
+  ],
+  "search_terms": [
+    "Agriculture et sédentarité",
+    "agriculture",
+    "sédentarité",
+    "agriculture et sédentarité histoire civilisation",
+    "histoire",
+    "civilisation",
+    "agriculture et sedentarisation",
+    "sedentarisation"
+  ]
 }

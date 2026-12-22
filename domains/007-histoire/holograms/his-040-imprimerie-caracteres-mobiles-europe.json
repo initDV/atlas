@@ -1,6 +1,6 @@
 {
   "id": "his-040-imprimerie-caracteres-mobiles-europe",
-  "title_fr": "HIS-040 — Imprimerie à caractères mobiles en Europe",
+  "title_fr": "Imprimerie à caractères mobiles en Europe",
   "domain_id": "history",
   "description_fr": "Une vis de presse abaisse un plateau sur une forme de caractères; des traditions d’impression antérieures en Asie sont rappelées par un rouleau.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-040-imprimerie-caracteres-mobiles-europe.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le repère se déplace lentement le long de la forme imprimante."
+  "animation_description_fr": "Le repère se déplace lentement le long de la forme imprimante.",
+  "image": {
+    "asset_id": "his-040-imprimerie-caracteres-mobiles-europe",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une vis de presse abaisse un plateau sur une forme de caractères; des traditions d’impression antérieures en Asie sont rappelées par un rouleau.",
+  "when_to_use": "Quand une question porte sur « Imprimerie à caractères mobiles en Europe » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Imprimerie à caractères mobiles en Europe” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : des traditions d’impression antérieures en Asie sont rappelées par un rouleau."
+  ],
+  "search_terms": [
+    "Imprimerie à caractères mobiles en Europe",
+    "imprimerie",
+    "caractères",
+    "mobiles",
+    "europe",
+    "imprimerie à caractères mobiles en europe histoire civilisation",
+    "histoire",
+    "civilisation",
+    "imprimerie caracteres mobiles europe",
+    "caracteres"
+  ]
 }

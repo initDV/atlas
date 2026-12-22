@@ -1,6 +1,6 @@
 {
   "id": "his-009-tetes-colossales-olmeques",
-  "title_fr": "HIS-009 — Tête colossale olmèque",
+  "title_fr": "Tête colossale olmèque",
   "domain_id": "history",
   "description_fr": "Portrait sculpté dans un grand bloc de basalte avec coiffe et traits individualisés; l’échelle humaine rend visible le caractère monumental des têtes olmèques.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/his-009-tetes-colossales-olmeques.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le repère de mesure se déplace lentement près de la sculpture monumentale."
+  "animation_description_fr": "Le repère de mesure se déplace lentement près de la sculpture monumentale.",
+  "image": {
+    "asset_id": "his-009-tetes-colossales-olmeques",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Portrait sculpté dans un grand bloc de basalte avec coiffe et traits individualisés; l’échelle humaine rend visible le caractère monumental des têtes olmèques.",
+  "when_to_use": "Quand une question porte sur « Tête colossale olmèque » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Tête colossale olmèque” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l’échelle humaine rend visible le caractère monumental des têtes olmèques."
+  ],
+  "search_terms": [
+    "Tête colossale olmèque",
+    "tête",
+    "colossale",
+    "olmèque",
+    "tête colossale olmèque histoire civilisation",
+    "histoire",
+    "civilisation",
+    "tetes colossales olmeques",
+    "tetes",
+    "colossales",
+    "olmeques"
+  ]
 }

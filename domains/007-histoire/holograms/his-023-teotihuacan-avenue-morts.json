@@ -1,6 +1,6 @@
 {
   "id": "his-023-teotihuacan-avenue-morts",
-  "title_fr": "HIS-023 — Teotihuacan et l’Avenue des Morts",
+  "title_fr": "Teotihuacan et l’Avenue des Morts",
   "domain_id": "history",
   "description_fr": "L’axe cérémoniel de Teotihuacan relie des plateformes et pyramides; le nom Avenue des Morts est un nom nahuatl rétrospectif.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/his-023-teotihuacan-avenue-morts.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un repère glisse lentement le long de l’axe urbain."
+  "animation_description_fr": "Un repère glisse lentement le long de l’axe urbain.",
+  "image": {
+    "asset_id": "his-023-teotihuacan-avenue-morts",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’axe cérémoniel de Teotihuacan relie des plateformes et pyramides; le nom Avenue des Morts est un nom nahuatl rétrospectif.",
+  "when_to_use": "Quand une question porte sur « Teotihuacan et l’Avenue des Morts » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Teotihuacan et l’Avenue des Morts” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le nom Avenue des Morts est un nom nahuatl rétrospectif."
+  ],
+  "search_terms": [
+    "Teotihuacan et l’Avenue des Morts",
+    "teotihuacan",
+    "avenue",
+    "des",
+    "morts",
+    "teotihuacan et l’avenue des morts histoire civilisation",
+    "histoire",
+    "civilisation",
+    "teotihuacan avenue morts"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "his-027-chinampas-agriculture-mexica",
-  "title_fr": "HIS-027 — Chinampas et agriculture mexica",
+  "title_fr": "Chinampas et agriculture mexica",
   "domain_id": "history",
   "description_fr": "Des parcelles agricoles surélevées, entretenues avec les sédiments des canaux, sont bordées d’ahuejotes; cette agriculture reste vivante à Xochimilco.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/his-027-chinampas-agriculture-mexica.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un filet lumineux parcourt le canal entre les parcelles."
+  "animation_description_fr": "Un filet lumineux parcourt le canal entre les parcelles.",
+  "image": {
+    "asset_id": "his-027-chinampas-agriculture-mexica",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des parcelles agricoles surélevées, entretenues avec les sédiments des canaux, sont bordées d’ahuejotes; cette agriculture reste vivante à Xochimilco.",
+  "when_to_use": "Quand une question porte sur « Chinampas et agriculture mexica » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Chinampas et agriculture mexica” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : cette agriculture reste vivante à Xochimilco."
+  ],
+  "search_terms": [
+    "Chinampas et agriculture mexica",
+    "chinampas",
+    "agriculture",
+    "mexica",
+    "chinampas et agriculture mexica histoire civilisation",
+    "histoire",
+    "civilisation",
+    "chinampas agriculture mexica"
+  ]
 }

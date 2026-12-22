@@ -1,6 +1,6 @@
 {
   "id": "his-036-metiers-guildes-urbaines-medievales",
-  "title_fr": "HIS-036 — Métiers et guildes urbaines médiévales",
+  "title_fr": "Métiers et guildes urbaines médiévales",
   "domain_id": "history",
   "description_fr": "Un métier à tisser, navette, fil et table d’atelier rendent visibles la production, la formation et la transmission dans un métier urbain.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/his-036-metiers-guildes-urbaines-medievales.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "La ligne du fil suit lentement la navette du métier."
+  "animation_description_fr": "La ligne du fil suit lentement la navette du métier.",
+  "image": {
+    "asset_id": "his-036-metiers-guildes-urbaines-medievales",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un métier à tisser, navette, fil et table d’atelier rendent visibles la production, la formation et la transmission dans un métier urbain.",
+  "when_to_use": "Quand une question porte sur « Métiers et guildes urbaines médiévales » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Métiers et guildes urbaines médiévales” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Métiers et guildes urbaines médiévales",
+    "métiers",
+    "guildes",
+    "urbaines",
+    "médiévales",
+    "métiers et guildes urbaines médiévales histoire civilisation",
+    "histoire",
+    "civilisation",
+    "metiers guildes urbaines medievales",
+    "metiers",
+    "medievales"
+  ]
 }

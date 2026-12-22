@@ -1,6 +1,6 @@
 {
   "id": "his-022-calendriers-astronomie-maya",
-  "title_fr": "HIS-022 — Calendriers et observations astronomiques mayas",
+  "title_fr": "Calendriers et observations astronomiques mayas",
   "domain_id": "history",
   "description_fr": "Une pyramide sert de repère d’observation; un gnomon projette son ombre vers des graduations. Les cycles calendaires mayas sont pluriels et vivants.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/his-022-calendriers-astronomie-maya.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "L’ombre du gnomon progresse lentement sur les repères du cycle."
+  "animation_description_fr": "L’ombre du gnomon progresse lentement sur les repères du cycle.",
+  "image": {
+    "asset_id": "his-022-calendriers-astronomie-maya",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une pyramide sert de repère d’observation; un gnomon projette son ombre vers des graduations. Les cycles calendaires mayas sont pluriels et vivants.",
+  "when_to_use": "Quand une question porte sur « Calendriers et observations astronomiques mayas » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Calendriers et observations astronomiques mayas” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les cycles calendaires mayas sont pluriels et vivants."
+  ],
+  "search_terms": [
+    "Calendriers et observations astronomiques mayas",
+    "calendriers",
+    "observations",
+    "astronomiques",
+    "mayas",
+    "calendriers et observations astronomiques mayas histoire civilisation",
+    "histoire",
+    "civilisation",
+    "calendriers astronomie maya",
+    "astronomie",
+    "maya"
+  ]
 }

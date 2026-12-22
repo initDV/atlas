@@ -1,6 +1,6 @@
 {
   "id": "his-016-edits-ashoka-piliers",
-  "title_fr": "HIS-016 — Édits d’Ashoka et empire Maurya",
+  "title_fr": "Édits d’Ashoka et empire Maurya",
   "domain_id": "history",
   "description_fr": "Un pilier de grès poli porte une inscription en lignes; les édits d’Ashoka furent gravés sur des piliers et des rochers, avec des textes variant selon les lieux.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/his-016-edits-ashoka-piliers.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un reflet discret parcourt une ligne gravée, sans pulsation."
+  "animation_description_fr": "Un reflet discret parcourt une ligne gravée, sans pulsation.",
+  "image": {
+    "asset_id": "his-016-edits-ashoka-piliers",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un pilier de grès poli porte une inscription en lignes; les édits d’Ashoka furent gravés sur des piliers et des rochers, avec des textes variant selon les lieux.",
+  "when_to_use": "Quand une question porte sur « Édits d’Ashoka et empire Maurya » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Édits d’Ashoka et empire Maurya” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les édits d’Ashoka furent gravés sur des piliers et des rochers, avec des textes variant selon les lieux."
+  ],
+  "search_terms": [
+    "Édits d’Ashoka et empire Maurya",
+    "édits",
+    "ashoka",
+    "empire",
+    "maurya",
+    "édits d’ashoka et empire maurya histoire civilisation",
+    "histoire",
+    "civilisation",
+    "edits ashoka piliers",
+    "edits",
+    "piliers"
+  ]
 }

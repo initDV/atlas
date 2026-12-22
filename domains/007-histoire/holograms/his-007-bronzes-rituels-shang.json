@@ -1,6 +1,6 @@
 {
   "id": "his-007-bronzes-rituels-shang",
-  "title_fr": "HIS-007 — Bronze rituel Shang",
+  "title_fr": "Bronze rituel Shang",
   "domain_id": "history",
   "description_fr": "Vase tripode à poignées, décor en relief et ligne de joint évoquent les formes des bronzes rituels Shang; l’objet montré est une création originale, pas une réplique précise.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-007-bronzes-rituels-shang.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un reflet discret suit lentement la ligne de joint du vase en bronze."
+  "animation_description_fr": "Un reflet discret suit lentement la ligne de joint du vase en bronze.",
+  "image": {
+    "asset_id": "his-007-bronzes-rituels-shang",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Vase tripode à poignées, décor en relief et ligne de joint évoquent les formes des bronzes rituels Shang; l’objet montré est une création originale, pas une réplique précise.",
+  "when_to_use": "Quand une question porte sur « Bronze rituel Shang » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Bronze rituel Shang” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l’objet montré est une création originale, pas une réplique précise."
+  ],
+  "search_terms": [
+    "Bronze rituel Shang",
+    "bronze",
+    "rituel",
+    "shang",
+    "bronze rituel shang histoire civilisation",
+    "histoire",
+    "civilisation",
+    "bronzes rituels shang",
+    "bronzes",
+    "rituels"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "his-010-cnossos-images-saut-taureau",
-  "title_fr": "HIS-010 — Cnossos, saut au taureau",
+  "title_fr": "Cnossos, saut au taureau",
   "domain_id": "history",
   "description_fr": "Panneau peint en stuc avec fragments visibles, taureau en mouvement et figure acrobatique évoque l’iconographie minoenne; la composition est une interprétation originale, non la copie d’une fresque restaurée.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/his-010-cnossos-images-saut-taureau.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un reflet doux longe lentement le bord du panneau peint en stuc."
+  "animation_description_fr": "Un reflet doux longe lentement le bord du panneau peint en stuc.",
+  "image": {
+    "asset_id": "his-010-cnossos-images-saut-taureau",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Panneau peint en stuc avec fragments visibles, taureau en mouvement et figure acrobatique évoque l’iconographie minoenne; la composition est une interprétation originale, non la copie d’une fresque restaurée.",
+  "when_to_use": "Quand une question porte sur « Cnossos, saut au taureau » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Cnossos, saut au taureau” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la composition est une interprétation originale, non la copie d’une fresque restaurée."
+  ],
+  "search_terms": [
+    "Cnossos, saut au taureau",
+    "cnossos",
+    "saut",
+    "taureau",
+    "cnossos, saut au taureau histoire civilisation",
+    "histoire",
+    "civilisation",
+    "cnossos images saut taureau",
+    "images"
+  ]
 }

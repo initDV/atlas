@@ -1,6 +1,6 @@
 {
   "id": "his-008-caral-plateforme-place-circulaire",
-  "title_fr": "HIS-008 — Caral, plateforme et place",
+  "title_fr": "Caral, plateforme et place",
   "domain_id": "history",
   "description_fr": "Plateforme en terrasses, escalier et cour circulaire en contrebas évoquent l’architecture monumentale de Caral-Supe; des sacs de pierre sont montrés comme détail constructif.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/his-008-caral-plateforme-place-circulaire.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un repère suit lentement l’escalier vers la cour circulaire en contrebas."
+  "animation_description_fr": "Un repère suit lentement l’escalier vers la cour circulaire en contrebas.",
+  "image": {
+    "asset_id": "his-008-caral-plateforme-place-circulaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Plateforme en terrasses, escalier et cour circulaire en contrebas évoquent l’architecture monumentale de Caral-Supe; des sacs de pierre sont montrés comme détail constructif.",
+  "when_to_use": "Quand une question porte sur « Caral, plateforme et place » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Caral, plateforme et place” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : des sacs de pierre sont montrés comme détail constructif."
+  ],
+  "search_terms": [
+    "Caral, plateforme et place",
+    "caral",
+    "plateforme",
+    "place",
+    "caral, plateforme et place histoire civilisation",
+    "histoire",
+    "civilisation",
+    "caral plateforme place circulaire",
+    "circulaire"
+  ]
 }

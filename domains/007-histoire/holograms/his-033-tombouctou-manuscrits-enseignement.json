@@ -1,6 +1,6 @@
 {
   "id": "his-033-tombouctou-manuscrits-enseignement",
-  "title_fr": "HIS-033 — Manuscrits et enseignement à Tombouctou",
+  "title_fr": "Manuscrits et enseignement à Tombouctou",
   "domain_id": "history",
   "description_fr": "Un manuscrit relié, une boîte d’archives et une lampe évoquent les collections savantes familiales et institutionnelles, multilingues et conservées.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/his-033-tombouctou-manuscrits-enseignement.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un reflet parcourt doucement les lignes abstraites du folio."
+  "animation_description_fr": "Un reflet parcourt doucement les lignes abstraites du folio.",
+  "image": {
+    "asset_id": "his-033-tombouctou-manuscrits-enseignement",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un manuscrit relié, une boîte d’archives et une lampe évoquent les collections savantes familiales et institutionnelles, multilingues et conservées.",
+  "when_to_use": "Quand une question porte sur « Manuscrits et enseignement à Tombouctou » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Manuscrits et enseignement à Tombouctou” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Manuscrits et enseignement à Tombouctou",
+    "manuscrits",
+    "enseignement",
+    "tombouctou",
+    "manuscrits et enseignement à tombouctou histoire civilisation",
+    "histoire",
+    "civilisation",
+    "tombouctou manuscrits enseignement"
+  ]
 }

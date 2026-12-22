@@ -1,6 +1,6 @@
 {
   "id": "his-031-villes-swahilies-echanges-ocean-indien",
-  "title_fr": "HIS-031 — Villes swahilies et échanges de l’océan Indien",
+  "title_fr": "Villes swahilies et échanges de l’océan Indien",
   "domain_id": "history",
   "description_fr": "Un port de corail, une mosquée à dômes et un boutre évoquent les échanges maritimes et les villes swahilies de la côte est-africaine.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/his-031-villes-swahilies-echanges-ocean-indien.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un filet lumineux glisse du boutre vers le quai."
+  "animation_description_fr": "Un filet lumineux glisse du boutre vers le quai.",
+  "image": {
+    "asset_id": "his-031-villes-swahilies-echanges-ocean-indien",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un port de corail, une mosquée à dômes et un boutre évoquent les échanges maritimes et les villes swahilies de la côte est-africaine.",
+  "when_to_use": "Quand une question porte sur « Villes swahilies et échanges de l’océan Indien » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Villes swahilies et échanges de l’océan Indien” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Villes swahilies et échanges de l’océan Indien",
+    "villes",
+    "swahilies",
+    "échanges",
+    "océan",
+    "indien",
+    "villes swahilies et échanges de l’océan indien histoire civilisation",
+    "histoire",
+    "civilisation",
+    "villes swahilies echanges ocean indien",
+    "echanges",
+    "ocean"
+  ]
 }

@@ -54,7 +54,7 @@
       "slug": "007-histoire",
       "title_fr": "Histoire et civilisations",
       "manifest": "../domains/007-histoire/manifest.json",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "hologram_count": 50
     },
     {

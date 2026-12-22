@@ -1,6 +1,6 @@
 {
   "id": "his-018-numeration-manuscrit-bakhshali",
-  "title_fr": "HIS-018 — Numération et mathématiques en Inde classique",
+  "title_fr": "Numération et mathématiques en Inde classique",
   "domain_id": "history",
   "description_fr": "Un feuillet fragmentaire d’écorce de bouleau montre des nombres de position et un point marqueur; les datations de 2024 concernent l’écorce, non l’encre ou l’invention du zéro.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/his-018-numeration-manuscrit-bakhshali.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un point de lumière glisse lentement le long de la ligne de chiffres."
+  "animation_description_fr": "Un point de lumière glisse lentement le long de la ligne de chiffres.",
+  "image": {
+    "asset_id": "his-018-numeration-manuscrit-bakhshali",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un feuillet fragmentaire d’écorce de bouleau montre des nombres de position et un point marqueur; les datations de 2024 concernent l’écorce, non l’encre ou l’invention du zéro.",
+  "when_to_use": "Quand une question porte sur « Numération et mathématiques en Inde classique » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Numération et mathématiques en Inde classique” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les datations de 2024 concernent l’écorce, non l’encre ou l’invention du zéro."
+  ],
+  "search_terms": [
+    "Numération et mathématiques en Inde classique",
+    "numération",
+    "mathématiques",
+    "inde",
+    "classique",
+    "numération et mathématiques en inde classique histoire civilisation",
+    "histoire",
+    "civilisation",
+    "numeration manuscrit bakhshali",
+    "numeration",
+    "manuscrit",
+    "bakhshali"
+  ]
 }

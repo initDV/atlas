@@ -1,6 +1,6 @@
 {
   "id": "his-025-tiwanaku-architecture-ceremonielle",
-  "title_fr": "HIS-025 — Tiwanaku et architecture cérémonielle",
+  "title_fr": "Tiwanaku et architecture cérémonielle",
   "domain_id": "history",
   "description_fr": "Une porte taillée dans une dalle d’andésite ouvre sur une cour à piliers; le relief supérieur est évoqué sans copier la Porte du Soleil.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/his-025-tiwanaku-architecture-ceremonielle.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un reflet parcourt lentement le linteau monolithique."
+  "animation_description_fr": "Un reflet parcourt lentement le linteau monolithique.",
+  "image": {
+    "asset_id": "his-025-tiwanaku-architecture-ceremonielle",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une porte taillée dans une dalle d’andésite ouvre sur une cour à piliers; le relief supérieur est évoqué sans copier la Porte du Soleil.",
+  "when_to_use": "Quand une question porte sur « Tiwanaku et architecture cérémonielle » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Tiwanaku et architecture cérémonielle” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le relief supérieur est évoqué sans copier la Porte du Soleil."
+  ],
+  "search_terms": [
+    "Tiwanaku et architecture cérémonielle",
+    "tiwanaku",
+    "architecture",
+    "cérémonielle",
+    "tiwanaku et architecture cérémonielle histoire civilisation",
+    "histoire",
+    "civilisation",
+    "tiwanaku architecture ceremonielle",
+    "ceremonielle"
+  ]
 }

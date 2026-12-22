@@ -1,6 +1,6 @@
 {
   "id": "his-047-premiere-guerre-mondiale-fronts-logistique",
-  "title_fr": "HIS-047 — Première Guerre mondiale, fronts et logistique",
+  "title_fr": "Première Guerre mondiale, fronts et logistique",
   "domain_id": "history",
   "description_fr": "Un train, un dépôt, des caisses et des tranchées reliées montrent la logistique du front occidental, sans scène de combat.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/his-047-premiere-guerre-mondiale-fronts-logistique.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Un repère suit lentement la voie ferrée jusqu’au dépôt."
+  "animation_description_fr": "Un repère suit lentement la voie ferrée jusqu’au dépôt.",
+  "image": {
+    "asset_id": "his-047-premiere-guerre-mondiale-fronts-logistique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un train, un dépôt, des caisses et des tranchées reliées montrent la logistique du front occidental, sans scène de combat.",
+  "when_to_use": "Quand une question porte sur « Première Guerre mondiale, fronts et logistique » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Première Guerre mondiale, fronts et logistique” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : un train, un dépôt, des caisses et des tranchées reliées montrent la logistique du front occidental, sans scène de combat."
+  ],
+  "search_terms": [
+    "Première Guerre mondiale, fronts et logistique",
+    "première",
+    "guerre",
+    "mondiale",
+    "fronts",
+    "logistique",
+    "première guerre mondiale, fronts et logistique histoire civilisation",
+    "histoire",
+    "civilisation",
+    "premiere guerre mondiale fronts logistique",
+    "premiere"
+  ]
 }

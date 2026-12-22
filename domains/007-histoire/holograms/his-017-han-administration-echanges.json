@@ -1,6 +1,6 @@
 {
   "id": "his-017-han-administration-echanges",
-  "title_fr": "HIS-017 — Administration Han et échanges eurasiatiques",
+  "title_fr": "Administration Han et échanges eurasiatiques",
   "domain_id": "history",
   "description_fr": "Un relais Han, un rouleau de lamelles de bois et une caravane suggèrent l’administration et les circulations par étapes; les échanges reliaient des réseaux divers.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-017-han-administration-echanges.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un repère suit lentement le chemin vers le relais."
+  "animation_description_fr": "Un repère suit lentement le chemin vers le relais.",
+  "image": {
+    "asset_id": "his-017-han-administration-echanges",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un relais Han, un rouleau de lamelles de bois et une caravane suggèrent l’administration et les circulations par étapes; les échanges reliaient des réseaux divers.",
+  "when_to_use": "Quand une question porte sur « Administration Han et échanges eurasiatiques » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Administration Han et échanges eurasiatiques” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les échanges reliaient des réseaux divers."
+  ],
+  "search_terms": [
+    "Administration Han et échanges eurasiatiques",
+    "administration",
+    "han",
+    "échanges",
+    "eurasiatiques",
+    "administration han et échanges eurasiatiques histoire civilisation",
+    "histoire",
+    "civilisation",
+    "han administration echanges",
+    "echanges"
+  ]
 }

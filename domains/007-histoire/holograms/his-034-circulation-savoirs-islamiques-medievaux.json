@@ -1,6 +1,6 @@
 {
   "id": "his-034-circulation-savoirs-islamiques-medievaux",
-  "title_fr": "HIS-034 — Circulation des savoirs en sociétés islamiques médiévales",
+  "title_fr": "Circulation des savoirs en sociétés islamiques médiévales",
   "domain_id": "history",
   "description_fr": "Des cahiers en plusieurs écritures passent entre lecteurs, traducteurs et copistes; la circulation des savoirs médiévaux était plurielle et distribuée.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/his-034-circulation-savoirs-islamiques-medievaux.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un trait lumineux relie lentement les supports de copie."
+  "animation_description_fr": "Un trait lumineux relie lentement les supports de copie.",
+  "image": {
+    "asset_id": "his-034-circulation-savoirs-islamiques-medievaux",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des cahiers en plusieurs écritures passent entre lecteurs, traducteurs et copistes; la circulation des savoirs médiévaux était plurielle et distribuée.",
+  "when_to_use": "Quand une question porte sur « Circulation des savoirs en sociétés islamiques médiévales » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Circulation des savoirs en sociétés islamiques médiévales” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la circulation des savoirs médiévaux était plurielle et distribuée."
+  ],
+  "search_terms": [
+    "Circulation des savoirs en sociétés islamiques médiévales",
+    "circulation",
+    "des",
+    "savoirs",
+    "sociétés",
+    "islamiques",
+    "médiévales",
+    "circulation des savoirs en sociétés islamiques médiévales histoire civilisation",
+    "histoire",
+    "civilisation",
+    "circulation savoirs islamiques medievaux",
+    "medievaux"
+  ]
 }

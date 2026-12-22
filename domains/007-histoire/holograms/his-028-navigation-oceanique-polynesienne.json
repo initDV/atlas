@@ -1,6 +1,6 @@
 {
   "id": "his-028-navigation-oceanique-polynesienne",
-  "title_fr": "HIS-028 — Navigation océanique polynésienne",
+  "title_fr": "Navigation océanique polynésienne",
   "domain_id": "history",
   "description_fr": "Une pirogue double traverse une houle régulière sous des étoiles; la scène évoque des savoirs transmis et contemporains de navigation sans instruments.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-028-navigation-oceanique-polynesienne.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un reflet lent suit une houle régulière sous la pirogue."
+  "animation_description_fr": "Un reflet lent suit une houle régulière sous la pirogue.",
+  "image": {
+    "asset_id": "his-028-navigation-oceanique-polynesienne",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une pirogue double traverse une houle régulière sous des étoiles; la scène évoque des savoirs transmis et contemporains de navigation sans instruments.",
+  "when_to_use": "Quand une question porte sur « Navigation océanique polynésienne » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Navigation océanique polynésienne” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la scène évoque des savoirs transmis et contemporains de navigation sans instruments."
+  ],
+  "search_terms": [
+    "Navigation océanique polynésienne",
+    "navigation",
+    "océanique",
+    "polynésienne",
+    "navigation océanique polynésienne histoire civilisation",
+    "histoire",
+    "civilisation",
+    "navigation oceanique polynesienne",
+    "oceanique",
+    "polynesienne"
+  ]
 }

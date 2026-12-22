@@ -1,6 +1,6 @@
 {
   "id": "his-013-navigation-reseaux-pheniciens",
-  "title_fr": "HIS-013 — Navigation et réseaux phéniciens",
+  "title_fr": "Navigation et réseaux phéniciens",
   "domain_id": "history",
   "description_fr": "Un navire marchand à voile transporte amphores entre cités côtières du Levant; les échanges maritimes relient des ports sans former un empire unique.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-013-navigation-reseaux-pheniciens.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un tracé doux suit lentement la route maritime entre les ports."
+  "animation_description_fr": "Un tracé doux suit lentement la route maritime entre les ports.",
+  "image": {
+    "asset_id": "his-013-navigation-reseaux-pheniciens",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un navire marchand à voile transporte amphores entre cités côtières du Levant; les échanges maritimes relient des ports sans former un empire unique.",
+  "when_to_use": "Quand une question porte sur « Navigation et réseaux phéniciens » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Navigation et réseaux phéniciens” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les échanges maritimes relient des ports sans former un empire unique."
+  ],
+  "search_terms": [
+    "Navigation et réseaux phéniciens",
+    "navigation",
+    "réseaux",
+    "phéniciens",
+    "navigation et réseaux phéniciens histoire civilisation",
+    "histoire",
+    "civilisation",
+    "navigation reseaux pheniciens",
+    "reseaux",
+    "pheniciens"
+  ]
 }

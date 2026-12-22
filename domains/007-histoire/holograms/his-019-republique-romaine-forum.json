@@ -1,6 +1,6 @@
 {
   "id": "his-019-republique-romaine-forum",
-  "title_fr": "HIS-019 — République romaine et espaces civiques",
+  "title_fr": "République romaine et espaces civiques",
   "domain_id": "history",
   "description_fr": "Une maquette du Forum distingue l’espace ouvert du Comitium et le bâtiment de la Curie; ces institutions républicaines évoluèrent et les droits politiques restaient inégaux.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/his-019-republique-romaine-forum.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un tracé lent relie la place ouverte à la Curie."
+  "animation_description_fr": "Un tracé lent relie la place ouverte à la Curie.",
+  "image": {
+    "asset_id": "his-019-republique-romaine-forum",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une maquette du Forum distingue l’espace ouvert du Comitium et le bâtiment de la Curie; ces institutions républicaines évoluèrent et les droits politiques restaient inégaux.",
+  "when_to_use": "Quand une question porte sur « République romaine et espaces civiques » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “République romaine et espaces civiques” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : ces institutions républicaines évoluèrent et les droits politiques restaient inégaux."
+  ],
+  "search_terms": [
+    "République romaine et espaces civiques",
+    "république",
+    "romaine",
+    "espaces",
+    "civiques",
+    "république romaine et espaces civiques histoire civilisation",
+    "histoire",
+    "civilisation",
+    "republique romaine forum",
+    "republique",
+    "forum"
+  ]
 }

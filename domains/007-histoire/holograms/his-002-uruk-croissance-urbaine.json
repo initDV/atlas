@@ -1,6 +1,6 @@
 {
   "id": "his-002-uruk-croissance-urbaine",
-  "title_fr": "HIS-002 — Uruk, ville ancienne",
+  "title_fr": "Uruk, ville ancienne",
   "domain_id": "history",
   "description_fr": "Quartier en briques crues avec grand édifice à degrés, maisons à cour et ruelles évoque l’expansion urbaine de la Mésopotamie méridionale au IVe millénaire av. n. è.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-002-uruk-croissance-urbaine.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un filet lumineux suit lentement la ruelle entre les maisons et le temple."
+  "animation_description_fr": "Un filet lumineux suit lentement la ruelle entre les maisons et le temple.",
+  "image": {
+    "asset_id": "his-002-uruk-croissance-urbaine",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Quartier en briques crues avec grand édifice à degrés, maisons à cour et ruelles évoque l’expansion urbaine de la Mésopotamie méridionale au IVe millénaire avant notre ère.",
+  "when_to_use": "Quand une question porte sur « Uruk, ville ancienne » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Uruk, ville ancienne” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Uruk, ville ancienne",
+    "uruk",
+    "ville",
+    "ancienne",
+    "uruk, ville ancienne histoire civilisation",
+    "histoire",
+    "civilisation",
+    "uruk croissance urbaine",
+    "croissance",
+    "urbaine"
+  ]
 }

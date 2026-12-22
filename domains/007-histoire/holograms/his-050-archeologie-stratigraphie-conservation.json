@@ -1,6 +1,6 @@
 {
   "id": "his-050-archeologie-stratigraphie-conservation",
-  "title_fr": "HIS-050 — Archéologie, stratigraphie et conservation du patrimoine",
+  "title_fr": "Archéologie, stratigraphie et conservation du patrimoine",
   "domain_id": "history",
   "description_fr": "Une coupe de couches archéologiques, une truelle et une zone laissée intacte montrent comment fouille, documentation et conservation vont ensemble.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-050-archeologie-stratigraphie-conservation.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Un trait souligne lentement les couches sans franchir la zone préservée."
+  "animation_description_fr": "Un trait souligne lentement les couches sans franchir la zone préservée.",
+  "image": {
+    "asset_id": "his-050-archeologie-stratigraphie-conservation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une coupe de couches archéologiques, une truelle et une zone laissée intacte montrent comment fouille, documentation et conservation vont ensemble.",
+  "when_to_use": "Quand une question porte sur « Archéologie, stratigraphie et conservation du patrimoine » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Archéologie, stratigraphie et conservation du patrimoine” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Archéologie, stratigraphie et conservation du patrimoine",
+    "archéologie",
+    "stratigraphie",
+    "conservation",
+    "patrimoine",
+    "archéologie, stratigraphie et conservation du patrimoine histoire civilisation",
+    "histoire",
+    "civilisation",
+    "archeologie stratigraphie conservation",
+    "archeologie"
+  ]
 }

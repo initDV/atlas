@@ -1,6 +1,6 @@
 {
   "id": "his-044-revolution-haitienne",
-  "title_fr": "HIS-044 — Révolution haïtienne",
+  "title_fr": "Révolution haïtienne",
   "domain_id": "history",
   "description_fr": "Un drapeau bleu et rouge cousu, des liens ouverts et une crête montagneuse évoquent l’action collective et l’indépendance haïtienne de 1804.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/his-044-revolution-haitienne.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une couture lumineuse glisse doucement entre les deux bandes du drapeau."
+  "animation_description_fr": "Une couture lumineuse glisse doucement entre les deux bandes du drapeau.",
+  "image": {
+    "asset_id": "his-044-revolution-haitienne",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un drapeau bleu et rouge cousu, des liens ouverts et une crête montagneuse évoquent l’action collective et l’indépendance haïtienne de 1804.",
+  "when_to_use": "Quand une question porte sur « Révolution haïtienne » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Révolution haïtienne” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Révolution haïtienne",
+    "révolution",
+    "haïtienne",
+    "révolution haïtienne histoire civilisation",
+    "histoire",
+    "civilisation",
+    "revolution haitienne",
+    "revolution",
+    "haitienne"
+  ]
 }

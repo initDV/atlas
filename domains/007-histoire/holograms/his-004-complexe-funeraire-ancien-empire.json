@@ -1,6 +1,6 @@
 {
   "id": "his-004-complexe-funeraire-ancien-empire",
-  "title_fr": "HIS-004 — Complexe pyramidal",
+  "title_fr": "Complexe pyramidal",
   "domain_id": "history",
   "description_fr": "Pyramide, temples reliés par une chaussée et zone cultivée au bord du Nil évoquent les composantes d’un complexe royal de l’Ancien Empire; le plan variait selon le règne.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-004-complexe-funeraire-ancien-empire.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "La ligne claire suit lentement le bord du Nil représenté près du complexe."
+  "animation_description_fr": "La ligne claire suit lentement le bord du Nil représenté près du complexe.",
+  "image": {
+    "asset_id": "his-004-complexe-funeraire-ancien-empire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Pyramide, temples reliés par une chaussée et zone cultivée au bord du Nil évoquent les composantes d’un complexe royal de l’Ancien Empire; le plan variait selon le règne.",
+  "when_to_use": "Quand une question porte sur « Complexe pyramidal » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Complexe pyramidal” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le plan variait selon le règne."
+  ],
+  "search_terms": [
+    "Complexe pyramidal",
+    "complexe",
+    "pyramidal",
+    "complexe pyramidal histoire civilisation",
+    "histoire",
+    "civilisation",
+    "complexe funeraire ancien empire",
+    "funeraire",
+    "ancien",
+    "empire"
+  ]
 }

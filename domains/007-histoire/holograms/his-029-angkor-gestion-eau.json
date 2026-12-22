@@ -1,6 +1,6 @@
 {
   "id": "his-029-angkor-gestion-eau",
-  "title_fr": "HIS-029 — Angkor et la gestion de l’eau",
+  "title_fr": "Angkor et la gestion de l’eau",
   "domain_id": "history",
   "description_fr": "Un réservoir, des digues, canaux et un temple sur îlot évoquent le réseau d’eau d’Angkor, modifié au fil des siècles pour plusieurs usages.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/his-029-angkor-gestion-eau.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un filet lumineux suit lentement le canal vers le réservoir."
+  "animation_description_fr": "Un filet lumineux suit lentement le canal vers le réservoir.",
+  "image": {
+    "asset_id": "his-029-angkor-gestion-eau",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un réservoir, des digues, canaux et un temple sur îlot évoquent le réseau d’eau d’Angkor, modifié au fil des siècles pour plusieurs usages.",
+  "when_to_use": "Quand une question porte sur « Angkor et la gestion de l’eau » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Angkor et la gestion de l’eau” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Angkor et la gestion de l’eau",
+    "angkor",
+    "gestion",
+    "eau",
+    "angkor et la gestion de l’eau histoire civilisation",
+    "histoire",
+    "civilisation",
+    "angkor gestion eau"
+  ]
 }

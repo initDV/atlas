@@ -1,6 +1,6 @@
 {
   "id": "his-014-institutions-democratie-athenienne",
-  "title_fr": "HIS-014 — Institutions de la démocratie athénienne",
+  "title_fr": "Institutions de la démocratie athénienne",
   "domain_id": "history",
   "description_fr": "Gradins de la Pnyx font face à une estrade d’orateur; l’Assemblée réunissait des hommes citoyens, tandis que femmes, esclaves et étrangers en étaient exclus.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-014-institutions-democratie-athenienne.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un repère suit lentement la courbe des gradins vers l’estrade."
+  "animation_description_fr": "Un repère suit lentement la courbe des gradins vers l’estrade.",
+  "image": {
+    "asset_id": "his-014-institutions-democratie-athenienne",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Gradins de la Pnyx font face à une estrade d’orateur; l’Assemblée réunissait des hommes citoyens, tandis que femmes, esclaves et étrangers en étaient exclus.",
+  "when_to_use": "Quand une question porte sur « Institutions de la démocratie athénienne » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Institutions de la démocratie athénienne” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l’Assemblée réunissait des hommes citoyens, tandis que femmes, esclaves et étrangers en étaient exclus."
+  ],
+  "search_terms": [
+    "Institutions de la démocratie athénienne",
+    "institutions",
+    "démocratie",
+    "athénienne",
+    "institutions de la démocratie athénienne histoire civilisation",
+    "histoire",
+    "civilisation",
+    "institutions democratie athenienne",
+    "democratie",
+    "athenienne"
+  ]
 }

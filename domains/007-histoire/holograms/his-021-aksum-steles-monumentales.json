@@ -1,6 +1,6 @@
 {
   "id": "his-021-aksum-steles-monumentales",
-  "title_fr": "HIS-021 — Aksoum et ses stèles monumentales",
+  "title_fr": "Aksoum et ses stèles monumentales",
   "domain_id": "history",
   "description_fr": "Une stèle de granit sculptée en façade à étages marque un paysage funéraire d’Aksoum; une chambre souterraine est suggérée sans certitude sur chaque monument.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/his-021-aksum-steles-monumentales.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un reflet lent souligne les étages sculptés de la stèle."
+  "animation_description_fr": "Un reflet lent souligne les étages sculptés de la stèle.",
+  "image": {
+    "asset_id": "his-021-aksum-steles-monumentales",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une stèle de granit sculptée en façade à étages marque un paysage funéraire d’Aksoum; une chambre souterraine est suggérée sans certitude sur chaque monument.",
+  "when_to_use": "Quand une question porte sur « Aksoum et ses stèles monumentales » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Aksoum et ses stèles monumentales” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : une chambre souterraine est suggérée sans certitude sur chaque monument."
+  ],
+  "search_terms": [
+    "Aksoum et ses stèles monumentales",
+    "aksoum",
+    "ses",
+    "stèles",
+    "monumentales",
+    "aksoum et ses stèles monumentales histoire civilisation",
+    "histoire",
+    "civilisation",
+    "aksum steles monumentales",
+    "aksum",
+    "steles"
+  ]
 }

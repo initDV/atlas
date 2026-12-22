@@ -1,6 +1,6 @@
 {
   "id": "his-032-mali-reseaux-sahariens",
-  "title_fr": "HIS-032 — Empire du Mali et réseaux sahariens",
+  "title_fr": "Empire du Mali et réseaux sahariens",
   "domain_id": "history",
   "description_fr": "Une caravane relie les zones du sel et de l’or à un fleuve et une ville; les routes commerciales changeaient selon les périodes.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/his-032-mali-reseaux-sahariens.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un repère suit lentement le fleuve vers les pistes caravanières."
+  "animation_description_fr": "Un repère suit lentement le fleuve vers les pistes caravanières.",
+  "image": {
+    "asset_id": "his-032-mali-reseaux-sahariens",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une caravane relie les zones du sel et de l’or à un fleuve et une ville; les routes commerciales changeaient selon les périodes.",
+  "when_to_use": "Quand une question porte sur « Empire du Mali et réseaux sahariens » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Empire du Mali et réseaux sahariens” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les routes commerciales changeaient selon les périodes."
+  ],
+  "search_terms": [
+    "Empire du Mali et réseaux sahariens",
+    "empire",
+    "mali",
+    "réseaux",
+    "sahariens",
+    "empire du mali et réseaux sahariens histoire civilisation",
+    "histoire",
+    "civilisation",
+    "mali reseaux sahariens",
+    "reseaux"
+  ]
 }

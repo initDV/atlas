@@ -1,6 +1,6 @@
 {
   "id": "his-012-hattusa-capitale-hittite",
-  "title_fr": "HIS-012 — Hattusa, capitale hittite",
+  "title_fr": "Hattusa, capitale hittite",
   "domain_id": "history",
   "description_fr": "Une porte fortifiée entre tours de pierre et deux lions sculptés évoque les entrées monumentales de Hattusa, capitale hittite en Anatolie.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/his-012-hattusa-capitale-hittite.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un reflet se déplace lentement le long du passage de la porte."
+  "animation_description_fr": "Un reflet se déplace lentement le long du passage de la porte.",
+  "image": {
+    "asset_id": "his-012-hattusa-capitale-hittite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une porte fortifiée entre tours de pierre et deux lions sculptés évoque les entrées monumentales de Hattusa, capitale hittite en Anatolie.",
+  "when_to_use": "Quand une question porte sur « Hattusa, capitale hittite » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Hattusa, capitale hittite” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Hattusa, capitale hittite",
+    "hattusa",
+    "capitale",
+    "hittite",
+    "hattusa, capitale hittite histoire civilisation",
+    "histoire",
+    "civilisation",
+    "hattusa capitale hittite"
+  ]
 }

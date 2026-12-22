@@ -1,6 +1,6 @@
 {
   "id": "his-026-terrasses-routes-inca",
-  "title_fr": "HIS-026 — Terrasses et routes de l’empire inca",
+  "title_fr": "Terrasses et routes de l’empire inca",
   "domain_id": "history",
   "description_fr": "Un sentier pavé serpente sur des terrasses de montagne; murs de soutènement et drainage montrent des solutions adaptées au relief andin.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/his-026-terrasses-routes-inca.svg",
   "research_report": "../../docs/reports/DOMAIN-7-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un repère suit lentement les lacets du sentier de montagne."
+  "animation_description_fr": "Un repère suit lentement les lacets du sentier de montagne.",
+  "image": {
+    "asset_id": "his-026-terrasses-routes-inca",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un sentier pavé serpente sur des terrasses de montagne; murs de soutènement et drainage montrent des solutions adaptées au relief andin.",
+  "when_to_use": "Quand une question porte sur « Terrasses et routes de l’empire inca » pour situer un fait dans le passé. Exemple : « Que faut-il savoir sur “Terrasses et routes de l’empire inca” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : murs de soutènement et drainage montrent des solutions adaptées au relief andin."
+  ],
+  "search_terms": [
+    "Terrasses et routes de l’empire inca",
+    "terrasses",
+    "routes",
+    "empire",
+    "inca",
+    "terrasses et routes de l’empire inca histoire civilisation",
+    "histoire",
+    "civilisation",
+    "terrasses routes inca"
+  ]
 }
