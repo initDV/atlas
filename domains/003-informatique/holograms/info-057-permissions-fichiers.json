@@ -1,6 +1,6 @@
 {
   "id": "info-057-permissions-fichiers",
-  "title_fr": "INFO-057 — Permissions de fichiers",
+  "title_fr": "Permissions de fichiers",
   "domain_id": "computer-science",
   "description_fr": "Les permissions de fichiers POSIX associent des droits de lecture, écriture et exécution aux classes propriétaire, groupe et autres.",
   "triggers": [
@@ -8,5 +8,24 @@
   ],
   "svg": "holograms/info-057-permissions-fichiers.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Les trois classes consultent leurs colonnes de droits avant l’accès à l’objet."
+  "animation_description_fr": "Les trois classes consultent leurs colonnes de droits avant l’accès à l’objet.",
+  "image": {
+    "asset_id": "info-057-permissions-fichiers",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les permissions de fichiers POSIX associent des droits de lecture, écriture et exécution aux classes propriétaire, groupe et autres.",
+  "when_to_use": "Quand une question porte sur « Permissions de fichiers » dans un programme. Exemple : « Que faut-il savoir sur “Permissions de fichiers” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Permissions de fichiers",
+    "permissions fichier POSIX lecture écriture exécution",
+    "permissions",
+    "fichier",
+    "POSIX",
+    "lecture",
+    "écriture",
+    "exécution"
+  ]
 }

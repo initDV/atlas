@@ -1,6 +1,6 @@
 {
   "id": "info-004-nombres-flottants",
-  "title_fr": "INFO-004 — Nombres flottants",
+  "title_fr": "Nombres flottants",
   "domain_id": "computer-science",
   "description_fr": "Une représentation flottante répartit des bits entre signe, exposant et fraction pour approximer une large plage de valeurs.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-004-nombres-flottants.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les champs de signe, d’exposant et de fraction s’assemblent en une valeur représentée."
+  "animation_description_fr": "Les champs de signe, d’exposant et de fraction s’assemblent en une valeur représentée.",
+  "image": {
+    "asset_id": "info-004-nombres-flottants",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une représentation flottante répartit des bits entre signe, exposant et fraction pour approximer une large plage de valeurs.",
+  "when_to_use": "Quand une question porte sur « Nombres flottants » dans un programme. Exemple : « Que faut-il savoir sur “Nombres flottants” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Nombres flottants",
+    "représentation IEEE 754 flottante",
+    "représentation",
+    "IEEE",
+    "754",
+    "flottante"
+  ]
 }

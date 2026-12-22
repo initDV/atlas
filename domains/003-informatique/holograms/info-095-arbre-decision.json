@@ -1,6 +1,6 @@
 {
   "id": "info-095-arbre-decision",
-  "title_fr": "INFO-095 — Arbre de décision",
+  "title_fr": "Arbre de décision",
   "domain_id": "computer-science",
   "description_fr": "Un arbre de décision enchaîne des tests sur des caractéristiques et aboutit à une prédiction dans une feuille.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-095-arbre-decision.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "La donnée suit les embranchements correspondant à ses valeurs jusqu’à une feuille."
+  "animation_description_fr": "La donnée suit les embranchements correspondant à ses valeurs jusqu’à une feuille.",
+  "image": {
+    "asset_id": "info-095-arbre-decision",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un arbre de décision enchaîne des tests sur des caractéristiques et aboutit à une prédiction dans une feuille.",
+  "when_to_use": "Quand une question porte sur « Arbre de décision » dans un programme. Exemple : « Que faut-il savoir sur “Arbre de décision” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Arbre de décision",
+    "arbre décision règles caractéristiques",
+    "arbre",
+    "décision",
+    "règles",
+    "caractéristiques"
+  ]
 }

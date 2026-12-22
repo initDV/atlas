@@ -1,6 +1,6 @@
 {
   "id": "info-066-btree",
-  "title_fr": "INFO-066 — Arbre B",
+  "title_fr": "Arbre B",
   "domain_id": "computer-science",
   "description_fr": "Un arbre B maintient plusieurs clés par nœud et une hauteur équilibrée pour limiter les accès lors des opérations.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-066-btree.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Les clés se répartissent dans des nœuds puis conduisent à des feuilles."
+  "animation_description_fr": "Les clés se répartissent dans des nœuds puis conduisent à des feuilles.",
+  "image": {
+    "asset_id": "info-066-btree",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un arbre B maintient plusieurs clés par nœud et une hauteur équilibrée pour limiter les accès lors des opérations.",
+  "when_to_use": "Quand une question porte sur « Arbre B » dans un programme. Exemple : « Que faut-il savoir sur “Arbre B” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Arbre B",
+    "arbre B pages équilibrées stockage",
+    "arbre",
+    "pages",
+    "équilibrées",
+    "stockage"
+  ]
 }

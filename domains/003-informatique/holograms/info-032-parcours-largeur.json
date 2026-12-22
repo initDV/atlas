@@ -1,6 +1,6 @@
 {
   "id": "info-032-parcours-largeur",
-  "title_fr": "INFO-032 — Parcours en largeur",
+  "title_fr": "Parcours en largeur",
   "domain_id": "computer-science",
   "description_fr": "Le parcours en largeur visite d’abord les voisins proches, généralement à l’aide d’une file.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-032-parcours-largeur.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "La frontière s’étend d’abord aux voisins puis aux niveaux successifs."
+  "animation_description_fr": "La frontière s’étend d’abord aux voisins puis aux niveaux successifs.",
+  "image": {
+    "asset_id": "info-032-parcours-largeur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le parcours en largeur visite d’abord les voisins proches, généralement à l’aide d’une file.",
+  "when_to_use": "Quand une question porte sur « Parcours en largeur » dans un programme. Exemple : « Que faut-il savoir sur “Parcours en largeur” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Parcours en largeur",
+    "parcours largeur graphe BFS",
+    "parcours",
+    "largeur",
+    "graphe",
+    "BFS"
+  ]
 }

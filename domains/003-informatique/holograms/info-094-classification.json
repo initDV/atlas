@@ -1,6 +1,6 @@
 {
   "id": "info-094-classification",
-  "title_fr": "INFO-094 — Classification",
+  "title_fr": "Classification",
   "domain_id": "computer-science",
   "description_fr": "Un classifieur attribue une ou plusieurs catégories à une entrée selon un modèle appris ou défini.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/info-094-classification.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "Les éléments de part et d’autre d’une frontière reçoivent des classes illustratives."
+  "animation_description_fr": "Les éléments de part et d’autre d’une frontière reçoivent des classes illustratives.",
+  "image": {
+    "asset_id": "info-094-classification",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un classifieur attribue une ou plusieurs catégories à une entrée selon un modèle appris ou défini.",
+  "when_to_use": "Quand une question porte sur « Classification » dans un programme. Exemple : « Que faut-il savoir sur “Classification” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Classification",
+    "classification catégories modèle",
+    "catégories",
+    "modèle"
+  ]
 }

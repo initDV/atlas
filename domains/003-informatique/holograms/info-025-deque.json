@@ -1,6 +1,6 @@
 {
   "id": "info-025-deque",
-  "title_fr": "INFO-025 — Double file",
+  "title_fr": "Double file",
   "domain_id": "computer-science",
   "description_fr": "Une deque permet des opérations aux deux extrémités, selon les capacités de la structure utilisée.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-025-deque.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Des éléments entrent et sortent alternativement des deux bords."
+  "animation_description_fr": "Des éléments entrent et sortent alternativement des deux bords.",
+  "image": {
+    "asset_id": "info-025-deque",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une deque permet des opérations aux deux extrémités, selon les capacités de la structure utilisée.",
+  "when_to_use": "Quand une question porte sur « Double file » dans un programme. Exemple : « Que faut-il savoir sur “Double file” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Double file",
+    "deque double file opérations",
+    "deque",
+    "double",
+    "file",
+    "opérations"
+  ]
 }

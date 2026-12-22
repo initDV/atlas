@@ -1,6 +1,6 @@
 {
   "id": "info-020-complexite-asymptotique",
-  "title_fr": "INFO-020 — Complexité asymptotique",
+  "title_fr": "Complexité asymptotique",
   "domain_id": "computer-science",
   "description_fr": "La complexité asymptotique décrit l’évolution d’une ressource lorsque la taille d’entrée augmente.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-020-complexite-asymptotique.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les colonnes de travail grandissent différemment quand la taille d’entrée augmente."
+  "animation_description_fr": "Les colonnes de travail grandissent différemment quand la taille d’entrée augmente.",
+  "image": {
+    "asset_id": "info-020-complexite-asymptotique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La complexité asymptotique décrit l’évolution d’une ressource lorsque la taille d’entrée augmente.",
+  "when_to_use": "Quand une question porte sur « Complexité asymptotique » dans un programme. Exemple : « Que faut-il savoir sur “Complexité asymptotique” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Complexité asymptotique",
+    "notation grand O complexité algorithmique",
+    "notation",
+    "grand",
+    "complexité",
+    "algorithmique"
+  ]
 }

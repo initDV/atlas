@@ -1,6 +1,6 @@
 {
   "id": "info-059-inode-blocs",
-  "title_fr": "INFO-059 — Métadonnées de fichier",
+  "title_fr": "Métadonnées de fichier",
   "domain_id": "computer-science",
   "description_fr": "Dans des systèmes de fichiers de type Unix, un inode décrit des métadonnées et des références aux blocs de contenu.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-059-inode-blocs.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Le nom du répertoire mène à l’inode qui référence les blocs de données."
+  "animation_description_fr": "Le nom du répertoire mène à l’inode qui référence les blocs de données.",
+  "image": {
+    "asset_id": "info-059-inode-blocs",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Dans des systèmes de fichiers de type Unix, un inode décrit des métadonnées et des références aux blocs de contenu.",
+  "when_to_use": "Quand une question porte sur « Métadonnées de fichier » dans un programme. Exemple : « Que faut-il savoir sur “Métadonnées de fichier” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Métadonnées de fichier",
+    "inode blocs données métadonnées",
+    "inode",
+    "blocs",
+    "données",
+    "métadonnées"
+  ]
 }

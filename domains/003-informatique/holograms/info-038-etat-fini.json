@@ -1,6 +1,6 @@
 {
   "id": "info-038-etat-fini",
-  "title_fr": "INFO-038 — Machine à états",
+  "title_fr": "Machine à états",
   "domain_id": "computer-science",
   "description_fr": "Une machine à états décrit des états discrets et les transitions déclenchées par des événements.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-038-etat-fini.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un événement fait passer le jeton d’un état à un autre."
+  "animation_description_fr": "Un événement fait passer le jeton d’un état à un autre.",
+  "image": {
+    "asset_id": "info-038-etat-fini",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une machine à états décrit des états discrets et les transitions déclenchées par des événements.",
+  "when_to_use": "Quand une question porte sur « Machine à états » dans un programme. Exemple : « Que faut-il savoir sur “Machine à états” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Machine à états",
+    "machine à états transitions événement",
+    "machine",
+    "états",
+    "transitions",
+    "événement"
+  ]
 }

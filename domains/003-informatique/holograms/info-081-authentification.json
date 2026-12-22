@@ -1,6 +1,6 @@
 {
   "id": "info-081-authentification",
-  "title_fr": "INFO-081 — Authentification",
+  "title_fr": "Authentification",
   "domain_id": "computer-science",
   "description_fr": "L’authentification vérifie des éléments présentés pour établir une identité ou une session selon une politique définie.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/info-081-authentification.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Les preuves passent par un vérificateur avant l’émission d’un jeton de session."
+  "animation_description_fr": "Les preuves passent par un vérificateur avant l’émission d’un jeton de session.",
+  "image": {
+    "asset_id": "info-081-authentification",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’authentification vérifie des éléments présentés pour établir une identité ou une session selon une politique définie.",
+  "when_to_use": "Quand une question porte sur « Authentification » dans un programme. Exemple : « Que faut-il savoir sur “Authentification” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Authentification",
+    "authentification identité session",
+    "identité",
+    "session"
+  ]
 }

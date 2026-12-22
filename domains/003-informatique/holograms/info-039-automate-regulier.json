@@ -1,6 +1,6 @@
 {
   "id": "info-039-automate-regulier",
-  "title_fr": "INFO-039 — Automate régulier",
+  "title_fr": "Automate régulier",
   "domain_id": "computer-science",
   "description_fr": "Un automate fini lit une suite de symboles et accepte ou rejette selon son état final.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-039-automate-regulier.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les symboles font avancer l’automate vers un état acceptant ou rejetant."
+  "animation_description_fr": "Les symboles font avancer l’automate vers un état acceptant ou rejetant.",
+  "image": {
+    "asset_id": "info-039-automate-regulier",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un automate fini lit une suite de symboles et accepte ou rejette selon son état final.",
+  "when_to_use": "Quand une question porte sur « Automate régulier » dans un programme. Exemple : « Que faut-il savoir sur “Automate régulier” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Automate régulier",
+    "automate fini expression régulière",
+    "automate",
+    "fini",
+    "expression",
+    "régulière"
+  ]
 }

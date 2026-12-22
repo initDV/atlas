@@ -1,6 +1,6 @@
 {
   "id": "info-080-contrat-api",
-  "title_fr": "INFO-080 — Contrat d’API",
+  "title_fr": "Contrat d’API",
   "domain_id": "computer-science",
   "description_fr": "Un contrat d’API décrit les opérations, formats d’entrée et sorties attendues entre composants logiciels.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-080-contrat-api.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Une requête conforme traverse le contrat et reçoit une réponse définie."
+  "animation_description_fr": "Une requête conforme traverse le contrat et reçoit une réponse définie.",
+  "image": {
+    "asset_id": "info-080-contrat-api",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un contrat d’API décrit les opérations, formats d’entrée et sorties attendues entre composants logiciels.",
+  "when_to_use": "Quand une question porte sur « Contrat d’API » dans un programme. Exemple : « Que faut-il savoir sur “Contrat d’API” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Contrat d’API",
+    "contrat API entrée sortie version",
+    "contrat",
+    "API",
+    "entrée",
+    "sortie",
+    "version"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "info-089-injection-requetes",
-  "title_fr": "INFO-089 — Paramètres de requête",
+  "title_fr": "Paramètres de requête",
   "domain_id": "computer-science",
   "description_fr": "Les requêtes paramétrées séparent les données fournies des instructions SQL afin de prévenir l’interprétation involontaire de fragments comme du code.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-089-injection-requetes.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Les valeurs voyagent dans des emplacements de paramètres distincts du texte de requête."
+  "animation_description_fr": "Les valeurs voyagent dans des emplacements de paramètres distincts du texte de requête.",
+  "image": {
+    "asset_id": "info-089-injection-requetes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les requêtes paramétrées séparent les données fournies des instructions SQL afin de prévenir l’interprétation involontaire de fragments comme du code.",
+  "when_to_use": "Quand une question porte sur « Paramètres de requête » dans un programme. Exemple : « Que faut-il savoir sur “Paramètres de requête” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Paramètres de requête",
+    "requête paramétrée injection SQL prévention",
+    "requête",
+    "paramétrée",
+    "injection",
+    "SQL",
+    "prévention"
+  ]
 }

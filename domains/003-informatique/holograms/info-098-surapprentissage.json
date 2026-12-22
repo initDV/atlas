@@ -1,6 +1,6 @@
 {
   "id": "info-098-surapprentissage",
-  "title_fr": "INFO-098 — Surapprentissage",
+  "title_fr": "Surapprentissage",
   "domain_id": "computer-science",
   "description_fr": "Le surapprentissage survient lorsqu’un modèle s’ajuste aux particularités d’entraînement et généralise moins bien à de nouvelles données.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/info-098-surapprentissage.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "La performance d’entraînement monte tandis que l’évaluation externe se dégrade."
+  "animation_description_fr": "La performance d’entraînement monte tandis que l’évaluation externe se dégrade.",
+  "image": {
+    "asset_id": "info-098-surapprentissage",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le surapprentissage survient lorsqu’un modèle s’ajuste aux particularités d’entraînement et généralise moins bien à de nouvelles données.",
+  "when_to_use": "Quand une question porte sur « Surapprentissage » dans un programme. Exemple : « Que faut-il savoir sur “Surapprentissage” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Surapprentissage",
+    "surapprentissage généralisation modèle",
+    "généralisation",
+    "modèle"
+  ]
 }

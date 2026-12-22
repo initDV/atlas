@@ -1,6 +1,6 @@
 {
   "id": "info-033-parcours-profondeur",
-  "title_fr": "INFO-033 — Parcours en profondeur",
+  "title_fr": "Parcours en profondeur",
   "domain_id": "computer-science",
   "description_fr": "Le parcours en profondeur suit une branche aussi loin que possible avant de revenir aux choix précédents.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-033-parcours-profondeur.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le jeton descend le long d’une branche puis remonte vers un voisin non visité."
+  "animation_description_fr": "Le jeton descend le long d’une branche puis remonte vers un voisin non visité.",
+  "image": {
+    "asset_id": "info-033-parcours-profondeur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le parcours en profondeur suit une branche aussi loin que possible avant de revenir aux choix précédents.",
+  "when_to_use": "Quand une question porte sur « Parcours en profondeur » dans un programme. Exemple : « Que faut-il savoir sur “Parcours en profondeur” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Parcours en profondeur",
+    "parcours profondeur graphe DFS",
+    "parcours",
+    "profondeur",
+    "graphe",
+    "DFS"
+  ]
 }

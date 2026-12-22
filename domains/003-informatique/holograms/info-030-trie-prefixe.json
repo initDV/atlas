@@ -1,6 +1,6 @@
 {
   "id": "info-030-trie-prefixe",
-  "title_fr": "INFO-030 — Trie de préfixes",
+  "title_fr": "Trie de préfixes",
   "domain_id": "computer-science",
   "description_fr": "Un trie partage les préfixes de clés et descend par symbole jusqu’au chemin recherché.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-030-trie-prefixe.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les caractères communs suivent des branches partagées avant la divergence."
+  "animation_description_fr": "Les caractères communs suivent des branches partagées avant la divergence.",
+  "image": {
+    "asset_id": "info-030-trie-prefixe",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un trie partage les préfixes de clés et descend par symbole jusqu’au chemin recherché.",
+  "when_to_use": "Quand une question porte sur « Trie de préfixes » dans un programme. Exemple : « Que faut-il savoir sur “Trie de préfixes” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Trie de préfixes",
+    "trie préfixe recherche chaîne",
+    "trie",
+    "préfixe",
+    "recherche",
+    "chaîne"
+  ]
 }

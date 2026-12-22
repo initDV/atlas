@@ -1,6 +1,6 @@
 {
   "id": "info-082-autorisation",
-  "title_fr": "INFO-082 — Autorisation",
+  "title_fr": "Autorisation",
   "domain_id": "computer-science",
   "description_fr": "L’autorisation décide si une identité ou un processus peut effectuer une action sur une ressource donnée.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-082-autorisation.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Une règle de politique laisse passer ou bloque l’accès à une ressource."
+  "animation_description_fr": "Une règle de politique laisse passer ou bloque l’accès à une ressource.",
+  "image": {
+    "asset_id": "info-082-autorisation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L’autorisation décide si une identité ou un processus peut effectuer une action sur une ressource donnée.",
+  "when_to_use": "Quand une question porte sur « Autorisation » dans un programme. Exemple : « Que faut-il savoir sur “Autorisation” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Autorisation",
+    "autorisation contrôle accès rôle permission",
+    "contrôle",
+    "accès",
+    "rôle",
+    "permission"
+  ]
 }

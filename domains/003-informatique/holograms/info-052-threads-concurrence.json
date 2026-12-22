@@ -1,6 +1,6 @@
 {
   "id": "info-052-threads-concurrence",
-  "title_fr": "INFO-052 — Threads",
+  "title_fr": "Threads",
   "domain_id": "computer-science",
   "description_fr": "Des threads partagent généralement un espace d’adressage de processus tout en ayant leur propre contexte d’exécution.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-052-threads-concurrence.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Deux fils avancent en parallèle vers une ressource partagée."
+  "animation_description_fr": "Deux fils avancent en parallèle vers une ressource partagée.",
+  "image": {
+    "asset_id": "info-052-threads-concurrence",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des threads partagent généralement un espace d’adressage de processus tout en ayant leur propre contexte d’exécution.",
+  "when_to_use": "Quand une question porte sur « Threads » dans un programme. Exemple : « Que faut-il savoir sur “Threads” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Threads",
+    "threads concurrence ressources partagées",
+    "concurrence",
+    "ressources",
+    "partagées"
+  ]
 }

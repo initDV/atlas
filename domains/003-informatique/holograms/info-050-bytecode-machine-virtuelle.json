@@ -1,6 +1,6 @@
 {
   "id": "info-050-bytecode-machine-virtuelle",
-  "title_fr": "INFO-050 — Machine virtuelle",
+  "title_fr": "Machine virtuelle",
   "domain_id": "computer-science",
   "description_fr": "Une machine virtuelle interprète ou exécute du bytecode dans un environnement défini par une machine abstraite.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-050-bytecode-machine-virtuelle.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Les instructions modifient la pile d’opérandes et avancent le pointeur d’instruction."
+  "animation_description_fr": "Les instructions modifient la pile d’opérandes et avancent le pointeur d’instruction.",
+  "image": {
+    "asset_id": "info-050-bytecode-machine-virtuelle",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une machine virtuelle interprète ou exécute du bytecode dans un environnement défini par une machine abstraite.",
+  "when_to_use": "Quand une question porte sur « Machine virtuelle » dans un programme. Exemple : « Que faut-il savoir sur “Machine virtuelle” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Machine virtuelle",
+    "bytecode machine virtuelle pile",
+    "bytecode",
+    "machine",
+    "virtuelle",
+    "pile"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "info-083-hachage-mot-de-passe",
-  "title_fr": "INFO-083 — Stockage de mots de passe",
+  "title_fr": "Stockage de mots de passe",
   "domain_id": "computer-science",
   "description_fr": "Un service stocke des vérificateurs dérivés des mots de passe, avec sel unique et fonction conçue pour ralentir les essais.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-083-hachage-mot-de-passe.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Le secret ne traverse pas la frontière de stockage; un vérificateur salé est comparé à la vérification."
+  "animation_description_fr": "Le secret ne traverse pas la frontière de stockage; un vérificateur salé est comparé à la vérification.",
+  "image": {
+    "asset_id": "info-083-hachage-mot-de-passe",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un service stocke des vérificateurs dérivés des mots de passe, avec sel unique et fonction conçue pour ralentir les essais.",
+  "when_to_use": "Quand une question porte sur « Stockage de mots de passe » dans un programme. Exemple : « Que faut-il savoir sur “Stockage de mots de passe” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Stockage de mots de passe",
+    "stockage mot de passe hachage sel",
+    "stockage",
+    "mot",
+    "passe",
+    "hachage",
+    "sel"
+  ]
 }

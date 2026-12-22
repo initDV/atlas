@@ -1,6 +1,6 @@
 {
   "id": "info-015-recherche-lineaire",
-  "title_fr": "INFO-015 — Recherche linéaire",
+  "title_fr": "Recherche linéaire",
   "domain_id": "computer-science",
   "description_fr": "La recherche linéaire examine les éléments un à un jusqu’à trouver la cible ou épuiser la collection.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-015-recherche-lineaire.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "La cible se déplace de cellule en cellule jusqu’à correspondance ou fin de parcours."
+  "animation_description_fr": "La cible se déplace de cellule en cellule jusqu’à correspondance ou fin de parcours.",
+  "image": {
+    "asset_id": "info-015-recherche-lineaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La recherche linéaire examine les éléments un à un jusqu’à trouver la cible ou épuiser la collection.",
+  "when_to_use": "Quand une question porte sur « Recherche linéaire » dans un programme. Exemple : « Que faut-il savoir sur “Recherche linéaire” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Recherche linéaire",
+    "recherche linéaire séquentielle",
+    "recherche",
+    "linéaire",
+    "séquentielle"
+  ]
 }

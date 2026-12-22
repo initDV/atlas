@@ -1,6 +1,6 @@
 {
   "id": "info-075-debugger-breakpoints",
-  "title_fr": "INFO-075 — Débogueur",
+  "title_fr": "Débogueur",
   "domain_id": "computer-science",
   "description_fr": "Un débogueur peut suspendre l’exécution à un point d’arrêt pour inspecter l’état et poursuivre pas à pas.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-075-debugger-breakpoints.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "L’exécution se suspend au point choisi puis le contexte devient inspectable."
+  "animation_description_fr": "L’exécution se suspend au point choisi puis le contexte devient inspectable.",
+  "image": {
+    "asset_id": "info-075-debugger-breakpoints",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un débogueur peut suspendre l’exécution à un point d’arrêt pour inspecter l’état et poursuivre pas à pas.",
+  "when_to_use": "Quand une question porte sur « Débogueur » dans un programme. Exemple : « Que faut-il savoir sur “Débogueur” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Débogueur",
+    "débogueur point arrêt variables",
+    "point",
+    "arrêt",
+    "variables"
+  ]
 }

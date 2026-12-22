@@ -1,6 +1,6 @@
 {
   "id": "info-040-arbre-syntaxique",
-  "title_fr": "INFO-040 — Arbre syntaxique",
+  "title_fr": "Arbre syntaxique",
   "domain_id": "computer-science",
   "description_fr": "Un arbre syntaxique abstrait organise les éléments d’un programme selon sa grammaire, en écartant certains détails de ponctuation.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-040-arbre-syntaxique.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les jetons se regroupent en branches d’expression et de sous-expression."
+  "animation_description_fr": "Les jetons se regroupent en branches d’expression et de sous-expression.",
+  "image": {
+    "asset_id": "info-040-arbre-syntaxique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un arbre syntaxique abstrait organise les éléments d’un programme selon sa grammaire, en écartant certains détails de ponctuation.",
+  "when_to_use": "Quand une question porte sur « Arbre syntaxique » dans un programme. Exemple : « Que faut-il savoir sur “Arbre syntaxique” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Arbre syntaxique",
+    "AST arbre syntaxique abstrait",
+    "AST",
+    "arbre",
+    "syntaxique",
+    "abstrait"
+  ]
 }

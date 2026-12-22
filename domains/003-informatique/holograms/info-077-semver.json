@@ -1,6 +1,6 @@
 {
   "id": "info-077-semver",
-  "title_fr": "INFO-077 — Version sémantique",
+  "title_fr": "Version sémantique",
   "domain_id": "computer-science",
   "description_fr": "La version sémantique utilise des numéros majeur, mineur et correctif sous une promesse de compatibilité définie.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-077-semver.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Le niveau de changement fait avancer une partie de la version."
+  "animation_description_fr": "Le niveau de changement fait avancer une partie de la version.",
+  "image": {
+    "asset_id": "info-077-semver",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La version sémantique utilise des numéros majeur, mineur et correctif sous une promesse de compatibilité définie.",
+  "when_to_use": "Quand une question porte sur « Version sémantique » dans un programme. Exemple : « Que faut-il savoir sur “Version sémantique” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Version sémantique",
+    "version sémantique semver compatibilité",
+    "version",
+    "sémantique",
+    "semver",
+    "compatibilité"
+  ]
 }

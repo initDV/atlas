@@ -1,6 +1,6 @@
 {
   "id": "info-092-variables-entrees-ml",
-  "title_fr": "INFO-092 — Variables et cible",
+  "title_fr": "Variables et cible",
   "domain_id": "computer-science",
   "description_fr": "Un jeu supervisé associe des caractéristiques d’entrée à une cible que le modèle tente de prédire.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-092-variables-entrees-ml.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "Les colonnes d’entrée rejoignent la cible dans l’ensemble d’apprentissage."
+  "animation_description_fr": "Les colonnes d’entrée rejoignent la cible dans l’ensemble d’apprentissage.",
+  "image": {
+    "asset_id": "info-092-variables-entrees-ml",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un jeu supervisé associe des caractéristiques d’entrée à une cible que le modèle tente de prédire.",
+  "when_to_use": "Quand une question porte sur « Variables et cible » dans un programme. Exemple : « Que faut-il savoir sur “Variables et cible” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Variables et cible",
+    "caractéristiques cible apprentissage supervisé",
+    "caractéristiques",
+    "cible",
+    "apprentissage",
+    "supervisé"
+  ]
 }

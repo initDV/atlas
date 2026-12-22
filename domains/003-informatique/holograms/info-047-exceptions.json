@@ -1,6 +1,6 @@
 {
   "id": "info-047-exceptions",
-  "title_fr": "INFO-047 — Exceptions",
+  "title_fr": "Exceptions",
   "domain_id": "computer-science",
   "description_fr": "Une exception signale un événement non traité localement et peut remonter la chaîne d’appels jusqu’à un gestionnaire.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-047-exceptions.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Le signal remonte les cadres jusqu’au premier gestionnaire compatible."
+  "animation_description_fr": "Le signal remonte les cadres jusqu’au premier gestionnaire compatible.",
+  "image": {
+    "asset_id": "info-047-exceptions",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une exception signale un événement non traité localement et peut remonter la chaîne d’appels jusqu’à un gestionnaire.",
+  "when_to_use": "Quand une question porte sur « Exceptions » dans un programme. Exemple : « Que faut-il savoir sur “Exceptions” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Exceptions",
+    "exception propagation gestionnaire",
+    "exception",
+    "propagation",
+    "gestionnaire"
+  ]
 }

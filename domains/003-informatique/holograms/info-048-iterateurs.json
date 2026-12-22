@@ -1,6 +1,6 @@
 {
   "id": "info-048-iterateurs",
-  "title_fr": "INFO-048 — Itérateur",
+  "title_fr": "Itérateur",
   "domain_id": "computer-science",
   "description_fr": "Un itérateur fournit successivement des éléments sans nécessairement matérialiser la collection entière.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-048-iterateurs.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Les éléments sont produits un par un jusqu’au marqueur de fin."
+  "animation_description_fr": "Les éléments sont produits un par un jusqu’au marqueur de fin.",
+  "image": {
+    "asset_id": "info-048-iterateurs",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un itérateur fournit successivement des éléments sans nécessairement matérialiser la collection entière.",
+  "when_to_use": "Quand une question porte sur « Itérateur » dans un programme. Exemple : « Que faut-il savoir sur “Itérateur” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Itérateur",
+    "itérateur next parcours paresseux",
+    "next",
+    "parcours",
+    "paresseux"
+  ]
 }

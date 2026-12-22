@@ -1,6 +1,6 @@
 {
   "id": "info-065-index-btree",
-  "title_fr": "INFO-065 — Index de base de données",
+  "title_fr": "Index de base de données",
   "domain_id": "computer-science",
   "description_fr": "Un index organise des clés et pointeurs afin d’aider un moteur à localiser des lignes sans parcourir toute la table.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-065-index-btree.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "La clé suit des branches puis atteint une page de données."
+  "animation_description_fr": "La clé suit des branches puis atteint une page de données.",
+  "image": {
+    "asset_id": "info-065-index-btree",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un index organise des clés et pointeurs afin d’aider un moteur à localiser des lignes sans parcourir toute la table.",
+  "when_to_use": "Quand une question porte sur « Index de base de données » dans un programme. Exemple : « Que faut-il savoir sur “Index de base de données” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Index de base de données",
+    "index base données B-tree localisation",
+    "index",
+    "base",
+    "données",
+    "B-tree",
+    "localisation"
+  ]
 }

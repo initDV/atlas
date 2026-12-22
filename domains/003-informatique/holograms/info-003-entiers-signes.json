@@ -1,6 +1,6 @@
 {
   "id": "info-003-entiers-signes",
-  "title_fr": "INFO-003 — Entiers signés",
+  "title_fr": "Entiers signés",
   "domain_id": "computer-science",
   "description_fr": "Un entier signé représente des valeurs positives et négatives selon une convention de codage, souvent le complément à deux.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-003-entiers-signes.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le repère de signe et les bits de magnitude se recomposent en une valeur sur la ligne numérique."
+  "animation_description_fr": "Le repère de signe et les bits de magnitude se recomposent en une valeur sur la ligne numérique.",
+  "image": {
+    "asset_id": "info-003-entiers-signes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un entier signé représente des valeurs positives et négatives selon une convention de codage, souvent le complément à deux.",
+  "when_to_use": "Quand une question porte sur « Entiers signés » dans un programme. Exemple : « Que faut-il savoir sur “Entiers signés” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Entiers signés",
+    "complément à deux entier signé",
+    "complément",
+    "deux",
+    "entier",
+    "signé"
+  ]
 }

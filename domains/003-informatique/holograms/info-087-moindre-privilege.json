@@ -1,6 +1,6 @@
 {
   "id": "info-087-moindre-privilege",
-  "title_fr": "INFO-087 — Moindre privilège",
+  "title_fr": "Moindre privilège",
   "domain_id": "computer-science",
   "description_fr": "Le principe du moindre privilège limite les droits aux actions nécessaires pour une tâche donnée.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-087-moindre-privilege.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Le rôle n’ouvre que les compartiments nécessaires à la tâche représentée."
+  "animation_description_fr": "Le rôle n’ouvre que les compartiments nécessaires à la tâche représentée.",
+  "image": {
+    "asset_id": "info-087-moindre-privilege",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le principe du moindre privilège limite les droits aux actions nécessaires pour une tâche donnée.",
+  "when_to_use": "Quand une question porte sur « Moindre privilège » dans un programme. Exemple : « Que faut-il savoir sur “Moindre privilège” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : Le principe du moindre privilège limite les droits aux actions nécessaires pour une tâche donnée."
+  ],
+  "search_terms": [
+    "Moindre privilège",
+    "moindre privilège permission",
+    "moindre",
+    "privilège",
+    "permission"
+  ]
 }

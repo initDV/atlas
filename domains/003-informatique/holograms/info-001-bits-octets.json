@@ -1,6 +1,6 @@
 {
   "id": "info-001-bits-octets",
-  "title_fr": "INFO-001 — Bits et octets",
+  "title_fr": "Bits et octets",
   "domain_id": "computer-science",
   "description_fr": "Un bit code un choix binaire; un octet regroupe huit bits selon la convention usuelle des systèmes modernes.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-001-bits-octets.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les huit positions de l’octet s’allument successivement avant que la valeur soit transmise."
+  "animation_description_fr": "Les huit positions de l’octet s’allument successivement avant que la valeur soit transmise.",
+  "image": {
+    "asset_id": "info-001-bits-octets",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un bit code un choix entre deux états; un octet rassemble huit bits selon la convention usuelle des systèmes modernes.",
+  "when_to_use": "Quand une question porte sur « Bits et octets » dans un programme. Exemple : « Que faut-il savoir sur “Bits et octets” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : un octet rassemble huit bits selon la convention usuelle des systèmes modernes."
+  ],
+  "search_terms": [
+    "Bits et octets",
+    "bit et octet en mémoire",
+    "bit",
+    "octet",
+    "mémoire"
+  ]
 }

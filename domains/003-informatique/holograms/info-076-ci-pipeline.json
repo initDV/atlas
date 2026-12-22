@@ -1,6 +1,6 @@
 {
   "id": "info-076-ci-pipeline",
-  "title_fr": "INFO-076 — Intégration continue",
+  "title_fr": "Intégration continue",
   "domain_id": "computer-science",
   "description_fr": "Une chaîne d’intégration continue exécute des vérifications automatisées sur des changements avant leur intégration.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-076-ci-pipeline.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Le changement traverse compilation, tests puis rapport de validation."
+  "animation_description_fr": "Le changement traverse compilation, tests puis rapport de validation.",
+  "image": {
+    "asset_id": "info-076-ci-pipeline",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une chaîne d’intégration continue exécute des vérifications automatisées sur des changements avant leur intégration.",
+  "when_to_use": "Quand une question porte sur « Intégration continue » dans un programme. Exemple : « Que faut-il savoir sur “Intégration continue” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Intégration continue",
+    "intégration continue pipeline tests",
+    "intégration",
+    "continue",
+    "pipeline",
+    "tests"
+  ]
 }

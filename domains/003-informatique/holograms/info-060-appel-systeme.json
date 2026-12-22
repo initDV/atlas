@@ -1,6 +1,6 @@
 {
   "id": "info-060-appel-systeme",
-  "title_fr": "INFO-060 — Appel système",
+  "title_fr": "Appel système",
   "domain_id": "computer-science",
   "description_fr": "Un appel système demande au noyau une opération protégée depuis un programme en espace utilisateur.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-060-appel-systeme.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "La requête franchit l’interface contrôlée puis revient avec un résultat."
+  "animation_description_fr": "La requête franchit l’interface contrôlée puis revient avec un résultat.",
+  "image": {
+    "asset_id": "info-060-appel-systeme",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un appel système demande au noyau une opération protégée depuis un programme en espace utilisateur.",
+  "when_to_use": "Quand une question porte sur « Appel système » dans un programme. Exemple : « Que faut-il savoir sur “Appel système” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Appel système",
+    "appel système espace utilisateur noyau",
+    "appel",
+    "système",
+    "espace",
+    "utilisateur",
+    "noyau"
+  ]
 }

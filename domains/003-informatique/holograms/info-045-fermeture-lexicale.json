@@ -1,6 +1,6 @@
 {
   "id": "info-045-fermeture-lexicale",
-  "title_fr": "INFO-045 — Fermeture lexicale",
+  "title_fr": "Fermeture lexicale",
   "domain_id": "computer-science",
   "description_fr": "Une fermeture associe une fonction à l’environnement lexical dont elle a besoin quand elle est utilisée plus tard.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-045-fermeture-lexicale.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "La fonction emporte les références nécessaires et les réutilise lors de l’appel différé."
+  "animation_description_fr": "La fonction emporte les références nécessaires et les réutilise lors de l’appel différé.",
+  "image": {
+    "asset_id": "info-045-fermeture-lexicale",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une fermeture associe une fonction à l’environnement lexical dont elle a besoin quand elle est utilisée plus tard.",
+  "when_to_use": "Quand une question porte sur « Fermeture lexicale » dans un programme. Exemple : « Que faut-il savoir sur “Fermeture lexicale” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Fermeture lexicale",
+    "fermeture lexicale environnement variable",
+    "fermeture",
+    "lexicale",
+    "environnement",
+    "variable"
+  ]
 }

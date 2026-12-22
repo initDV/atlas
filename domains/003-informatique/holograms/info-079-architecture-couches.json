@@ -1,6 +1,6 @@
 {
   "id": "info-079-architecture-couches",
-  "title_fr": "INFO-079 — Architecture en couches",
+  "title_fr": "Architecture en couches",
   "domain_id": "computer-science",
   "description_fr": "Une architecture en couches sépare des responsabilités et définit les dépendances autorisées entre niveaux.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-079-architecture-couches.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Les requêtes traversent des couches aux responsabilités distinctes."
+  "animation_description_fr": "Les requêtes traversent des couches aux responsabilités distinctes.",
+  "image": {
+    "asset_id": "info-079-architecture-couches",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une architecture en couches sépare des responsabilités et définit les dépendances autorisées entre niveaux.",
+  "when_to_use": "Quand une question porte sur « Architecture en couches » dans un programme. Exemple : « Que faut-il savoir sur “Architecture en couches” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Architecture en couches",
+    "architecture logicielle couches dépendances",
+    "architecture",
+    "logicielle",
+    "couches",
+    "dépendances"
+  ]
 }

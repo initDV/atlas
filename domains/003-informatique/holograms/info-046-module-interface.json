@@ -1,6 +1,6 @@
 {
   "id": "info-046-module-interface",
-  "title_fr": "INFO-046 — Module logiciel",
+  "title_fr": "Module logiciel",
   "domain_id": "computer-science",
   "description_fr": "Un module regroupe des éléments de code et expose une interface aux autres modules.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-046-module-interface.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "La dépendance passe par une interface publique plutôt que par les détails internes."
+  "animation_description_fr": "La dépendance passe par une interface publique plutôt que par les détails internes.",
+  "image": {
+    "asset_id": "info-046-module-interface",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un module regroupe des éléments de code et expose une interface aux autres modules.",
+  "when_to_use": "Quand une question porte sur « Module logiciel » dans un programme. Exemple : « Que faut-il savoir sur “Module logiciel” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Module logiciel",
+    "module logiciel interface dépendances",
+    "module",
+    "logiciel",
+    "interface",
+    "dépendances"
+  ]
 }

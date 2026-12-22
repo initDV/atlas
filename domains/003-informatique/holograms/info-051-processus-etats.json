@@ -1,6 +1,6 @@
 {
   "id": "info-051-processus-etats",
-  "title_fr": "INFO-051 — Cycle de vie d’un processus",
+  "title_fr": "Cycle de vie d’un processus",
   "domain_id": "computer-science",
   "description_fr": "Un processus passe entre des états d’exécution, d’attente et de fin selon les événements gérés par le système.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-051-processus-etats.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Le processus quitte la file prête, s’exécute puis attend ou termine."
+  "animation_description_fr": "Le processus quitte la file prête, s’exécute puis attend ou termine.",
+  "image": {
+    "asset_id": "info-051-processus-etats",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un processus passe entre des états d’exécution, d’attente et de fin selon les événements gérés par le système.",
+  "when_to_use": "Quand une question porte sur « Cycle de vie d’un processus » dans un programme. Exemple : « Que faut-il savoir sur “Cycle de vie d’un processus” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Cycle de vie d’un processus",
+    "processus états ordonnanceur",
+    "processus",
+    "états",
+    "ordonnanceur"
+  ]
 }

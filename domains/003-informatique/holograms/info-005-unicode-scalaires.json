@@ -1,6 +1,6 @@
 {
   "id": "info-005-unicode-scalaires",
-  "title_fr": "INFO-005 — Unicode et caractères",
+  "title_fr": "Unicode et caractères",
   "domain_id": "computer-science",
   "description_fr": "Unicode associe aux caractères abstraits des valeurs scalaires, tandis que UTF-8 les encode en séquences d’octets de longueur variable.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-005-unicode-scalaires.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le caractère traverse le point de code puis se déploie en octets UTF-8."
+  "animation_description_fr": "Le caractère traverse le point de code puis se déploie en octets UTF-8.",
+  "image": {
+    "asset_id": "info-005-unicode-scalaires",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Unicode associe aux caractères abstraits des valeurs scalaires, tandis que UTF-8 les encode en séquences d’octets de longueur variable.",
+  "when_to_use": "Quand une question porte sur « Unicode et caractères » dans un programme. Exemple : « Que faut-il savoir sur “Unicode et caractères” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Unicode et caractères",
+    "Unicode point de code UTF-8",
+    "Unicode",
+    "point",
+    "code",
+    "UTF-8"
+  ]
 }

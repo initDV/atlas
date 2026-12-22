@@ -1,6 +1,6 @@
 {
   "id": "info-022-liste-chainee",
-  "title_fr": "INFO-022 — Liste chaînée",
+  "title_fr": "Liste chaînée",
   "domain_id": "computer-science",
   "description_fr": "Une liste chaînée relie des nœuds contenant une valeur et une référence au nœud suivant.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-022-liste-chainee.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "La référence parcourt les nœuds successifs jusqu’au marqueur de fin."
+  "animation_description_fr": "La référence parcourt les nœuds successifs jusqu’au marqueur de fin.",
+  "image": {
+    "asset_id": "info-022-liste-chainee",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une liste chaînée relie des nœuds contenant une valeur et une référence au nœud suivant.",
+  "when_to_use": "Quand une question porte sur « Liste chaînée » dans un programme. Exemple : « Que faut-il savoir sur “Liste chaînée” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Liste chaînée",
+    "liste chaînée noeuds pointeurs",
+    "liste",
+    "chaînée",
+    "noeuds",
+    "pointeurs"
+  ]
 }

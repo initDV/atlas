@@ -1,6 +1,6 @@
 {
   "id": "info-078-verrou-dependances",
-  "title_fr": "INFO-078 — Verrouillage des dépendances",
+  "title_fr": "Verrouillage des dépendances",
   "domain_id": "computer-science",
   "description_fr": "Un fichier de verrouillage fixe des versions résolues pour réduire les différences entre installations d’un projet.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-078-verrou-dependances.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Les contraintes de dépendances se résolvent en versions concrètes consignées."
+  "animation_description_fr": "Les contraintes de dépendances se résolvent en versions concrètes consignées.",
+  "image": {
+    "asset_id": "info-078-verrou-dependances",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un fichier de verrouillage fixe des versions résolues pour réduire les différences entre installations d’un projet.",
+  "when_to_use": "Quand une question porte sur « Verrouillage des dépendances » dans un programme. Exemple : « Que faut-il savoir sur “Verrouillage des dépendances” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Verrouillage des dépendances",
+    "gestion dépendances fichier lock",
+    "gestion",
+    "dépendances",
+    "fichier",
+    "lock"
+  ]
 }

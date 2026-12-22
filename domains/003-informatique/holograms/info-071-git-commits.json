@@ -1,6 +1,6 @@
 {
   "id": "info-071-git-commits",
-  "title_fr": "INFO-071 — Historique Git",
+  "title_fr": "Historique Git",
   "domain_id": "computer-science",
   "description_fr": "Git enregistre des commits reliés par des parents afin de conserver l’historique des changements d’un dépôt.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-071-git-commits.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Un nouvel instantané rejoint la chaîne des commits existants."
+  "animation_description_fr": "Un nouvel instantané rejoint la chaîne des commits existants.",
+  "image": {
+    "asset_id": "info-071-git-commits",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Git enregistre des commits reliés par des parents afin de conserver l’historique des changements d’un dépôt.",
+  "when_to_use": "Quand une question porte sur « Historique Git » dans un programme. Exemple : « Que faut-il savoir sur “Historique Git” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Historique Git",
+    "Git commit historique versionné",
+    "Git",
+    "commit",
+    "historique",
+    "versionné"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "info-085-cryptographie-asymetrique",
-  "title_fr": "INFO-085 — Clé publique et privée",
+  "title_fr": "Clé publique et privée",
   "domain_id": "computer-science",
   "description_fr": "La cryptographie à clé publique associe une clé publique et une clé privée aux opérations définies par un algorithme.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-085-cryptographie-asymetrique.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Une clé publique circule tandis que la clé privée demeure du côté protégé."
+  "animation_description_fr": "Une clé publique circule tandis que la clé privée demeure du côté protégé.",
+  "image": {
+    "asset_id": "info-085-cryptographie-asymetrique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La cryptographie à clé publique associe une clé publique et une clé privée aux opérations définies par un algorithme.",
+  "when_to_use": "Quand une question porte sur « Clé publique et privée » dans un programme. Exemple : « Que faut-il savoir sur “Clé publique et privée” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Clé publique et privée",
+    "cryptographie clé publique privée",
+    "cryptographie",
+    "clé",
+    "publique",
+    "privée"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "info-037-arbre-couvrant",
-  "title_fr": "INFO-037 — Arbre couvrant",
+  "title_fr": "Arbre couvrant",
   "domain_id": "computer-science",
   "description_fr": "Un arbre couvrant relie tous les sommets d’un graphe connexe sans créer de cycle.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-037-arbre-couvrant.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Certaines arêtes restent brillantes; d’autres sont écartées pour former un arbre."
+  "animation_description_fr": "Certaines arêtes restent brillantes; d’autres sont écartées pour former un arbre.",
+  "image": {
+    "asset_id": "info-037-arbre-couvrant",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un arbre couvrant relie tous les sommets d’un graphe connexe sans créer de cycle.",
+  "when_to_use": "Quand une question porte sur « Arbre couvrant » dans un programme. Exemple : « Que faut-il savoir sur “Arbre couvrant” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Arbre couvrant",
+    "arbre couvrant graphe connexe",
+    "arbre",
+    "couvrant",
+    "graphe",
+    "connexe"
+  ]
 }

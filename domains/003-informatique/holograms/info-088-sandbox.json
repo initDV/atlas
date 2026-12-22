@@ -1,6 +1,6 @@
 {
   "id": "info-088-sandbox",
-  "title_fr": "INFO-088 — Bac à sable logiciel",
+  "title_fr": "Bac à sable logiciel",
   "domain_id": "computer-science",
   "description_fr": "Un bac à sable restreint des opérations ou ressources accessibles à un programme dans une configuration donnée.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-088-sandbox.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Le programme reste dans le périmètre permis par les règles d’isolation."
+  "animation_description_fr": "Le programme reste dans le périmètre permis par les règles d’isolation.",
+  "image": {
+    "asset_id": "info-088-sandbox",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un bac à sable restreint des opérations ou ressources accessibles à un programme dans une configuration donnée.",
+  "when_to_use": "Quand une question porte sur « Bac à sable logiciel » dans un programme. Exemple : « Que faut-il savoir sur “Bac à sable logiciel” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Bac à sable logiciel",
+    "sandbox isolation processus",
+    "sandbox",
+    "isolation",
+    "processus"
+  ]
 }

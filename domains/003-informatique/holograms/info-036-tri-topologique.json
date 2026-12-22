@@ -1,6 +1,6 @@
 {
   "id": "info-036-tri-topologique",
-  "title_fr": "INFO-036 — Tri topologique",
+  "title_fr": "Tri topologique",
   "domain_id": "computer-science",
   "description_fr": "Un tri topologique ordonne les sommets d’un graphe orienté acyclique en respectant chaque dépendance.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-036-tri-topologique.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les nœuds sans prédécesseur sortent un à un vers la séquence ordonnée."
+  "animation_description_fr": "Les nœuds sans prédécesseur sortent un à un vers la séquence ordonnée.",
+  "image": {
+    "asset_id": "info-036-tri-topologique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un tri topologique ordonne les sommets d’un graphe orienté acyclique en respectant chaque dépendance.",
+  "when_to_use": "Quand une question porte sur « Tri topologique » dans un programme. Exemple : « Que faut-il savoir sur “Tri topologique” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Tri topologique",
+    "tri topologique graphe acyclique",
+    "tri",
+    "topologique",
+    "graphe",
+    "acyclique"
+  ]
 }

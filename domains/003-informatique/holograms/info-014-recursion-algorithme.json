@@ -1,6 +1,6 @@
 {
   "id": "info-014-recursion-algorithme",
-  "title_fr": "INFO-014 — Récursion",
+  "title_fr": "Récursion",
   "domain_id": "computer-science",
   "description_fr": "Une fonction récursive résout un sous-problème puis combine le résultat, avec un cas de base qui arrête les appels.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-014-recursion-algorithme.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les appels descendent vers le cas de base puis leurs résultats remontent."
+  "animation_description_fr": "Les appels descendent vers le cas de base puis leurs résultats remontent.",
+  "image": {
+    "asset_id": "info-014-recursion-algorithme",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une fonction récursive résout un sous-problème puis combine le résultat, avec un cas de base qui arrête les appels.",
+  "when_to_use": "Quand une question porte sur « Récursion » dans un programme. Exemple : « Que faut-il savoir sur “Récursion” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Récursion",
+    "récursion cas de base appels",
+    "cas",
+    "base",
+    "appels"
+  ]
 }

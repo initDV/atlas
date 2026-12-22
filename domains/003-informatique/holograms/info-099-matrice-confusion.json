@@ -1,6 +1,6 @@
 {
   "id": "info-099-matrice-confusion",
-  "title_fr": "INFO-099 — Matrice de confusion",
+  "title_fr": "Matrice de confusion",
   "domain_id": "computer-science",
   "description_fr": "Une matrice de confusion croise classes réelles et prédites pour compter les catégories correctement et incorrectement classées.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-099-matrice-confusion.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "Les résultats se répartissent entre cases correctes et erreurs de classe."
+  "animation_description_fr": "Les résultats se répartissent entre cases correctes et erreurs de classe.",
+  "image": {
+    "asset_id": "info-099-matrice-confusion",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une matrice de confusion croise classes réelles et prédites pour compter les catégories correctement et incorrectement classées.",
+  "when_to_use": "Quand une question porte sur « Matrice de confusion » dans un programme. Exemple : « Que faut-il savoir sur “Matrice de confusion” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Matrice de confusion",
+    "matrice confusion précision rappel",
+    "matrice",
+    "confusion",
+    "précision",
+    "rappel"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "info-058-systeme-fichiers",
-  "title_fr": "INFO-058 — Arborescence de fichiers",
+  "title_fr": "Arborescence de fichiers",
   "domain_id": "computer-science",
   "description_fr": "Un système de fichiers organise des noms et métadonnées dans des répertoires et associe les chemins à des objets stockés.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-058-systeme-fichiers.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Le chemin descend par les répertoires jusqu’à l’objet visé."
+  "animation_description_fr": "Le chemin descend par les répertoires jusqu’à l’objet visé.",
+  "image": {
+    "asset_id": "info-058-systeme-fichiers",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un système de fichiers organise des noms et métadonnées dans des répertoires et associe les chemins à des objets stockés.",
+  "when_to_use": "Quand une question porte sur « Arborescence de fichiers » dans un programme. Exemple : « Que faut-il savoir sur “Arborescence de fichiers” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Arborescence de fichiers",
+    "arborescence répertoires chemins fichier",
+    "arborescence",
+    "répertoires",
+    "chemins",
+    "fichier"
+  ]
 }

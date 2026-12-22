@@ -1,6 +1,6 @@
 {
   "id": "info-074-tests-integration",
-  "title_fr": "INFO-074 — Niveaux de tests",
+  "title_fr": "Niveaux de tests",
   "domain_id": "computer-science",
   "description_fr": "Un test d’intégration vérifie les interactions entre plusieurs composants, contrairement à un test limité à une unité.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-074-tests-integration.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Les unités séparées se combinent et les échanges sont contrôlés."
+  "animation_description_fr": "Les unités séparées se combinent et les échanges sont contrôlés.",
+  "image": {
+    "asset_id": "info-074-tests-integration",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un test d’intégration vérifie les interactions entre plusieurs composants, contrairement à un test limité à une unité.",
+  "when_to_use": "Quand une question porte sur « Niveaux de tests » dans un programme. Exemple : « Que faut-il savoir sur “Niveaux de tests” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Niveaux de tests",
+    "test intégration composant logiciel",
+    "test",
+    "intégration",
+    "composant",
+    "logiciel"
+  ]
 }

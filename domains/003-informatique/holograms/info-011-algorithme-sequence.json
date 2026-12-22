@@ -1,6 +1,6 @@
 {
   "id": "info-011-algorithme-sequence",
-  "title_fr": "INFO-011 — Séquence d’instructions",
+  "title_fr": "Séquence d’instructions",
   "domain_id": "computer-science",
   "description_fr": "Un algorithme décrit une suite finie d’étapes qui transforme des entrées en résultat selon une règle.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-011-algorithme-sequence.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les stations s’allument l’une après l’autre de l’entrée au résultat."
+  "animation_description_fr": "Les stations s’allument l’une après l’autre de l’entrée au résultat.",
+  "image": {
+    "asset_id": "info-011-algorithme-sequence",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un algorithme décrit une suite finie d’étapes qui transforme des entrées en résultat selon une règle.",
+  "when_to_use": "Quand une question porte sur « Séquence d’instructions » dans un programme. Exemple : « Que faut-il savoir sur “Séquence d’instructions” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Séquence d’instructions",
+    "séquence instructions algorithme",
+    "séquence",
+    "instructions",
+    "algorithme"
+  ]
 }

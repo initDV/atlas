@@ -1,6 +1,6 @@
 {
   "id": "info-053-ordonnanceur",
-  "title_fr": "INFO-053 — Ordonnanceur",
+  "title_fr": "Ordonnanceur",
   "domain_id": "computer-science",
   "description_fr": "Un ordonnanceur choisit quelle tâche prête reçoit du temps processeur selon une politique donnée.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-053-ordonnanceur.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Le jeton est accordé à une tâche puis rendu à la file selon la politique représentée."
+  "animation_description_fr": "Le jeton est accordé à une tâche puis rendu à la file selon la politique représentée.",
+  "image": {
+    "asset_id": "info-053-ordonnanceur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un ordonnanceur choisit quelle tâche prête reçoit du temps processeur selon une politique donnée.",
+  "when_to_use": "Quand une question porte sur « Ordonnanceur » dans un programme. Exemple : « Que faut-il savoir sur “Ordonnanceur” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Ordonnanceur",
+    "ordonnanceur tâches prêtes quantum",
+    "tâches",
+    "prêtes",
+    "quantum"
+  ]
 }

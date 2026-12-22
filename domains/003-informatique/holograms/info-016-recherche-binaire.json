@@ -1,6 +1,6 @@
 {
   "id": "info-016-recherche-binaire",
-  "title_fr": "INFO-016 — Recherche binaire",
+  "title_fr": "Recherche binaire",
   "domain_id": "computer-science",
   "description_fr": "La recherche binaire compare la cible au milieu d’une collection ordonnée et conserve la moitié pertinente.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-016-recherche-binaire.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Chaque comparaison élimine une moitié de l’intervalle de recherche."
+  "animation_description_fr": "Chaque comparaison élimine une moitié de l’intervalle de recherche.",
+  "image": {
+    "asset_id": "info-016-recherche-binaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La recherche binaire compare la cible au milieu d’une collection ordonnée et conserve la moitié pertinente.",
+  "when_to_use": "Quand une question porte sur « Recherche binaire » dans un programme. Exemple : « Que faut-il savoir sur “Recherche binaire” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Recherche binaire",
+    "recherche binaire collection triée",
+    "recherche",
+    "binaire",
+    "collection",
+    "triée"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "info-009-empreinte-controle",
-  "title_fr": "INFO-009 — Somme de contrôle",
+  "title_fr": "Somme de contrôle",
   "domain_id": "computer-science",
   "description_fr": "Une somme de contrôle calcule un résumé des données pour aider à détecter certaines altérations accidentelles.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-009-empreinte-controle.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les données traversent le calcul et produisent une empreinte de contrôle distincte."
+  "animation_description_fr": "Les données traversent le calcul et produisent une empreinte de contrôle distincte.",
+  "image": {
+    "asset_id": "info-009-empreinte-controle",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une somme de contrôle calcule un résumé des données pour aider à détecter certaines altérations accidentelles.",
+  "when_to_use": "Quand une question porte sur « Somme de contrôle » dans un programme. Exemple : « Que faut-il savoir sur “Somme de contrôle” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Somme de contrôle",
+    "somme de contrôle intégrité données",
+    "somme",
+    "contrôle",
+    "intégrité",
+    "données"
+  ]
 }

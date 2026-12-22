@@ -1,6 +1,6 @@
 {
   "id": "info-023-pile-lifo",
-  "title_fr": "INFO-023 — Pile LIFO",
+  "title_fr": "Pile LIFO",
   "domain_id": "computer-science",
   "description_fr": "Une pile autorise l’ajout et le retrait au sommet, suivant l’ordre dernier entré, premier sorti.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-023-pile-lifo.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Le dernier élément posé au sommet ressort en premier."
+  "animation_description_fr": "Le dernier élément posé au sommet ressort en premier.",
+  "image": {
+    "asset_id": "info-023-pile-lifo",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une pile autorise l’ajout et le retrait au sommet, suivant l’ordre dernier entré, premier sorti.",
+  "when_to_use": "Quand une question porte sur « Pile LIFO » dans un programme. Exemple : « Que faut-il savoir sur “Pile LIFO” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Pile LIFO",
+    "pile LIFO push pop",
+    "pile",
+    "LIFO",
+    "push",
+    "pop"
+  ]
 }

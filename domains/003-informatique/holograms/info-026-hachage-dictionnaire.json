@@ -1,6 +1,6 @@
 {
   "id": "info-026-hachage-dictionnaire",
-  "title_fr": "INFO-026 — Table de hachage",
+  "title_fr": "Table de hachage",
   "domain_id": "computer-science",
   "description_fr": "Une table de hachage calcule un emplacement depuis une clé et doit gérer les collisions.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-026-hachage-dictionnaire.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Deux clés sont dispersées en cases, tandis qu’une collision suit un mécanisme de résolution."
+  "animation_description_fr": "Deux clés sont dispersées en cases, tandis qu’une collision suit un mécanisme de résolution.",
+  "image": {
+    "asset_id": "info-026-hachage-dictionnaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une table de hachage calcule un emplacement depuis une clé et doit gérer les collisions.",
+  "when_to_use": "Quand une question porte sur « Table de hachage » dans un programme. Exemple : « Que faut-il savoir sur “Table de hachage” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Table de hachage",
+    "table de hachage collision clé valeur",
+    "table",
+    "hachage",
+    "collision",
+    "clé",
+    "valeur"
+  ]
 }

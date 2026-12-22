@@ -1,6 +1,6 @@
 {
   "id": "info-069-document-store",
-  "title_fr": "INFO-069 — Base orientée documents",
+  "title_fr": "Base orientée documents",
   "domain_id": "computer-science",
   "description_fr": "Une base orientée documents stocke des enregistrements structurés, souvent sous forme de documents imbriqués.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-069-document-store.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Les champs du document se rangent dans une collection puis sont relus par requête."
+  "animation_description_fr": "Les champs du document se rangent dans une collection puis sont relus par requête.",
+  "image": {
+    "asset_id": "info-069-document-store",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une base orientée documents stocke des enregistrements structurés, souvent sous forme de documents imbriqués.",
+  "when_to_use": "Quand une question porte sur « Base orientée documents » dans un programme. Exemple : « Que faut-il savoir sur “Base orientée documents” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Base orientée documents",
+    "base document JSON collection",
+    "base",
+    "document",
+    "JSON",
+    "collection"
+  ]
 }

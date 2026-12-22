@@ -1,6 +1,6 @@
 {
   "id": "info-072-git-branches",
-  "title_fr": "INFO-072 — Branches et fusion",
+  "title_fr": "Branches et fusion",
   "domain_id": "computer-science",
   "description_fr": "Une branche Git est une référence à un commit; une fusion rassemble les historiques selon leur ancêtre commun et les changements.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-072-git-branches.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Deux lignes de commits rejoignent un commit commun de fusion."
+  "animation_description_fr": "Deux lignes de commits rejoignent un commit commun de fusion.",
+  "image": {
+    "asset_id": "info-072-git-branches",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une branche Git est une référence à un commit; une fusion rassemble les historiques selon leur ancêtre commun et les changements.",
+  "when_to_use": "Quand une question porte sur « Branches et fusion » dans un programme. Exemple : « Que faut-il savoir sur “Branches et fusion” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : une fusion rassemble les historiques selon leur ancêtre commun et les changements."
+  ],
+  "search_terms": [
+    "Branches et fusion",
+    "Git branche fusion conflit",
+    "Git",
+    "branche",
+    "fusion",
+    "conflit"
+  ]
 }

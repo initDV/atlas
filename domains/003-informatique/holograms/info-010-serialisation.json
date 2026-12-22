@@ -1,6 +1,6 @@
 {
   "id": "info-010-serialisation",
-  "title_fr": "INFO-010 — Sérialisation",
+  "title_fr": "Sérialisation",
   "domain_id": "computer-science",
   "description_fr": "La sérialisation transforme une structure en représentation transmissible ou stockable que le lecteur peut reconstruire.",
   "triggers": [
@@ -8,5 +8,20 @@
   ],
   "svg": "holograms/info-010-serialisation.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les champs structurés sont empaquetés en flux puis relus comme objets."
+  "animation_description_fr": "Les champs structurés sont empaquetés en flux puis relus comme objets.",
+  "image": {
+    "asset_id": "info-010-serialisation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La sérialisation transforme une structure en forme que l’on peut transmettre ou enregistrer que le lecteur peut reconstruire.",
+  "when_to_use": "Quand une question porte sur « Sérialisation » dans un programme. Exemple : « Que faut-il savoir sur “Sérialisation” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Sérialisation",
+    "sérialisation désérialisation objet",
+    "désérialisation",
+    "objet"
+  ]
 }

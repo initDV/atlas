@@ -1,6 +1,6 @@
 {
   "id": "info-070-cle-valeur",
-  "title_fr": "INFO-070 — Magasin clé-valeur",
+  "title_fr": "Magasin clé-valeur",
   "domain_id": "computer-science",
   "description_fr": "Un magasin clé-valeur associe une clé à une valeur qui peut être retrouvée par cette clé.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-070-cle-valeur.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "La clé sélectionne directement la valeur associée dans le magasin."
+  "animation_description_fr": "La clé sélectionne directement la valeur associée dans le magasin.",
+  "image": {
+    "asset_id": "info-070-cle-valeur",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un magasin clé-valeur associe une clé à une valeur qui peut être retrouvée par cette clé.",
+  "when_to_use": "Quand une question porte sur « Magasin clé-valeur » dans un programme. Exemple : « Que faut-il savoir sur “Magasin clé-valeur” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Magasin clé-valeur",
+    "magasin clé valeur cache",
+    "magasin",
+    "clé",
+    "valeur",
+    "cache"
+  ]
 }

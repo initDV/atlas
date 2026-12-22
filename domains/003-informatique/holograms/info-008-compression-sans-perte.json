@@ -1,6 +1,6 @@
 {
   "id": "info-008-compression-sans-perte",
-  "title_fr": "INFO-008 — Compression sans perte",
+  "title_fr": "Compression sans perte",
   "domain_id": "computer-science",
   "description_fr": "Une compression sans perte code des motifs pour reconstruire exactement la séquence originale après décodage.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-008-compression-sans-perte.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un groupe répétitif se réduit en code compact puis se restitue sans altération."
+  "animation_description_fr": "Un groupe répétitif se réduit en code compact puis se restitue sans altération.",
+  "image": {
+    "asset_id": "info-008-compression-sans-perte",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une compression sans perte code des motifs pour reconstruire exactement la séquence originale après décodage.",
+  "when_to_use": "Quand une question porte sur « Compression sans perte » dans un programme. Exemple : « Que faut-il savoir sur “Compression sans perte” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Compression sans perte",
+    "compression sans perte décodage",
+    "compression",
+    "sans",
+    "perte",
+    "décodage"
+  ]
 }

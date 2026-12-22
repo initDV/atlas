@@ -1,6 +1,6 @@
 {
   "id": "info-086-signature-numerique",
-  "title_fr": "INFO-086 — Signature numérique",
+  "title_fr": "Signature numérique",
   "domain_id": "computer-science",
   "description_fr": "Une signature numérique lie une clé privée à un message et se vérifie avec la clé publique correspondante.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-086-signature-numerique.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Le message signé rejoint un vérificateur qui contrôle la signature avec la clé publique."
+  "animation_description_fr": "Le message signé rejoint un vérificateur qui contrôle la signature avec la clé publique.",
+  "image": {
+    "asset_id": "info-086-signature-numerique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une signature numérique lie une clé privée à un message et se vérifie avec la clé publique correspondante.",
+  "when_to_use": "Quand une question porte sur « Signature numérique » dans un programme. Exemple : « Que faut-il savoir sur “Signature numérique” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Signature numérique",
+    "signature numérique clé publique intégrité",
+    "signature",
+    "numérique",
+    "clé",
+    "publique",
+    "intégrité"
+  ]
 }

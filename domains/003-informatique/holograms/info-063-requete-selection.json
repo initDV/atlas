@@ -1,6 +1,6 @@
 {
   "id": "info-063-requete-selection",
-  "title_fr": "INFO-063 — Sélection et projection",
+  "title_fr": "Sélection et projection",
   "domain_id": "computer-science",
   "description_fr": "Une requête relationnelle peut sélectionner des lignes qui satisfont un prédicat puis projeter certaines colonnes.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-063-requete-selection.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Le filtre écarte des lignes et les colonnes utiles composent le résultat."
+  "animation_description_fr": "Le filtre écarte des lignes et les colonnes utiles composent le résultat.",
+  "image": {
+    "asset_id": "info-063-requete-selection",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une requête relationnelle peut sélectionner des lignes qui satisfont un prédicat puis projeter certaines colonnes.",
+  "when_to_use": "Quand une question porte sur « Sélection et projection » dans un programme. Exemple : « Que faut-il savoir sur “Sélection et projection” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Sélection et projection",
+    "requête sélection projection SQL",
+    "requête",
+    "sélection",
+    "projection",
+    "SQL"
+  ]
 }

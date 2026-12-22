@@ -1,6 +1,6 @@
 {
   "id": "info-067-transaction-acid",
-  "title_fr": "INFO-067 — Transaction",
+  "title_fr": "Transaction",
   "domain_id": "computer-science",
   "description_fr": "Une transaction regroupe des opérations dont les garanties d’atomicité, cohérence, isolation et durabilité dépendent du système.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-067-transaction-acid.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Le groupe d’opérations passe ensemble à la validation ou au retour arrière."
+  "animation_description_fr": "Le groupe d’opérations passe ensemble à la validation ou au retour arrière.",
+  "image": {
+    "asset_id": "info-067-transaction-acid",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une transaction regroupe des opérations dont les garanties d’atomicité, cohérence, isolation et durabilité dépendent du système.",
+  "when_to_use": "Quand une question porte sur « Transaction » dans un programme. Exemple : « Que faut-il savoir sur “Transaction” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : Une transaction regroupe des opérations dont les garanties d’atomicité, cohérence, isolation et durabilité dépendent du système."
+  ],
+  "search_terms": [
+    "Transaction",
+    "transaction ACID base données",
+    "ACID",
+    "base",
+    "données"
+  ]
 }

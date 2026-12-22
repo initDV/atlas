@@ -1,6 +1,6 @@
 {
   "id": "info-031-graphe-sommets-aretes",
-  "title_fr": "INFO-031 — Graphe",
+  "title_fr": "Graphe",
   "domain_id": "computer-science",
   "description_fr": "Un graphe modélise des entités comme sommets et leurs relations comme arêtes orientées ou non orientées.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-031-graphe-sommets-aretes.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Les arêtes relient les sommets et une relation sélectionnée s’anime."
+  "animation_description_fr": "Les arêtes relient les sommets et une relation sélectionnée s’anime.",
+  "image": {
+    "asset_id": "info-031-graphe-sommets-aretes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un graphe modélise des entités comme sommets et leurs relations comme arêtes orientées ou non orientées.",
+  "when_to_use": "Quand une question porte sur « Graphe » dans un programme. Exemple : « Que faut-il savoir sur “Graphe” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Graphe",
+    "graphe sommets arêtes orientées",
+    "sommets",
+    "arêtes",
+    "orientées"
+  ]
 }

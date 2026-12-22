@@ -1,6 +1,6 @@
 {
   "id": "info-012-condition-branchement",
-  "title_fr": "INFO-012 — Branchement conditionnel",
+  "title_fr": "Branchement conditionnel",
   "domain_id": "computer-science",
   "description_fr": "Une condition choisit une voie d’exécution selon l’évaluation d’un prédicat.",
   "triggers": [
@@ -8,5 +8,21 @@
   ],
   "svg": "holograms/info-012-condition-branchement.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le jeton suit la branche vraie ou la branche fausse selon le test."
+  "animation_description_fr": "Le jeton suit la branche vraie ou la branche fausse selon le test.",
+  "image": {
+    "asset_id": "info-012-condition-branchement",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une condition choisit une voie d’exécution selon l’évaluation d’un prédicat.",
+  "when_to_use": "Quand une question porte sur « Branchement conditionnel » dans un programme. Exemple : « Que faut-il savoir sur “Branchement conditionnel” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Branchement conditionnel",
+    "branchement conditionnel prédicat",
+    "branchement",
+    "conditionnel",
+    "prédicat"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "info-091-separation-donnees-ml",
-  "title_fr": "INFO-091 — Entraînement et test",
+  "title_fr": "Entraînement et test",
   "domain_id": "computer-science",
   "description_fr": "Un jeu d’entraînement ajuste un modèle, tandis qu’un jeu de test séparé estime sa performance sur des exemples non utilisés pour l’ajustement.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-091-separation-donnees-ml.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "Les données se séparent en lots; le modèle apprend sur l’un puis est évalué sur l’autre."
+  "animation_description_fr": "Les données se séparent en lots; le modèle apprend sur l’un puis est évalué sur l’autre.",
+  "image": {
+    "asset_id": "info-091-separation-donnees-ml",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un jeu d’entraînement ajuste un modèle, tandis qu’un jeu de test séparé estime sa performance sur des exemples non utilisés pour l’ajustement.",
+  "when_to_use": "Quand une question porte sur « Entraînement et test » dans un programme. Exemple : « Que faut-il savoir sur “Entraînement et test” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Entraînement et test",
+    "jeu entrainement test apprentissage machine",
+    "jeu",
+    "entrainement",
+    "test",
+    "apprentissage",
+    "machine"
+  ]
 }

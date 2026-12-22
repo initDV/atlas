@@ -1,6 +1,6 @@
 {
   "id": "info-090-chaine-mise-a-jour",
-  "title_fr": "INFO-090 — Mise à jour logicielle",
+  "title_fr": "Mise à jour logicielle",
   "domain_id": "computer-science",
   "description_fr": "Un système de mise à jour vérifie origine et intégrité des artefacts selon une chaîne de confiance et des règles de déploiement.",
   "triggers": [
@@ -8,5 +8,23 @@
   ],
   "svg": "holograms/info-090-chaine-mise-a-jour.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "L’artefact passe par un vérificateur avant de rejoindre l’installation."
+  "animation_description_fr": "L’artefact passe par un vérificateur avant de rejoindre l’installation.",
+  "image": {
+    "asset_id": "info-090-chaine-mise-a-jour",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un système de mise à jour vérifie origine et intégrité des artefacts selon une chaîne de confiance et des règles de déploiement.",
+  "when_to_use": "Quand une question porte sur « Mise à jour logicielle » dans un programme. Exemple : « Que faut-il savoir sur “Mise à jour logicielle” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Mise à jour logicielle",
+    "mise à jour signée vérification intégrité",
+    "mise",
+    "jour",
+    "signée",
+    "vérification",
+    "intégrité"
+  ]
 }

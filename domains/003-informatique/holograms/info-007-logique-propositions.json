@@ -1,6 +1,6 @@
 {
   "id": "info-007-logique-propositions",
-  "title_fr": "INFO-007 — Opérateurs logiques",
+  "title_fr": "Opérateurs logiques",
   "domain_id": "computer-science",
   "description_fr": "Les opérateurs ET, OU et NON combinent des propositions selon des tables de vérité définies.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-007-logique-propositions.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Les deux entrées parcourent des états et la sortie suit la règle de l’opérateur."
+  "animation_description_fr": "Les deux entrées parcourent des états et la sortie suit la règle de l’opérateur.",
+  "image": {
+    "asset_id": "info-007-logique-propositions",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les opérateurs ET, OU et NON combinent des propositions selon des tables de vérité définies.",
+  "when_to_use": "Quand une question porte sur « Opérateurs logiques » dans un programme. Exemple : « Que faut-il savoir sur “Opérateurs logiques” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Opérateurs logiques",
+    "opérateurs booléens table de vérité",
+    "opérateurs",
+    "booléens",
+    "table",
+    "vérité"
+  ]
 }

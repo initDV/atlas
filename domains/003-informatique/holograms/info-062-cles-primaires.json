@@ -1,6 +1,6 @@
 {
   "id": "info-062-cles-primaires",
-  "title_fr": "INFO-062 — Clés et références",
+  "title_fr": "Clés et références",
   "domain_id": "computer-science",
   "description_fr": "Une clé candidate identifie des tuples; une clé étrangère exprime une référence entre relations selon les contraintes définies.",
   "triggers": [
@@ -8,5 +8,22 @@
   ],
   "svg": "holograms/info-062-cles-primaires.svg",
   "research_report": "../../docs/reports/DOMAIN-3-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "La valeur de clé d’une table rejoint la référence correspondante d’une autre."
+  "animation_description_fr": "La valeur de clé d’une table rejoint la référence correspondante d’une autre.",
+  "image": {
+    "asset_id": "info-062-cles-primaires",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une clé candidate identifie des tuples; une clé étrangère exprime une référence entre relations selon les contraintes définies.",
+  "when_to_use": "Quand une question porte sur « Clés et références » dans un programme. Exemple : « Que faut-il savoir sur “Clés et références” dans ce contexte ? »",
+  "pitfalls": [
+    "À éviter : une clé étrangère exprime une référence entre relations selon les contraintes définies."
+  ],
+  "search_terms": [
+    "Clés et références",
+    "clé primaire clé étrangère relation",
+    "clé",
+    "primaire",
+    "étrangère",
+    "relation"
+  ]
 }
