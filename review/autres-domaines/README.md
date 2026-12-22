@@ -8,7 +8,7 @@ Les fiches sont rédigées domaine par domaine.
 | Informatique | 100 | 0.3.0 | [Revue complète](./003-informatique/README.md) |
 | Réseaux et télécommunications | 50 | 0.3.0 | [Revue complète](./004-reseaux/README.md) |
 | Cybersécurité et protection des systèmes | 50 | 0.2.0 | [Revue complète](./005-cybersecurite/README.md) |
-| Santé et corps humain | 50 | 0.1.0 | À traiter |
+| Santé et corps humain | 50 | 0.2.0 | [Revue complète](./006-sante/README.md) |
 | Histoire et civilisations | 50 | 0.1.0 | À traiter |
 | Géographie et cartographie | 50 | 0.1.0 | À traiter |
 | Mathématiques et statistiques | 50 | 0.1.0 | À traiter |

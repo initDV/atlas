@@ -1,6 +1,6 @@
 {
   "id": "san-046-developpement-enfant",
-  "title_fr": "SAN-046 — Développement de l'enfant",
+  "title_fr": "Développement de l'enfant",
   "domain_id": "health",
   "description_fr": "Les domaines moteur, cognitif, langagier et socio-émotionnel interagissent; les rythmes individuels varient et un jalon isolé n'est pas un diagnostic.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-046-developpement-enfant.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-11.md",
-  "animation_description_fr": "Un enfant explore des objets moteurs, cognitifs, langagiers et sociaux reliés par des trajectoires souples."
+  "animation_description_fr": "Un enfant explore des objets moteurs, cognitifs, langagiers et sociaux reliés par des trajectoires souples.",
+  "image": {
+    "asset_id": "san-046-developpement-enfant",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les domaines moteur, cognitif, langagier et socio-émotionnel interagissent; les rythmes individuels varient et un jalon isolé n'est pas un diagnostic.",
+  "when_to_use": "Quand une question porte sur « Développement de l'enfant » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Développement de l'enfant” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les rythmes individuels varient et un jalon isolé n'est pas un diagnostic."
+  ],
+  "search_terms": [
+    "Développement de l'enfant",
+    "developpement enfant",
+    "developpement",
+    "enfant",
+    "motricite cognition langage relations",
+    "motricite",
+    "cognition",
+    "langage",
+    "relations",
+    "domaines developpement",
+    "domaines"
+  ]
 }

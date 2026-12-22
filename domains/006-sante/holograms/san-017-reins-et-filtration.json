@@ -1,6 +1,6 @@
 {
   "id": "san-017-reins-et-filtration",
-  "title_fr": "SAN-017 — Reins et filtration",
+  "title_fr": "Reins et filtration",
   "domain_id": "health",
   "description_fr": "Les reins filtrent une partie du plasma au glomérule; réabsorption et sécrétion tubulaires modifient le filtrat avant qu'il ne devienne urine.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-017-reins-et-filtration.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Un filtrat schématique suit le néphron tandis que les cellules sanguines restent dans le capillaire."
+  "animation_description_fr": "Un filtrat schématique suit le néphron tandis que les cellules sanguines restent dans le capillaire.",
+  "image": {
+    "asset_id": "san-017-reins-et-filtration",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les reins filtrent une partie du plasma au glomérule; réabsorption et sécrétion tubulaires modifient le filtrat avant qu'il ne devienne urine.",
+  "when_to_use": "Quand une question porte sur « Reins et filtration » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Reins et filtration” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : réabsorption et sécrétion tubulaires modifient le filtrat avant qu'il ne devienne urine."
+  ],
+  "search_terms": [
+    "Reins et filtration",
+    "reins filtration",
+    "reins",
+    "filtration",
+    "nephron glomerule urine",
+    "nephron",
+    "glomerule",
+    "urine",
+    "filtration renale tubule",
+    "renale",
+    "tubule"
+  ]
 }

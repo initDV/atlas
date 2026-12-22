@@ -1,6 +1,6 @@
 {
   "id": "san-013-echanges-gazeux-poumons",
-  "title_fr": "SAN-013 — Échanges gazeux",
+  "title_fr": "Échanges gazeux",
   "domain_id": "health",
   "description_fr": "À la membrane respiratoire, l’oxygène diffuse de l’air alvéolaire vers le sang et le dioxyde de carbone diffuse du sang vers l’alvéole.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-013-echanges-gazeux-poumons.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Des repères moléculaires illustrent lentement les directions opposées de diffusion des gaz à travers la membrane alvéolo-capillaire."
+  "animation_description_fr": "Des repères moléculaires illustrent lentement les directions opposées de diffusion des gaz à travers la membrane alvéolo-capillaire.",
+  "image": {
+    "asset_id": "san-013-echanges-gazeux-poumons",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "À la membrane respiratoire, l’oxygène diffuse de l’air alvéolaire vers le sang et le dioxyde de carbone diffuse du sang vers l’alvéole.",
+  "when_to_use": "Quand une question porte sur « Échanges gazeux » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Échanges gazeux” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Échanges gazeux",
+    "echanges gazeux poumons",
+    "echanges",
+    "gazeux",
+    "poumons",
+    "alveole oxygene dioxyde de carbone",
+    "alveole",
+    "oxygene",
+    "dioxyde",
+    "carbone",
+    "membrane respiratoire diffusion",
+    "membrane"
+  ]
 }

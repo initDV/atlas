@@ -1,6 +1,6 @@
 {
   "id": "san-039-incidence-prevalence",
-  "title_fr": "SAN-039 — Incidence et prévalence",
+  "title_fr": "Incidence et prévalence",
   "domain_id": "health",
   "description_fr": "L'incidence concerne les nouveaux cas pendant une période; la prévalence compte les cas présents à un moment ou durant une période définie.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-039-incidence-prevalence.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Un flux de nouveaux cas sur une frise rejoint un stock distinct de cas présents."
+  "animation_description_fr": "Un flux de nouveaux cas sur une frise rejoint un stock distinct de cas présents.",
+  "image": {
+    "asset_id": "san-039-incidence-prevalence",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L'incidence concerne les nouveaux cas pendant une période; la prévalence compte les cas présents à un moment ou durant une période définie.",
+  "when_to_use": "Quand une question porte sur « Incidence et prévalence » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Incidence et prévalence” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la prévalence compte les cas présents à un moment ou durant une période définie."
+  ],
+  "search_terms": [
+    "Incidence et prévalence",
+    "incidence prevalence",
+    "incidence",
+    "prevalence",
+    "nouveaux cas cas presents",
+    "nouveaux",
+    "cas",
+    "presents",
+    "mesure frequence maladie",
+    "mesure",
+    "frequence",
+    "maladie"
+  ]
 }

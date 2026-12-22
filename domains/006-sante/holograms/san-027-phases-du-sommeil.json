@@ -1,6 +1,6 @@
 {
   "id": "san-027-phases-du-sommeil",
-  "title_fr": "SAN-027 — Phases du sommeil",
+  "title_fr": "Phases du sommeil",
   "domain_id": "health",
   "description_fr": "Les phases non-REM et REM se succèdent en cycles dont la durée et la séquence varient au cours de la nuit et entre individus.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/san-027-phases-du-sommeil.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Un cadran en relief distingue des phases de sommeil et un repère parcourt la séquence sans fixer de durée."
+  "animation_description_fr": "Un cadran en relief distingue des phases de sommeil et un repère parcourt la séquence sans fixer de durée.",
+  "image": {
+    "asset_id": "san-027-phases-du-sommeil",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les phases non-REM et REM se succèdent en cycles dont la durée et la séquence varient au cours de la nuit et entre individus.",
+  "when_to_use": "Quand une question porte sur « Phases du sommeil » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Phases du sommeil” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les phases non-REM et REM se succèdent en cycles dont la durée et la séquence varient au cours de la nuit et entre individus."
+  ],
+  "search_terms": [
+    "Phases du sommeil",
+    "phases",
+    "sommeil",
+    "NREM REM cycles",
+    "NREM",
+    "REM",
+    "cycles",
+    "sommeil profond stades",
+    "profond",
+    "stades"
+  ]
 }

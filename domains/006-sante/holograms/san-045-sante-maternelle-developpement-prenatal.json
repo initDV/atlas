@@ -1,6 +1,6 @@
 {
   "id": "san-045-sante-maternelle-developpement-prenatal",
-  "title_fr": "SAN-045 — Santé maternelle et développement prénatal",
+  "title_fr": "Santé maternelle et développement prénatal",
   "domain_id": "health",
   "description_fr": "Le placenta permet des échanges entre circulations maternelle et fœtale distinctes; le développement prénatal est illustré schématiquement.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-045-sante-maternelle-developpement-prenatal.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "Une coupe utérine en relief montre un fœtus stylisé, le placenta et des réseaux d'échange distincts sans prescription clinique."
+  "animation_description_fr": "Une coupe utérine en relief montre un fœtus stylisé, le placenta et des réseaux d'échange distincts sans prescription clinique.",
+  "image": {
+    "asset_id": "san-045-sante-maternelle-developpement-prenatal",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le placenta permet des échanges entre circulations maternelle et fœtale distinctes; le développement prénatal est illustré schématiquement.",
+  "when_to_use": "Quand une question porte sur « Santé maternelle et développement prénatal » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Santé maternelle et développement prénatal” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le développement prénatal est illustré schématiquement."
+  ],
+  "search_terms": [
+    "Santé maternelle et développement prénatal",
+    "sante maternelle developpement prenatal",
+    "sante",
+    "maternelle",
+    "developpement",
+    "prenatal",
+    "placenta circulation maternelle foetale",
+    "placenta",
+    "circulation",
+    "foetale",
+    "grossesse developpement",
+    "grossesse"
+  ]
 }

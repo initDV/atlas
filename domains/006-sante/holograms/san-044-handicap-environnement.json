@@ -1,6 +1,6 @@
 {
   "id": "san-044-handicap-environnement",
-  "title_fr": "SAN-044 — Handicap et environnement",
+  "title_fr": "Handicap et environnement",
   "domain_id": "health",
   "description_fr": "L'interaction entre personnes et obstacles environnementaux peut limiter la participation; l'accessibilité et les aménagements peuvent réduire des obstacles.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-044-handicap-environnement.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "Un espace public montre un obstacle et un aménagement tandis qu'une personne participe à une activité commune."
+  "animation_description_fr": "Un espace public montre un obstacle et un aménagement tandis qu'une personne participe à une activité commune.",
+  "image": {
+    "asset_id": "san-044-handicap-environnement",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L'interaction entre personnes et obstacles environnementaux peut limiter la participation; l'accessibilité et les aménagements peuvent réduire des obstacles.",
+  "when_to_use": "Quand une question porte sur « Handicap et environnement » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Handicap et environnement” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l'accessibilité et les aménagements peuvent réduire des obstacles."
+  ],
+  "search_terms": [
+    "Handicap et environnement",
+    "handicap environnement",
+    "handicap",
+    "environnement",
+    "accessibilite participation rampe",
+    "accessibilite",
+    "participation",
+    "rampe",
+    "obstacles amenagement",
+    "obstacles",
+    "amenagement"
+  ]
 }

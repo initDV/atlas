@@ -1,6 +1,6 @@
 {
   "id": "san-047-maladies-chroniques-facteurs-risque",
-  "title_fr": "SAN-047 — Maladies chroniques et facteurs de risque",
+  "title_fr": "Maladies chroniques et facteurs de risque",
   "domain_id": "health",
   "description_fr": "Les facteurs biologiques, environnementaux, sociaux et comportementaux interagissent; un facteur modifie un risque sans prédire seul le devenir individuel.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-047-maladies-chroniques-facteurs-risque.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-11.md",
-  "animation_description_fr": "Des rubans de facteurs convergent vers une silhouette sans score de risque individuel."
+  "animation_description_fr": "Des rubans de facteurs convergent vers une silhouette sans score de risque individuel.",
+  "image": {
+    "asset_id": "san-047-maladies-chroniques-facteurs-risque",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les facteurs biologiques, environnementaux, sociaux et comportementaux interagissent; un facteur modifie un risque sans prédire seul le devenir individuel.",
+  "when_to_use": "Quand une question porte sur « Maladies chroniques et facteurs de risque » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Maladies chroniques et facteurs de risque” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : un facteur modifie un risque sans prédire seul le devenir individuel."
+  ],
+  "search_terms": [
+    "Maladies chroniques et facteurs de risque",
+    "maladies chroniques facteurs risque",
+    "maladies",
+    "chroniques",
+    "facteurs",
+    "risque",
+    "facteurs biologiques sociaux environnement",
+    "biologiques",
+    "sociaux",
+    "environnement",
+    "risque multifactoriel",
+    "multifactoriel"
+  ]
 }

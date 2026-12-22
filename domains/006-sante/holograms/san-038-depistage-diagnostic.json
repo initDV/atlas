@@ -1,6 +1,6 @@
 {
   "id": "san-038-depistage-diagnostic",
-  "title_fr": "SAN-038 — Dépistage et diagnostic",
+  "title_fr": "Dépistage et diagnostic",
   "domain_id": "health",
   "description_fr": "Le dépistage repère des personnes qui pourraient nécessiter une évaluation; un résultat de dépistage ne constitue pas toujours un diagnostic.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-038-depistage-diagnostic.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Une cohorte passe un test de dépistage et seule une branche mène à une évaluation complémentaire."
+  "animation_description_fr": "Une cohorte passe un test de dépistage et seule une branche mène à une évaluation complémentaire.",
+  "image": {
+    "asset_id": "san-038-depistage-diagnostic",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le dépistage repère des personnes qui pourraient nécessiter une évaluation; un résultat de dépistage ne constitue pas toujours un diagnostic.",
+  "when_to_use": "Quand une question porte sur « Dépistage et diagnostic » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Dépistage et diagnostic” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : un résultat de dépistage ne constitue pas toujours un diagnostic."
+  ],
+  "search_terms": [
+    "Dépistage et diagnostic",
+    "depistage et diagnostic",
+    "depistage",
+    "diagnostic",
+    "test depistage evaluation",
+    "test",
+    "evaluation",
+    "resultat faux positif diagnostic",
+    "resultat",
+    "faux",
+    "positif"
+  ]
 }

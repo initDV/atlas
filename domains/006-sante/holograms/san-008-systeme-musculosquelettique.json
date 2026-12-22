@@ -1,6 +1,6 @@
 {
   "id": "san-008-systeme-musculosquelettique",
-  "title_fr": "SAN-008 — Système musculosquelettique",
+  "title_fr": "Système musculosquelettique",
   "domain_id": "health",
   "description_fr": "Au coude, un muscle squelettique transmet sa traction par un tendon à l’avant-bras; l’articulation permet le mouvement des os.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-008-systeme-musculosquelettique.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "La contraction du biceps est suivie d’une traction tendineuse et d’une flexion lente de l’avant-bras autour du coude."
+  "animation_description_fr": "La contraction du biceps est suivie d’une traction tendineuse et d’une flexion lente de l’avant-bras autour du coude.",
+  "image": {
+    "asset_id": "san-008-systeme-musculosquelettique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Au coude, un muscle squelettique transmet sa traction par un tendon à l’avant-bras; l’articulation permet le mouvement des os.",
+  "when_to_use": "Quand une question porte sur « Système musculosquelettique » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Système musculosquelettique” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l’articulation permet le mouvement des os."
+  ],
+  "search_terms": [
+    "Système musculosquelettique",
+    "systeme musculosquelettique",
+    "systeme",
+    "musculosquelettique",
+    "muscle os articulation mouvement",
+    "muscle",
+    "articulation",
+    "mouvement",
+    "coude biceps tendon",
+    "coude",
+    "biceps",
+    "tendon"
+  ]
 }

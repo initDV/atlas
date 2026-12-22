@@ -1,6 +1,6 @@
 {
   "id": "san-042-acces-aux-soins",
-  "title_fr": "SAN-042 — Accès aux soins",
+  "title_fr": "Accès aux soins",
   "domain_id": "health",
   "description_fr": "Distance, coût, langue et accessibilité physique peuvent former des barrières simultanées vers les services de santé.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-042-acces-aux-soins.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-10.md",
-  "animation_description_fr": "Une personne suit un trajet vers une clinique; plusieurs ponts et adaptations ouvrent des passages."
+  "animation_description_fr": "Une personne suit un trajet vers une clinique; plusieurs ponts et adaptations ouvrent des passages.",
+  "image": {
+    "asset_id": "san-042-acces-aux-soins",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Distance, coût, langue et accessibilité physique peuvent former des barrières simultanées vers les services de santé.",
+  "when_to_use": "Quand une question porte sur « Accès aux soins » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Accès aux soins” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Accès aux soins",
+    "acces aux soins",
+    "acces",
+    "aux",
+    "soins",
+    "barrieres distance cout langue",
+    "barrieres",
+    "distance",
+    "cout",
+    "langue",
+    "accessibilite clinique services",
+    "accessibilite"
+  ]
 }

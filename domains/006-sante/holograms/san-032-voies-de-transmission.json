@@ -1,6 +1,6 @@
 {
   "id": "san-032-voies-de-transmission",
-  "title_fr": "SAN-032 — Voies de transmission",
+  "title_fr": "Voies de transmission",
   "domain_id": "health",
   "description_fr": "Le contact, les particules respiratoires et les vecteurs sont des voies possibles selon l'agent et le contexte.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-032-voies-de-transmission.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Trois voies distinctes sont mises en scène sans distance ou probabilité chiffrée."
+  "animation_description_fr": "Trois voies distinctes sont mises en scène sans distance ou probabilité chiffrée.",
+  "image": {
+    "asset_id": "san-032-voies-de-transmission",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le contact, les particules respiratoires et les vecteurs sont des voies possibles selon l'agent et le contexte.",
+  "when_to_use": "Quand une question porte sur « Voies de transmission » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Voies de transmission” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le contact, les particules respiratoires et les vecteurs sont des voies possibles selon l'agent et le contexte."
+  ],
+  "search_terms": [
+    "Voies de transmission",
+    "voies transmission infection",
+    "voies",
+    "transmission",
+    "infection",
+    "contact gouttelettes vecteurs",
+    "contact",
+    "gouttelettes",
+    "vecteurs",
+    "transmission agents",
+    "agents"
+  ]
 }

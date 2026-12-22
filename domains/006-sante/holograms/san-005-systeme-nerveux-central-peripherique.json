@@ -1,6 +1,6 @@
 {
   "id": "san-005-systeme-nerveux-central-peripherique",
-  "title_fr": "SAN-005 — Système nerveux central et périphérique",
+  "title_fr": "Système nerveux central et périphérique",
   "domain_id": "health",
   "description_fr": "Le cerveau et la moelle épinière forment le système nerveux central; les nerfs périphériques assurent les échanges avec le reste du corps.",
   "triggers": [
@@ -9,5 +9,28 @@
   ],
   "svg": "holograms/san-005-systeme-nerveux-central-peripherique.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le cerveau et la moelle protégés sont reliés par des nerfs périphériques qui se ramifient vers le tronc et les membres."
+  "animation_description_fr": "Le cerveau et la moelle protégés sont reliés par des nerfs périphériques qui se ramifient vers le tronc et les membres.",
+  "image": {
+    "asset_id": "san-005-systeme-nerveux-central-peripherique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le cerveau et la moelle épinière forment le système nerveux central; les nerfs périphériques assurent les échanges avec le reste du corps.",
+  "when_to_use": "Quand une question porte sur « Système nerveux central et périphérique » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Système nerveux central et périphérique” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les nerfs périphériques assurent les échanges avec le reste du corps."
+  ],
+  "search_terms": [
+    "Système nerveux central et périphérique",
+    "systeme nerveux central et peripherique",
+    "systeme",
+    "nerveux",
+    "central",
+    "peripherique",
+    "SNC SNP cerveau moelle nerfs",
+    "SNC",
+    "SNP",
+    "cerveau",
+    "moelle",
+    "nerfs"
+  ]
 }

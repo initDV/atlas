@@ -1,6 +1,6 @@
 {
   "id": "san-036-hygiene-des-mains",
-  "title_fr": "SAN-036 — Hygiène des mains et prévention",
+  "title_fr": "Hygiène des mains et prévention",
   "domain_id": "health",
   "description_fr": "Eau, savon, friction et rinçage peuvent réduire certains microbes présents sur les mains, sans garantir une protection contre toutes les infections.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-036-hygiene-des-mains.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Des mains en perspective sont lavées sous un flux d'eau avec savon et particules entraînées au rinçage."
+  "animation_description_fr": "Des mains en perspective sont lavées sous un flux d'eau avec savon et particules entraînées au rinçage.",
+  "image": {
+    "asset_id": "san-036-hygiene-des-mains",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Eau, savon, friction et rinçage peuvent réduire certains microbes présents sur les mains, sans garantir une protection contre toutes les infections.",
+  "when_to_use": "Quand une question porte sur « Hygiène des mains et prévention » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Hygiène des mains et prévention” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : eau, savon, friction et rinçage peuvent réduire certains microbes présents sur les mains, sans garantir une protection contre toutes les infections."
+  ],
+  "search_terms": [
+    "Hygiène des mains et prévention",
+    "hygiene des mains",
+    "hygiene",
+    "des",
+    "mains",
+    "lavage eau savon friction",
+    "lavage",
+    "eau",
+    "savon",
+    "friction",
+    "prevention transmission mains",
+    "prevention"
+  ]
 }

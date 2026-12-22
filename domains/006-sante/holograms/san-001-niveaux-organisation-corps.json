@@ -1,6 +1,6 @@
 {
   "id": "san-001-niveaux-organisation-corps",
-  "title_fr": "SAN-001 — Niveaux d’organisation du corps",
+  "title_fr": "Niveaux d’organisation du corps",
   "domain_id": "health",
   "description_fr": "La cellule, le tissu, l’organe, le système d’organes et l’organisme sont des niveaux emboîtés d’organisation biologique.",
   "triggers": [
@@ -9,5 +9,28 @@
   ],
   "svg": "holograms/san-001-niveaux-organisation-corps.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un guide lumineux se déplace lentement sous la progression anatomique reliant une cellule musculaire lisse, son tissu, la vessie, l’appareil urinaire et le corps humain entier."
+  "animation_description_fr": "Un guide lumineux se déplace lentement sous la progression anatomique reliant une cellule musculaire lisse, son tissu, la vessie, l’appareil urinaire et le corps humain entier.",
+  "image": {
+    "asset_id": "san-001-niveaux-organisation-corps",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La cellule, le tissu, l’organe, le système d’organes et l’organisme sont des niveaux emboîtés d’organisation biologique.",
+  "when_to_use": "Quand une question porte sur « Niveaux d’organisation du corps » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Niveaux d’organisation du corps” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Niveaux d’organisation du corps",
+    "niveaux organisation corps humain",
+    "niveaux",
+    "organisation",
+    "corps",
+    "humain",
+    "cellule tissu organe systeme organisme",
+    "cellule",
+    "tissu",
+    "organe",
+    "systeme",
+    "organisme"
+  ]
 }

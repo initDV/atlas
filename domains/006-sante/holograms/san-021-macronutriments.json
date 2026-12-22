@@ -1,6 +1,6 @@
 {
   "id": "san-021-macronutriments",
-  "title_fr": "SAN-021 — Macronutriments",
+  "title_fr": "Macronutriments",
   "domain_id": "health",
   "description_fr": "Les glucides, lipides et protéines sont des catégories de macronutriments aux structures et rôles distincts; leur représentation n'est pas une recommandation alimentaire.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/san-021-macronutriments.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une assiette stylisée est associée à des modèles distincts de chaîne glucidique, triglycéride et protéine."
+  "animation_description_fr": "Une assiette stylisée est associée à des modèles distincts de chaîne glucidique, triglycéride et protéine.",
+  "image": {
+    "asset_id": "san-021-macronutriments",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les glucides, lipides et protéines sont des catégories de macronutriments aux structures et rôles distincts; leur représentation n'est pas une recommandation alimentaire.",
+  "when_to_use": "Quand une question porte sur « Macronutriments » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Macronutriments” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : leur représentation n'est pas une recommandation alimentaire."
+  ],
+  "search_terms": [
+    "Macronutriments",
+    "glucides lipides proteines",
+    "glucides",
+    "lipides",
+    "proteines",
+    "structure molecules nutrition",
+    "structure",
+    "molecules",
+    "nutrition"
+  ]
 }

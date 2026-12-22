@@ -1,6 +1,6 @@
 {
   "id": "san-040-risque-relatif-absolu",
-  "title_fr": "SAN-040 — Risque relatif et risque absolu",
+  "title_fr": "Risque relatif et risque absolu",
   "domain_id": "health",
   "description_fr": "Dans un exemple hypothétique, 2 cas sur 100 versus 3 sur 100 représentent une différence absolue d'un point et une hausse relative de 50 %.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-040-risque-relatif-absolu.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-09.md",
-  "animation_description_fr": "Deux tableaux de 100 icônes mettent en évidence deux puis trois cas; exemple fictif, non donnée clinique."
+  "animation_description_fr": "Deux tableaux de 100 icônes mettent en évidence deux puis trois cas; exemple fictif, non donnée clinique.",
+  "image": {
+    "asset_id": "san-040-risque-relatif-absolu",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Dans un exemple hypothétique, 2 cas sur 100 versus 3 sur 100 représentent une différence absolue d'un point et une hausse relative de 50 %.",
+  "when_to_use": "Quand une question porte sur « Risque relatif et risque absolu » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Risque relatif et risque absolu” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Risque relatif et risque absolu",
+    "risque relatif risque absolu",
+    "risque",
+    "relatif",
+    "absolu",
+    "2 sur 100 3 sur 100",
+    "sur",
+    "100",
+    "difference absolue comparaison risque",
+    "difference",
+    "absolue",
+    "comparaison"
+  ]
 }

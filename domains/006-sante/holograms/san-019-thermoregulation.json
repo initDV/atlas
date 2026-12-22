@@ -1,6 +1,6 @@
 {
   "id": "san-019-thermoregulation",
-  "title_fr": "SAN-019 — Thermorégulation",
+  "title_fr": "Thermorégulation",
   "domain_id": "health",
   "description_fr": "La thermorégulation coordonne notamment les réponses cutanées au chaud et au froid, dont sudation, vasodilatation, vasoconstriction et frisson.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-019-thermoregulation.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une coupe cutanée oppose une réponse chaude avec sueur et vaisseaux dilatés à une réponse froide avec vaisseaux resserrés."
+  "animation_description_fr": "Une coupe cutanée oppose une réponse chaude avec sueur et vaisseaux dilatés à une réponse froide avec vaisseaux resserrés.",
+  "image": {
+    "asset_id": "san-019-thermoregulation",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La thermorégulation coordonne notamment les réponses cutanées au chaud et au froid, dont sudation, vasodilatation, vasoconstriction et frisson.",
+  "when_to_use": "Quand une question porte sur « Thermorégulation » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Thermorégulation” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Thermorégulation",
+    "thermoregulation",
+    "peau sueur chaud froid",
+    "peau",
+    "sueur",
+    "chaud",
+    "froid",
+    "temperature vasodilatation vasoconstriction",
+    "temperature",
+    "vasodilatation",
+    "vasoconstriction"
+  ]
 }

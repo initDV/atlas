@@ -1,6 +1,6 @@
 {
   "id": "san-025-fibres-et-digestion",
-  "title_fr": "SAN-025 — Fibres et digestion",
+  "title_fr": "Fibres et digestion",
   "domain_id": "health",
   "description_fr": "Les fibres alimentaires ne sont pas complètement décomposées par les enzymes humaines; certaines retiennent l'eau ou sont fermentées dans le côlon.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/san-025-fibres-et-digestion.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Un côlon en coupe et un zoom montrent fibres, eau et microbes symboliques sans effet médical promis."
+  "animation_description_fr": "Un côlon en coupe et un zoom montrent fibres, eau et microbes symboliques sans effet médical promis.",
+  "image": {
+    "asset_id": "san-025-fibres-et-digestion",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les fibres alimentaires ne sont pas complètement décomposées par les enzymes humaines; certaines retiennent l'eau ou sont fermentées dans le côlon.",
+  "when_to_use": "Quand une question porte sur « Fibres et digestion » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Fibres et digestion” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : certaines retiennent l'eau ou sont fermentées dans le côlon."
+  ],
+  "search_terms": [
+    "Fibres et digestion",
+    "fibres",
+    "digestion",
+    "colon eau fermentation",
+    "colon",
+    "eau",
+    "fermentation",
+    "fibres alimentaires transit",
+    "alimentaires",
+    "transit"
+  ]
 }

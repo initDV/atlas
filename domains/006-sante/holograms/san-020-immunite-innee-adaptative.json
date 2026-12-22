@@ -1,6 +1,6 @@
 {
   "id": "san-020-immunite-innee-adaptative",
-  "title_fr": "SAN-020 — Immunité innée et adaptative",
+  "title_fr": "Immunité innée et adaptative",
   "domain_id": "health",
   "description_fr": "L'immunité innée comprend des défenses rapides et des barrières; l'immunité adaptative mobilise des lymphocytes spécifiques et peut former une mémoire.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-020-immunite-innee-adaptative.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Une barrière et un phagocyte illustrent l'innée; lymphocytes, anticorps et cellule mémoire évoquent la réponse adaptative."
+  "animation_description_fr": "Une barrière et un phagocyte illustrent l'innée; lymphocytes, anticorps et cellule mémoire évoquent la réponse adaptative.",
+  "image": {
+    "asset_id": "san-020-immunite-innee-adaptative",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "L'immunité innée comprend des défenses rapides et des barrières; l'immunité adaptative mobilise des lymphocytes spécifiques et peut former une mémoire.",
+  "when_to_use": "Quand une question porte sur « Immunité innée et adaptative » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Immunité innée et adaptative” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l'immunité adaptative mobilise des lymphocytes spécifiques et peut former une mémoire."
+  ],
+  "search_terms": [
+    "Immunité innée et adaptative",
+    "immunite innee adaptative",
+    "immunite",
+    "innee",
+    "adaptative",
+    "barriere phagocyte lymphocyte",
+    "barriere",
+    "phagocyte",
+    "lymphocyte",
+    "anticorps cellules memoire",
+    "anticorps",
+    "cellules"
+  ]
 }

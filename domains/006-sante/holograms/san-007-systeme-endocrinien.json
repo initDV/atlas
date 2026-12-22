@@ -1,6 +1,6 @@
 {
   "id": "san-007-systeme-endocrinien",
-  "title_fr": "SAN-007 — Système endocrinien",
+  "title_fr": "Système endocrinien",
   "domain_id": "health",
   "description_fr": "Des glandes endocrines libèrent des hormones dans le sang; une cellule à récepteur compatible répond au signal circulant.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-007-systeme-endocrinien.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Des marqueurs hormonaux parcourent lentement le vaisseau, de régions glandulaires vers une cellule cible portant le récepteur correspondant."
+  "animation_description_fr": "Des marqueurs hormonaux parcourent lentement le vaisseau, de régions glandulaires vers une cellule cible portant le récepteur correspondant.",
+  "image": {
+    "asset_id": "san-007-systeme-endocrinien",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Des glandes endocrines libèrent des hormones dans le sang; une cellule à récepteur compatible répond au signal circulant.",
+  "when_to_use": "Quand une question porte sur « Système endocrinien » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Système endocrinien” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : une cellule à récepteur compatible répond au signal circulant."
+  ],
+  "search_terms": [
+    "Système endocrinien",
+    "systeme endocrinien",
+    "systeme",
+    "endocrinien",
+    "hormones glandes endocrine",
+    "hormones",
+    "glandes",
+    "endocrine",
+    "cellule cible recepteur hormone",
+    "cellule",
+    "cible",
+    "recepteur"
+  ]
 }

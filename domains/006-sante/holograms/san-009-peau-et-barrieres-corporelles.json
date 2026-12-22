@@ -1,6 +1,6 @@
 {
   "id": "san-009-peau-et-barrieres-corporelles",
-  "title_fr": "SAN-009 — Peau et barrières corporelles",
+  "title_fr": "Peau et barrières corporelles",
   "domain_id": "health",
   "description_fr": "La peau associe un épiderme protecteur et un derme vivant; l’hypoderme sous-cutané contient notamment du tissu adipeux.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-009-peau-et-barrieres-corporelles.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un repère lumineux glisse sur la surface tandis que la coupe révèle follicule, glande sudoripare et réseau sensoriel sous la barrière."
+  "animation_description_fr": "Un repère lumineux glisse sur la surface tandis que la coupe révèle follicule, glande sudoripare et réseau sensoriel sous la barrière.",
+  "image": {
+    "asset_id": "san-009-peau-et-barrieres-corporelles",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La peau associe un épiderme protecteur et un derme vivant; l’hypoderme sous-cutané contient notamment du tissu adipeux.",
+  "when_to_use": "Quand une question porte sur « Peau et barrières corporelles » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Peau et barrières corporelles” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : l’hypoderme sous-cutané contient notamment du tissu adipeux."
+  ],
+  "search_terms": [
+    "Peau et barrières corporelles",
+    "peau et barrieres corporelles",
+    "peau",
+    "barrieres",
+    "corporelles",
+    "epiderme derme hypoderme",
+    "epiderme",
+    "derme",
+    "hypoderme",
+    "peau sensation protection",
+    "sensation",
+    "protection"
+  ]
 }

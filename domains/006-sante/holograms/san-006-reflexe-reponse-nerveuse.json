@@ -1,6 +1,6 @@
 {
   "id": "san-006-reflexe-reponse-nerveuse",
-  "title_fr": "SAN-006 — Réflexe et réponse nerveuse",
+  "title_fr": "Réflexe et réponse nerveuse",
   "domain_id": "health",
   "description_fr": "Un réflexe spinal somatique relie un récepteur sensoriel, une intégration médullaire, un neurone moteur et un muscle effecteur.",
   "triggers": [
@@ -9,5 +9,24 @@
   ],
   "svg": "holograms/san-006-reflexe-reponse-nerveuse.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Un trajet sensitif gagne la moelle, y est intégré puis revient par une voie motrice vers le muscle fléchisseur."
+  "animation_description_fr": "Un trajet sensitif gagne la moelle, y est intégré puis revient par une voie motrice vers le muscle fléchisseur.",
+  "image": {
+    "asset_id": "san-006-reflexe-reponse-nerveuse",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Un réflexe spinal somatique relie un récepteur sensoriel, une intégration médullaire, un neurone moteur et un muscle effecteur.",
+  "when_to_use": "Quand une question porte sur « Réflexe et réponse nerveuse » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Réflexe et réponse nerveuse” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Réflexe et réponse nerveuse",
+    "reflexe arc nerveux",
+    "reflexe",
+    "arc",
+    "nerveux",
+    "arc reflexe spinal retrait",
+    "spinal",
+    "retrait"
+  ]
 }

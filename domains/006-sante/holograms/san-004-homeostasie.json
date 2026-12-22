@@ -1,6 +1,6 @@
 {
   "id": "san-004-homeostasie",
-  "title_fr": "SAN-004 — Homéostasie",
+  "title_fr": "Homéostasie",
   "domain_id": "health",
   "description_fr": "La rétroaction négative oppose une réponse à une variation physiologique afin de rapprocher une variable de sa plage de régulation.",
   "triggers": [
@@ -9,5 +9,22 @@
   ],
   "svg": "holograms/san-004-homeostasie.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Une boucle thermique relie thermorécepteurs, hypothalamus, sueur et vasodilatation cutanée pour dissiper l’excès de chaleur."
+  "animation_description_fr": "Une boucle thermique relie thermorécepteurs, hypothalamus, sueur et vasodilatation cutanée pour dissiper l’excès de chaleur.",
+  "image": {
+    "asset_id": "san-004-homeostasie",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La rétroaction négative oppose une réponse à une variation physiologique afin de rapprocher une variable de sa plage de régulation.",
+  "when_to_use": "Quand une question porte sur « Homéostasie » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Homéostasie” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Homéostasie",
+    "homeostasie",
+    "retroaction negative temperature",
+    "retroaction",
+    "negative",
+    "temperature"
+  ]
 }

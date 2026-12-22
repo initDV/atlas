@@ -1,6 +1,6 @@
 {
   "id": "san-030-vieillissement-variabilite",
-  "title_fr": "SAN-030 — Vieillissement et variabilité individuelle",
+  "title_fr": "Vieillissement et variabilité individuelle",
   "domain_id": "health",
   "description_fr": "Le vieillissement s'accompagne de changements variables selon les personnes; âge chronologique et état fonctionnel ne sont pas équivalents.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-030-vieillissement-variabilite.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Trois personnes adultes sont associées à des trajectoires divergentes, sans ligne idéale ou unique."
+  "animation_description_fr": "Trois personnes adultes sont associées à des trajectoires divergentes, sans ligne idéale ou unique.",
+  "image": {
+    "asset_id": "san-030-vieillissement-variabilite",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le vieillissement s'accompagne de changements variables selon les personnes; âge chronologique et état fonctionnel ne sont pas équivalents.",
+  "when_to_use": "Quand une question porte sur « Vieillissement et variabilité individuelle » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Vieillissement et variabilité individuelle” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : âge chronologique et état fonctionnel ne sont pas équivalents."
+  ],
+  "search_terms": [
+    "Vieillissement et variabilité individuelle",
+    "vieillissement variabilite individuelle",
+    "vieillissement",
+    "variabilite",
+    "individuelle",
+    "trajectoires vieillissement",
+    "trajectoires",
+    "age changements differents",
+    "age",
+    "changements",
+    "differents"
+  ]
 }

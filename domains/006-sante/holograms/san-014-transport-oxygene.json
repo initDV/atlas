@@ -1,6 +1,6 @@
 {
   "id": "san-014-transport-oxygene",
-  "title_fr": "SAN-014 — Transport de l’oxygène",
+  "title_fr": "Transport de l’oxygène",
   "domain_id": "health",
   "description_fr": "Les globules rouges transportent principalement l’oxygène lié de façon réversible aux groupes hème de l’hémoglobine, des poumons vers les tissus.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-014-transport-oxygene.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Une hématie portant des sites hème chargés progresse du repère pulmonaire vers les tissus et y libère une partie de son oxygène."
+  "animation_description_fr": "Une hématie portant des sites hème chargés progresse du repère pulmonaire vers les tissus et y libère une partie de son oxygène.",
+  "image": {
+    "asset_id": "san-014-transport-oxygene",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les globules rouges transportent principalement l’oxygène lié de façon réversible aux groupes hème de l’hémoglobine, des poumons vers les tissus.",
+  "when_to_use": "Quand une question porte sur « Transport de l’oxygène » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Transport de l’oxygène” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Transport de l’oxygène",
+    "transport oxygene sang",
+    "transport",
+    "oxygene",
+    "sang",
+    "hemoglobine globule rouge",
+    "hemoglobine",
+    "globule",
+    "rouge",
+    "liaison reversible oxygene tissus",
+    "liaison",
+    "reversible"
+  ]
 }

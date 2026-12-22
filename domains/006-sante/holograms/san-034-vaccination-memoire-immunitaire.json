@@ -1,6 +1,6 @@
 {
   "id": "san-034-vaccination-memoire-immunitaire",
-  "title_fr": "SAN-034 — Vaccination et mémoire immunitaire",
+  "title_fr": "Vaccination et mémoire immunitaire",
   "domain_id": "health",
   "description_fr": "La vaccination entraîne une réponse immunitaire et peut contribuer à des cellules mémoire; protection et durée varient selon le vaccin et le contexte.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-034-vaccination-memoire-immunitaire.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Un antigène déclenche des acteurs immunitaires et une cellule mémoire, sans promesse de protection absolue."
+  "animation_description_fr": "Un antigène déclenche des acteurs immunitaires et une cellule mémoire, sans promesse de protection absolue.",
+  "image": {
+    "asset_id": "san-034-vaccination-memoire-immunitaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La vaccination entraîne une réponse immunitaire et peut contribuer à des cellules mémoire; protection et durée varient selon le vaccin et le contexte.",
+  "when_to_use": "Quand une question porte sur « Vaccination et mémoire immunitaire » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Vaccination et mémoire immunitaire” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : protection et durée varient selon le vaccin et le contexte."
+  ],
+  "search_terms": [
+    "Vaccination et mémoire immunitaire",
+    "vaccination memoire immunitaire",
+    "vaccination",
+    "memoire",
+    "immunitaire",
+    "antigene lymphocytes anticorps",
+    "antigene",
+    "lymphocytes",
+    "anticorps",
+    "vaccin reponse adaptative",
+    "vaccin",
+    "reponse"
+  ]
 }

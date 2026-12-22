@@ -1,6 +1,6 @@
 {
   "id": "san-003-cellules-humaines-et-tissus",
-  "title_fr": "SAN-003 — Cellules humaines et tissus",
+  "title_fr": "Cellules humaines et tissus",
   "domain_id": "health",
   "description_fr": "Les tissus épithélial, conjonctif, musculaire et nerveux se distinguent par l’organisation de leurs cellules et de leur matrice.",
   "triggers": [
@@ -9,5 +9,23 @@
   ],
   "svg": "holograms/san-003-cellules-humaines-et-tissus.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Quatre architectures tissulaires en relief montrent cellules serrées, matrice fibreuse, fibres contractiles et neurone ramifié."
+  "animation_description_fr": "Quatre architectures tissulaires en relief montrent cellules serrées, matrice fibreuse, fibres contractiles et neurone ramifié.",
+  "image": {
+    "asset_id": "san-003-cellules-humaines-et-tissus",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les tissus épithélial, conjonctif, musculaire et nerveux se distinguent par l’organisation de leurs cellules et de leur matrice.",
+  "when_to_use": "Quand une question porte sur « Cellules humaines et tissus » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Cellules humaines et tissus” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Cellules humaines et tissus",
+    "cellules",
+    "humaines",
+    "tissus",
+    "quatre types tissus",
+    "quatre",
+    "types"
+  ]
 }

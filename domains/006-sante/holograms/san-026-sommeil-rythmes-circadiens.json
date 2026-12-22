@@ -1,6 +1,6 @@
 {
   "id": "san-026-sommeil-rythmes-circadiens",
-  "title_fr": "SAN-026 — Sommeil et rythmes circadiens",
+  "title_fr": "Sommeil et rythmes circadiens",
   "domain_id": "health",
   "description_fr": "La lumière peut synchroniser l'horloge circadienne centrale et contribuer au calendrier veille-sommeil; les rythmes varient selon les personnes.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-026-sommeil-rythmes-circadiens.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Une horloge jour-nuit relie la lumière captée par l'œil à une région cérébrale et au rythme veille-repos."
+  "animation_description_fr": "Une horloge jour-nuit relie la lumière captée par l'œil à une région cérébrale et au rythme veille-repos.",
+  "image": {
+    "asset_id": "san-026-sommeil-rythmes-circadiens",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La lumière peut synchroniser l'horloge circadienne centrale et contribuer au calendrier veille-sommeil; les rythmes varient selon les personnes.",
+  "when_to_use": "Quand une question porte sur « Sommeil et rythmes circadiens » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Sommeil et rythmes circadiens” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les rythmes varient selon les personnes."
+  ],
+  "search_terms": [
+    "Sommeil et rythmes circadiens",
+    "sommeil rythmes circadiens",
+    "sommeil",
+    "rythmes",
+    "circadiens",
+    "lumiere horloge interne",
+    "lumiere",
+    "horloge",
+    "interne",
+    "veille repos cycle jour nuit",
+    "veille",
+    "repos"
+  ]
 }

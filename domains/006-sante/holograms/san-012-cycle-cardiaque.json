@@ -1,6 +1,6 @@
 {
   "id": "san-012-cycle-cardiaque",
-  "title_fr": "SAN-012 — Cycle cardiaque",
+  "title_fr": "Cycle cardiaque",
   "domain_id": "health",
   "description_fr": "Le cycle cardiaque coordonne remplissage, systole atriale et ventriculaire, puis relâchement des cavités et fermeture/ouverture séquentielle des valves.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-012-cycle-cardiaque.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un repère parcourt lentement la séquence remplissage, contraction et relâchement autour des cavités cardiaques."
+  "animation_description_fr": "Un repère parcourt lentement la séquence remplissage, contraction et relâchement autour des cavités cardiaques.",
+  "image": {
+    "asset_id": "san-012-cycle-cardiaque",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le cycle cardiaque coordonne remplissage, systole atriale et ventriculaire, puis relâchement des cavités et fermeture/ouverture séquentielle des valves.",
+  "when_to_use": "Quand une question porte sur « Cycle cardiaque » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Cycle cardiaque” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Cycle cardiaque",
+    "cycle",
+    "cardiaque",
+    "systole diastole valves",
+    "systole",
+    "diastole",
+    "valves",
+    "remplissage et contraction du coeur",
+    "remplissage",
+    "contraction",
+    "coeur"
+  ]
 }

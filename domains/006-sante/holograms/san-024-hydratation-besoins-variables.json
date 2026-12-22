@@ -1,6 +1,6 @@
 {
   "id": "san-024-hydratation-besoins-variables",
-  "title_fr": "SAN-024 — Hydratation et besoins variables",
+  "title_fr": "Hydratation et besoins variables",
   "domain_id": "health",
   "description_fr": "Les apports et pertes d'eau varient selon le contexte; repos, activité et chaleur ne sont pas convertis en quota universel.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-024-hydratation-besoins-variables.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Trois contextes distincts contribuent aux entrées et sorties hydriques sans recommandation chiffrée."
+  "animation_description_fr": "Trois contextes distincts contribuent aux entrées et sorties hydriques sans recommandation chiffrée.",
+  "image": {
+    "asset_id": "san-024-hydratation-besoins-variables",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les apports et pertes d'eau varient selon le contexte; repos, activité et chaleur ne sont pas convertis en quota universel.",
+  "when_to_use": "Quand une question porte sur « Hydratation et besoins variables » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Hydratation et besoins variables” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : repos, activité et chaleur ne sont pas convertis en quota universel."
+  ],
+  "search_terms": [
+    "Hydratation et besoins variables",
+    "hydratation besoins variables",
+    "hydratation",
+    "besoins",
+    "variables",
+    "eau repos activite chaleur",
+    "eau",
+    "repos",
+    "activite",
+    "chaleur",
+    "pertes hydriques contexte",
+    "pertes"
+  ]
 }

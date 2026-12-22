@@ -1,6 +1,6 @@
 {
   "id": "san-023-metabolisme-energetique",
-  "title_fr": "SAN-023 — Métabolisme énergétique",
+  "title_fr": "Métabolisme énergétique",
   "domain_id": "health",
   "description_fr": "Les cellules transfèrent l'énergie des nutriments vers l'ATP; la glycolyse et les étapes mitochondriales de respiration cellulaire sont montrées schématiquement.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-023-metabolisme-energetique.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-06.md",
-  "animation_description_fr": "Des molécules entrent dans une mitochondrie en coupe et un symbole ATP en ressort; les flux n'indiquent aucun rendement."
+  "animation_description_fr": "Des molécules entrent dans une mitochondrie en coupe et un symbole ATP en ressort; les flux n'indiquent aucun rendement.",
+  "image": {
+    "asset_id": "san-023-metabolisme-energetique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les cellules transfèrent l'énergie des nutriments vers l'ATP; la glycolyse et les étapes mitochondriales de respiration cellulaire sont montrées schématiquement.",
+  "when_to_use": "Quand une question porte sur « Métabolisme énergétique » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Métabolisme énergétique” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : la glycolyse et les étapes mitochondriales de respiration cellulaire sont montrées schématiquement."
+  ],
+  "search_terms": [
+    "Métabolisme énergétique",
+    "metabolisme energetique",
+    "metabolisme",
+    "energetique",
+    "ATP mitochondrie glycolyse",
+    "ATP",
+    "mitochondrie",
+    "glycolyse",
+    "production energie cellulaire",
+    "production",
+    "energie",
+    "cellulaire"
+  ]
 }

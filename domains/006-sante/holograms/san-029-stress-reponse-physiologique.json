@@ -1,6 +1,6 @@
 {
   "id": "san-029-stress-reponse-physiologique",
-  "title_fr": "SAN-029 — Stress et réponse physiologique",
+  "title_fr": "Stress et réponse physiologique",
   "domain_id": "health",
   "description_fr": "Une réponse au stress peut mobiliser des voies nerveuses et endocrines; le stress prolongé et l'expérience individuelle sont plus complexes qu'une réaction unique.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-029-stress-reponse-physiologique.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Un signal de défi se relie à des branches nerveuse et hormonale représentées séparément."
+  "animation_description_fr": "Un signal de défi se relie à des branches nerveuse et hormonale représentées séparément.",
+  "image": {
+    "asset_id": "san-029-stress-reponse-physiologique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une réponse au stress peut mobiliser des voies nerveuses et endocrines; le stress prolongé et l'expérience individuelle sont plus complexes qu'une réaction unique.",
+  "when_to_use": "Quand une question porte sur « Stress et réponse physiologique » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Stress et réponse physiologique” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le stress prolongé et l'expérience individuelle sont plus complexes qu'une réaction unique."
+  ],
+  "search_terms": [
+    "Stress et réponse physiologique",
+    "stress reponse physiologique",
+    "stress",
+    "reponse",
+    "physiologique",
+    "stress aigu systeme nerveux hormones",
+    "aigu",
+    "systeme",
+    "nerveux",
+    "hormones",
+    "reponse endocrine sympathique",
+    "endocrine"
+  ]
 }

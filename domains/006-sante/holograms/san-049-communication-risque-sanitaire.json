@@ -1,6 +1,6 @@
 {
   "id": "san-049-communication-risque-sanitaire",
-  "title_fr": "SAN-049 — Communication du risque sanitaire",
+  "title_fr": "Communication du risque sanitaire",
   "domain_id": "health",
   "description_fr": "La communication distingue danger, probabilité, contexte d'exposition et incertitude au lieu de réduire le risque à un seul chiffre.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-049-communication-risque-sanitaire.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-11.md",
-  "animation_description_fr": "Un danger, une personne exposée, un instrument de probabilité et un nuage d'incertitude sont séparés visuellement."
+  "animation_description_fr": "Un danger, une personne exposée, un instrument de probabilité et un nuage d'incertitude sont séparés visuellement.",
+  "image": {
+    "asset_id": "san-049-communication-risque-sanitaire",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La communication distingue danger, probabilité, contexte d'exposition et incertitude au lieu de réduire le risque à un seul chiffre.",
+  "when_to_use": "Quand une question porte sur « Communication du risque sanitaire » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Communication du risque sanitaire” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Communication du risque sanitaire",
+    "communication risque sanitaire",
+    "communication",
+    "risque",
+    "sanitaire",
+    "danger exposition probabilite incertitude",
+    "danger",
+    "exposition",
+    "probabilite",
+    "incertitude",
+    "messages sante preuve",
+    "messages"
+  ]
 }

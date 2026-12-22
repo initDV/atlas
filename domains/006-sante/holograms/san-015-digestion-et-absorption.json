@@ -1,6 +1,6 @@
 {
   "id": "san-015-digestion-et-absorption",
-  "title_fr": "SAN-015 — Digestion et absorption",
+  "title_fr": "Digestion et absorption",
   "domain_id": "health",
   "description_fr": "La digestion transforme les aliments en molécules absorbables; dans l’intestin grêle, les sucres et acides aminés rejoignent surtout les capillaires, tandis que les lipides à longue chaîne entrent dans les lactéales.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-015-digestion-et-absorption.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un repère parcourt le tube digestif et l’agrandissement villositaire montre les nutriments vers les capillaires et les lipides vers la lactéale."
+  "animation_description_fr": "Un repère parcourt le tube digestif et l’agrandissement villositaire montre les nutriments vers les capillaires et les lipides vers la lactéale.",
+  "image": {
+    "asset_id": "san-015-digestion-et-absorption",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La digestion transforme les aliments en molécules absorbables; dans l’intestin grêle, les sucres et acides aminés rejoignent surtout les capillaires, tandis que les lipides à longue chaîne entrent dans les lactéales.",
+  "when_to_use": "Quand une question porte sur « Digestion et absorption » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Digestion et absorption” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : dans l’intestin grêle, les sucres et acides aminés rejoignent surtout les capillaires, tandis que les lipides à longue chaîne entrent dans les lactéales."
+  ],
+  "search_terms": [
+    "Digestion et absorption",
+    "digestion",
+    "absorption",
+    "intestin grele villosite capillaires lacteale",
+    "intestin",
+    "grele",
+    "villosite",
+    "capillaires",
+    "lacteale",
+    "nutriments sang lymphe",
+    "nutriments",
+    "sang"
+  ]
 }

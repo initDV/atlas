@@ -1,6 +1,6 @@
 {
   "id": "san-033-chaine-de-transmission",
-  "title_fr": "SAN-033 — Chaîne de transmission",
+  "title_fr": "Chaîne de transmission",
   "domain_id": "health",
   "description_fr": "Le modèle de chaîne distingue agent, réservoir, sortie, transmission, entrée et hôte; des barrières peuvent interrompre plusieurs maillons.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-033-chaine-de-transmission.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-08.md",
-  "animation_description_fr": "Un cycle à six maillons est interrompu par plusieurs barrières illustrées."
+  "animation_description_fr": "Un cycle à six maillons est interrompu par plusieurs barrières illustrées.",
+  "image": {
+    "asset_id": "san-033-chaine-de-transmission",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le modèle de chaîne distingue agent, réservoir, sortie, transmission, entrée et hôte; des barrières peuvent interrompre plusieurs maillons.",
+  "when_to_use": "Quand une question porte sur « Chaîne de transmission » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Chaîne de transmission” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : des barrières peuvent interrompre plusieurs maillons."
+  ],
+  "search_terms": [
+    "Chaîne de transmission",
+    "chaine de transmission",
+    "chaine",
+    "transmission",
+    "agent reservoir hote susceptible",
+    "agent",
+    "reservoir",
+    "hote",
+    "susceptible",
+    "prevention infection maillons",
+    "prevention",
+    "infection"
+  ]
 }

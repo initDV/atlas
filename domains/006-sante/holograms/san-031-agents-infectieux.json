@@ -1,6 +1,6 @@
 {
   "id": "san-031-agents-infectieux",
-  "title_fr": "SAN-031 — Agents infectieux",
+  "title_fr": "Agents infectieux",
   "domain_id": "health",
   "description_fr": "Virus, bactéries, champignons et parasites correspondent à des groupes biologiques distincts dont les formes et cycles de vie sont variés.",
   "triggers": [
@@ -10,5 +10,27 @@
   ],
   "svg": "holograms/san-031-agents-infectieux.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Quatre formes volumétriques différencient virus, bactérie, champignon et parasite sans échelle comparative."
+  "animation_description_fr": "Quatre formes volumétriques différencient virus, bactérie, champignon et parasite sans échelle comparative.",
+  "image": {
+    "asset_id": "san-031-agents-infectieux",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Virus, bactéries, champignons et parasites correspondent à des groupes biologiques distincts dont les formes et cycles de vie sont variés.",
+  "when_to_use": "Quand une question porte sur « Agents infectieux » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Agents infectieux” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Agents infectieux",
+    "agents",
+    "infectieux",
+    "virus bacteries champignons parasites",
+    "virus",
+    "bacteries",
+    "champignons",
+    "parasites",
+    "types microbes",
+    "types",
+    "microbes"
+  ]
 }

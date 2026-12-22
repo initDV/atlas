@@ -1,6 +1,6 @@
 {
   "id": "san-028-activite-physique-systemes",
-  "title_fr": "SAN-028 — Activité physique et systèmes corporels",
+  "title_fr": "Activité physique et systèmes corporels",
   "domain_id": "health",
   "description_fr": "Le mouvement mobilise les muscles et s'accompagne d'ajustements respiratoires et circulatoires selon l'activité et la personne.",
   "triggers": [
@@ -10,5 +10,28 @@
   ],
   "svg": "holograms/san-028-activite-physique-systemes.svg",
   "research_report": "../../docs/reports/DOMAIN-6-RESEARCH-BATCH-07.md",
-  "animation_description_fr": "Une personne en foulée relie muscles, poumons et cœur par des voies distinctes sans prescription d'intensité."
+  "animation_description_fr": "Une personne en foulée relie muscles, poumons et cœur par des voies distinctes sans prescription d'intensité.",
+  "image": {
+    "asset_id": "san-028-activite-physique-systemes",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Le mouvement mobilise les muscles et s'accompagne d'ajustements respiratoires et circulatoires selon l'activité et la personne.",
+  "when_to_use": "Quand une question porte sur « Activité physique et systèmes corporels » pour comprendre le corps. Exemple : « Que faut-il savoir sur “Activité physique et systèmes corporels” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le mouvement mobilise les muscles et s'accompagne d'ajustements respiratoires et circulatoires selon l'activité et la personne."
+  ],
+  "search_terms": [
+    "Activité physique et systèmes corporels",
+    "activite physique systemes corporels",
+    "activite",
+    "physique",
+    "systemes",
+    "corporels",
+    "muscles respiration circulation",
+    "muscles",
+    "respiration",
+    "circulation",
+    "mouvement coeur poumons",
+    "mouvement"
+  ]
 }
