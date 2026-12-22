@@ -1,6 +1,6 @@
 {
   "id": "geo-050-paysage-lecture-multiechelle",
-  "title_fr": "GEO-050 — Paysage et lecture multi-échelle",
+  "title_fr": "Paysage et lecture multi-échelle",
   "domain_id": "geography",
   "description_fr": "Motifs paysagers dépendent du grain et de l’étendue observés; les échelles locales et globales ne sont pas interchangeables.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/geo-050-paysage-lecture-multiechelle.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Le repère passe du site à la région puis au globe."
+  "animation_description_fr": "Le repère passe du site à la région puis au globe.",
+  "image": {
+    "asset_id": "geo-050-paysage-lecture-multiechelle",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Motifs paysagers dépendent du grain et de l’étendue observés; les échelles locales et globales ne sont pas interchangeables.",
+  "when_to_use": "Quand une question porte sur « Paysage et lecture multi-échelle » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Paysage et lecture multi-échelle” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les échelles locales et globales ne sont pas interchangeables."
+  ],
+  "search_terms": [
+    "Paysage et lecture multi-échelle",
+    "paysage",
+    "lecture",
+    "multi-échelle",
+    "paysage et lecture multi-échelle géographie cartographie",
+    "géographie",
+    "cartographie",
+    "paysage lecture multiechelle",
+    "multiechelle"
+  ]
 }

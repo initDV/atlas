@@ -1,6 +1,6 @@
 {
   "id": "geo-028-sols-pente-usages",
-  "title_fr": "GEO-028 — Sols, pente et usages",
+  "title_fr": "Sols, pente et usages",
   "domain_id": "geography",
   "description_fr": "Sols, pente, eau, climat, institutions et marchés influencent conjointement les usages des terres.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-028-sols-pente-usages.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Le trajet suit la pente jusqu’au champ."
+  "animation_description_fr": "Le trajet suit la pente jusqu’au champ.",
+  "image": {
+    "asset_id": "geo-028-sols-pente-usages",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Sols, pente, eau, climat, institutions et marchés influencent conjointement les usages des terres.",
+  "when_to_use": "Quand une question porte sur « Sols, pente et usages » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Sols, pente et usages” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Sols, pente et usages",
+    "sols",
+    "pente",
+    "usages",
+    "sols, pente et usages géographie cartographie",
+    "géographie",
+    "cartographie",
+    "sols pente usages"
+  ]
 }

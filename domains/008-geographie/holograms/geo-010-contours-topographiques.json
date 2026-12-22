@@ -1,6 +1,6 @@
 {
   "id": "geo-010-contours-topographiques",
-  "title_fr": "GEO-010 — Courbes topographiques",
+  "title_fr": "Courbes topographiques",
   "domain_id": "geography",
   "description_fr": "Les courbes de niveau joignent des altitudes égales; espacement, pente et équidistance guident la lecture.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-010-contours-topographiques.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le tracé suit lentement les courbes du relief."
+  "animation_description_fr": "Le tracé suit lentement les courbes du relief.",
+  "image": {
+    "asset_id": "geo-010-contours-topographiques",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les courbes de niveau joignent des altitudes égales; espacement, pente et équidistance guident la lecture.",
+  "when_to_use": "Quand une question porte sur « Courbes topographiques » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Courbes topographiques” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : espacement, pente et équidistance guident la lecture."
+  ],
+  "search_terms": [
+    "Courbes topographiques",
+    "courbes",
+    "topographiques",
+    "courbes topographiques géographie cartographie",
+    "géographie",
+    "cartographie",
+    "contours topographiques",
+    "contours"
+  ]
 }

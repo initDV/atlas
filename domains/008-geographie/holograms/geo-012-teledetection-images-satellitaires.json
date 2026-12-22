@@ -1,6 +1,6 @@
 {
   "id": "geo-012-teledetection-images-satellitaires",
-  "title_fr": "GEO-012 — Télédétection et satellites",
+  "title_fr": "Télédétection et satellites",
   "domain_id": "geography",
   "description_fr": "Les capteurs satellitaires mesurent des bandes et résolutions distinctes; elles conditionnent les observations possibles.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/geo-012-teledetection-images-satellitaires.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le faisceau balaie doucement une bande du terrain."
+  "animation_description_fr": "Le faisceau balaie doucement une bande du terrain.",
+  "image": {
+    "asset_id": "geo-012-teledetection-images-satellitaires",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les capteurs satellitaires mesurent des bandes et résolutions distinctes; elles conditionnent les observations possibles.",
+  "when_to_use": "Quand une question porte sur « Télédétection et satellites » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Télédétection et satellites” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : elles conditionnent les observations possibles."
+  ],
+  "search_terms": [
+    "Télédétection et satellites",
+    "télédétection",
+    "satellites",
+    "télédétection et satellites géographie cartographie",
+    "géographie",
+    "cartographie",
+    "teledetection images satellitaires",
+    "teledetection",
+    "images",
+    "satellitaires"
+  ]
 }

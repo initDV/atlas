@@ -1,6 +1,6 @@
 {
   "id": "geo-035-morphologie-urbaine-fonctions",
-  "title_fr": "GEO-035 — Morphologie urbaine et fonctions",
+  "title_fr": "Morphologie urbaine et fonctions",
   "domain_id": "geography",
   "description_fr": "Trame viaire, îlots et usages urbains se transforment; un quartier peut accueillir des fonctions mixtes.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-035-morphologie-urbaine-fonctions.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Un repère parcourt les îlots et les rues."
+  "animation_description_fr": "Un repère parcourt les îlots et les rues.",
+  "image": {
+    "asset_id": "geo-035-morphologie-urbaine-fonctions",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Trame viaire, îlots et usages urbains se transforment; un quartier peut accueillir des fonctions mixtes.",
+  "when_to_use": "Quand une question porte sur « Morphologie urbaine et fonctions » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Morphologie urbaine et fonctions” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : un quartier peut accueillir des fonctions mixtes."
+  ],
+  "search_terms": [
+    "Morphologie urbaine et fonctions",
+    "morphologie",
+    "urbaine",
+    "fonctions",
+    "morphologie urbaine et fonctions géographie cartographie",
+    "géographie",
+    "cartographie",
+    "morphologie urbaine fonctions"
+  ]
 }

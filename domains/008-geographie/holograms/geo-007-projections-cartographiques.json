@@ -1,6 +1,6 @@
 {
   "id": "geo-007-projections-cartographiques",
-  "title_fr": "GEO-007 — Projections cartographiques",
+  "title_fr": "Projections cartographiques",
   "domain_id": "geography",
   "description_fr": "Les projections cartographiques privilégient différentes propriétés et produisent des déformations selon la latitude.",
   "triggers": [
@@ -9,5 +9,22 @@
   ],
   "svg": "holograms/geo-007-projections-cartographiques.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le contour se transforme doucement du globe vers le plan."
+  "animation_description_fr": "Le contour se transforme doucement du globe vers le plan.",
+  "image": {
+    "asset_id": "geo-007-projections-cartographiques",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les projections cartographiques privilégient différentes propriétés et produisent des déformations selon la latitude.",
+  "when_to_use": "Quand une question porte sur « Projections cartographiques » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Projections cartographiques” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les projections cartographiques privilégient différentes propriétés et produisent des déformations selon la latitude."
+  ],
+  "search_terms": [
+    "Projections cartographiques",
+    "projections",
+    "cartographiques",
+    "projections cartographiques géographie cartographie",
+    "géographie",
+    "cartographie"
+  ]
 }

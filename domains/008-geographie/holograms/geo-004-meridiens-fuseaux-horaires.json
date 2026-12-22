@@ -1,6 +1,6 @@
 {
   "id": "geo-004-meridiens-fuseaux-horaires",
-  "title_fr": "GEO-004 — Méridiens et fuseaux",
+  "title_fr": "Méridiens et fuseaux",
   "domain_id": "geography",
   "description_fr": "La longitude se relie au temps solaire; les fuseaux civils sont des conventions politiques aux limites irrégulières.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/geo-004-meridiens-fuseaux-horaires.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Un repère suit le méridien puis le cadran."
+  "animation_description_fr": "Un repère suit le méridien puis le cadran.",
+  "image": {
+    "asset_id": "geo-004-meridiens-fuseaux-horaires",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La longitude se relie au temps solaire; les fuseaux civils sont des conventions politiques aux limites irrégulières.",
+  "when_to_use": "Quand une question porte sur « Méridiens et fuseaux » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Méridiens et fuseaux” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les fuseaux civils sont des conventions politiques aux limites irrégulières."
+  ],
+  "search_terms": [
+    "Méridiens et fuseaux",
+    "méridiens",
+    "fuseaux",
+    "méridiens et fuseaux géographie cartographie",
+    "géographie",
+    "cartographie",
+    "meridiens fuseaux horaires",
+    "meridiens",
+    "horaires"
+  ]
 }

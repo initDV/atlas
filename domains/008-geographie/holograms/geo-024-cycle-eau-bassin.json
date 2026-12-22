@@ -1,6 +1,6 @@
 {
   "id": "geo-024-cycle-eau-bassin",
-  "title_fr": "GEO-024 — Cycle de l’eau",
+  "title_fr": "Cycle de l’eau",
   "domain_id": "geography",
   "description_fr": "Évaporation, condensation, précipitation, infiltration et ruissellement relient atmosphère et bassin.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-024-cycle-eau-bassin.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les flèches parcourent doucement le cycle."
+  "animation_description_fr": "Les flèches parcourent doucement le cycle.",
+  "image": {
+    "asset_id": "geo-024-cycle-eau-bassin",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Évaporation, condensation, précipitation, infiltration et ruissellement relient atmosphère et bassin.",
+  "when_to_use": "Quand une question porte sur « Cycle de l’eau » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Cycle de l’eau” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Cycle de l’eau",
+    "cycle",
+    "eau",
+    "cycle de l’eau géographie cartographie",
+    "géographie",
+    "cartographie",
+    "cycle eau bassin",
+    "bassin"
+  ]
 }

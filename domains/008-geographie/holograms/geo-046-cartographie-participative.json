@@ -1,6 +1,6 @@
 {
   "id": "geo-046-cartographie-participative",
-  "title_fr": "GEO-046 — Cartographie participative",
+  "title_fr": "Cartographie participative",
   "domain_id": "geography",
   "description_fr": "Une démarche responsable prévoit consentement, contrôle du partage et restitution; les données sensibles peuvent rester privées.",
   "triggers": [
@@ -9,5 +9,21 @@
   ],
   "svg": "holograms/geo-046-cartographie-participative.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Les marqueurs de contribution apparaissent un à un."
+  "animation_description_fr": "Les marqueurs de contribution apparaissent un à un.",
+  "image": {
+    "asset_id": "geo-046-cartographie-participative",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une démarche responsable prévoit consentement, contrôle du partage et restitution; les données sensibles peuvent rester privées.",
+  "when_to_use": "Quand une question porte sur « Cartographie participative » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Cartographie participative” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : les données sensibles peuvent rester privées."
+  ],
+  "search_terms": [
+    "Cartographie participative",
+    "cartographie",
+    "participative",
+    "cartographie participative géographie cartographie",
+    "géographie"
+  ]
 }

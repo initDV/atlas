@@ -1,6 +1,6 @@
 {
   "id": "geo-031-population-age-structure",
-  "title_fr": "GEO-031 — Structure de la population",
+  "title_fr": "Structure de la population",
   "domain_id": "geography",
   "description_fr": "La structure par âge dépend notamment de fécondité, mortalité et migrations; trajectoires et contextes diffèrent.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-031-population-age-structure.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-04.md",
-  "animation_description_fr": "Le repère parcourt la structure par cohortes."
+  "animation_description_fr": "Le repère parcourt la structure par cohortes.",
+  "image": {
+    "asset_id": "geo-031-population-age-structure",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La structure par âge dépend notamment de fécondité, mortalité et migrations; trajectoires et contextes diffèrent.",
+  "when_to_use": "Quand une question porte sur « Structure de la population » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Structure de la population” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : trajectoires et contextes diffèrent."
+  ],
+  "search_terms": [
+    "Structure de la population",
+    "structure",
+    "population",
+    "structure de la population géographie cartographie",
+    "géographie",
+    "cartographie",
+    "population age structure",
+    "age"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "geo-029-ressources-territoires-acces",
-  "title_fr": "GEO-029 — Ressources et territoires",
+  "title_fr": "Ressources et territoires",
   "domain_id": "geography",
   "description_fr": "La distribution d’une ressource ne détermine pas à elle seule accès, propriété, bénéfices ou gouvernance.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-029-ressources-territoires-acces.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Un marqueur relie la ressource à plusieurs usages."
+  "animation_description_fr": "Un marqueur relie la ressource à plusieurs usages.",
+  "image": {
+    "asset_id": "geo-029-ressources-territoires-acces",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La distribution d’une ressource ne détermine pas à elle seule accès, propriété, bénéfices ou gouvernance.",
+  "when_to_use": "Quand une question porte sur « Ressources et territoires » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Ressources et territoires” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Ressources et territoires",
+    "ressources",
+    "territoires",
+    "ressources et territoires géographie cartographie",
+    "géographie",
+    "cartographie",
+    "ressources territoires acces",
+    "acces"
+  ]
 }

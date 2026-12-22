@@ -1,6 +1,6 @@
 {
   "id": "geo-018-volcans-contextes-tectoniques",
-  "title_fr": "GEO-018 — Volcans et contextes tectoniques",
+  "title_fr": "Volcans et contextes tectoniques",
   "domain_id": "geography",
   "description_fr": "De nombreux volcans sont associés à certaines limites de plaques; d’autres sont intraplaques.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-018-volcans-contextes-tectoniques.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Le panache monte sans clignotement."
+  "animation_description_fr": "Le panache monte sans clignotement.",
+  "image": {
+    "asset_id": "geo-018-volcans-contextes-tectoniques",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "De nombreux volcans sont associés à certaines limites de plaques; d’autres sont intraplaques.",
+  "when_to_use": "Quand une question porte sur « Volcans et contextes tectoniques » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Volcans et contextes tectoniques” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : d’autres sont intraplaques."
+  ],
+  "search_terms": [
+    "Volcans et contextes tectoniques",
+    "volcans",
+    "contextes",
+    "tectoniques",
+    "volcans et contextes tectoniques géographie cartographie",
+    "géographie",
+    "cartographie",
+    "volcans contextes tectoniques"
+  ]
 }

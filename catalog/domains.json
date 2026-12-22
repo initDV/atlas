@@ -62,7 +62,7 @@
       "slug": "008-geographie",
       "title_fr": "Géographie et cartographie",
       "manifest": "../domains/008-geographie/manifest.json",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "hologram_count": 50
     },
     {

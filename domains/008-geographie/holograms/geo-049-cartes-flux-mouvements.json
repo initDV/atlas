@@ -1,6 +1,6 @@
 {
   "id": "geo-049-cartes-flux-mouvements",
-  "title_fr": "GEO-049 — Cartes de flux et mouvements",
+  "title_fr": "Cartes de flux et mouvements",
   "domain_id": "geography",
   "description_fr": "Les flèches indiquent des directions et largeurs relatives; unités, période et caractère schématique doivent être précisés.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-049-cartes-flux-mouvements.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-05.md",
-  "animation_description_fr": "Les flèches se déplacent lentement entre les nœuds."
+  "animation_description_fr": "Les flèches se déplacent lentement entre les nœuds.",
+  "image": {
+    "asset_id": "geo-049-cartes-flux-mouvements",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les flèches indiquent des directions et largeurs relatives; unités, période et caractère schématique doivent être précisés.",
+  "when_to_use": "Quand une question porte sur « Cartes de flux et mouvements » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Cartes de flux et mouvements” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : unités, période et caractère schématique doivent être précisés."
+  ],
+  "search_terms": [
+    "Cartes de flux et mouvements",
+    "cartes",
+    "flux",
+    "mouvements",
+    "cartes de flux et mouvements géographie cartographie",
+    "géographie",
+    "cartographie",
+    "cartes flux mouvements"
+  ]
 }

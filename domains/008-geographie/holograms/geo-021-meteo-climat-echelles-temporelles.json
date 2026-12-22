@@ -1,6 +1,6 @@
 {
   "id": "geo-021-meteo-climat-echelles-temporelles",
-  "title_fr": "GEO-021 — Météo et climat",
+  "title_fr": "Météo et climat",
   "domain_id": "geography",
   "description_fr": "La météo décrit l’état atmosphérique à court terme; le climat résume statistiques de plus longue durée.",
   "triggers": [
@@ -10,5 +10,26 @@
   ],
   "svg": "holograms/geo-021-meteo-climat-echelles-temporelles.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-03.md",
-  "animation_description_fr": "Les courbes météo et climat se déplacent à des rythmes distincts."
+  "animation_description_fr": "Les courbes météo et climat se déplacent à des rythmes distincts.",
+  "image": {
+    "asset_id": "geo-021-meteo-climat-echelles-temporelles",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "La météo décrit l’état atmosphérique à court terme; le climat résume statistiques de plus longue durée.",
+  "when_to_use": "Quand une question porte sur « Météo et climat » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Météo et climat” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : le climat résume statistiques de plus longue durée."
+  ],
+  "search_terms": [
+    "Météo et climat",
+    "météo",
+    "climat",
+    "météo et climat géographie cartographie",
+    "géographie",
+    "cartographie",
+    "meteo climat echelles temporelles",
+    "meteo",
+    "echelles",
+    "temporelles"
+  ]
 }

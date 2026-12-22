@@ -1,6 +1,6 @@
 {
   "id": "geo-005-echelle-cartographique",
-  "title_fr": "GEO-005 — Échelle cartographique",
+  "title_fr": "Échelle cartographique",
   "domain_id": "geography",
   "description_fr": "Une échelle exprime le rapport entre une distance mesurée sur la carte et celle représentée au sol.",
   "triggers": [
@@ -10,5 +10,24 @@
   ],
   "svg": "holograms/geo-005-echelle-cartographique.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-01.md",
-  "animation_description_fr": "Le segment de distance s’allonge doucement."
+  "animation_description_fr": "Le segment de distance s’allonge doucement.",
+  "image": {
+    "asset_id": "geo-005-echelle-cartographique",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Une échelle exprime le rapport entre une distance mesurée sur la carte et celle représentée au sol.",
+  "when_to_use": "Quand une question porte sur « Échelle cartographique » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Échelle cartographique” dans ce contexte ? »",
+  "pitfalls": [
+    "Ne pas généraliser au-delà du cas montré : les détails peuvent varier selon le contexte réel."
+  ],
+  "search_terms": [
+    "Échelle cartographique",
+    "échelle",
+    "cartographique",
+    "échelle cartographique géographie cartographie",
+    "géographie",
+    "cartographie",
+    "echelle cartographique",
+    "echelle"
+  ]
 }

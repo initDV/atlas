@@ -1,6 +1,6 @@
 {
   "id": "geo-016-littoraux-erosion-cotiere",
-  "title_fr": "GEO-016 — Littoraux et érosion",
+  "title_fr": "Littoraux et érosion",
   "domain_id": "geography",
   "description_fr": "Érosion et accumulation côtières varient selon vagues, sédiments, conditions locales et aménagements.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/geo-016-littoraux-erosion-cotiere.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "La vague avance doucement sur le rivage."
+  "animation_description_fr": "La vague avance doucement sur le rivage.",
+  "image": {
+    "asset_id": "geo-016-littoraux-erosion-cotiere",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Érosion et accumulation côtières varient selon vagues, sédiments, conditions locales et aménagements.",
+  "when_to_use": "Quand une question porte sur « Littoraux et érosion » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Littoraux et érosion” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : érosion et accumulation côtières varient selon vagues, sédiments, conditions locales et aménagements."
+  ],
+  "search_terms": [
+    "Littoraux et érosion",
+    "littoraux",
+    "érosion",
+    "littoraux et érosion géographie cartographie",
+    "géographie",
+    "cartographie",
+    "littoraux erosion cotiere",
+    "erosion",
+    "cotiere"
+  ]
 }

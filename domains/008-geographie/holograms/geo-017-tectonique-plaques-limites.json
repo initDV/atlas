@@ -1,6 +1,6 @@
 {
   "id": "geo-017-tectonique-plaques-limites",
-  "title_fr": "GEO-017 — Tectonique des plaques",
+  "title_fr": "Tectonique des plaques",
   "domain_id": "geography",
   "description_fr": "Les plaques lithosphériques se déplacent; limites divergentes, convergentes et transformantes décrivent des processus.",
   "triggers": [
@@ -10,5 +10,25 @@
   ],
   "svg": "holograms/geo-017-tectonique-plaques-limites.svg",
   "research_report": "../../docs/reports/DOMAIN-8-RESEARCH-BATCH-02.md",
-  "animation_description_fr": "Les plaques se déplacent lentement de part et d’autre de leur limite."
+  "animation_description_fr": "Les plaques se déplacent lentement de part et d’autre de leur limite.",
+  "image": {
+    "asset_id": "geo-017-tectonique-plaques-limites",
+    "mime_type": "image/png"
+  },
+  "what_is_it": "Les plaques lithosphériques se déplacent; limites divergentes, convergentes et transformantes décrivent des processus.",
+  "when_to_use": "Quand une question porte sur « Tectonique des plaques » pour lire une carte ou situer un lieu. Exemple : « Que faut-il savoir sur “Tectonique des plaques” dans ce contexte ? »",
+  "pitfalls": [
+    "Piège : limites divergentes, convergentes et transformantes décrivent des processus."
+  ],
+  "search_terms": [
+    "Tectonique des plaques",
+    "tectonique",
+    "des",
+    "plaques",
+    "tectonique des plaques géographie cartographie",
+    "géographie",
+    "cartographie",
+    "tectonique plaques limites",
+    "limites"
+  ]
 }
